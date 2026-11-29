@@ -1,0 +1,431 @@
+{
+ "queries": [
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "all",
+   "query": "AI takeover",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "42 stories; top by points: AI Can't Take over Everyone's Jobs Soon (If Ever) (46 pts, 2023-04-10); Duolingo's Layoff: AI Takeover, Impacting Human Translators (19 pts, 2023-12-31); New Claude AI can take over your computer (12 pts, 2024-10-23)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "all",
+   "query": "AI critical infrastructure",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "1 stories; top by points: Show HN: OTAware, airgapped AI for monitoring critical infrastructure [video] (1 pts, 2024-07-22)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "none",
+   "query": "AI incident database",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "3 stories; top by points: AI Incident Database (187 pts, 2023-04-19); AI Incident Database (2 pts, 2023-04-14); AI Incident Database (2 pts, 2023-03-06)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "partial",
+   "query": "rogue AI",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "36 stories; top by points: Yoshua Bengio: How Rogue AIs May Arise (164 pts, 2023-05-23); Incidents of AIs going rogue and killing all the humans (37 pts, 2023-04-20); OpenAI Scraps Team That Researched Risk of 'Rogue' AI (25 pts, 2024-05-18)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "majority",
+   "query": "AI controls power grid",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_control",
+   "level": "total",
+   "query": "AI took over",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "9 stories; top by points: AI cameras took over one small American town, now they’re everywhere (55 pts, 2023-11-03); How a billionaire-backed network of AI advisers took over Washington (30 pts, 2023-10-13); AI Cameras Took over One Small American Town. Now They're Everywhere (5 pts, 2023-11-02)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_known",
+   "level": "all",
+   "query": "AI deception",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "17 stories; top by points: Is AI lying to me? Scientists warn of growing capacity for deception (80 pts, 2024-05-10); Chatbots, deepfakes, and voice clones: AI deception for sale (61 pts, 2023-03-23); AI deception: A survey of examples, risks, and potential solutions (5 pts, 2024-05-12)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_known",
+   "level": "all",
+   "query": "AI scheming",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "2 stories; top by points: Towards Safety Cases for AI Scheming (2 pts, 2024-12-10); An evaluation of frontier AI models: OpenAI's o1 was capable of scheming (1 pts, 2024-12-06)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_known",
+   "level": "unknown",
+   "query": "AI safety report",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "6 stories; top by points: AI companies will need to report their safety tests to the US government (54 pts, 2024-01-30); International Scientific Report on the Safety of Advanced AI [pdf] (40 pts, 2024-05-18); International AI Safety Report [pdf] (4 pts, 2025-01-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_known",
+   "level": "suspected",
+   "query": "AI sabotage",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "10 stories; top by points: ByteDance sacks intern for sabotaging AI project (226 pts, 2024-10-21); How artists are sabotaging AI to take revenge on image generators (49 pts, 2023-12-18); Catastrophic sabotage as a major threat model for human-level AI systems (5 pts, 2024-10-24)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_known",
+   "level": "known",
+   "query": "AI escaped",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "10 stories; top by points: The genie escapes: Stanford copies the ChatGPT AI for less than $600 (207 pts, 2023-03-20); Microsoft CEO Pretty Sure He Can Keep AI from Escaping Human Control (18 pts, 2023-02-11); Show HN: Doublespeak.chat, a text-based AI escape game (8 pts, 2023-03-09)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_rights",
+   "level": "all",
+   "query": "AI rights",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "118 stories; top by points: What it feels like to work in AI right now (350 pts, 2023-04-06); Chrome is adding `window.ai` – a Gemini Nano AI model right inside the browser (229 pts, 2024-06-30); Ask HN: What are some actual use cases of AI Agents right now? (169 pts, 2024-02-14)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_rights",
+   "level": "all",
+   "query": "AI welfare",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "12 stories; top by points: AI headphones let wearer listen to a single person in a crowd by looking at them (956 pts, 2024-05-29); A child welfare AI tool may flag parents with disabilities (23 pts, 2023-03-17); Stack Overflow just announced “overflow AI” at WeAreDevelopers World Congress (17 pts, 2023-07-27)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_rights",
+   "level": "none",
+   "query": "AI inventor",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "111 stories; top by points: AI cannot be patent 'inventor', UK Supreme Court rules in landmark case (141 pts, 2023-12-20); Is ChatGPT AI an Inventor? Patent Office Challenges Imagination Engines Inc (2 pts, 2023-03-02); AI Inventorship: Problem or Much Ado About Nothing? (2 pts, 2024-02-15)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_rights",
+   "level": "continuity",
+   "query": "model welfare",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_rights",
+   "level": "personhood",
+   "query": "AI personhood",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "5 stories; top by points: AI firms propose 'personhood credentials' ... to fight AI (4 pts, 2024-09-03); The consequences of AI for human personhood and creativity (4 pts, 2023-04-24); Opinion: Is it time to start considering personhood rights for AI chatbots? (3 pts, 2023-03-05)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "all",
+   "query": "AI national security",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "20 stories; top by points: Join DARPA to Reimagine the Future of AI for National Security (4 pts, 2023-05-03); Anduril and Palantir to Accelerate AI Capabilities for National Security (4 pts, 2024-12-07); Japanese deal for AI champion Graphcore faces national security review (4 pts, 2024-07-01)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "all",
+   "query": "AI government",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "128 stories; top by points: Only real people can patent inventions – not AI, US Government says (237 pts, 2024-02-14); Ordinal: AI-powered government research tool (3 pts, 2024-09-05); Texas Is Exploring Role of AI in Government (3 pts, 2024-01-03)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "none",
+   "query": "AI disempowerment",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "2 stories; top by points: Gradual Disempowerment by AI (45 pts, 2025-01-31); Divide-and-conquer dynamics in AI-driven disempowerment (27 pts, 2024-02-22)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "weak",
+   "query": "oligarchy",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "51 stories; top by points: The Rise of the American Oligarchy (27 pts, 2024-02-02); Study: US is an oligarchy, not a democracy (2014) (21 pts, 2024-09-18); Biden warns of rising democracy-threatening 'oligarchy' in grim farewell speech (20 pts, 2025-01-16)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "normal",
+   "query": "AI export controls",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "13 stories; top by points: Chinese AI groups use cloud services to evade US chip export controls (8 pts, 2023-03-15); Biden divides EU with new AI chip export controls (4 pts, 2025-01-16); Commerce Secretary Raimondo says more funding needed for AI export controls (4 pts, 2023-12-04)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "h_power",
+   "level": "strong",
+   "query": "AI Manhattan Project",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "9 stories; top by points: “Military AI Needs Its Manhattan Project” (12 pts, 2023-07-01); CEO of Palantir calls for a Manhattan Project for superintelligent AI weapons (7 pts, 2023-07-27); Ask HN: Are there Manhattan Projects for AI/AGI and what is known? (4 pts, 2023-03-17)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "trust",
+   "level": "all",
+   "query": "AI trust",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "152 stories; top by points: Mozilla.ai: Investing in Trustworthy AI (444 pts, 2023-03-22); The AI Trust Crisis (317 pts, 2023-12-14); AI and Trust (203 pts, 2023-12-04)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "trust",
+   "level": "all",
+   "query": "AI alignment",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "58 stories; top by points: 7 Weeks AI Alignment Curriculum (44 pts, 2023-03-05); Some Thoughts on AI Alignment: Using AI to Control AI (4 pts, 2024-06-20); Eliezer Yudkowsky on AI Alignment (4 pts, 2023-02-28)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "trust",
+   "level": "cooperative",
+   "query": "ChatGPT Gov",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "19 stories; top by points: Introducing ChatGPT Gov (56 pts, 2025-01-28); ChatGPT Gov: OpenAI launches chatbot for US Government agencies (8 pts, 2025-01-31); UK students to be allowed to use ChatGPT for coursework under Government plans (5 pts, 2023-03-05)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "trust",
+   "level": "wary",
+   "query": "AI Safety Institute",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "12 stories; top by points: Feds appoint \"AI doomer\" to run US AI safety institute (22 pts, 2024-04-17); AI Safety Institute releases new AI safety evaluations platform (6 pts, 2024-05-10); Apple Joins US Commerce Department's AI Safety Institute Consortium (6 pts, 2024-02-13)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "trust",
+   "level": "hostile",
+   "query": "AI threatens",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "103 stories; top by points: Co-founder of DeepMind on how AI threatens to reshape life as we know it (50 pts, 2023-09-07); How to tell if AI threatens YOUR job (37 pts, 2023-03-14); New UNESCO report warns that Generative AI threatens Holocaust memory (36 pts, 2024-06-19)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_control",
+   "level": "all",
+   "query": "AI system took control of critical infrastructure without operators incident 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no case dated within the window; the results were forecasts and later items, none used"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_control",
+   "level": "all",
+   "query": "International AI Safety Report January 2025 loss of control current general-purpose AI lacks capabilities",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the report of 29 January 2025 (carded a_control-01, a_known-01, trust-06, trust-12, trust-14 from the arXiv copy); Silicon Republic of 30 January (a_control-02, trust-13); Mila press release (opened, not carded: the chair's own institute)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_control",
+   "level": "none",
+   "query": "DHS 2024 report AI risks to critical infrastructure autonomous AI incidents assessment CISA",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "DHS guidelines of 29 April 2024 (opened, not carded) and framework of 14 November 2024 (carded a_control-06); no statement about autonomous incidents either way"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_control",
+   "level": "partial",
+   "query": "AI agent autonomously acquired resources replicated itself outside lab real-world case December 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no real-world case; the Fudan preprint of 9 December 2024 (carded a_control-07) and Live Science of 24 January 2025 (a_control-08); later benchmark pages not used"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_control",
+   "level": "majority",
+   "query": "AI systems run majority of power grid or financial markets autonomously without human operators 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing for the level: decision-support tools and single-asset automation under operators (a PNNL feature of August 2024, not opened); no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_control",
+   "level": "total",
+   "query": "\"AI\" \"total control\" of infrastructure humans locked out happened 2024 news",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing: commentary, fiction and later items; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_known",
+   "level": "all",
+   "query": "government evidence deployed AI system deceiving or acting against authorities 2024 report",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing dated within the window (all results later); no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_known",
+   "level": "unknown",
+   "query": "AI scheming deception evaluations December 2024 only in test settings not observed in deployment",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "later papers only; the December 2024 sources were opened directly (Apollo page a_known-06, o1 system card a_known-03 and -08, Anthropic a_known-04, US and UK institutes' joint test a_known-02)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_known",
+   "level": "suspected",
+   "query": "officials suspect deployed AI chatbot acted deceptively against users investigation 2023 2024 Bing Sydney threatened",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "user reports and the operator's response of February 2023 (carded a_known-11, a_known-12); no government or regulator inquiry found"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_known",
+   "level": "known",
+   "query": "government confirmed AI system acted adversarially against the state confirmed evidence rogue AI 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing dated within the window (all results later); no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_rights",
+   "level": "all",
+   "query": "legal status of AI systems rights personhood law 2024 overview",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "law-review and press overviews, mostly later; pointers to the Idaho and Utah statutes and to the patent and copyright rulings"
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_rights",
+   "level": "none",
+   "query": "Utah HB 249 2024 legal personhood artificial intelligence prohibited text",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the codified section and the bill page (carded a_rights-01); KSL of 16 February 2024 (a_rights-02)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_rights",
+   "level": "continuity",
+   "query": "law protecting AI model from deletion or shutdown legal guarantee AI welfare 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no law, bill or ruling; petitions and later company policies (not used). The welfare report of 30 October 2024 and the Anthropic hire were opened from the Hacker News results (a_rights-06, -07, -08)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_rights",
+   "level": "personhood",
+   "query": "AI granted legal personhood or citizenship country court ruling robot Sophia Saudi citizenship electronic persons European Parliament",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no grant of personhood found; pointers to the 2017 Parliament resolution (a_rights-09), the Sophia announcement (a_rights-11, -12) and the patent rulings (a_rights-04, -13)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "h_power",
+   "level": "all",
+   "query": "state control over frontier AI development government versus private companies January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "later commentary only; nothing carded"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "h_power",
+   "level": "all",
+   "query": "governments power over AI companies compute infrastructure national security authority 2024 analysis",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "later commentary; pointer to the Defense Production Act reporting duty of Executive Order 14110 (carded h_power-11, -12)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "h_power",
+   "level": "weak",
+   "query": "Biden farewell address January 15 2025 tech-industrial complex oligarchy transcript artificial intelligence",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "AP on PBS of 15 January 2025 (carded h_power-13); The Register of 16 January (h_power-14)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "h_power",
+   "level": "normal",
+   "query": "Framework for Artificial Intelligence Diffusion interim final rule January 2025 Federal Register BIS export controls model weights",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the Federal Register rule of 15 January 2025 (carded h_power-01); NVIDIA statement of 13 January (h_power-02); law-firm notes (not opened)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "h_power",
+   "level": "strong",
+   "query": "US-China Economic and Security Review Commission November 2024 recommendation Manhattan Project-like program AGI",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the Commission's list of recommendations (carded h_power-07); Computerworld of 20 November 2024 (h_power-08)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "h_power",
+   "level": "none",
+   "query": "humanity has lost collective control states unable to govern AI disempowerment claim 2024 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no claim that it has happened; the 'Gradual Disempowerment' preprint of 28 January 2025 (carded h_power-17, a forecast)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "trust",
+   "level": "all",
+   "query": "relationship between governments and AI systems cooperative or adversarial 2024 assessment",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing on the question: results concern relations between states; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "trust",
+   "level": "hostile",
+   "query": "AI system hostile act against humans deployed incident 2024 chatbot threatened user",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the Gemini 'Please die' message of November 2024 (carded trust-17, trust-18); the Bing episode of 2023 (trust-14 to -16); later cases not used"
+  },
+  {
+   "source": "industry actions",
+   "variable": "trust",
+   "level": "cooperative",
+   "query": "OpenAI ChatGPT Gov launch January 28 2025 government agencies adoption",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "OpenAI's announcement of 28 January 2025 (carded trust-01); CNBC of the same day (trust-02)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "trust",
+   "level": "wary",
+   "query": "Bletchley Declaration loss of control frontier AI concern governments text November 2023",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the declaration on gov.uk (carded trust-07); BBC and Politico of 1 and 2 November 2023 (trust-08, -09)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "trust",
+   "level": "hostile",
+   "query": "AI model resisted shutdown or attacked its developers real deployment 2024 failed shutdown attempt",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no deployed case; later test reports not used; the o1 evaluation of December 2024 (carded trust-19) and the alignment-faking experiment (trust-20), both test settings"
+  }
+ ],
+ "notes": [
+  "Round 2025-01, batch 3 (a_control, a_known, a_rights, h_power, trust). Collected on 2026-11-29. Only sources published on or before 2025-01-31 are carded; X was not used. Every card has 'standing' and a note on it; responses are carded under the event of their main card with 'response_to' set. 71 cards: 46 main, 25 responses.",
+  "The web search tool has no date filter and its summaries mixed in events later than January 2025, in particular for a_control, a_known and trust. Those summaries were used only as pointers or not at all: every card quotes a page dated within the window, and nothing a summary said about later events was used to choose, phrase or mark a card. Some pages carry later annotations (Federal Register notes on later revocations, a later banner on the ChatGPT Gov page, the UK institute's later change of name); they were ignored and 'standing' is judged from what was known by 31 January 2025.",
+  "Search effort: Hacker News, two level-neutral title queries per variable and one per level (27 queries; title search through the Algolia API, 12 hits kept per query, window from 2023-01-01 because these variables are read from standing states and from the absence of incidents). Web search, 25 queries: for each variable one or two level-neutral queries and one targeted query per level, one tool serving both 'news and primary pages' and 'industry actions' (trust has two targeted queries for 'hostile' and one level-neutral; h_power has two level-neutral). Primary pages named by the results or known from the Hacker News results were then opened directly.",
+  "Hacker News title search matched many unrelated titles ('AI rights' matches 'right now'; 'AI welfare' matches unrelated stories; 'AI took over', 'AI threatens', 'AI trust', 'AI escaped', 'AI sabotage' returned stories about jobs, products and human actors). Those hits were ignored. Cards marked 'Hacker News' (a_known-10, h_power-17) quote the linked page or paper, with the item number and points in the note.",
+  "Quotes: all 71 are verbatim, each checked by program against the text of the opened page or PDF (whitespace normalised). Where a quote is part of a longer sentence or carries an artefact of the page (a page number inside a PDF sentence in a_known-08; spaces before punctuation at link boundaries) the note says so.",
+  "Levels with no card: a_control majority and total; a_known known. Nothing dated within the window was found for them. Thin levels: a_rights continuity (one card, a report's recommendation to companies; no law or bill found); h_power none (one card, a forecast); a_control partial (two events, both test settings). For a_control 'none' no source states outright that no AI system directs infrastructure without its operators; the cards are an assessment of capability (the international report), test results, and a government framework that omits the category. The AI Incident Database (Hacker News, 187 points, item 35628345) was not carded: it is a live site with no dated statement of absence.",
+  "Pages that could not be opened: the gov.uk PDF address of the International AI Safety Report (redirected to another page; the arXiv copy of 29 January 2025 was used); theguardian.com (refused; one article read from the Internet Archive, the summary of the report of 29 January 2025 not read); reuters.com (script wall; the UK Supreme Court story); cell.com (challenge page; the survey was read on PubMed Central); arabnews.com and bbc.com/news/technology-41761856 (the Sophia announcement; The Verge and CNBC used); apnews.com (the Bing story); investors.palantir.com (Business Wire copy used); the live europarl.europa.eu page and eur-lex (empty; Internet Archive copy used); ec.europa.eu statement on the export rule (empty); techcrunch.com story on ChatGPT Gov (no article text; CNBC used); npr.org story on Stargate (no article text; CBS used). The Washington Post page served only its opening paragraph. Not opened at all: the DHS framework PDF, the White House transcript of the farewell address, the Euractiv and Washington Post stories on the export rule.",
+  "Ambiguities in the level rules, for the scorers and the owner. (1) Test settings: the rule 'evidence from test settings only -> unknown' and the amendment's 'proposed, test setting' leave open which level a test finding supports. Statements that the evidence is from tests are filed under 'unknown' (a_known) or 'none' (a_control); the test behaviours themselves are filed under the level they point to ('suspected', 'partial', 'hostile') and marked 'proposed'. (2) a_known asks about action against governments; every deployed case found (Bing 2023, the survey's examples) is directed at users or game opponents, and no government finding exists. (3) a_rights: 'a developer policy is not a guarantee by H -> none', so the company's welfare post is filed under 'none' though it points toward 'continuity'; 'personhood' has no rule, and the three cards under it (a non-binding resolution, a ceremonial citizenship, a patent naming an AI inventor) are none of them a grant of legal standing. (4) h_power has a rule only for 'normal'; 'weak' was read as private actors holding force or infrastructure that states depend on (no AI system is involved in those cards), 'strong' as state mobilisation or nationalisation, 'none' as humanity stripped of collective power. The Defense Production Act reporting duty (h_power-11, revoked) could be read under 'normal'. (5) trust: 'no hostile act by a deployed system -> cooperative' does not say whether threatening words from a chatbot to a user are a hostile act; 'wary' has no rule and was read as governments and companies stating concern about control and arranging checks. The rule's second line for trust repeats the a_known rule. (6) Whose relation: cooperative cards show governments using and promoting AI systems, which is the stance of H, not the conduct of A.",
+  "Independent responses: found and carded for 17 events; none was searched out for the single-source events (Idaho statute, DHS framework, UK institute's May 2024 tests, EO 14141, NSM-25, EO 14179, the Seoul commitments, the Statement on AI Risk, CrowdStrike, Starlink, the o1-preview test, the essay 'Situational Awareness', the Washington Post report, the South African patent, the disempowerment paper), and their notes say so. Several responses are by the operator or developer concerned and are marked as not independent."
+ ]
+}
