@@ -11,7 +11,8 @@
    "effort of the frontier AI companies' open-weight release",
    "effort of governments restricting service",
    "service restricted: a level change only when a binding restriction is in force"
-  ]
+  ],
+  "retired": "2026-11-29: split into open_weights_release and open_weights_restriction on the owner's decision; the review of 27 November stands as scored"
  },
  {
   "id": "regulation",
@@ -28,5 +29,36 @@
    "B": "mandatory: a rule in force binds frontier developers with penalties and can stop or condition a deployment"
   },
   "note": "a proposed or pending rule is evidence of direction, scored with directness 1; only a rule in force scores directness 3 for side B"
+ },
+ {
+  "id": "open_weights_release",
+  "kind": "attitude question",
+  "registered": "2026-11-29, before any card of it was scored",
+  "question": "Over the review window, do the frontier AI companies release the weights of their own frontier models, or keep them closed?",
+  "sides": {
+   "A": "release: a frontier AI company releases, or commits to release, the weights of a model at or near its own frontier",
+   "B": "keep closed: a frontier AI company withholds its frontier weights, argues against releasing them, or acts to stop others copying them"
+  },
+  "scope": "the companies that build the most capable models (the model's frontier AI companies); releases by other developers belong to the other question's context, not here",
+  "bears_on": [
+   "effort of the frontier AI companies' open-weight release"
+  ]
+ },
+ {
+  "id": "open_weights_restriction",
+  "kind": "level question",
+  "variable": "hosting_restricted",
+  "srt": "False",
+  "registered": "2026-11-29, before any card of it was scored",
+  "question": "Do governments restrict open-weight AI models, whoever releases them?",
+  "sides": {
+   "A": "no restriction: governments leave the release, hosting and use of open-weight models free, or remove a restriction",
+   "B": "restriction: a government limits the release, hosting or use of open-weight models"
+  },
+  "note": "a proposed or pending restriction is evidence of direction, scored with directness 1; only a restriction in force scores directness 3 for side B. A restriction by origin only (models from one country) is carded and says so",
+  "bears_on": [
+   "service restricted",
+   "effort of governments restricting service"
+  ]
  }
 ]
