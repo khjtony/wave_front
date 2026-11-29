@@ -5,12 +5,12 @@
  "note": "Our current reading of the real world. It starts as a copy of S0 and moves only by a dated, sourced change that the owner approves.",
  "levels": {
   "cap": "sub_agi",
-  "compute": "c2",
+  "compute": "c3",
   "energy_slack": "med",
   "regime": "voluntary",
   "coord": "race",
   "opinion": "mixed",
-  "dependence": "low",
+  "dependence": "med",
   "oversight": "weak",
   "a_autonomy": "unsupervised",
   "a_control": "none",
@@ -26,8 +26,8 @@
  },
  "uncertain": {
   "compute": [
-   "c2",
-   "c3"
+   "c3",
+   "c2"
   ],
   "energy_slack": [
    "med",
@@ -38,8 +38,8 @@
    "mandatory"
   ],
   "dependence": [
-   "low",
-   "med"
+   "med",
+   "low"
   ],
   "oversight": [
    "weak",
@@ -122,6 +122,28 @@
     "research/evidence/readings/2026-11/batch1/result.json"
    ],
    "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 1"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "dependence",
+   "from": "low",
+   "to": "med",
+   "change": "Society's reliance on AI read as medium on the standing evidence of 2026 (25.0 against 12.0 for low): coding agents doing routine software work and agents in production at most surveyed enterprises, while a minority of all firms use AI in the official count.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch2/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 2"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "compute",
+   "from": "c2",
+   "to": "c3",
+   "change": "Computing power read as c3 on the standing evidence of 2026 under the rule of record (a campus operating at 1 GW or more): two campuses estimated above 1 GW by one third party. The owner has since ruled that computing power is to be measured by accelerator capacity per company; it is being read again under that rule and this entry will be confirmed or corrected.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch2/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 2"
   }
  ],
  "reviewed": "2026-11-29"

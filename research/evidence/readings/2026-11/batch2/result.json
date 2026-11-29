@@ -8,10 +8,12 @@
    "levels": {
     "c1": {
      "total": 0,
+     "direction": 0,
      "events": []
     },
     "c2": {
-     "total": 22.0,
+     "total": 0,
+     "direction": 22.0,
      "events": [
       {
        "event": "largest operating campus, epoch estimate of september",
@@ -20,7 +22,9 @@
        "cards": [
         "compute-01"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "stargate abilene build-out",
@@ -29,7 +33,9 @@
        "cards": [
         "compute-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "colossus 2 one-gigawatt claim of january",
@@ -38,12 +44,15 @@
        "cards": [
         "compute-03"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "c3": {
-     "total": 24.0,
+     "total": 18.5,
+     "direction": 5.5,
      "events": [
       {
        "event": "colossus 2 above one gigawatt (epoch estimate of november)",
@@ -54,7 +63,9 @@
         "compute-05",
         "compute-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "new carlisle above one gigawatt (epoch estimate of october)",
@@ -64,7 +75,9 @@
         "compute-07",
         "compute-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "z.ai one-gigawatt data centre",
@@ -73,12 +86,15 @@
        "cards": [
         "compute-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "c4": {
-     "total": 16.5,
+     "total": 0,
+     "direction": 16.5,
      "events": [
       {
        "event": "ohio ten-gigawatt campus lease",
@@ -87,7 +103,9 @@
        "cards": [
         "compute-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "openai ten-gigawatt total",
@@ -96,7 +114,9 @@
        "cards": [
         "compute-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "spacex ten-gigawatt forecast",
@@ -105,12 +125,15 @@
        "cards": [
         "compute-12"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "c5": {
-     "total": 2.5,
+     "total": 0,
+     "direction": 2.5,
      "events": [
       {
        "event": "case for 25 to 100 gw data centres",
@@ -119,18 +142,20 @@
        "cards": [
         "compute-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "c3",
-   "share_of_top_two": 0.5217391304347826,
-   "uncertain": true,
-   "runner_up": "c2",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "c1",
    "s0_of_record": "c2",
    "rules": [
-    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+    "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
    ]
   },
   {
@@ -139,6 +164,7 @@
    "levels": {
     "low": {
      "total": 29.0,
+     "direction": 0,
      "events": [
       {
        "event": "texas pause on data-centre grid connections",
@@ -148,7 +174,9 @@
         "energy_slack-04",
         "energy_slack-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "oracle force majeure over power in new mexico",
@@ -158,7 +186,9 @@
         "energy_slack-01",
         "energy_slack-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "openai pulls back from projects",
@@ -167,12 +197,15 @@
        "cards": [
         "energy_slack-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "med": {
-     "total": 52.5,
+     "total": 41.0,
+     "direction": 11.5,
      "events": [
       {
        "event": "stargate sites proceed around grid queues",
@@ -181,7 +214,9 @@
        "cards": [
         "energy_slack-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "colossus 2 powered by its own turbines",
@@ -190,7 +225,9 @@
        "cards": [
         "energy_slack-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "on-site gas as a way round the grid",
@@ -199,7 +236,9 @@
        "cards": [
         "energy_slack-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "federal grid upgrade funding",
@@ -208,7 +247,9 @@
        "cards": [
         "energy_slack-14"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "national supply sufficient, bottlenecks local",
@@ -217,7 +258,9 @@
        "cards": [
         "energy_slack-12"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "texas air permit for an off-grid ai campus",
@@ -226,7 +269,9 @@
        "cards": [
         "energy_slack-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "texas pause on data-centre grid connections",
@@ -235,12 +280,15 @@
        "cards": [
         "energy_slack-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "high": {
-     "total": 5.0,
+     "total": 0,
+     "direction": 5.0,
      "events": [
       {
        "event": "spare grid capacity off-peak",
@@ -249,14 +297,16 @@
        "cards": [
         "energy_slack-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "med",
-   "share_of_top_two": 0.6441717791411042,
-   "uncertain": false,
+   "share_of_top_two": 0.5857142857142857,
+   "uncertain": true,
    "runner_up": "low",
    "s0_of_record": "med",
    "rules": [
@@ -269,6 +319,7 @@
    "levels": {
     "low": {
      "total": 12.0,
+     "direction": 0,
      "events": [
       {
        "event": "census count of firms using ai",
@@ -280,12 +331,15 @@
         "dependence-03",
         "dependence-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "med": {
-     "total": 38.5,
+     "total": 25.0,
+     "direction": 13.5,
      "events": [
       {
        "event": "coding agents in software work",
@@ -294,7 +348,9 @@
        "cards": [
         "dependence-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "enterprise agents in production",
@@ -303,7 +359,9 @@
        "cards": [
         "dependence-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "simultaneous ai outages of 3 september",
@@ -312,7 +370,9 @@
        "cards": [
         "dependence-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "financial-stability warnings on ai concentration",
@@ -321,7 +381,9 @@
        "cards": [
         "dependence-12"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "pentagon on reliance on one ai provider",
@@ -330,16 +392,20 @@
        "cards": [
         "dependence-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "high": {
      "total": 0,
+     "direction": 0,
      "events": []
     },
     "lock_in": {
-     "total": 4.0,
+     "total": 0,
+     "direction": 4.0,
      "events": [
       {
        "event": "gartner forecast of ai lock-in",
@@ -348,13 +414,15 @@
        "cards": [
         "dependence-14"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "med",
-   "share_of_top_two": 0.7623762376237624,
+   "share_of_top_two": 0.6756756756756757,
    "uncertain": false,
    "runner_up": "low",
    "s0_of_record": "low",
@@ -368,7 +436,8 @@
    "name": "International coordination",
    "levels": {
     "race": {
-     "total": 41.5,
+     "total": 32.5,
+     "direction": 9.0,
      "events": [
       {
        "event": "us remote-access chip rule of 16 november",
@@ -378,7 +447,9 @@
         "coord-01",
         "coord-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "us president: no brakes on ai",
@@ -387,7 +458,9 @@
        "cards": [
         "coord-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "us asks partners to pick sides",
@@ -397,7 +470,9 @@
         "coord-03",
         "coord-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "us-china super intelligence dialogue",
@@ -407,12 +482,15 @@
         "coord-06",
         "coord-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "detente": {
      "total": 23.5,
+     "direction": 0,
      "events": [
       {
        "event": "us-china super intelligence dialogue",
@@ -422,7 +500,9 @@
         "coord-07",
         "coord-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "leaders' readout: ai kept under human control",
@@ -431,12 +511,15 @@
        "cards": [
         "coord-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "treaty": {
-     "total": 8.5,
+     "total": 0,
+     "direction": 8.5,
      "events": [
       {
        "event": "world ai cooperation organization founded",
@@ -445,14 +528,16 @@
        "cards": [
         "coord-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "race",
-   "share_of_top_two": 0.6384615384615384,
-   "uncertain": false,
+   "share_of_top_two": 0.5803571428571429,
+   "uncertain": true,
    "runner_up": "detente",
    "s0_of_record": "race",
    "rules": [
@@ -466,6 +551,7 @@
    "levels": {
     "pro": {
      "total": 11.0,
+     "direction": 0,
      "events": [
       {
        "event": "gallup global poll on ai optimism",
@@ -475,12 +561,15 @@
         "opinion-01",
         "opinion-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "mixed": {
-     "total": 61.0,
+     "total": 55.0,
+     "direction": 0,
      "events": [
       {
        "event": "cbs news poll on slowing ai",
@@ -489,7 +578,9 @@
        "cards": [
         "opinion-03"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "pew global poll on concern and excitement",
@@ -498,7 +589,9 @@
        "cards": [
         "opinion-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "bentley-gallup poll on harm and good",
@@ -507,7 +600,9 @@
        "cards": [
         "opinion-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "pew poll of americans on ai",
@@ -517,7 +612,9 @@
         "opinion-06",
         "opinion-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "majorities for slowing or pausing ai in national polls",
@@ -527,7 +624,9 @@
         "opinion-10",
         "opinion-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "data-centre ballot measures of 3 november",
@@ -536,12 +635,15 @@
        "cards": [
         "opinion-12"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": true
       }
      ]
     },
     "backlash": {
-     "total": 41.5,
+     "total": 8.0,
+     "direction": 0,
      "events": [
       {
        "event": "new york moratorium on hyperscale data centres",
@@ -551,7 +653,9 @@
         "opinion-15",
         "opinion-16"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": true
       },
       {
        "event": "data-centre ballot measures of 3 november",
@@ -561,7 +665,9 @@
         "opinion-11",
         "opinion-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": true
       },
       {
        "event": "edinburgh march against ai data centres",
@@ -570,7 +676,9 @@
        "cards": [
         "opinion-14"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": true
       },
       {
        "event": "majorities for slowing or pausing ai in national polls",
@@ -579,15 +687,17 @@
        "cards": [
         "opinion-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "mixed",
-   "share_of_top_two": 0.5951219512195122,
-   "uncertain": true,
-   "runner_up": "backlash",
+   "share_of_top_two": 0.8333333333333334,
+   "uncertain": false,
+   "runner_up": "pro",
    "s0_of_record": "mixed",
    "rules": [
     "concern without an organised majority demand for restriction -> mixed"

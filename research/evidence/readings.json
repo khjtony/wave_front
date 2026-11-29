@@ -65,9 +65,12 @@
     "c5"
    ],
    "rules": [
-    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+    "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
    ],
-   "s0_of_record": "c2"
+   "s0_of_record": "c2",
+   "rules_before_amendment": [
+    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+   ]
   },
   {
    "variable": "energy_slack",
@@ -311,6 +314,21 @@
    "standing state": "a level is read from what holds on the reading date. A rule in force, an arrangement in operation, or enforcement repeated within the year (two or more separate acts) scores directness 3. A single act that has been lifted or has ended, and a proposal, score directness 1: they show direction, not the standing state",
    "stronger signal": "an event counts more the more independent parties respond to it. Corroboration 3 needs a primary document and at least two independent accounts or responses (officials, companies, press, practitioners); the collector cards the responses it finds to an event, under that event",
    "effect on batch 1": "applied by hand to the November 2026 round: the lifted export-control directive of June 2026 no longer counts as standing; mandatory falls from 36.0 to 21.5 against 66.5 for voluntary, and strong oversight from 14.5 to 0 against 79.5 for weak. Both readings are unchanged"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "the owner's rulings, after batch 2 was read for both dates",
+   "standing evidence only": "a level is read from standing evidence alone: an event counts toward its level's total only when one of its cards has directness 2 or more from both scorers. Events that are proposals, forecasts, announcements or ended acts are totalled apart as 'direction' and do not decide the reading. Reason: in the January 2025 round four announcements of gigawatt campuses outvoted the one campus in operation",
+   "batch 1 rescored": "batch 1 of both rounds was scored before the standing-state rule; it is scored again under it by two new blind scorers, and the first scores are kept beside as scores_before_amendment_*.json",
+   "data centres are not AI": "organised opposition to the siting of data centres (moratoria, ballot measures, marches) is not counted as a demand to restrict AI; such events are left out of the reading of public opinion and listed",
+   "excluded_events": {
+    "opinion": [
+     "new york moratorium on hyperscale data centres",
+     "data-centre ballot measures of 3 november",
+     "edinburgh march against ai data centres"
+    ]
+   },
+   "computing power measured by capacity": "computing power is read from the computing capacity available to the frontier AI companies, counted in high-end accelerators (H100-equivalents; a Blackwell-class card or rack is converted and the conversion stated), company by company, in operation on the reading date; not from the electrical power of a campus. The level is that of the company with the most. Steps of about ten, as in the ontology: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. A gigawatt is roughly 0.5 to 1 million H100-equivalents, so the boundary between c2 and c3 stays near the old rule's. Computing power is collected and scored again for both rounds under this rule (batch2c); the readings by electrical power are kept for the record"
   }
  ]
 }

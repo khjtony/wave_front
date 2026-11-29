@@ -8,7 +8,9 @@ Fixed here before any score of a reading round was read: a card counts for the l
 scorers choose; a card on which they differ, or that either marks "none", is flagged and left
 out; a card's event is the collector's label with case and spacing normalised; one actor
 counts for at most three events per level; the reading is the level with the highest total,
-uncertain when it holds under 60% of the top two levels' totals.
+uncertain when it holds under 60% of the top two levels' totals. By the amendments of
+2026-11-29 in readings.json, a level's total counts standing events only (the rest is its
+"direction") and the events the owner excluded are left out.
 """
 
 from __future__ import annotations
@@ -59,6 +61,13 @@ def combine(folder: Path) -> dict:
             | {"reasons": [s["reasons"] for s in (a, b)]}
         )
     readings = []
+    by_id = {c["id"]: c for c in out}
+    amended = protocol.get("amendments", [])
+    standing_only = any("standing evidence only" in a for a in amended)
+    excluded: dict[str, list[str]] = {}
+    for a in amended:
+        for name, events in a.get("excluded_events", {}).items():
+            excluded.setdefault(name, []).extend(events)
     for name in dict.fromkeys(c["variable"] for c in cards):
         levels = {}
         for level in spec[name]["levels"]:
@@ -72,8 +81,19 @@ def combine(folder: Path) -> dict:
             for e in sorted(events.values(), key=lambda e: -e["score"]):
                 seen[e["actor"]] += 1
                 e["counted"] = seen[e["actor"]] <= CAP
-            total = sum(e["score"] for e in events.values() if e["counted"])
-            levels[level] = {"total": total, "events": list(events.values())}
+            for e in events.values():
+                # standing evidence: one of the event's cards has directness 2 or more from
+                # both scorers; anything else shows direction only (amendment of 2026-11-29)
+                e["standing"] = any(
+                    min(s["directness"] for s in by_id[i]["scores"]) >= 2 for i in e["cards"]
+                )
+                e["excluded"] = e["event"] in excluded.get(name, [])
+            use = [e for e in events.values() if e["counted"] and not e["excluded"]]
+            total = sum(e["score"] for e in use if e["standing"] or not standing_only)
+            direction = sum(e["score"] for e in use if not e["standing"]) if standing_only else 0
+            levels[level] = {"total": total, "direction": direction} | {
+                "events": list(events.values())
+            }
         ranked = sorted(levels, key=lambda k: -levels[k]["total"])
         top, second = ranked[0], ranked[1]
         both = levels[top]["total"] + levels[second]["total"]

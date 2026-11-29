@@ -7,7 +7,8 @@
    "name": "Computing power",
    "levels": {
     "c1": {
-     "total": 6.5,
+     "total": 0,
+     "direction": 6.5,
      "events": [
       {
        "event": "xai colossus, memphis: power at launch",
@@ -17,12 +18,15 @@
         "compute-06",
         "compute-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "c2": {
-     "total": 24.0,
+     "total": 17.5,
+     "direction": 6.5,
      "events": [
       {
        "event": "xai colossus, memphis: 150 mw site",
@@ -33,7 +37,9 @@
         "compute-02",
         "compute-03"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "oracle: 800 mw data centre and gigawatt plans",
@@ -42,7 +48,9 @@
        "cards": [
         "compute-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "state of the largest data centres, january 2025",
@@ -51,12 +59,15 @@
        "cards": [
         "compute-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "c3": {
-     "total": 33.0,
+     "total": 0,
+     "direction": 33.0,
      "events": [
       {
        "event": "stargate announcement",
@@ -65,7 +76,9 @@
        "cards": [
         "compute-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "meta: louisiana 2 gw campus",
@@ -76,7 +89,9 @@
         "compute-09",
         "compute-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "openai's pitch for 5 gw data centres",
@@ -86,7 +101,9 @@
         "compute-15",
         "compute-16"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "xai: plan for one million gpus",
@@ -95,26 +112,30 @@
        "cards": [
         "compute-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "c4": {
      "total": 0,
+     "direction": 0,
      "events": []
     },
     "c5": {
      "total": 0,
+     "direction": 0,
      "events": []
     }
    },
-   "reading": "c3",
-   "share_of_top_two": 0.5789473684210527,
-   "uncertain": true,
-   "runner_up": "c2",
+   "reading": "c2",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "c1",
    "s0_of_record": "c2",
    "rules": [
-    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+    "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
    ]
   },
   {
@@ -123,6 +144,7 @@
    "levels": {
     "low": {
      "total": 20.0,
+     "direction": 0,
      "events": [
       {
        "event": "executive order 14156, national energy emergency",
@@ -131,7 +153,9 @@
        "cards": [
         "energy_slack-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "microsoft: constrained by power",
@@ -140,12 +164,15 @@
        "cards": [
         "energy_slack-01"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "med": {
-     "total": 55.5,
+     "total": 48.5,
+     "direction": 7.0,
      "events": [
       {
        "event": "executive order 14141, ai infrastructure",
@@ -154,7 +181,9 @@
        "cards": [
         "energy_slack-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "microsoft and constellation: three mile island restart",
@@ -163,7 +192,9 @@
        "cards": [
         "energy_slack-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "dominion: seven-year wait for large connections",
@@ -172,7 +203,9 @@
        "cards": [
         "energy_slack-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "nerc 2024 long-term reliability assessment",
@@ -181,7 +214,9 @@
        "cards": [
         "energy_slack-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "xai colossus, memphis: generators in place of grid power",
@@ -191,7 +226,9 @@
         "energy_slack-03",
         "energy_slack-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "cbre data-centre market report, 2024",
@@ -200,17 +237,20 @@
        "cards": [
         "energy_slack-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "high": {
      "total": 0,
+     "direction": 0,
      "events": []
     }
    },
    "reading": "med",
-   "share_of_top_two": 0.7350993377483444,
+   "share_of_top_two": 0.708029197080292,
    "uncertain": false,
    "runner_up": "low",
    "s0_of_record": "med",
@@ -224,6 +264,7 @@
    "levels": {
     "low": {
      "total": 40.0,
+     "direction": 0,
      "events": [
       {
        "event": "google: a quarter of new code written by ai",
@@ -232,7 +273,9 @@
        "cards": [
         "dependence-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "us census business trends and outlook survey, ai use",
@@ -241,7 +284,9 @@
        "cards": [
         "dependence-01"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "eurostat: ai use by enterprises, 2024",
@@ -250,7 +295,9 @@
        "cards": [
         "dependence-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "survey: the rapid adoption of generative ai",
@@ -259,12 +306,15 @@
        "cards": [
         "dependence-03"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "med": {
-     "total": 15.5,
+     "total": 10.0,
+     "direction": 5.5,
      "events": [
       {
        "event": "klarna ai assistant",
@@ -273,7 +323,9 @@
        "cards": [
         "dependence-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "chatgpt outage of 23 january 2025",
@@ -282,21 +334,25 @@
        "cards": [
         "dependence-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "high": {
      "total": 0,
+     "direction": 0,
      "events": []
     },
     "lock_in": {
      "total": 0,
+     "direction": 0,
      "events": []
     }
    },
    "reading": "low",
-   "share_of_top_two": 0.7207207207207207,
+   "share_of_top_two": 0.8,
    "uncertain": false,
    "runner_up": "med",
    "s0_of_record": "low",
@@ -310,7 +366,8 @@
    "name": "International coordination",
    "levels": {
     "race": {
-     "total": 44.5,
+     "total": 37.0,
+     "direction": 7.5,
      "events": [
       {
        "event": "us ai diffusion rule",
@@ -321,7 +378,9 @@
         "coord-03",
         "coord-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "executive order 14179: ai dominance as us policy",
@@ -330,7 +389,9 @@
        "cards": [
         "coord-01"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "stargate announcement",
@@ -339,7 +400,9 @@
        "cards": [
         "coord-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "uscc recommendation of a manhattan project for agi",
@@ -348,12 +411,15 @@
        "cards": [
         "coord-05"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "detente": {
-     "total": 45.5,
+     "total": 34.5,
+     "direction": 11.0,
      "events": [
       {
        "event": "biden-xi statement on ai and nuclear weapons, lima",
@@ -363,7 +429,9 @@
         "coord-07",
         "coord-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "international network of ai safety institutes",
@@ -372,7 +440,9 @@
        "cards": [
         "coord-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "us-china government talks on ai, geneva",
@@ -381,7 +451,9 @@
        "cards": [
         "coord-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "un general assembly ai resolutions of 2024",
@@ -390,12 +462,15 @@
        "cards": [
         "coord-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       }
      ]
     },
     "treaty": {
-     "total": 10.0,
+     "total": 0,
+     "direction": 10.0,
      "events": [
       {
        "event": "council of europe framework convention on ai",
@@ -405,15 +480,17 @@
         "coord-12",
         "coord-13"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
-   "reading": "detente",
-   "share_of_top_two": 0.5055555555555555,
+   "reading": "race",
+   "share_of_top_two": 0.5174825174825175,
    "uncertain": true,
-   "runner_up": "race",
+   "runner_up": "detente",
    "s0_of_record": "race",
    "rules": [
     "principal states frame policy as a race and no joint constraint is in force -> race",
@@ -426,10 +503,12 @@
    "levels": {
     "pro": {
      "total": 0,
+     "direction": 0,
      "events": []
     },
     "mixed": {
-     "total": 89.0,
+     "total": 65.5,
+     "direction": 23.5,
      "events": [
       {
        "event": "sag-aftra video-game strike over ai",
@@ -438,7 +517,9 @@
        "cards": [
         "opinion-09"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "ipsos ai monitor 2024",
@@ -447,7 +528,9 @@
        "cards": [
         "opinion-01"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "bentley-gallup survey 2024",
@@ -456,7 +539,9 @@
        "cards": [
         "opinion-03"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "yougov ai poll, january 2025",
@@ -465,7 +550,9 @@
        "cards": [
         "opinion-04"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "gallup-telescope survey of ai use and views",
@@ -475,7 +562,9 @@
         "opinion-05",
         "opinion-06"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "pew survey of concern about ai, 2023",
@@ -484,7 +573,9 @@
        "cards": [
         "opinion-02"
        ],
-       "counted": true
+       "counted": true,
+       "standing": true,
+       "excluded": false
       },
       {
        "event": "meta deletes ai accounts after user objections",
@@ -493,7 +584,9 @@
        "cards": [
         "opinion-10"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "google withdraws 'dear sydney' ai advertisement",
@@ -502,7 +595,9 @@
        "cards": [
         "opinion-11"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       },
       {
        "event": "polls on california's sb 1047",
@@ -511,12 +606,15 @@
        "cards": [
         "opinion-08"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     },
     "backlash": {
-     "total": 6.5,
+     "total": 0,
+     "direction": 6.5,
      "events": [
       {
        "event": "polls on california's sb 1047",
@@ -525,15 +623,17 @@
        "cards": [
         "opinion-07"
        ],
-       "counted": true
+       "counted": true,
+       "standing": false,
+       "excluded": false
       }
      ]
     }
    },
    "reading": "mixed",
-   "share_of_top_two": 0.9319371727748691,
+   "share_of_top_two": 1.0,
    "uncertain": false,
-   "runner_up": "backlash",
+   "runner_up": "pro",
    "s0_of_record": "mixed",
    "rules": [
     "concern without an organised majority demand for restriction -> mixed"
