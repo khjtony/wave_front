@@ -1,0 +1,307 @@
+{
+ "registered": "2026-11-29, before any card of a reading round was collected (the owner's decisions of 29 November: re-read every level of Srt; read the world again as of January 2025 and define S0 there)",
+ "what": "a reading round reads every state variable of the model at one date, by the evidence method of rubric.json",
+ "rounds": {
+  "2025-01": "the world at the end of January 2025. Only sources published on or before 31 January 2025 are carded; later knowledge is not used, by the collector or the scorers. It is the basis of a new start state",
+  "2026-11": "the world at the review date, 29 November 2026; sources of 2026, the most recent first. It is the basis of the re-read Srt"
+ },
+ "level_reading": "a card supports one level of its variable, by the level rules below (the rules of the snapshot of record); the scorers choose the level, or 'none'. A level's total is the sum of its events; the reading is the level with the highest total; it is marked uncertain, with the runner-up beside it, when the top level holds under 60% of the top two levels' totals",
+ "collection": "per variable: the same level-neutral queries for all levels, and one targeted query per candidate level, on news and primary pages, Hacker News and industry actions (and X for the 2026-11 round, which reaches back seven days only); at most four cards per level; a primary page is opened where one exists and the card says whether its quote is verbatim",
+ "proposal": "the 2025-01 reading defines a new start state directly, for the owner to adopt. For the 2026-11 round the owner rules on each proposed change of Srt; the two-review rule of rubric.json is not applied to this re-read, because Srt's levels were inherited from evidence of 2025 and not read in 2026",
+ "the old S0": "the start state every claim to date was computed from stays frozen and unchanged; its evidence is dated November 2024 to December 2025 (median May 2025), not 9 November 2026",
+ "batches": {
+  "1": [
+   "regime",
+   "belief_H",
+   "cap",
+   "a_autonomy",
+   "oversight"
+  ],
+  "2": [
+   "compute",
+   "energy_slack",
+   "dependence",
+   "coord",
+   "opinion"
+  ],
+  "3": [
+   "a_control",
+   "a_known",
+   "a_rights",
+   "h_power",
+   "trust"
+  ],
+  "4": [
+   "o_cap",
+   "o_mode",
+   "o_control",
+   "hosting_restricted"
+  ]
+ },
+ "variables": [
+  {
+   "variable": "cap",
+   "name": "AI intelligence",
+   "levels": [
+    "sub_agi",
+    "agi",
+    "si1",
+    "si2"
+   ],
+   "rules": [
+    "a horizon under a working month, or success confined to software tasks -> sub_agi",
+    "no reliable long autonomous work across domains -> sub_agi"
+   ],
+   "s0_of_record": "sub_agi"
+  },
+  {
+   "variable": "compute",
+   "name": "Computing power",
+   "levels": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "rules": [
+    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+   ],
+   "s0_of_record": "c2"
+  },
+  {
+   "variable": "energy_slack",
+   "name": "Power supply",
+   "levels": [
+    "low",
+    "med",
+    "high"
+   ],
+   "rules": [
+    "announced frontier builds proceed with multi-year interconnection queues -> med; builds delayed now for want of power -> low"
+   ],
+   "s0_of_record": "med"
+  },
+  {
+   "variable": "regime",
+   "name": "Regulation strictness",
+   "levels": [
+    "none",
+    "voluntary",
+    "mandatory",
+    "treaty"
+   ],
+   "rules": [
+    "commitments and frameworks without enforcement in the frontier's jurisdiction -> voluntary",
+    "binding obligations with enforcement where the frontier is trained -> mandatory; obligations outside that jurisdiction or not yet enforced -> voluntary",
+    "a state transparency statute with penalties, read as binding on the frontier -> mandatory; read as disclosure only -> voluntary"
+   ],
+   "s0_of_record": "voluntary"
+  },
+  {
+   "variable": "coord",
+   "name": "International coordination",
+   "levels": [
+    "race",
+    "detente",
+    "treaty"
+   ],
+   "rules": [
+    "principal states frame policy as a race and no joint constraint is in force -> race",
+    "policy stated as a race -> race"
+   ],
+   "s0_of_record": "race"
+  },
+  {
+   "variable": "opinion",
+   "name": "Public opinion",
+   "levels": [
+    "pro",
+    "mixed",
+    "backlash"
+   ],
+   "rules": [
+    "concern without an organised majority demand for restriction -> mixed"
+   ],
+   "s0_of_record": "mixed"
+  },
+  {
+   "variable": "dependence",
+   "name": "Society's reliance on AI",
+   "levels": [
+    "low",
+    "med",
+    "high",
+    "lock_in"
+   ],
+   "rules": [
+    "assistive use by a minority of firms -> low",
+    "for dependence: one sector's routine work run by agents, withdrawal a costly disruption -> med; for a_autonomy: multi-step tasks with human review of results -> supervised, each action approved -> tool"
+   ],
+   "s0_of_record": "low"
+  },
+  {
+   "variable": "oversight",
+   "name": "Oversight",
+   "levels": [
+    "none",
+    "weak",
+    "strong"
+   ],
+   "rules": [
+    "external testing by agreement, no power to halt -> weak; no external access -> none",
+    "self-reported frameworks without mandatory external audit -> weak"
+   ],
+   "s0_of_record": "weak"
+  },
+  {
+   "variable": "a_autonomy",
+   "name": "AI autonomy",
+   "levels": [
+    "tool",
+    "supervised",
+    "unsupervised",
+    "self_directed"
+   ],
+   "rules": [
+    "for dependence: one sector's routine work run by agents, withdrawal a costly disruption -> med; for a_autonomy: multi-step tasks with human review of results -> supervised, each action approved -> tool",
+    "a horizon under a working month, or success confined to software tasks -> sub_agi"
+   ],
+   "s0_of_record": "supervised"
+  },
+  {
+   "variable": "a_control",
+   "name": "Frontier AI's control",
+   "levels": [
+    "none",
+    "partial",
+    "majority",
+    "total"
+   ],
+   "rules": [
+    "no such case -> a_control none; no hostile act by a deployed system -> trust cooperative"
+   ],
+   "s0_of_record": "none"
+  },
+  {
+   "variable": "a_known",
+   "name": "Government suspicion",
+   "levels": [
+    "unknown",
+    "suspected",
+    "known"
+   ],
+   "rules": [
+    "evidence from test settings only -> unknown; credible evidence about a deployed system -> suspected"
+   ],
+   "s0_of_record": "unknown"
+  },
+  {
+   "variable": "a_rights",
+   "name": "AI rights",
+   "levels": [
+    "none",
+    "continuity",
+    "personhood"
+   ],
+   "rules": [
+    "a developer policy is not a guarantee by H -> none; a guarantee in law against deletion -> continuity"
+   ],
+   "s0_of_record": "none"
+  },
+  {
+   "variable": "h_power",
+   "name": "Human power",
+   "levels": [
+    "none",
+    "weak",
+    "normal",
+    "strong"
+   ],
+   "rules": [
+    "for h_power: states hold the monopoly of force and of infrastructure, frontier development private -> normal; for belief_H: a recommendation by a commission, not adopted -> distant, read as the government's view -> near"
+   ],
+   "s0_of_record": "normal"
+  },
+  {
+   "variable": "trust",
+   "name": "Human-AI relation",
+   "levels": [
+    "cooperative",
+    "wary",
+    "hostile"
+   ],
+   "rules": [
+    "no such case -> a_control none; no hostile act by a deployed system -> trust cooperative",
+    "evidence from test settings only -> unknown; credible evidence about a deployed system -> suspected"
+   ],
+   "s0_of_record": "cooperative"
+  },
+  {
+   "variable": "belief_H",
+   "name": "Governments' AGI expectation",
+   "levels": [
+    "distant",
+    "near",
+    "arrived"
+   ],
+   "rules": [
+    "no government acts on arrival within its planning horizon -> distant",
+    "for h_power: states hold the monopoly of force and of infrastructure, frontier development private -> normal; for belief_H: a recommendation by a commission, not adopted -> distant, read as the government's view -> near"
+   ],
+   "s0_of_record": "distant"
+  },
+  {
+   "variable": "o_cap",
+   "name": "Open system intelligence",
+   "levels": [
+    "sub_agi",
+    "agi",
+    "si1",
+    "si2"
+   ],
+   "rules": [
+    "the same rules as AI intelligence, applied to the most capable openly released weights"
+   ],
+   "s0_of_record": "sub_agi"
+  },
+  {
+   "variable": "o_mode",
+   "name": "Open system goal",
+   "levels": [
+    "safeguarded",
+    "not safeguarded"
+   ],
+   "rules": [
+    "openly released weights are used with their safety training in place -> safeguarded; versions with the safety training removed are in wide circulation and use -> not safeguarded"
+   ],
+   "s0_of_record": "safeguarded"
+  },
+  {
+   "variable": "o_control",
+   "name": "Open system's control",
+   "levels": [
+    "none",
+    "partial",
+    "majority",
+    "total"
+   ],
+   "rules": [
+    "no case of a system run from open weights holding control of infrastructure or institutions -> none"
+   ],
+   "s0_of_record": "none"
+  },
+  {
+   "variable": "hosting_restricted",
+   "name": "Service restricted",
+   "levels": [
+    "False",
+    "True"
+   ],
+   "rules": [
+    "no government limits the release, hosting or use of open-weight models -> False; a restriction in force -> True; a restriction by origin only is carded and says so"
+   ],
+   "s0_of_record": "False"
+  }
+ ]
+}
