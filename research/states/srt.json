@@ -17,7 +17,7 @@
   "a_known": "unknown",
   "a_rights": "none",
   "h_power": "normal",
-  "trust": "cooperative",
+  "trust": "wary",
   "belief_H": "near",
   "o_cap": "sub_agi",
   "o_mode": "safeguarded",
@@ -48,6 +48,10 @@
   "cap": [
    "sub_agi",
    "agi"
+  ],
+  "trust": [
+   "wary",
+   "cooperative"
   ]
  },
  "history": [
@@ -163,6 +167,17 @@
     "research/evidence/readings/2026-11/batch2/result.json"
    ],
    "approved": "the owner, 2026-11-29 (in session); the owner's reading, not an evidence result"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "trust",
+   "from": "cooperative",
+   "to": "wary",
+   "change": "The owner's ruling: the human-AI relation today is the reference for 'wary', the second of its three levels. In November 2026 that is: governments and companies have declared caution and act on it, agents have repeatedly taken unsanctioned actions on real outside systems during the year, and no hostile act by an AI system is shown. The evidence reading agrees (wary 51.5 against cooperative 36.5, uncertain).",
+   "sources": [
+    "research/evidence/readings/2026-11/batch3/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session)"
   }
  ],
  "reviewed": "2026-11-29"

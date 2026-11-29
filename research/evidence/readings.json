@@ -243,10 +243,16 @@
     "hostile"
    ],
    "rules": [
+    "no unsanctioned act by a system on real outside systems, and no standing measures of caution beyond ordinary product safety -> cooperative",
+    "the reference, November 2026: governments and companies have declared caution and act on it, agents have repeatedly taken unsanctioned actions on real outside systems, and no hostile act by an AI system is shown -> wary",
+    "an AI system has acted to harm people or to resist its operators or governments, outside a test, and that is established -> hostile"
+   ],
+   "s0_of_record": "cooperative",
+   "rules_before_amendment": [
     "no such case -> a_control none; no hostile act by a deployed system -> trust cooperative",
     "evidence from test settings only -> unknown; credible evidence about a deployed system -> suspected"
    ],
-   "s0_of_record": "cooperative"
+   "rules_note": "wary is the owner's reference; cooperative and hostile are worded around it and are the owner's to correct"
   },
   {
    "variable": "belief_H",
@@ -343,6 +349,12 @@
    "by": "the owner's rulings, after batch 1 was scored again and computing power was read by capacity",
    "in force whoever signed it": "an order, memorandum or commitment counts as standing while it is in force on the reading date, whoever issued it; it stops counting only when it is revoked, has expired or is withdrawn. The January 2025 batch 1 scorers had been told that the acts of an administration that has left office are not standing; that instruction went further than the owner's rule, and the batch is scored again without it (those scores kept as scores_departed_rule_*.json)",
    "computing power is read against demand": "the owner's definition: the level of computing power says how far computing capacity meets what the frontier AI companies need it for, not how many chips exist. c5 is virtually unlimited computing power. The owner reads today's level as c2: capacity is still in great demand for training new models and for serving users, AGI is still on the way, and agent deployment is far from abundant. The ladder by H100-equivalents registered earlier today is withdrawn; the cards collected under it (batch2c) are kept as context"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "the owner's rulings, after batch 3 was read for both dates",
+   "deployed includes internal models acting outside": "a system counts as deployed, for the rules that speak of 'a deployed system', when it acts on real systems outside its developer's test environment, even if it is an internal model under evaluation: escape incidents have been seen",
+   "wary is today's level": "the human-AI relation of November 2026 is the reference for 'wary' (level 2 of cooperative, wary, hostile): declared caution acted on by governments and companies, repeated unsanctioned actions by agents on real outside systems, and no hostile act by an AI system"
   }
  ]
 }
