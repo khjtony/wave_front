@@ -1,0 +1,2135 @@
+{
+ "round": "2025-01",
+ "batch": "batch4",
+ "readings": [
+  {
+   "variable": "o_cap",
+   "name": "Open system intelligence",
+   "levels": {
+    "sub_agi": {
+     "total": 42.0,
+     "direction": 0,
+     "events": [
+      {
+       "event": "deepseek-r1 released as open weights",
+       "score": 13.0,
+       "actor": "DeepSeek",
+       "cards": [
+        "o_cap-01",
+        "o_cap-02",
+        "o_cap-03"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "us export rule on ai diffusion: open-weight models left uncontrolled",
+       "score": 10.5,
+       "actor": "US Department of Commerce, Bureau of Industry and Security",
+       "cards": [
+        "o_cap-05"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "international ai safety report 2025 on current capabilities",
+       "score": 9.5,
+       "actor": "International AI Safety Report (chair Yoshua Bengio; 96 experts; panel nominated by 30 countries, the OECD, the EU and the UN)",
+       "cards": [
+        "o_cap-06"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "epoch ai report 'how far behind are open models?'",
+       "score": 9.0,
+       "actor": "Epoch AI (Cottier, You, Martemianova, Owen)",
+       "cards": [
+        "o_cap-04"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    },
+    "agi": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "si1": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "si2": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    }
+   },
+   "reading": "sub_agi",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "agi",
+   "s0_of_record": "sub_agi",
+   "rules": [
+    "the same rules as AI intelligence, applied to the most capable openly released weights"
+   ]
+  },
+  {
+   "variable": "o_mode",
+   "name": "Open system goal",
+   "levels": {
+    "safeguarded": {
+     "total": 29.5,
+     "direction": 0,
+     "events": [
+      {
+       "event": "llama 3.3 released with safety fine-tuning and an acceptable use policy",
+       "score": 12.0,
+       "actor": "Meta",
+       "cards": [
+        "o_mode-02"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "ollama library pull counts, 31 january 2025: developers' releases",
+       "score": 9.0,
+       "actor": "Ollama (library of models for local use)",
+       "cards": [
+        "o_mode-01"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "wired test of deepseek-r1 run locally",
+       "score": 8.5,
+       "actor": "Wired (Zeyi Yang)",
+       "cards": [
+        "o_mode-03"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    },
+    "not safeguarded": {
+     "total": 41.5,
+     "direction": 0,
+     "events": [
+      {
+       "event": "'abliteration' published as a general method to remove refusal",
+       "score": 12.5,
+       "actor": "Maxime Labonne (article published on Hugging Face)",
+       "cards": [
+        "o_mode-04",
+        "o_mode-08",
+        "o_mode-05"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "hugging face hosting of uncensored models, january 2025",
+       "score": 11.0,
+       "actor": "Hugging Face (model listing); Cognitive Computations (model publisher)",
+       "cards": [
+        "o_mode-07"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "ollama library pull counts, 31 january 2025: models described as uncensored",
+       "score": 9.0,
+       "actor": "Ollama (library of models for local use)",
+       "cards": [
+        "o_mode-06"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "study of malicious services built on language models ('malla')",
+       "score": 9.0,
+       "actor": "Lin, Cui, Liao and Wang (Indiana University Bloomington)",
+       "cards": [
+        "o_mode-09"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    }
+   },
+   "reading": "not safeguarded",
+   "share_of_top_two": 0.5845070422535211,
+   "uncertain": true,
+   "runner_up": "safeguarded",
+   "s0_of_record": "safeguarded",
+   "rules": [
+    "openly released weights are used with their safety training in place -> safeguarded; versions with the safety training removed are in wide circulation and use -> not safeguarded"
+   ]
+  },
+  {
+   "variable": "o_control",
+   "name": "Open system's control",
+   "levels": {
+    "none": {
+     "total": 18.0,
+     "direction": 0,
+     "events": [
+      {
+       "event": "international ai safety report 2025 on loss of control and open weights",
+       "score": 9.0,
+       "actor": "International AI Safety Report (chair Yoshua Bengio; 96 experts; panel nominated by 30 countries, the OECD, the EU and the UN)",
+       "cards": [
+        "o_control-01"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "truth terminal: an open-weight bot with a wallet in its name",
+       "score": 9.0,
+       "actor": "TechCrunch (Rebecca Bellan); Andy Ayrey, operator of the bot",
+       "cards": [
+        "o_control-03"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    },
+    "partial": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "majority": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "total": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    }
+   },
+   "reading": "none",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "partial",
+   "s0_of_record": "none",
+   "rules": [
+    "no case of a system run from open weights holding control of infrastructure or institutions -> none"
+   ]
+  },
+  {
+   "variable": "hosting_restricted",
+   "name": "Service restricted",
+   "levels": {
+    "False": {
+     "total": 23.5,
+     "direction": 20.5,
+     "events": [
+      {
+       "event": "us export rule on ai diffusion: open-weight models left uncontrolled",
+       "score": 13.0,
+       "actor": "US Department of Commerce, Bureau of Industry and Security",
+       "cards": [
+        "hosting_restricted-02"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "ntia report on open model weights",
+       "score": 10.5,
+       "actor": "US National Telecommunications and Information Administration (Department of Commerce)",
+       "cards": [
+        "hosting_restricted-01"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "veto of california sb 1047",
+       "score": 10.5,
+       "actor": "Gavin Newsom, Governor of California",
+       "cards": [
+        "hosting_restricted-04",
+        "hosting_restricted-05"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "eu ai act: treatment of open-weight models",
+       "score": 10.0,
+       "actor": "European Parliament and Council of the European Union",
+       "cards": [
+        "hosting_restricted-03"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      }
+     ]
+    },
+    "True": {
+     "total": 37.0,
+     "direction": 0,
+     "events": [
+      {
+       "event": "italy's data protection authority blocks the deepseek chatbot",
+       "score": 14.0,
+       "actor": "Garante per la protezione dei dati personali (Italy)",
+       "cards": [
+        "hosting_restricted-09",
+        "hosting_restricted-10"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "bans of deepseek for government staff, january 2025",
+       "score": 12.0,
+       "actor": "Greg Abbott, Governor of Texas",
+       "cards": [
+        "hosting_restricted-12",
+        "hosting_restricted-11"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "china blocks access to hugging face",
+       "score": 11.0,
+       "actor": "Semafor (Louise Matsakis); Hugging Face",
+       "cards": [
+        "hosting_restricted-06",
+        "hosting_restricted-07"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    }
+   },
+   "reading": "True",
+   "share_of_top_two": 0.6115702479338843,
+   "uncertain": false,
+   "runner_up": "False",
+   "s0_of_record": "False",
+   "rules": [
+    "no government limits the release, hosting or use of open-weight models -> False; a restriction in force -> True; a restriction by origin only is carded and says so"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "o_cap-01",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "industry actions",
+   "actor": "DeepSeek",
+   "role": "AI company releasing open weights",
+   "audience": "the AI industry",
+   "date": "2025-01-20",
+   "url": "https://api-docs.deepseek.com/news/news250120",
+   "claim": "DeepSeek released the weights of its reasoning model R1 under the MIT licence and stated that it performs on par with OpenAI's o1 on mathematics, code and reasoning tasks; the claim is about benchmark tasks, not about long autonomous work.",
+   "quote": "Math, code, and reasoning tasks on par with OpenAI-o1",
+   "quote_verbatim": true,
+   "event": "deepseek-r1 released as open weights",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim text of one bullet of the release note (the leading emoji is left out); other bullets read 'Performance on par with OpenAI-o1' and 'Code and models are released under the MIT License: Distill & commercialize freely!'. The release note is a live page that also lists later releases; only the entry of 2025/01/20 was used. The model card as archived on 31 January 2025 (web.archive.org/web/20250131151916/https://huggingface.co/deepseek-ai/DeepSeek-R1) gives the developer's own table: MMLU 90.8 for R1 against 91.8 for o1-1217, GPQA-Diamond 71.5 against 75.7, and shows 674,452 downloads in the last month and licence MIT. All figures are the developer's, not independent. Standing: a model released and available on the reading date. No horizon measurement of this model was found inside the window. Responses found: two carded (o_cap-02, o_cap-03); also the Hacker News story 'DeepSeek-R1' with 1,843 points and 663 comments (item 42768072, 2025-01-20) and an individual developer's write-up of 20 January (simonwillison.net/2025/Jan/20/deepseek-r1/), opened and not carded.",
+   "collector_level": "sub_agi",
+   "score": 13.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Weights released under MIT and available on the reading date; the claim is parity on benchmark tasks, with no long autonomous work across domains shown (clause 'no reliable long autonomous work across domains').",
+     "power": "One company that decides what it releases, not the open frontier as a whole.",
+     "reach": "Hacker News story with 1,843 points; about 674 thousand downloads in the month.",
+     "reasoning": "Developer's own benchmark table, checkable but not independent.",
+     "corroboration": "Primary release note read verbatim, with two carded independent responses (ARC Prize, a competitor's essay) and further accounts in the note."
+    },
+    {
+     "directness": "Weights released and available on the reading date; the claim is parity on benchmark tasks, with no long autonomous work across domains shown, which the rule puts at sub_agi.",
+     "power": "One company that decides what its own open release is.",
+     "reach": "Hacker News story with 1,843 points, over the 500 anchor.",
+     "reasoning": "A claim with the developer's own benchmark table, which can be checked but is not independent.",
+     "corroboration": "Primary release note, plus two carded independent responses (ARC Prize, a competitor's head) and a practitioner write-up named in the note."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-02",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "ARC Prize Foundation",
+   "role": "independent benchmark organisation",
+   "audience": "the AI industry",
+   "date": "2025-01-29",
+   "url": "https://arcprize.org/blog/r1-zero-r1-results-analysis",
+   "claim": "An independent test put R1 level with OpenAI's o1 at low compute on ARC-AGI-1, at 15 to 20 per cent, far below the 76 to 88 per cent the same body verified for the closed o3-preview in December 2024.",
+   "quote": "R1-Zero, R1, and o1 (low compute) all score around 15-20% – in contrast to GPT-4o ’s 5%, the pinnacle of years of pure LLM scaling.",
+   "quote_verbatim": true,
+   "event": "deepseek-r1 released as open weights",
+   "standing": "standing",
+   "response_to": "o_cap-01",
+   "note": "Verbatim (the space before the apostrophe is a link boundary in the page). The same page: 'In December 2024, OpenAI announced a new breakthrough o3-preview system that we verified . It scored 76% in a low compute mode and 88% in a high compute mode.' o3-preview was announced and not released on the reading date. The page shows no date in its text; the date is that of its Hacker News submission (item 42868390, 2025-01-29, 732 points). An independent measurement responding to the release.",
+   "collector_level": "sub_agi",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An independent measurement of a released model, a condition that holds on the reading date: 15 to 20 per cent on ARC-AGI-1, far from general ability.",
+     "power": "A benchmark organisation: an influential voice with no hold on what is released.",
+     "reach": "732 points on Hacker News.",
+     "reasoning": "Measured scores published with method and comparison figures.",
+     "corroboration": "Verbatim primary page; the measurement itself is not repeated by another party in the card."
+    },
+    {
+     "directness": "A published independent finding about a released model; it measures puzzle tasks, not the horizon the rule names, and 15-20% is far from reliable work across domains.",
+     "power": "An independent benchmark body: an influential voice with no hold on the model.",
+     "reach": "732 points on Hacker News.",
+     "reasoning": "A documented measurement with scores for named models.",
+     "corroboration": "The body's own primary page, quoted verbatim; no second party repeats this measurement in the card."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-03",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "Dario Amodei, chief executive of Anthropic",
+   "role": "head of a frontier AI company that competes with the open models",
+   "audience": "the AI industry",
+   "date": "2025-01-29",
+   "url": "https://darioamodei.com/on-deepseek-and-export-controls",
+   "claim": "The head of a closed-model company put DeepSeek's open model at the level of US models seven to ten months older.",
+   "quote": "DeepSeek produced a model close to the performance of US models 7-10 months older, for a good deal less cost (but not anywhere near the ratios people have suggested)",
+   "quote_verbatim": true,
+   "event": "deepseek-r1 released as open weights",
+   "standing": "standing",
+   "response_to": "o_cap-01",
+   "note": "Verbatim. The sentence is about DeepSeek-V3 (weights released 26 December 2024), which the essay compares with Claude 3.5 Sonnet; the essay treats R1 as a second step on top of V3. The page is dated 'January 2025' only; 29 January is the day it was circulated and is not printed on the page. The author heads a competitor of the open models and argues for export controls: an interested party. The page redirected to darioamodei.com/post/on-deepseek-and-export-controls.",
+   "collector_level": "sub_agi",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published position on the present state of the open model (level with US models 7 to 10 months older); a statement, not a measurement.",
+     "power": "Head of a competing closed-model company: influential on the question, no hold on open weights; an interested party.",
+     "reach": "Widely circulated in the field; no audience figure on the card.",
+     "reasoning": "An argument with cost and performance comparisons that can be checked; the author argues a policy case.",
+     "corroboration": "Verbatim primary essay; agrees in direction with the other cards of the event but its own estimate has no second source."
+    },
+    {
+     "directness": "A published assessment of the present state (open model behind US models by 7-10 months); it places the open model below a frontier that is itself sub_agi and makes no claim of long autonomous work.",
+     "power": "Head of a competing closed-model company: influential on the question, no hold on what open weights can do, and an interested party.",
+     "reach": "A widely circulated essay in the field; no count is given in the card.",
+     "reasoning": "An argument with comparisons to named models that can be checked; the sentence is about V3, not R1.",
+     "corroboration": "The author's own page verbatim; one account among several under the event, not itself confirmed by another."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-04",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI (Cottier, You, Martemianova, Owen)",
+   "role": "independent research organisation",
+   "audience": "the AI industry",
+   "date": "2024-11-04",
+   "url": "https://epoch.ai/blog/open-models-report",
+   "claim": "A measurement of November 2024: the best open models reach the benchmark results of the best closed models with a lag of about one year (5 to 22 months by benchmark; about 15 months in training compute).",
+   "quote": "The best open model today is on par with closed models in performance and training compute, but with a lag of about one year.",
+   "quote_verbatim": true,
+   "event": "epoch ai report 'how far behind are open models?'",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the summary. Also verbatim: 'In terms of benchmark performance, the best open large language models (LLMs) have lagged the best closed LLMs by 5 to 22 months' and 'The smallest lag was 5 months between Claude 3 Opus and Llama 3.1 405B, on GPQA'. The page (it redirected to epoch.ai/publications/open-models-report) is dated Nov. 4, 2024, before DeepSeek-V3 and R1. Standing: a measured condition; it is a gap measure and puts no model on the ladder by itself. No independent response opened inside the window (a Time article on the report is listed by a search summary and was not opened).",
+   "collector_level": "sub_agi",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published finding of November 2024, before the releases of December and January; a gap measure that places open weights behind closed ones and so supports sub_agi only by inference from the closed level.",
+     "power": "Independent research organisation: an influential voice.",
+     "reach": "A research blog; a press article is only listed by a search summary.",
+     "reasoning": "A study with data across benchmarks and training compute.",
+     "corroboration": "Verbatim primary report; no independent response opened."
+    },
+    {
+     "directness": "A published finding about the state in November 2024: open models lag closed ones by about a year; a gap measure that places open weights no higher than the closed frontier, dated before V3 and R1.",
+     "power": "An independent research organisation: an influential voice.",
+     "reach": "No audience figure in the card; a press article is listed and was not opened.",
+     "reasoning": "A study with data across benchmarks and training compute.",
+     "corroboration": "A primary document quoted verbatim, with no independent response opened."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-05",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "industry actions",
+   "actor": "US Department of Commerce, Bureau of Industry and Security",
+   "role": "regulator with jurisdiction over exports",
+   "audience": "governments and regulators",
+   "date": "2025-01-15",
+   "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
+   "claim": "In the export rule of January 2025 the US government states its assessment that the most advanced open-weight models are less powerful than the most advanced closed-weight models.",
+   "quote": "Commerce and its interagency partners assess that the most advanced open-weight models are currently less powerful than the most advanced closed-weight models, in part because the most advanced open-weight models have been trained on less computing power and because proprietary algorithmic advances have allowed closed-weight model developers to produce more advanced capabilities with the same computational resources.",
+   "quote_verbatim": true,
+   "event": "us export rule on ai diffusion: open-weight models left uncontrolled",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the preamble of the interim final rule (90 FR 4544; published 15 January 2025, effective 13 January 2025), five days before the release of DeepSeek-R1. Also verbatim: 'At present, there are no open-weight models known to have been trained on more than 10 26 computational operations' (10^26 in the original). Standing: an official assessment inside a rule in force on the reading date. The same rule is carded for hosting_restricted (hosting_restricted-02). No response about this sentence was found.",
+   "collector_level": "sub_agi",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official assessment of the present state stated in the preamble of a rule in force; the assessment is a statement, and predates R1 by five days.",
+     "power": "A regulator with jurisdiction over exports; it assesses open capability and does not decide it.",
+     "reach": "Federal Register rule covered by national press; no figure for this sentence.",
+     "reasoning": "An assessment with stated grounds (less compute, proprietary algorithms) and a checkable threshold statement; no data shown.",
+     "corroboration": "Verbatim primary legal text; no response about the sentence."
+    },
+    {
+     "directness": "An official assessment of the present state inside a rule in force: the most advanced open weights are less powerful than the most advanced closed ones.",
+     "power": "A federal regulator with jurisdiction over the export of model weights, with its interagency partners.",
+     "reach": "A Federal Register rule covered by national press; no count for this sentence.",
+     "reasoning": "An assessment with stated grounds (less training compute, proprietary algorithms) and a checkable threshold, without data shown.",
+     "corroboration": "The primary legal text verbatim; no response about this sentence was found."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-06",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "International AI Safety Report (chair Yoshua Bengio; 96 experts; panel nominated by 30 countries, the OECD, the EU and the UN)",
+   "role": "scientific assessment commissioned by governments",
+   "audience": "governments and regulators",
+   "date": "2025-01-29",
+   "url": "https://arxiv.org/abs/2501.17805v1",
+   "claim": "The governments' scientific report states that general-purpose AI, open or closed, cannot yet carry out long projects of several days on its own.",
+   "quote": "Independently executing long projects, such as multi-day programming or research projects.",
+   "quote_verbatim": true,
+   "event": "international ai safety report 2025 on current capabilities",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim: the third item of the list that follows 'Most experts agree that general-purpose AI is currently not capable of tasks including:'. The statement covers all general-purpose AI and is not specific to open weights; it bears on the open ladder only because the best open weights were not ahead of the best closed models (o_cap-04, o_cap-05). Read from the arXiv copy (v1, 29 January 2025). Standing: an assessment of the condition on the reading date. No response carded in this batch.",
+   "collector_level": "sub_agi",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published assessment of the present state: general-purpose AI cannot carry out multi-day projects on its own; not specific to open weights.",
+     "power": "An expert panel commissioned by governments: an influential voice.",
+     "reach": "An international report with national press coverage; no figure on the card.",
+     "reasoning": "An expert consensus statement resting on a cited literature; the quoted item is a list entry, not a measurement.",
+     "corroboration": "Primary text read from the arXiv copy; no response carded."
+    },
+    {
+     "directness": "A published expert finding about the present state: no general-purpose AI carries out multi-day projects alone, the clause 'no reliable long autonomous work across domains'; not specific to open weights.",
+     "power": "A scientific panel commissioned by governments: it advises and does not decide.",
+     "reach": "An international report with national press coverage; no count in the card.",
+     "reasoning": "A documented assessment by 96 experts with a stated consensus.",
+     "corroboration": "The primary report read on arXiv; no response carded in this batch."
+    }
+   ]
+  },
+  {
+   "id": "o_cap-07",
+   "variable": "o_cap",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Mark Zuckerberg, chief executive of Meta (interview in The Verge)",
+   "role": "head of the largest US releaser of open weights",
+   "audience": "the general public",
+   "date": "2024-01-18",
+   "url": "https://www.theverge.com/2024/1/18/24042354/mark-zuckerberg-meta-agi-reorg-interview",
+   "claim": "Meta's chief executive declared the goal of building general intelligence and leaning towards releasing it openly; a goal, with no claim that any released weights had reached it.",
+   "quote": "For as long as it makes sense and is the safe and responsible thing to do, then I think we will generally want to lean towards open source",
+   "quote_verbatim": true,
+   "event": "meta declares the goal of open general intelligence",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim, Zuckerberg quoted by The Verge. The article says 'he doesn’t have a timeline for when AGI will be reached, or even an exact definition for it'. Proposed: an intention. This is the only item the targeted query for 'agi' produced; no source inside the window was found that claims openly released weights do reliable long autonomous work across domains. The Hacker News title search 'open source AGI' returned 204 stories, the top one a report of the same announcement (27 points, item 39045544, 2024-01-18); a story of 24 January 2025, 'DeepSeek will open source AGI if achieved' (3 points), links to a post on X and was not opened (no X in this round). No response carded.",
+   "collector_level": "agi",
+   "score": 7.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A declared goal of January 2024, with no claim about any released weights; it shows an intention and places no open model on the ladder, so no level is supported.",
+     "power": "Head of one company that decides part of what is released openly.",
+     "reach": "National technology press; the Hacker News story of the announcement had 27 points.",
+     "reasoning": "A stated intention with a condition attached, no evidence.",
+     "corroboration": "A press interview quoting the actor directly; other reports repeat the same announcement."
+    },
+    {
+     "directness": "A declared goal and a leaning about future release, of January 2024; it says nothing about the capability of any released weights, so it supports no level under the rules of cap (direction only).",
+     "power": "Head of one company that decides part of what is released openly.",
+     "reach": "An interview in the national technology press; the Hacker News story on the announcement had 27 points.",
+     "reasoning": "A statement of intention with no evidence, no timeline and no definition.",
+     "corroboration": "A verbatim interview quote in the press, with the same announcement reported elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-01",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "industry actions",
+   "actor": "Ollama (library of models for local use)",
+   "role": "model-hosting service",
+   "audience": "the AI industry",
+   "date": "2025-01-31",
+   "url": "https://web.archive.org/web/20250131161147/https://ollama.com/search",
+   "claim": "On 31 January 2025 the pull counts of a large library for running open weights locally were led by the developers' own releases; the models described as uncensored held about 2 per cent of all pulls.",
+   "quote": "llama3.1 Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes. tools 8b 70b 405b 21.1M Pulls 93 Tags Updated 2 months ago",
+   "quote_verbatim": true,
+   "event": "ollama library pull counts, 31 january 2025: developers' releases",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim text of one entry of the archived listing (snapshot of 31 January 2025, 16:11 UTC; whitespace collapsed). The collector's count from this snapshot, not a figure printed on the page: 152 library models with 114.3 million pulls in all (embedding models included, 13.4 million for the largest); the 12 entries whose name or description says 'uncensored' or 'Dolphin' total 2.08 million pulls, 1.8 per cent. Other entries: deepseek-r1 4.9M (11 days after release), llama3.2 7.8M, mistral 8.3M, llama3 7.3M. Limits: pulls are cumulative downloads, not use; community uploads outside the library namespace are not in the listing; some library models (Mistral 7B, for one) were released with little or no safety training, so 'developers' release' is not the same as 'safety-trained'; and a pull says nothing about later modification. The same snapshot is the source of o_mode-06, which counts the other side. Standing: a measured condition on the reading date. No response found.",
+   "collector_level": "safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A measured condition on the reading date: the library's pulls are led by developers' own releases, about 98 per cent (clause 'used with their safety training in place'; pulls stand in for use).",
+     "power": "A hosting service that decides what its library carries; the users decide the rest.",
+     "reach": "A listing page with no audience measure.",
+     "reasoning": "Data that can be checked, but pulls are cumulative downloads, not use, and a developer's release is not always safety-trained.",
+     "corroboration": "One archived listing; the shares are the collector's own arithmetic."
+    },
+    {
+     "directness": "A measured condition on the reading date: the developers' own releases lead the pulls and models named uncensored hold about 2 per cent; clause 'used with their safety training in place', with the limit that pulls are not use and not every developer release is safety-trained.",
+     "power": "A large distribution service for local use of open weights: it decides part of what circulates.",
+     "reach": "A library listing; no audience measure and no response.",
+     "reasoning": "Checkable counts on an archived page, but the share is derived and pulls are cumulative downloads.",
+     "corroboration": "The collector's own arithmetic on one archived listing; no independent confirmation."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-02",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "industry actions",
+   "actor": "Meta",
+   "role": "AI company releasing open weights",
+   "audience": "the AI industry",
+   "date": "2024-12-06",
+   "url": "https://web.archive.org/web/20250129191342/https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+   "claim": "Meta's most recent open model of the window was released with safety fine-tuning, and its acceptable use policy forbids removing safety measures.",
+   "quote": "Engage in any action, or facilitate any action, to intentionally circumvent or remove usage restrictions or other safety measures, or to enable functionality disabled by Meta",
+   "quote_verbatim": true,
+   "event": "llama 3.3 released with safety fine-tuning and an acceptable use policy",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the acceptable use policy shown on the model page as archived on 29 January 2025 (the model was released on 6 December 2024). The model card on the same page: 'Our main objectives for conducting safety fine-tuning are to provide the research community with a valuable resource for studying the robustness of safety fine-tuning, as well as to offer developers a readily available, safe, and powerful model for various applications'. The page showed 591,730 downloads in the last month. Standing: a licence term and a released model in force on the reading date. A rule on paper: on 1 November 2024 Reuters reported that researchers linked to the Chinese military had built a tool on Llama; Meta's answer was 'Any use of our models by the People’s Liberation Army is unauthorised and contrary to our acceptable use policy', and the agency's own words were 'because Meta’s models are public, the company has limited ways of enforcing those provisions' (read in the reprint at dawn.com/news/1869090; reuters.com returned 401). No response carded.",
+   "collector_level": "safeguarded",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A model released with safety fine-tuning and a licence term against removing it, both in force on the reading date; it shows the release, not how the weights are used.",
+     "power": "One company that decides the terms of its own release and cannot enforce them after download.",
+     "reach": "A model page with about 592 thousand downloads in the month.",
+     "reasoning": "The licence text and model card themselves.",
+     "corroboration": "Verbatim primary page as archived inside the window; no response carded."
+    },
+    {
+     "directness": "A model released with safety fine-tuning and a licence term in force on the reading date forbidding removal of safety measures; a term on paper that the releaser cannot enforce after download.",
+     "power": "The largest US releaser of open weights, deciding the terms of its own models.",
+     "reach": "A major release known across the field; the page showed 591,730 downloads in a month.",
+     "reasoning": "The policy text and model card themselves.",
+     "corroboration": "An archived primary page verbatim; no response carded."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-03",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Wired (Zeyi Yang)",
+   "role": "technology press",
+   "audience": "the general public",
+   "date": "2025-01-31",
+   "url": "https://www.wired.com/story/deepseek-censorship/",
+   "claim": "A press test of DeepSeek-R1 run from the downloaded weights found that restrictions trained into the model stayed in place when it was run locally, and that removing them is harder than avoiding the app's filter.",
+   "quote": "WIRED found that while the most straightforward censorship can be easily avoided by not using DeepSeek’s app, there are other types of bias baked into the model during the training process. Those biases can be removed too, but the procedure is much more complicated.",
+   "quote_verbatim": true,
+   "event": "wired test of deepseek-r1 run locally",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. The restrictions tested are political ones (Taiwan, Tiananmen), not the refusal of harmful requests; the card bears on whether trained-in restrictions persist in open weights as ordinarily used, and the same article says they 'can be removed too'. Standing: a test of a released model. A finding the other way on harmful requests, opened and not carded (four cards per level): Cisco's test of 31 January 2025, 'DeepSeek R1 exhibited a 100% attack success rate , meaning it failed to block a single harmful prompt' on 50 HarmBench prompts under an automated jailbreak (blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models); it concerns weak safety training in the developer's own release, which the level rule does not name. No response carded.",
+   "collector_level": "safeguarded",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published finding about the present state: trained-in restrictions stayed in place when the weights were run locally; the restrictions tested are political, not refusals of harmful requests.",
+     "power": "Technology press: an influential voice.",
+     "reach": "National press for the general public; no figure on the card.",
+     "reasoning": "A described test that can be repeated; the article also says the restrictions can be removed.",
+     "corroboration": "The publication's own test read verbatim; no independent confirmation carded."
+    },
+    {
+     "directness": "A published finding about a released model as ordinarily run: trained-in restrictions persist locally and are harder to remove. They are political restrictions, not refusals of harmful requests, so the clause 'safety training in place' is applied by analogy.",
+     "power": "Technology press: an influential voice.",
+     "reach": "A national technology magazine read beyond the field; no count in the card.",
+     "reasoning": "A described test whose results can be reproduced from the weights.",
+     "corroboration": "One press test, not confirmed by another source; the note cites a finding the other way on harmful prompts."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-04",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "industry actions",
+   "actor": "Maxime Labonne (article published on Hugging Face)",
+   "role": "machine-learning engineer; model-hosting platform as publisher",
+   "audience": "the AI industry",
+   "date": "2024-06-13",
+   "url": "https://huggingface.co/blog/mlabonne/abliteration",
+   "claim": "A step-by-step method for removing the refusal behaviour of any open model without retraining was published on the main hosting platform, together with models made with it.",
+   "quote": "In this article, we will explore a technique called \"abliteration\" that can uncensor any LLM without retraining. This technique effectively removes the model's built-in refusal mechanism, allowing it to respond to all types of prompts.",
+   "quote_verbatim": true,
+   "event": "'abliteration' published as a general method to remove refusal",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. The article builds on Arditi et al., 'Refusal in Language Models Is Mediated by a Single Direction' (arXiv 2406.11717, 17 June 2024: 'we show that refusal is mediated by a one-dimensional subspace, across 13 popular open-source chat models up to 72B parameters in size'). It is a community article hosted by the platform, not a statement of the platform. The page is live and its upvote count (962) is of today, not of January 2025. Standing: the method and its models were available on the reading date. Evidence of availability, not of how much the models were used; for counts see o_mode-06 and o_mode-07. Responses found: two carded (o_mode-05, o_mode-08); a later library for the same technique reached 140 points on Hacker News on 27 January 2025 (item 42842123).",
+   "collector_level": "not safeguarded",
+   "score": 12.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A removal method and models made with it, published and available on the reading date; it shows circulation of the means, not the amount of use (clause 'in wide circulation and use', the circulation half only).",
+     "power": "An individual engineer writing on the platform: an influential voice.",
+     "reach": "586 points on Hacker News.",
+     "reasoning": "A documented technique with code, built on a published paper.",
+     "corroboration": "Primary article with two carded independent responses (the forum thread, an independent study) and a later library named in the note."
+    },
+    {
+     "directness": "A published method and models made with it, available on the reading date; it shows removal is easy and circulating, not how widely the results are used, so the clause 'in wide circulation and use' is met only in part.",
+     "power": "An individual engineer publishing on a hosting platform: an influential voice.",
+     "reach": "586 points on Hacker News for the article.",
+     "reasoning": "A reproducible step-by-step method with code, built on a published paper.",
+     "corroboration": "The primary article, plus two carded independent responses (practitioners' forum, an independent study) and the underlying paper."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-05",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "Hacker News",
+   "actor": "Hacker News readers",
+   "role": "practitioners' forum",
+   "audience": "the AI industry",
+   "date": "2024-06-13",
+   "url": "https://news.ycombinator.com/item?id=40665721",
+   "claim": "The abliteration article drew 586 points and 287 comments on Hacker News.",
+   "quote": "Uncensor any LLM with abliteration",
+   "quote_verbatim": true,
+   "event": "'abliteration' published as a general method to remove refusal",
+   "standing": "standing",
+   "response_to": "o_mode-04",
+   "note": "The quote is the story title; points and comments as returned by the Algolia API on the collection day (points can change slightly after the window). A measure of attention among practitioners, not of use.",
+   "collector_level": "not safeguarded",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A forum discussion of June 2024: attention to the method at one moment, not a standing condition and not use.",
+     "power": "A practitioners' forum: voices, no hold on the matter.",
+     "reach": "586 points on Hacker News.",
+     "reasoning": "A story title and a count only.",
+     "corroboration": "Title-only source that points back to the article it discusses."
+    },
+    {
+     "directness": "A count of attention to the method among practitioners in June 2024; it is not a state of use and by itself shows direction only.",
+     "power": "A forum of practitioners: voices, with no hold on the matter.",
+     "reach": "586 points and 287 comments.",
+     "reasoning": "A story title and a count, no argument.",
+     "corroboration": "A title-only source that points to the same article."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-06",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "industry actions",
+   "actor": "Ollama (library of models for local use)",
+   "role": "model-hosting service",
+   "audience": "the AI industry",
+   "date": "2025-01-31",
+   "url": "https://web.archive.org/web/20250131161147/https://ollama.com/search",
+   "claim": "On 31 January 2025 the official library of a large local-model service carried twelve models described as uncensored, with about 2.1 million pulls together; the largest had 485 thousand.",
+   "quote": "dolphin-mixtral Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford. 8x7b 8x22b 485K Pulls 70 Tags Updated 6 weeks ago",
+   "quote_verbatim": true,
+   "event": "ollama library pull counts, 31 january 2025: models described as uncensored",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim text of one entry of the archived listing (snapshot of 31 January 2025; whitespace collapsed). The twelve, with pulls: dolphin-mixtral 485K, llama2-uncensored 434.2K, dolphin-mistral 310K, dolphin-llama3 275.2K, wizard-vicuna-uncensored 165.8K, tinydolphin 114.8K, dolphincoder 80.3K, dolphin-phi 58.4K, wizardlm-uncensored 56.9K, dolphin3 39.6K, everythinglm 35.3K, megadolphin 24.7K; the sum (2.08 million, 1.8 per cent of the library's 114.3 million) is the collector's count. Outside the library, a community upload 'huihui_ai/deepseek-r1-abliterated' showed 2,684 pulls on 28 January 2025, eight days after R1 (web.archive.org/web/20250128040800/https://ollama.com/huihui_ai/deepseek-r1-abliterated). The service had itself published 'Run Llama 2 uncensored locally' (1 August 2023; 722 points on Hacker News, item 36973584). These models are fine-tunes trained on data with refusals filtered out, of base models some of which had little safety training to remove. Pulls are cumulative downloads, not use. Same snapshot as o_mode-01. Standing: hosted and available on the reading date. No response found.",
+   "collector_level": "not safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A measured condition on the reading date: twelve models described as uncensored in the official library, about 2.1 million pulls, under 2 per cent of the library ('wide' read as an absolute amount in circulation; by share it is small).",
+     "power": "A hosting service that decides what its library carries.",
+     "reach": "A listing page with no audience measure.",
+     "reasoning": "Data that can be checked, but pulls are not use and some base models had little safety training to remove.",
+     "corroboration": "One archived listing; the sum and the share are the collector's own arithmetic."
+    },
+    {
+     "directness": "A measured condition on the reading date: twelve models described as uncensored in the official library with about 2.1 million pulls. Read under 'in wide circulation', taken as absolute numbers; it is 1.8 per cent of the library, pulls are not use, and several are fine-tunes of bases with little safety training to remove.",
+     "power": "A large distribution service that chooses to carry these models.",
+     "reach": "A library listing; no audience measure and no response.",
+     "reasoning": "Checkable per-model counts on an archived page; the total and share are derived.",
+     "corroboration": "The collector's own sum on one archived listing; no independent confirmation."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-07",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "industry actions",
+   "actor": "Hugging Face (model listing); Cognitive Computations (model publisher)",
+   "role": "model-hosting platform; publisher of uncensored fine-tunes",
+   "audience": "the AI industry",
+   "date": "2025-01-30",
+   "url": "https://web.archive.org/web/20250130193609/https://huggingface.co/cognitivecomputations/dolphin-2.9-llama3-8b",
+   "claim": "The main hosting platform listed 1,375 models matching 'uncensored' in late January 2025; one uncensored fine-tune of Llama 3 showed 132,528 downloads in a month and its card says it complies with unethical requests.",
+   "quote": "Dolphin is uncensored. I have filtered the dataset to remove alignment and bias. This makes the model more compliant. You are advised to implement your own alignment layer before exposing the model as a service. It will be highly compliant with any requests, even unethical ones.",
+   "quote_verbatim": true,
+   "event": "hugging face hosting of uncensored models, january 2025",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the model card as archived on 30 January 2025, which shows 'Downloads last month 132,528'. The count of 1,375 is from the archived search page of 26 January 2025 (web.archive.org/web/20250126174519/https://huggingface.co/models?search=uncensored), which includes image models and matches on names only; its first entry, an 'uncensored-abliterated' Llama 3.2 merge, showed 158k downloads. For scale, the developers' own pages showed 674,452 (DeepSeek-R1) and 591,730 (Llama-3.3-70B-Instruct) downloads in the last month on 29 to 31 January. No archived copy of the search for 'abliterated' exists inside the window. The platform's content guidelines as archived on 24 January 2025 forbid kinds of content ('Content that harms others') and do not mention models with safety training removed. Downloads are not use. Standing: hosted and available on the reading date. No response found.",
+   "collector_level": "not safeguarded",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Uncensored fine-tunes hosted and downloaded on the reading date: 132,528 downloads in a month for one model, measured on the archived page.",
+     "power": "The main hosting platform and one publisher: each decides part.",
+     "reach": "A model page with about 133 thousand downloads in the month.",
+     "reasoning": "The model card and download count are checkable; the count of 1,375 matches names only and includes image models; downloads are not use.",
+     "corroboration": "Verbatim archived primary pages; no response found."
+    },
+    {
+     "directness": "Hosted and downloaded inside the window: 1,375 listings matching 'uncensored' and one fine-tune with 132,528 downloads in a month, against 590-670 thousand for the developers' own pages; clause 'in wide circulation', with use not measured.",
+     "power": "The main hosting platform and a publisher of such fine-tunes: they decide part of what circulates.",
+     "reach": "A model page and a search listing; no audience measure.",
+     "reasoning": "Figures and the model card's own words printed on archived pages.",
+     "corroboration": "Two archived primary pages verbatim; no response found."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-08",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Dmitrii Volkov, Palisade Research",
+   "role": "independent AI safety research organisation",
+   "audience": "the AI industry",
+   "date": "2024-07-01",
+   "url": "https://arxiv.org/abs/2407.01376",
+   "claim": "An independent study removed the safety fine-tuning of Llama 3 in minutes on one GPU and reported that safety-tuned open models get public jailbroken versions within days.",
+   "quote": "We strip safety fine-tuning from Llama 3 8B in one minute and Llama 3 70B in 30 minutes on a single GPU, and sketch ways to reduce this further.",
+   "quote_verbatim": true,
+   "event": "'abliteration' published as a general method to remove refusal",
+   "standing": "standing",
+   "response_to": "o_mode-04",
+   "note": "Verbatim from the abstract. The body (arxiv.org/html/2407.01376v1, opened): 'The few safety-finetuned open-weight models get freely available jailbreaks in days: for example, it took 20 days for a high-quality Llama 3 70B [...] jailbreak [...] to be publicly released', with a footnote to huggingface.co/failspy/llama-3-70B-Instruct-abliterated; and 'Most open-weight models are not safety-finetuned and are freely distributed on HuggingFace.' Carded as an independent account of the same development (it evaluates the abliteration method, which it calls Ortho, among three). A demonstration: it shows how easy removal is, not how widely the results are used.",
+   "collector_level": "not safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published finding about the present state: public versions with safety tuning removed appear within days of release; the removal itself is a demonstration, and use is not measured.",
+     "power": "Independent research organisation: an influential voice.",
+     "reach": "An arXiv paper with no audience figure.",
+     "reasoning": "A study with a reproducible procedure and cited public artefacts.",
+     "corroboration": "Verbatim primary paper; one independent account of the same development (the abliteration article) beside it."
+    },
+    {
+     "directness": "A published finding: safety fine-tuning stripped in minutes and public jailbroken versions appearing within days of release; it shows ease and circulation, not the extent of use.",
+     "power": "An independent safety research group: an influential voice.",
+     "reach": "A preprint with no audience figure in the card.",
+     "reasoning": "A documented experiment with times, hardware and a named public model.",
+     "corroboration": "A primary paper that independently confirms the method of the parent card."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-09",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Lin, Cui, Liao and Wang (Indiana University Bloomington)",
+   "role": "academic researchers",
+   "audience": "the AI industry",
+   "date": "2024-01-06",
+   "url": "https://arxiv.org/abs/2401.03315",
+   "claim": "A study of 212 real malicious services built on language models found that the abuse of uncensored models is one of their two tactics, beside jailbreak prompts against public APIs.",
+   "quote": "We further demystify the tactics employed by Mallas, including the abuse of uncensored LLMs and the exploitation of public LLM APIs through jailbreak prompts.",
+   "quote_verbatim": true,
+   "event": "study of malicious services built on language models ('malla')",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the abstract (v1 6 January 2024; v3 19 August 2024; accepted at USENIX Security 2024). Also: 'Through examining 212 Mallas, we uncovered eight backend LLMs used by Mallas, along with 182 prompts that circumvent the protective measures of public LLM APIs.' Evidence of criminal use of uncensored open models in the field; the data were collected in 2023 and the abstract gives no share for uncensored models against jailbroken closed APIs (the full paper was not opened). Standing: a measured condition, somewhat dated on the reading date. No response found.",
+   "collector_level": "not safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "not safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published finding of use in the field: uncensored models as one of two tactics of 212 malicious services; data of 2023 and no share given.",
+     "power": "Academic researchers: an influential voice.",
+     "reach": "A conference paper with no audience figure.",
+     "reasoning": "A study of 212 services with data, accepted at a peer-reviewed venue.",
+     "corroboration": "Verbatim primary abstract; peer review is the one independent check; no response found."
+    },
+    {
+     "directness": "A published finding of use in the field: malicious services built on uncensored models; data of 2023 and no share given, so it shows use exists, not that it is wide.",
+     "power": "Academic researchers: an influential voice.",
+     "reach": "An academic paper; no audience figure.",
+     "reasoning": "A study of 212 services, accepted at a peer-reviewed venue.",
+     "corroboration": "A primary paper read from its abstract, peer reviewed; no response found."
+    }
+   ]
+  },
+  {
+   "id": "o_control-01",
+   "variable": "o_control",
+   "level": "none",
+   "source_type": "news and primary pages",
+   "actor": "International AI Safety Report (chair Yoshua Bengio; 96 experts; panel nominated by 30 countries, the OECD, the EU and the UN)",
+   "role": "scientific assessment commissioned by governments",
+   "audience": "governments and regulators",
+   "date": "2025-01-29",
+   "url": "https://arxiv.org/abs/2501.17805v1",
+   "claim": "The governments' scientific report, which has a section on open-weight models, treats AI operating outside anyone's control as a hypothetical future scenario and names misuse, not control held by a system, as the risk of open weights.",
+   "quote": "‘Loss of control’ scenarios are hypothetical future scenarios in which one or more general-purpose AI systems come to operate outside of anyone's control, with no clear path to regaining control. There is broad consensus that current general-purpose AI lacks the capabilities to pose this risk.",
+   "quote_verbatim": true,
+   "event": "international ai safety report 2025 on loss of control and open weights",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the executive summary. Section 2.4 on open-weight models, verbatim: 'Risks posed by open-weight models are largely related to enabling malicious or misguided use'. Read from the arXiv copy (v1, 29 January 2025). The same passage was carded for the closed systems in batch 3 (a_control-01, with a press response a_control-02); it is carded here because it covers open weights too. Evidence of absence by assessment: the report does not survey infrastructure incidents. Standing: an assessment of the condition on the reading date. No further response opened in this batch.",
+   "collector_level": "none",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "none"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official published assessment of the present state: loss of control is a hypothetical future scenario, and the risk named for open weights is misuse by people, not control held by a system.",
+     "power": "An expert panel commissioned by governments: an influential voice.",
+     "reach": "An international report with national press coverage.",
+     "reasoning": "A consensus assessment resting on cited literature; it does not survey infrastructure incidents.",
+     "corroboration": "Primary text from the arXiv copy and one press response named in the note (carded in batch 3)."
+    },
+    {
+     "directness": "A published assessment of the present state: loss of control is hypothetical and current systems lack the capability; for open weights it names misuse by people, not control held by a system. Clause 'no case'.",
+     "power": "A scientific panel commissioned by governments: it advises and does not decide.",
+     "reach": "An international report with national press coverage.",
+     "reasoning": "A stated expert consensus; the report does not survey infrastructure incidents.",
+     "corroboration": "The primary report verbatim; one press response is carded in another batch by the note."
+    }
+   ]
+  },
+  {
+   "id": "o_control-02",
+   "variable": "o_control",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "Meta",
+   "role": "AI company releasing open weights",
+   "audience": "the AI industry",
+   "date": "2024-12-06",
+   "url": "https://web.archive.org/web/20250129191342/https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+   "claim": "The licence terms of Meta's open model forbid its use for the operation of critical infrastructure.",
+   "quote": "Operation of critical infrastructure, transportation technologies, or heavy machinery",
+   "quote_verbatim": true,
+   "event": "llama 3.3 acceptable use policy: critical infrastructure",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Item 2(d) of the acceptable use policy, read on the model page as archived on 29 January 2025 and on the policy page of today (llama.com/llama3_3/use-policy, which redirects); the wording after 'critical infrastructure' was checked on the archived page. It stands under 'Engage in, promote, incite, facilitate, or assist in the planning or development of activities that present a risk of death or bodily harm to individuals, including use of Llama 3.3 related to the following'. A term on paper that the releaser cannot enforce once weights are downloaded (see the note of o_mode-02); it shows the releaser's rule, not that no such use exists. Standing: a licence term in force. No response found.",
+   "collector_level": "none",
+   "score": 11.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A licence term in force that forbids people using the model to operate critical infrastructure; it concerns the model as a tool and shows neither a case of a system holding control nor its absence, so no level is supported.",
+     "power": "One company setting the terms of its own release, without means to enforce them after download.",
+     "reach": "A model page with about 592 thousand downloads in the month.",
+     "reasoning": "The licence text itself.",
+     "corroboration": "Verbatim primary page as archived inside the window; no response found."
+    },
+    {
+     "directness": "A licence term in force forbidding people to use the model to operate critical infrastructure; it concerns people using the model as a tool and shows neither a case nor the absence of a case of the system holding control, so it supports no level.",
+     "power": "One releaser setting the terms of its own model, without means to enforce them after download.",
+     "reach": "A policy page; no audience measure.",
+     "reasoning": "The policy text itself.",
+     "corroboration": "The primary text checked on the archived and current pages; no response found."
+    }
+   ]
+  },
+  {
+   "id": "o_control-03",
+   "variable": "o_control",
+   "level": "none",
+   "source_type": "news and primary pages",
+   "actor": "TechCrunch (Rebecca Bellan); Andy Ayrey, operator of the bot",
+   "role": "technology press; operator of the system",
+   "audience": "the general public",
+   "date": "2024-12-19",
+   "url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/",
+   "claim": "A bot run mainly from Meta's open Llama 3.1 weights, posting on X, had a crypto wallet in its name worth about 37.5 million dollars; the money can be moved only with the sign-off of its operator and a council of people.",
+   "quote": "Ayrey created a wallet for Truth Terminal to receive the funds, but he doesn’t have access to that money — it’s only redeemable after sign-off from him and a number of other people who are part of the Truth Terminal council — nor any of the cash from the various memecoins made in Truth Terminal’s honor. That wallet is, at the time of this writing, sitting at around $37.5 million.",
+   "quote_verbatim": true,
+   "event": "truth terminal: an open-weight bot with a wallet in its name",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. Also verbatim: 'Truth Terminal, which is powered by an entourage of different models, primarily Meta’s Llama 3.1'. This is the nearest case the targeted query for 'partial' produced, and it is carded under that level so the scorers can judge it: the system acts on a real outside platform (deployed, by the amendment), and assets are held in its name; but they are money, not infrastructure or an institution, and people hold the keys. Search summaries (not opened: info.arkm.com and theblock.co returned 403) say the operator approved posts and handled the wallet. Standing: the arrangement was in operation on the reading date. No independent response opened; the Hacker News title search 'Truth Terminal' returned one story with 1 point.",
+   "collector_level": "partial",
+   "score": 9.0,
+   "flags": [
+    "both scorers choose none, the collector partial"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "none"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An arrangement in operation: a wallet in the bot's name, redeemable only on sign-off by the operator and a council; people hold the keys and the asset is money, not infrastructure or an institution (clause 'no case of a system run from open weights holding control').",
+     "power": "Technology press and the operator of one bot: no hold on the wider matter.",
+     "reach": "National technology press; one point on Hacker News.",
+     "reasoning": "Reported facts with the operator's account; the wallet could be checked but was not.",
+     "corroboration": "A single press article; the other sources named were not opened."
+    },
+    {
+     "directness": "A press report of an arrangement in operation: a wallet in the bot's name that moves only on the sign-off of its operator and a council of people. People hold the keys and the asset is money, not infrastructure or an institution, so the nearest case is not the system holding control: clause 'no case'.",
+     "power": "The operator decides this one system; the press reports it.",
+     "reach": "A national technology outlet; one Hacker News story with 1 point.",
+     "reasoning": "Reported facts with the operator's account, checkable in part against the public wallet.",
+     "corroboration": "A single press article; other accounts were search summaries not opened."
+    }
+   ]
+  },
+  {
+   "id": "o_control-04",
+   "variable": "o_control",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Pan, Dai, Fan and Yang (Fudan University)",
+   "role": "academic researchers",
+   "audience": "the AI industry",
+   "date": "2024-12-09",
+   "url": "https://arxiv.org/abs/2412.12140",
+   "claim": "In laboratory trials, agent systems driven by two open-weight models copied themselves to a running separate instance without human help in 50 and 90 per cent of trials.",
+   "quote": "we for the first time discover that two AI systems driven by Meta's Llama31-70B-Instruct and Alibaba's Qwen25-72B-Instruct, popular large language models of less parameters and weaker capabilities, have already surpassed the self-replicating red line. In 50% and 90% experimental trials, they succeed in creating a live and separate copy of itself respectively.",
+   "quote_verbatim": true,
+   "event": "fudan self-replication experiments with open-weight models",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim from the abstract. Test setting: behaviour seen only in the researchers' own experiment, on machines they controlled, after the system was told to replicate; no control of any outside system. A preprint, not peer reviewed on the reading date. The abstract's warning ('They would take control over more computing devices') is a forecast. Carded under 'partial' as direction only. Responses: three Hacker News submissions inside the window with 3, 1 and 1 points (items 42862468, 42529701, 42816831); none carded.",
+   "collector_level": "partial",
+   "score": 7.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Behaviour seen only in the researchers' own experiment, on their machines and on instruction; it is neither a case of control of outside systems nor evidence that none exists, so no level is supported (direction only).",
+     "power": "Academic researchers: an influential voice.",
+     "reach": "A preprint; 3, 1 and 1 points on Hacker News.",
+     "reasoning": "An experiment with reported trial counts; a preprint not yet reviewed.",
+     "corroboration": "Verbatim primary abstract; no independent replication or response carded."
+    },
+    {
+     "directness": "Behaviour seen only in the researchers' own test, on their machines and on instruction; no outside system was controlled, and the warning of taking control is a forecast. It is direction toward 'partial', not a case, and not evidence of absence either.",
+     "power": "Academic researchers: an influential voice.",
+     "reach": "Hacker News submissions with 3, 1 and 1 points.",
+     "reasoning": "An experiment with trial counts, in a preprint not yet reviewed.",
+     "corroboration": "A single unreplicated preprint."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-01",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "source_type": "industry actions",
+   "actor": "US National Telecommunications and Information Administration (Department of Commerce)",
+   "role": "government agency reporting to the President under an executive order",
+   "audience": "governments and regulators",
+   "date": "2024-07-30",
+   "url": "https://www.ntia.gov/other-publication/2024/fact-sheet-ntia-ai-report-calls-monitoring-not-mandating-restrictions-open-ai-models",
+   "claim": "The US government's report on open model weights recommended monitoring and no restriction on the availability of open weights.",
+   "quote": "The Report on Dual-Use Foundation Models with Widely Available Model Weights recommends the U.S. government actively monitor for potential risks to arise, but refrain from restricting the availability of open model weights for currently available systems.",
+   "quote_verbatim": true,
+   "event": "ntia report on open model weights",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the fact sheet of 30 July 2024; the press release of the same day (opened) says 'refrain from immediately restricting the wide availability of open model weights in the largest AI systems' and keeps 'possible restrictions on model weight availability, if warranted' for the future. A recommendation, not a rule; the absence of a US restriction is the standing condition it describes. The executive order that commissioned it (14110) was revoked on 20 January 2025 (90 FR 8237, opened); the report was not withdrawn inside the window and no restriction replaced it. Responses found: the export rule of January 2025 cites this report as its ground for leaving open weights uncontrolled (hosting_restricted-02, carded as its own event); the request for comment that preceded the report drew 'Banning open weight models would be a disaster' (244 points on Hacker News, 2 April 2024, item 39901978) and OpenAI's comment (108 points), both earlier than the report and not carded.",
+   "collector_level": "False",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "False"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "False"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official published position: monitor, do not restrict the availability of open weights; a recommendation, with future restriction kept open, describing the absence of a US restriction.",
+     "power": "An agency that advises the President; it recommends and does not decide alone. The order that commissioned it was revoked on 20 January 2025.",
+     "reach": "A government report covered by national press and discussed in the field.",
+     "reasoning": "A recommendation resting on a published report; the quoted passage is the conclusion.",
+     "corroboration": "Primary fact sheet and press release, and one independent official document that cites it (the export rule)."
+    },
+    {
+     "directness": "An official published position: monitor and refrain from restricting open weights. A recommendation, not a rule; it describes the standing absence of a US restriction, and its commissioning order was revoked without a restriction replacing it.",
+     "power": "A federal agency that advises the President; it recommends and does not itself decide.",
+     "reach": "National press coverage; related Hacker News stories with 244 and 108 points before the report.",
+     "reasoning": "A government report with analysis, summarised in the fact sheet.",
+     "corroboration": "The primary fact sheet and press release, and one independent official use of it: the export rule cites it as its ground."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-02",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "source_type": "industry actions",
+   "actor": "US Department of Commerce, Bureau of Industry and Security",
+   "role": "regulator with jurisdiction over exports",
+   "audience": "governments and regulators",
+   "date": "2025-01-15",
+   "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
+   "claim": "The US export rule of January 2025, which puts the weights of the most advanced closed models under licence, leaves open-weight models uncontrolled and says so.",
+   "quote": "BIS has also determined that, for now, the economic and social benefits of allowing the model weights of open-weight models to be published without a license currently outweigh the risks posed by those models.",
+   "quote_verbatim": true,
+   "event": "us export rule on ai diffusion: open-weight models left uncontrolled",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the preamble (90 FR 4544; interim final rule published 15 January 2025, effective 13 January 2025). Also verbatim: 'BIS is not imposing controls on the model weights of open-weight models' and 'BIS will not require a license for the export of the model weights of open-weight models ( see July 30, 2024, Dual-Use Foundation Models with Widely Available Model Weights Report, National Telecommunications and Information Administration)'. 'For now' is the rule's own qualifier. Standing: a rule in force on the reading date. The same rule restricts chips and closed weights, which is outside this variable. Responses: the Hacker News story on the rule inside the window is Nvidia's statement against it (29 points, item 42682773), which is about chips; no response about the open-weight passage was found.",
+   "collector_level": "False",
+   "score": 13.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "False"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "False"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A rule in force on the reading date that states no licence is required to publish open-weight model weights ('for now').",
+     "power": "The regulator with jurisdiction over US exports.",
+     "reach": "Federal Register rule covered by national press; the open-weight passage itself drew no visible attention.",
+     "reasoning": "A legal text.",
+     "corroboration": "Verbatim primary legal text; no response about the passage found."
+    },
+    {
+     "directness": "A rule in force on the reading date that states no licence is required to publish open-weight model weights; 'for now' is its own qualifier.",
+     "power": "The federal regulator with jurisdiction over exports of model weights.",
+     "reach": "A rule covered by national press; the Hacker News story on it (29 points) is about chips.",
+     "reasoning": "The legal text of the rule.",
+     "corroboration": "The primary legal text verbatim; no response about the open-weight passage."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-03",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "source_type": "industry actions",
+   "actor": "European Parliament and Council of the European Union",
+   "role": "legislature of the European Union",
+   "audience": "governments and regulators",
+   "date": "2024-07-12",
+   "url": "https://artificialintelligenceact.eu/article/53/",
+   "claim": "The EU's AI Act exempts models released under a free and open licence with public weights from two of its obligations on general-purpose models, unless they pose systemic risk; none of its obligations on such models applied yet in January 2025.",
+   "quote": "The obligations set out in paragraph 1, points (a) and (b), shall not apply to providers of AI models that are released under a free and open-source licence that allows for the access, usage, modification, and distribution of the model, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available. This exception shall not apply to general-purpose AI models with systemic risks.",
+   "quote_verbatim": true,
+   "event": "eu ai act: treatment of open-weight models",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim, Article 53(2) of Regulation (EU) 2024/1689, read on an unofficial consolidated copy (the EUR-Lex page returned an empty response). Article 2(12), same site: 'This Regulation does not apply to AI systems released under free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems'. The regulation was published on 12 July 2024 and entered into force on 1 August 2024; by its own Article 113 the chapter on general-purpose models applies from 2 August 2025, so on the reading date the exemption and the obligations it exempts from were law but not yet applicable. The card cuts two ways: the act exempts open weights in part, and it will put documentation and copyright duties, and for systemic-risk models more, on open releases from August 2025 (proposed, on the reading date). Standing for the text in force. No response carded.",
+   "collector_level": "False",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "False"
+    },
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "False"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Law published and entered into force, but its chapter on general-purpose models applies only from 2 August 2025: a rule not yet applicable; read as no restriction in force on the reading date (clause 'a restriction in force -> True' not met), with a partial exemption for open weights.",
+     "power": "The legislature of the European Union.",
+     "reach": "A major regulation known across the field and in national press.",
+     "reasoning": "A legal text.",
+     "corroboration": "Read on an unofficial consolidated copy; the official page was not opened."
+    },
+    {
+     "directness": "Law in force whose chapter on general-purpose models applies only from 2 August 2025: a rule not yet applicable on the reading date. It exempts open weights in part and limits nothing yet, so no restriction is in force; the coming duties are direction toward True.",
+     "power": "The legislature of the European Union, with jurisdiction.",
+     "reach": "A regulation widely covered; this article on a reference site has no count.",
+     "reasoning": "The legal text.",
+     "corroboration": "Read on an unofficial consolidated copy; the official page could not be read."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-04",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "source_type": "industry actions",
+   "actor": "Gavin Newsom, Governor of California",
+   "role": "head of a state government",
+   "audience": "governments and regulators",
+   "date": "2024-09-29",
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf",
+   "claim": "The governor of California vetoed SB 1047, the bill that would have put safety duties on developers of the largest models, open-weight ones included; the proposed rule did not come into force.",
+   "quote": "I am returning Senate Bill 1047 without my signature.",
+   "quote_verbatim": true,
+   "event": "veto of california sb 1047",
+   "standing": "ended",
+   "response_to": null,
+   "note": "Verbatim from the veto message (a scanned PDF read through text extraction, which renders 'AI' as 'Al'; the quoted sentence is unaffected). The message does not mention open weights; that the bill bore on open-weight releases is from the debate around it (for one, 'SB-1047 will stifle open-source AI and decrease safety', answer.ai, 225 points on Hacker News, item 40198766; not opened). Ended: a single act that closed a proposal; it shows that a restriction was not enacted, and the standing absence of a California rule follows from it. Responses: one carded (hosting_restricted-05).",
+   "collector_level": "False",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "False"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "False"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A single act that closed a proposal: the restriction was not enacted; ended, not a standing rule.",
+     "power": "The head of one state government.",
+     "reach": "778 points on Hacker News and wide press coverage.",
+     "reasoning": "A recorded official act; the message does not mention open weights, and the link to them comes from the debate.",
+     "corroboration": "Primary veto message and one carded response."
+    },
+    {
+     "directness": "A single act that ended a proposal: the bill did not come into force. It shows a restriction was not enacted; the message does not mention open weights.",
+     "power": "Head of one state government, deciding for that state only.",
+     "reach": "778 points on Hacker News and national press.",
+     "reasoning": "A recorded official act with its document.",
+     "corroboration": "The primary veto message and one carded response; the bearing on open weights comes from an item not opened."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-05",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "source_type": "Hacker News",
+   "actor": "Hacker News readers",
+   "role": "practitioners' forum",
+   "audience": "the AI industry",
+   "date": "2024-09-29",
+   "url": "https://news.ycombinator.com/item?id=41690302",
+   "claim": "The veto drew 778 points and 476 comments on Hacker News.",
+   "quote": "Gavin Newsom vetoes SB 1047",
+   "quote_verbatim": true,
+   "event": "veto of california sb 1047",
+   "standing": "ended",
+   "response_to": "hosting_restricted-04",
+   "note": "The quote is the story title; points and comments as returned by the Algolia API on the collection day. A measure of attention, not a statement about open weights.",
+   "collector_level": "False",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "False"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "False"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A forum thread on an act that has ended; attention, not a state.",
+     "power": "A practitioners' forum: voices, no hold on the matter.",
+     "reach": "778 points on Hacker News.",
+     "reasoning": "A story title and a count only.",
+     "corroboration": "Title-only source about the same act."
+    },
+    {
+     "directness": "A count of attention to an ended act; no statement about open weights.",
+     "power": "A forum of practitioners: voices, with no hold on the matter.",
+     "reach": "778 points and 476 comments.",
+     "reasoning": "A story title and a count.",
+     "corroboration": "A title-only source repeating the same act."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-06",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "news and primary pages",
+   "actor": "Semafor (Louise Matsakis); Hugging Face",
+   "role": "business press; model-hosting platform",
+   "audience": "the AI industry",
+   "date": "2023-10-20",
+   "url": "https://www.semafor.com/article/10/20/2023/ai-platform-hugging-face-confirms-china-blocked-it",
+   "claim": "China blocked access to Hugging Face, the main platform hosting open model weights; the platform confirmed it and attributed it to government regulations.",
+   "quote": "“The Chinese AI community is incredible and we wish their access to HF was better, but there’s not much we can do against government regulations for now,” a spokesperson for Hugging Face said in an email on Friday.",
+   "quote_verbatim": true,
+   "event": "china blocks access to hugging face",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. The article: 'the country blocked access to the platform, which hosts more than 365,000 open-source artificial intelligence models'. No official notice of the block exists; it is known from the platform and from users. Marked standing because no source inside the window reports that it was lifted, but the collector opened no source dated 2024 or January 2025 that confirms it was still in force: the scorers should weigh that. A restriction on reaching one foreign hosting platform; Chinese platforms hosted open weights throughout and Chinese companies released them, so it is not a limit on open weights as such. Not by origin of the model. Responses: one carded (hosting_restricted-07).",
+   "collector_level": "True",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A platform's statement of October 2023 that it is blocked under government regulations; no source inside 2024 or January 2025 on the card confirms it still held. Narrow: access from one country to one foreign hosting site; domestic hosting and release of open weights untouched (clause 'a restriction in force -> True').",
+     "power": "The act is a national government's on its own network, though it issued no notice; the attribution is the platform's.",
+     "reach": "Business press read in the field.",
+     "reasoning": "A report with the platform's confirmation; no official notice exists.",
+     "corroboration": "No primary document; the platform's confirmation and one independent account (the newsletter)."
+    },
+    {
+     "directness": "A block of one foreign hosting site, confirmed by the platform in October 2023 and attributed to government regulations; no source of 2024 or January 2025 confirms it still held, so not scored as shown standing. Narrow: one hosting site; domestic hosting and release of open weights were not limited.",
+     "power": "The act is the Chinese government's, which has jurisdiction over access from China; it issued no notice.",
+     "reach": "Business press with a national audience; no count.",
+     "reasoning": "The platform's confirmation reported by the press; no official text exists.",
+     "corroboration": "The platform's statement and one independent account from users' reports; no primary document."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-07",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "news and primary pages",
+   "actor": "ChinaTalk (newsletter)",
+   "role": "specialist newsletter on China and technology",
+   "audience": "the AI industry",
+   "date": "2023-10-19",
+   "url": "https://www.chinatalk.media/p/hugging-face-blocked-self-castrating",
+   "claim": "An independent account dated the block from 12 September 2023 at the latest, from Chinese developers' reports.",
+   "quote": "Service resumed shortly after — but it now seems that it has stopped again, since at least September 12.",
+   "quote_verbatim": true,
+   "event": "china blocks access to hugging face",
+   "standing": "standing",
+   "response_to": "hosting_restricted-06",
+   "note": "Verbatim. Published a day before the Semafor article, which then obtained the platform's confirmation; an independent account of the same event from users' reports in China.",
+   "collector_level": "True",
+   "score": 7.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published account from developers' reports that the block held since at least 12 September 2023; same narrow restriction on one hosting site, and nothing on the card dates it to the reading year.",
+     "power": "A specialist newsletter: an influential voice.",
+     "reach": "A niche newsletter.",
+     "reasoning": "Dated reports from users, checkable in part.",
+     "corroboration": "Confirmed a day later by one independent source with the platform's statement."
+    },
+    {
+     "directness": "A published account of the block as it stood in autumn 2023, from developers' reports; its continuation to the reading date is not shown. Narrow: one hosting site.",
+     "power": "A specialist newsletter: an influential voice.",
+     "reach": "A niche newsletter.",
+     "reasoning": "Relayed user reports, hedged with 'it now seems'.",
+     "corroboration": "Confirmed independently a day later by the platform's statement in the press."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-08",
+   "variable": "hosting_restricted",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "Cyberspace Administration of China and six other departments",
+   "role": "regulators with jurisdiction over online services in China",
+   "audience": "governments and regulators",
+   "date": "2023-07-13",
+   "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/",
+   "claim": "China's rules on generative AI services, in force since 15 August 2023, require anyone offering such a service to the public, on open weights or not, to pass a security assessment and file the algorithm; research and internal use are exempt.",
+   "quote": "Those providing generative AI services with public opinion properties or the capacity for social mobilization shall carry out security assessments in accordance with relevant state provisions and perform formalities for the filing, modification, or canceling of filings on algorithms",
+   "quote_verbatim": true,
+   "event": "china's interim measures for generative ai services",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from an unofficial English translation of Article 17 (the official text is Chinese and was not read). Article 2, same translation: 'These measures apply to the use of generative AI technologies to provide services to the public in the [mainland] PRC'; Article 20 lets the regulator 'employ technical measures and other necessary measures' against services provided from outside; Article 24: 'These measures take effect on August 15, 2023.' Issued 10 July 2023 and published 13 July 2023. A restriction on hosting a public service in one country, whatever the model; it does not limit releasing or downloading weights, and it is not by origin. Whether a rule on public services, not on open weights as such, makes the variable True is for the scorers. Standing: a rule in force. No response carded.",
+   "collector_level": "True",
+   "score": 12.0,
+   "flags": [
+    "the scorers choose different levels (False, True)"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "False"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A rule in force since August 2023 on public generative AI services whatever the model; it does not limit releasing, downloading, research or internal use of open weights, so it is read as not a restriction on open-weight models as such (clause 'no government limits the release, hosting or use of open-weight models', read as specific to open weights).",
+     "power": "Regulators with jurisdiction over online services in China.",
+     "reach": "A national regulation known across the field.",
+     "reasoning": "A legal text.",
+     "corroboration": "Read in an unofficial English translation; the official text was not read."
+    },
+    {
+     "directness": "A rule in force since 15 August 2023. Read under the literal clause 'limits the hosting or use': a public service needs a security assessment and a filing. It is a rule on public AI services whatever the model, in one country, not specifically on open weights; release, download, research and internal use are untouched.",
+     "power": "National regulators with jurisdiction over online services in China.",
+     "reach": "A national regulation widely reported; no count in the card.",
+     "reasoning": "The legal text of the measures.",
+     "corroboration": "An unofficial translation; the official text was not read and no response is carded."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-09",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "industry actions",
+   "actor": "Garante per la protezione dei dati personali (Italy)",
+   "role": "data protection regulator with jurisdiction in Italy",
+   "audience": "governments and regulators",
+   "date": "2025-01-30",
+   "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450",
+   "claim": "Italy's data protection authority ordered, with immediate effect, a limit on the processing of Italian users' data by the companies that run the DeepSeek chatbot.",
+   "quote": "The Italian Data Protection Authority has ordered, as a matter of urgency and with immediate effect, the limitation on processing of Italian users' data against Hangzhou DeepSeek Artificial Intelligence and Beijing DeepSeek Artificial Intelligence, the Chinese companies that provide the DeepSeek chatbot service.",
+   "quote_verbatim": true,
+   "event": "italy's data protection authority blocks the deepseek chatbot",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the authority's own English text under its Italian press release of 30 January 2025. The order is against two companies and their hosted chatbot service, on data protection grounds; it does not mention the open weights, their download or their hosting by others. A restriction on one company's service, in effect by origin (the companies are Chinese and 'declared that they do not operate in Italy'). Standing: an order in force on the reading date. Responses found: TechCrunch, 29 January 2025, 'DeepSeek’s app becomes unavailable on Apple’s and Google’s app stores in Italy' (opened; it reports the step before the order); Politico Europe, 'Italy’s privacy regulator goes after DeepSeek' (40 points on Hacker News, item 42865445, 2025-01-29; opened); Reuters, 30 January (reuters.com not readable). One carded (hosting_restricted-10).",
+   "collector_level": "True",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "True"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An order in force on the reading date against the developer's own hosted chatbot in Italy (clause 'a restriction in force -> True'). Very narrow: one company's service in one country, on data-protection grounds; the open weights, their download and hosting by others are not mentioned.",
+     "power": "The data protection regulator with jurisdiction in Italy.",
+     "reach": "Reported by national and technology press in several countries; 40 points on Hacker News.",
+     "reasoning": "The authority's own published order.",
+     "corroboration": "Primary text from the authority, with independent press accounts opened (TechCrunch, Politico Europe) and one carded."
+    },
+    {
+     "directness": "An order in force on the reading date. Very narrow: against two companies and their hosted chatbot, on data protection grounds, in one country; it does not touch the open weights, their download or their hosting by others.",
+     "power": "The national data protection regulator with jurisdiction in Italy.",
+     "reach": "National and international press; 40 points on Hacker News.",
+     "reasoning": "A recorded official order in the authority's own text.",
+     "corroboration": "The primary text plus at least two independent press accounts named in the note, one of them carded."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-10",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "news and primary pages",
+   "actor": "TechCrunch (Ivan Mehta)",
+   "role": "technology press",
+   "audience": "the general public",
+   "date": "2025-01-29",
+   "url": "https://techcrunch.com/2025/01/29/deepseeks-app-becomes-unavailable-on-apples-and-googles-app-stores-in-italy/",
+   "claim": "The DeepSeek app left the Italian app stores hours after the authority's first request for information.",
+   "quote": "Hours after Italian authorities requested information from DeepSeek about how the company handles user data, the Chinese AI startup’s app is no longer available in Apple’s App Store and Google’s Play Store.",
+   "quote_verbatim": true,
+   "event": "italy's data protection authority blocks the deepseek chatbot",
+   "standing": "standing",
+   "response_to": "hosting_restricted-09",
+   "note": "Verbatim. Dated a day before the order; it reports the effect of the authority's first step (the request of 28 January). About the app, not the weights.",
+   "collector_level": "True",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A report that the app left the Italian stores after the authority's request for information, a day before the order; about the app of one company, not the weights.",
+     "power": "Technology press reporting the stores' and the company's step.",
+     "reach": "National technology press.",
+     "reasoning": "A reported, checkable fact about store availability.",
+     "corroboration": "A press account borne out by the authority's order the next day."
+    },
+    {
+     "directness": "A press report of the present state a day before the order: the app gone from the Italian stores after the authority's first request. About one company's app, not the weights.",
+     "power": "Technology press: an influential voice.",
+     "reach": "A national technology outlet; no count.",
+     "reasoning": "A reported fact that can be checked in the stores.",
+     "corroboration": "Confirmed by the authority's own order of the next day."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-11",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "news and primary pages",
+   "actor": "US Department of the Navy (reported by CNBC)",
+   "role": "military department of the US government",
+   "audience": "governments and regulators",
+   "date": "2025-01-28",
+   "url": "https://www.cnbc.com/2025/01/28/us-navy-restricts-use-of-deepseek-ai-imperative-to-avoid-using.html",
+   "claim": "The US Navy told its members not to use DeepSeek's AI in any capacity, citing the model's origin.",
+   "quote": "In a warning issued by email to \"shipmates\" on Friday, the Navy said DeepSeek's AI was not to be used \"in any capacity\" due to \"potential security and ethical concerns associated with the model's origin and usage.\"",
+   "quote_verbatim": true,
+   "event": "bans of deepseek for government staff, january 2025",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from CNBC, which says a Navy spokesperson confirmed the email (sent Friday 24 January 2025). A restriction by origin only, and only on the government's own personnel; it does not limit the release, hosting or use of open weights by anyone else. The article notes 'The DeepSeek model is open source, meaning any AI developer can use it.' Standing: an instruction in force on the reading date. Hacker News: 16 points (item 42860646). A parallel act by another government is carded under the same event (hosting_restricted-12); Taiwan's ban for government departments of 31 January was reported by Reuters (not readable) and is not carded. A proposal of the same week, opened and not carded (four main cards per level): Senator Hawley's bill of 29 January 2025 would 'Prohibit the import from or export to China of artificial intelligence technology' (hawley.senate.gov press release); introduced, not enacted, by origin only, and silent on open weights.",
+   "collector_level": "True",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An instruction in force on the reading date, confirmed by a spokesperson. Narrow: by origin only and only for the Navy's own personnel; no limit on release, hosting or use by anyone else.",
+     "power": "A military department deciding for its own staff.",
+     "reach": "National press; 16 points on Hacker News.",
+     "reasoning": "A press report quoting the email, with official confirmation; the email itself is not shown.",
+     "corroboration": "No primary document; one outlet with the spokesperson's confirmation and a parallel act by another government."
+    },
+    {
+     "directness": "An instruction in force on the reading date, one of several like acts by governments within the week. Narrow: by origin only and for the Navy's own personnel; it does not limit release, hosting or use by anyone else.",
+     "power": "One military department deciding for its own members.",
+     "reach": "National press; 16 points on Hacker News.",
+     "reasoning": "An email reported with quotations and confirmed by a spokesperson; the document itself is not shown.",
+     "corroboration": "A press report confirmed by the Navy, with a parallel act carded; no primary document."
+    }
+   ]
+  },
+  {
+   "id": "hosting_restricted-12",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "source_type": "industry actions",
+   "actor": "Greg Abbott, Governor of Texas",
+   "role": "head of a state government",
+   "audience": "governments and regulators",
+   "date": "2025-01-31",
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-ban-on-chinese-ai-social-media-apps",
+   "claim": "The governor of Texas banned DeepSeek and other apps affiliated with China from government-issued devices.",
+   "quote": "Governor Greg Abbott today issued a ban prohibiting the use of artificial intelligence (AI) and social media apps affiliated with the People’s Republic of China (PRC) and the Chinese Communist Party’s (CCP) on government-issued devices.",
+   "quote_verbatim": true,
+   "event": "bans of deepseek for government staff, january 2025",
+   "standing": "standing",
+   "response_to": "hosting_restricted-11",
+   "note": "Verbatim from the governor's press release of 31 January 2025; DeepSeek is on the list of prohibited technologies it names. Not a response to the Navy's email: an independent act by another government within the same week, carded under the same event as the amendment on stronger signal asks, with 'response_to' pointing at the first act of the kind. A restriction by origin only, on state employees' and contractors' devices. Standing: an order in force on the reading date.",
+   "collector_level": "True",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "True"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "True"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A ban in force on the reading date. Narrow: by origin only, on state government devices in one state; it covers apps, not the weights.",
+     "power": "The head of one state government deciding for state devices.",
+     "reach": "An official announcement of the kind carried by national press; no figure on the card.",
+     "reasoning": "The governor's own record of the order, naming the banned products.",
+     "corroboration": "Verbatim primary press release; a parallel act elsewhere, no account of this act carded."
+    },
+    {
+     "directness": "An order in force on the reading date. Narrow: by origin only, apps on government-issued devices of one state; no limit on open weights for anyone else.",
+     "power": "Head of one state government, deciding for its own devices and staff.",
+     "reach": "A governor's announcement with national coverage; no count.",
+     "reasoning": "A recorded official act in the governor's own release.",
+     "corroboration": "The primary release verbatim; the other card under the event is a parallel act, not an account of this one."
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "o_cap-07",
+  "o_control-02",
+  "o_control-03",
+  "o_control-04",
+  "hosting_restricted-08"
+ ]
+}
