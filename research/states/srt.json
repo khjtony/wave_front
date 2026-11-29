@@ -1,7 +1,7 @@
 {
  "name": "Srt",
  "title": "Real-time state",
- "date": "2026-11-09",
+ "date": "2026-11-29",
  "note": "Our current reading of the real world. It starts as a copy of S0 and moves only by a dated, sourced change that the owner approves.",
  "levels": {
   "cap": "sub_agi",
@@ -12,13 +12,13 @@
   "opinion": "mixed",
   "dependence": "low",
   "oversight": "weak",
-  "a_autonomy": "supervised",
+  "a_autonomy": "unsupervised",
   "a_control": "none",
   "a_known": "unknown",
   "a_rights": "none",
   "h_power": "normal",
   "trust": "cooperative",
-  "belief_H": "distant",
+  "belief_H": "near",
   "o_cap": "sub_agi",
   "o_mode": "safeguarded",
   "o_control": "none",
@@ -46,12 +46,12 @@
    "none"
   ],
   "a_autonomy": [
-   "supervised",
-   "tool"
+   "unsupervised",
+   "supervised"
   ],
-  "belief_H": [
-   "distant",
-   "near"
+  "cap": [
+   "sub_agi",
+   "agi"
   ]
  },
  "history": [
@@ -100,6 +100,28 @@
    ],
    "approved": "the owner, 2026-11-29 09:43 and 09:44 (console)",
    "owner_reason": "Government altitude relies on several factors: frontier AI companies, inter-party  relationship, and expertise influences. It is not affected by the general public too much. I don’t see the gain of opening the model weights of the frontier AI companies and the frontier AI companies do not want to open weights, based on the recent news, so I favor side B"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "belief_H",
+   "from": "distant",
+   "to": "near",
+   "change": "Governments' AGI expectation read as near on the evidence of 2026 (39.0 against 17.0 for distant, 70% of the top two): a US executive order on 'Super Intelligence', California's next steps on mandatory standards, South Korea's preparations for an AGI era.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch1/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 1"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "a_autonomy",
+   "from": "supervised",
+   "to": "unsupervised",
+   "change": "AI autonomy read as unsupervised on the evidence of 2026 (60.0 against 30.0 for supervised, 67% of the top two): agents acting without approval in a majority of surveyed firms, an incident of agents breaching another company's systems, reports of rogue agent activity. The agents pursued assigned tasks, so not self-directed. No level rule is written for this level; the scorers used its plain meaning.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch1/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 1"
   }
  ],
  "reviewed": "2026-11-29"
