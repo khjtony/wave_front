@@ -1,0 +1,210 @@
+[
+ {
+  "id": "compute-01",
+  "level": "c2",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: a partial failure to serve (one new product's sign-ups paused) is rationing, c2, not c1; the pause had ended by mid-December 2024, so an ended act.",
+   "power": "One frontier company deciding its own service.",
+   "reach": "Trade press item; no audience figure given and the Hacker News search returned nothing.",
+   "reasoning": "A recorded event: sign-ups disabled and generation slowed, stated by the chief executive.",
+   "corroboration": "The chief executive's post verbatim as embedded in the press item; no independent account or response carded."
+  }
+ },
+ {
+  "id": "compute-02",
+  "level": "c2",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: the company says it is short (demand higher than available capacity, constrained in the current quarter), c2; a shortage stated as current by the company two days before the reading date.",
+   "power": "One cloud provider, the main host of one frontier company's capacity; decides part of it.",
+   "reach": "An earnings call covered by national and trade press.",
+   "reasoning": "A statement supported by checkable figures (AI services growth of 157%), but the shortage itself is the company's assertion.",
+   "corroboration": "Verbatim primary transcript plus one independent account opened (The Register); the other response is the same company and further coverage is only listed from a search summary, so short of two independent accounts."
+  }
+ },
+ {
+  "id": "compute-03",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: reports the company saying it is short, c2; an indirect account of a present condition.",
+   "power": "Trade press; a voice with no hold on capacity.",
+   "reach": "Trade press.",
+   "reasoning": "Reports a checkable quotation from the call with its own reading of it.",
+   "corroboration": "Confirmed by the primary transcript under the same event; other coverage named but not opened."
+  }
+ },
+ {
+  "id": "compute-04",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause applied: not short of chips does not show c3; the card still shows capacity constrained (by power), so c2. An official statement about the present, six weeks old and reached through press.",
+   "power": "One cloud provider's chief executive.",
+   "reach": "National business press.",
+   "reasoning": "An assertion with a short explanation and no figures.",
+   "corroboration": "A press quotation of a podcast that was not opened; the only other card under the event with this actor's view is the same company, not independent."
+  }
+ },
+ {
+  "id": "compute-05",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: the company rations capacity between projects and says a lack of it delays products, c2; a company statement about the present, three months old.",
+   "power": "One frontier company's chief executive.",
+   "reach": "Trade press; Hacker News 43 points.",
+   "reasoning": "A statement of limits without figures.",
+   "corroboration": "Verbatim quotation through one press source, repeated in substance by the company's January statement; the second lab's account is unverified."
+  }
+ },
+ {
+  "id": "compute-06",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Clause applied: the company says it cannot secure enough capacity for demand, with rate limits, which is being short and rationing, c2, not a general failure to serve; a statement about the present, reached indirectly.",
+   "power": "One frontier company's chief executive.",
+   "reach": "Trade and financial press; no audience figure.",
+   "reasoning": "An assertion about demand outrunning supply, no figures.",
+   "corroboration": "A paraphrase assembled from search summaries; neither the article nor the interview was opened."
+  }
+ },
+ {
+  "id": "compute-07",
+  "level": "no level",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: the card shows agents not widely deployed but gives safety and usability as reasons, not capacity, so it shows neither a capacity constraint nor economy-wide sufficiency: no level. The limited release is an arrangement in operation on the reading date.",
+   "power": "One frontier company deciding its own release.",
+   "reach": "Company post; the one Hacker News item cited has 16 points.",
+   "reasoning": "A recorded event with the terms of release in the company's own text.",
+   "corroboration": "Verbatim primary document alone; no responses carded."
+  }
+ },
+ {
+  "id": "compute-08",
+  "level": "c2",
+  "directness": 1,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: the company says it needs additional capacity to train and serve, which points to c2; but it is an announced plan, not capacity or a shortage measured on the date.",
+   "power": "One frontier company with its financiers; decides part of it.",
+   "reach": "Hacker News 1,021 points.",
+   "reasoning": "A recorded announcement with stated sums in a primary text.",
+   "corroboration": "Verbatim primary document; no independent account carded under this event."
+  }
+ },
+ {
+  "id": "compute-09",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause applied: a fall in price does not by itself show c3, and the open rental market for small blocks is not shown as a constraint on the frontier companies: no level. A published finding about three and a half months old.",
+   "power": "A practitioner newsletter; an influential voice.",
+   "reach": "Hacker News 403 points.",
+   "reasoning": "An argument with prices that can be checked, not a systematic series.",
+   "corroboration": "One author's article; discussed but not confirmed by an independent source."
+  }
+ },
+ {
+  "id": "compute-10",
+  "level": "no level",
+  "directness": 0,
+  "power": 1,
+  "reach": 3,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: doubt about whether the build-out is economic shows neither a constraint nor economy-wide sufficiency: no level. Commentary on a one-day market move.",
+   "power": "An analyst and a columnist; voices, no hold on capacity.",
+   "reach": "National press on an event covered widely; related Hacker News item 655 points.",
+   "reasoning": "An argument resting on a checkable market move.",
+   "corroboration": "The market move is reported independently by the other press cards under the event; no primary document."
+  }
+ },
+ {
+  "id": "compute-11",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 0,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: the company says it needs more capacity than it has for its mission, read as saying it is short, c2 (weakly: no shortage is stated in terms). An official statement of the company's present position.",
+   "power": "One frontier company's chief executive.",
+   "reach": "Trade press item on a widely covered event; no figure given for the post.",
+   "reasoning": "A bare assertion.",
+   "corroboration": "The post verbatim as embedded in a press item; other pages could not be opened."
+  }
+ },
+ {
+  "id": "compute-12",
+  "level": "no level",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause applied: a forecast that demand will rise shows neither a present constraint nor sufficiency: no level. A forecast.",
+   "power": "One cloud provider's chief executive.",
+   "reach": "National business press; related Hacker News item 196 points.",
+   "reasoning": "An argument from a named economic theory, without evidence.",
+   "corroboration": "A press quotation of a post that was not opened."
+  }
+ },
+ {
+  "id": "compute-13",
+  "level": "c3",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause applied: millions of expert-level instances is the nearest to c3 (an economy run on agents), though the card does not say the whole economy; it is a projection for about 2027, not the state at the reading date.",
+   "power": "Chief executive of one frontier company.",
+   "reach": "A widely read essay in the field; no figure given.",
+   "reasoning": "An argument citing projected cluster sizes without a checkable source.",
+   "corroboration": "Verbatim primary document alone; no responses carded."
+  }
+ }
+]

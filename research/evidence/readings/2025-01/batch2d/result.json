@@ -1,0 +1,854 @@
+{
+ "round": "2025-01",
+ "batch": "batch2d",
+ "readings": [
+  {
+   "variable": "compute",
+   "name": "Computing power",
+   "levels": {
+    "c1": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "c2": {
+     "total": 20.0,
+     "direction": 28.5,
+     "events": [
+      {
+       "event": "microsoft says its ai capacity is short, fiscal 2025",
+       "score": 12.0,
+       "actor": "Microsoft (fiscal 2025 second-quarter earnings call)",
+       "cards": [
+        "compute-02",
+        "compute-03",
+        "compute-04"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "stargate project announced",
+       "score": 11.0,
+       "actor": "OpenAI, SoftBank, Oracle and MGX (Stargate announcement)",
+       "cards": [
+        "compute-08"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "sora sign-ups paused at launch, december 2024",
+       "score": 9.5,
+       "actor": "OpenAI (Sam Altman), reported by TechCrunch",
+       "cards": [
+        "compute-01"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "frontier labs say they lack computing power, october 2024 to january 2025",
+       "score": 8.0,
+       "actor": "OpenAI (Sam Altman, Reddit question-and-answer session), reported by TechCrunch",
+       "cards": [
+        "compute-05",
+        "compute-06"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "deepseek r1 and the sell-off of 27 january 2025",
+       "score": 8.0,
+       "actor": "OpenAI (Sam Altman), reported by Thurrott",
+       "cards": [
+        "compute-11"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      }
+     ]
+    },
+    "c3": {
+     "total": 0,
+     "direction": 8.0,
+     "events": [
+      {
+       "event": "amodei projects millions of model instances by about 2027",
+       "score": 8.0,
+       "actor": "Dario Amodei (essay \"Machines of Loving Grace\")",
+       "cards": [
+        "compute-13"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      }
+     ]
+    },
+    "c4": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "c5": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    }
+   },
+   "reading": "c2",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "c1",
+   "s0_of_record": "c2",
+   "rules": [
+    "capacity limits even training the next frontier model, and the companies cannot serve their present users -> c1 (proposed)",
+    "capacity is in great demand: the companies ration it between training and serving and say they are short, and wide deployment of agents is held back by it -> c2 (the owner; the level of November 2026)",
+    "computing power enough for the whole economy to run on agents -> c3 (the owner)",
+    "computing power to spare for an AGI to pursue its own goal, for example running a million embodied robots on projects of its own at the scale of the planet -> c4 (the owner)",
+    "virtually unlimited computing power -> c5 (the owner)"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "compute-01",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "OpenAI (Sam Altman), reported by TechCrunch",
+   "role": "frontier AI company; chief executive",
+   "audience": "the general public",
+   "date": "2024-12-09",
+   "url": "https://techcrunch.com/snippet/2927906/openai-disables-new-sora-sign-ups-due-to-high-demand/",
+   "claim": "On the day it launched its video generator OpenAI stopped taking new sign-ups for it and slowed generation, because demand exceeded what it could serve.",
+   "quote": "demand higher than expected; signups will be disabled on and off and generations will be slow for awhile. doing our best!",
+   "quote_verbatim": true,
+   "event": "sora sign-ups paused at launch, december 2024",
+   "standing": "ended",
+   "response_to": null,
+   "note": "Verbatim: Altman's post of 9 December 2024 as embedded in TechCrunch's item of the same day ('OpenAI disables new Sora sign-ups due to high demand'). One new product, not the company's main service. According to a search summary of a TechCrunch article of 17 December 2024 (not opened), sign-ups had resumed 'several days ago', so the act is over by the reading date. No source within the window was found saying that a frontier company could not train its next model for lack of capacity. Responses found: 0 carded (the Hacker News title search 'Sora sign-ups' returned nothing).",
+   "collector_level": "c1",
+   "score": 9.5,
+   "flags": [
+    "both scorers choose c2, the collector c1"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: a partial failure to serve (one new product's sign-ups paused) is rationing, c2, not c1; the pause had ended by mid-December 2024, so an ended act.",
+     "power": "One frontier company deciding its own service.",
+     "reach": "Trade press item; no audience figure given and the Hacker News search returned nothing.",
+     "reasoning": "A recorded event: sign-ups disabled and generation slowed, stated by the chief executive.",
+     "corroboration": "The chief executive's post verbatim as embedded in the press item; no independent account or response carded."
+    },
+    {
+     "directness": "Rationing clause (c2): a paused sign-up for one new product, not a general failure to serve present users, so not c1; sign-ups had resumed by mid-December, an ended condition",
+     "power": "One frontier company deciding how its own capacity is allotted",
+     "reach": "Chief executive's public post carried by TechCrunch; wide audience in the field, no like or point count given",
+     "reasoning": "A recorded event: the company closed sign-ups and slowed generation, in its chief executive's words",
+     "corroboration": "Verbatim primary post as embedded in one press item; no independent account or response carded"
+    }
+   ]
+  },
+  {
+   "id": "compute-02",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Microsoft (fiscal 2025 second-quarter earnings call)",
+   "role": "cloud provider and host of OpenAI's models; chief financial officer",
+   "audience": "the AI industry",
+   "date": "2025-01-29",
+   "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q2",
+   "claim": "Microsoft said demand for its AI services was higher than the capacity it had, that it would stay capacity constrained through the next quarter, and that it expected to be roughly in line with demand by mid-2025.",
+   "quote": "And while we expect to be AI capacity constrained in Q3, by the end of FY25 we should be roughly in line with near-term demand given our significant capital investments.",
+   "quote_verbatim": true,
+   "event": "microsoft says its ai capacity is short, fiscal 2025",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from Microsoft's own transcript, Amy Hood. Also verbatim: 'Azure growth included 13 points from AI services, which grew 157% year over year and was ahead of expectations even as demand continued to be higher than our available capacity'; 'When you're capacity constrained, weeks matter'; 'in Q3, we are working from a pretty constrained capacity place'. The statement of a shortage is current on the date; the statement that it ends by June 2025 is a forecast. Microsoft was then the main host of OpenAI's capacity. Responses found: 2 (compute-03, compute-04; the second is the same company six weeks earlier).",
+   "collector_level": "c2",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the company says it is short (demand higher than available capacity, constrained in the current quarter), c2; a shortage stated as current by the company two days before the reading date.",
+     "power": "One cloud provider, the main host of one frontier company's capacity; decides part of it.",
+     "reach": "An earnings call covered by national and trade press.",
+     "reasoning": "A statement supported by checkable figures (AI services growth of 157%), but the shortage itself is the company's assertion.",
+     "corroboration": "Verbatim primary transcript plus one independent account opened (The Register); the other response is the same company and further coverage is only listed from a search summary, so short of two independent accounts."
+    },
+    {
+     "directness": "'Say they are short' clause (c2): the company states on 29 January that demand exceeds available capacity and that it stays constrained next quarter; current on the reading date (the easing by June is a forecast and not scored)",
+     "power": "One company, the main host of OpenAI's capacity; decides part of the matter",
+     "reach": "Earnings call covered by national and trade press",
+     "reasoning": "Company transcript with figures (AI services up 157 per cent, demand above available capacity): a documented record",
+     "corroboration": "Verbatim primary transcript, The Register's opened account under the same event, and further coverage (NBC, IT Pro, Bloomberg) named in the note though not opened"
+    }
+   ]
+  },
+  {
+   "id": "compute-03",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "The Register",
+   "role": "trade press",
+   "audience": "the AI industry",
+   "date": "2025-01-30",
+   "url": "https://www.theregister.com/2025/01/30/microsoft_q2_2025",
+   "claim": "Trade press reports the same call: AI services are where Microsoft shows strain, from too much demand rather than too little.",
+   "quote": "However, Hood warned that \"demand continued to be higher than our available capacity.\"",
+   "quote_verbatim": true,
+   "event": "microsoft says its ai capacity is short, fiscal 2025",
+   "standing": "standing",
+   "response_to": "compute-02",
+   "note": "Verbatim from The Register, which adds: 'AI services is one area where Microsoft is starting to show strain. Not in terms of a reduction in demand - quite the opposite.' A search summary lists further coverage of the call (NBC, IT Pro, Bloomberg via BNN) that was not opened.",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: reports the company saying it is short, c2; an indirect account of a present condition.",
+     "power": "Trade press; a voice with no hold on capacity.",
+     "reach": "Trade press.",
+     "reasoning": "Reports a checkable quotation from the call with its own reading of it.",
+     "corroboration": "Confirmed by the primary transcript under the same event; other coverage named but not opened."
+    },
+    {
+     "directness": "'Say they are short' clause (c2): a press account of the company's current statement; about the present state but indirect",
+     "power": "Trade press: a commentator with no hold on capacity",
+     "reach": "Trade press, a niche audience",
+     "reasoning": "Reports a checkable quotation from the call and adds its own reading of strain",
+     "corroboration": "Its quotation is confirmed by the primary transcript carded under the same event; the other accounts were not opened"
+    }
+   ]
+  },
+  {
+   "id": "compute-04",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Microsoft (Satya Nadella on the BG2 podcast), reported by Fortune",
+   "role": "cloud provider; chief executive; national business press",
+   "audience": "the AI industry",
+   "date": "2024-12-19",
+   "url": "https://fortune.com/2024/12/19/microsoft-biggest-mystery-whales-buying-up-nvidia-hopper-ai-chips/",
+   "claim": "In mid-December 2024 Microsoft's chief executive said the company was no longer short of chips but was short of power for them, and had been constrained through 2024.",
+   "quote": "“I am power [constrained], yes, I’m not chip-supply constrained,” he said.",
+   "quote_verbatim": true,
+   "event": "microsoft says its ai capacity is short, fiscal 2025",
+   "standing": "standing",
+   "response_to": "compute-02",
+   "note": "Verbatim from Fortune (the bracket is Fortune's). Fortune continues, verbatim: '\"We were definitely constrained in '24,\" Nadella said. \"What we have told the street is that's why we are optimistic about the first half of '25, which is the rest of our fiscal year. And then after that I think we'll be in better shape going into 2026.\"' The podcast itself was not opened. The same actor as the main card, earlier, so not an independent response. It divides the question: chips were by then obtainable, capacity in service was still limited by power, and an easing was forecast.",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: not short of chips does not show c3; the card still shows capacity constrained (by power), so c2. An official statement about the present, six weeks old and reached through press.",
+     "power": "One cloud provider's chief executive.",
+     "reach": "National business press.",
+     "reasoning": "An assertion with a short explanation and no figures.",
+     "corroboration": "A press quotation of a podcast that was not opened; the only other card under the event with this actor's view is the same company, not independent."
+    },
+    {
+     "directness": "Capacity still a constraint (c2): 'not chip-supply constrained' does not show c3, and the same statement says capacity in service is limited by power and was constrained through 2024; an official statement six weeks old, through the press",
+     "power": "Chief executive of one cloud provider; decides part",
+     "reach": "National business press",
+     "reasoning": "The actor's assertion about its own position, with no figures",
+     "corroboration": "Press quotation with an editorial bracket, podcast not opened; the only other source in the event is the same actor, so not independent"
+    }
+   ]
+  },
+  {
+   "id": "compute-05",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "OpenAI (Sam Altman, Reddit question-and-answer session), reported by TechCrunch",
+   "role": "frontier AI company; chief executive",
+   "audience": "the general public",
+   "date": "2024-10-31",
+   "url": "https://techcrunch.com/2024/10/31/openai-ceo-sam-altman-says-lack-of-compute-is-delaying-the-companys-products/",
+   "claim": "OpenAI's chief executive said the company faces hard decisions about how to allocate its computing power among its projects, and a product was held back partly to scale compute.",
+   "quote": "“We also face a lot of limitations and hard decisions about [how] we allocated our compute towards many great ideas.”",
+   "quote_verbatim": true,
+   "event": "frontier labs say they lack computing power, october 2024 to january 2025",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from TechCrunch quoting Altman (the bracket is TechCrunch's); TechCrunch's own summary: 'a lack of compute capacity is one major factor preventing the company from shipping products as often as it'd like'. Same article, Kevin Weil on the video model: held back by the 'need to perfect the model, get safety/impersonation/other things right, and scale compute'. Three months before the reading date; no retraction found, and the statement of 28 January (compute-11) repeats the need. Hacker News: item 42010712, 43 points. Responses found: 1 carded (compute-06, a second lab's statement, not a reply). Also found and not carded: TechCrunch, 5 January 2025 (opened): OpenAI 'is currently losing money on its $200-per-month ChatGPT Pro plan because people are using it more than the company expected'.",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the company rations capacity between projects and says a lack of it delays products, c2; a company statement about the present, three months old.",
+     "power": "One frontier company's chief executive.",
+     "reach": "Trade press; Hacker News 43 points.",
+     "reasoning": "A statement of limits without figures.",
+     "corroboration": "Verbatim quotation through one press source, repeated in substance by the company's January statement; the second lab's account is unverified."
+    },
+    {
+     "directness": "Rationing clause (c2): the company says it faces hard decisions allocating compute between projects and a product is held back partly to scale compute; an official statement three months old, not retracted",
+     "power": "Chief executive of one frontier company",
+     "reach": "Trade press; 43 Hacker News points, a niche audience",
+     "reasoning": "An assertion by the actor with one example of a delayed product, no data",
+     "corroboration": "Verbatim through one press article (original session not opened); the need is repeated by the same company on 28 January and, weakly, by a second lab's unverified statement"
+    }
+   ]
+  },
+  {
+   "id": "compute-06",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Anthropic (Dario Amodei, interview with The Wall Street Journal at Davos), as reported by Benzinga",
+   "role": "frontier AI company; chief executive",
+   "audience": "the AI industry",
+   "date": "2025-01-22",
+   "url": "https://benzinga.com/markets/25/01/43094410/jeff-bezos-backed-anthropic-ceo-predicts-ai-will-surpass-human-intelligence-by-2027-but-warns-to-watch-ou",
+   "claim": "Anthropic's chief executive said the company was struggling to obtain enough computing power for the demand for its assistant, that demand over the previous year and especially the previous three months had outrun the capacity it could supply, and that he expected this to improve.",
+   "quote": "Anthropic is struggling to secure adequate computing power to meet the growing demand for Claude; the surge in demand over the last year, particularly in the last three months, has outrun the company's ability to supply the compute it needs.",
+   "quote_verbatim": false,
+   "event": "frontier labs say they lack computing power, october 2024 to january 2025",
+   "standing": "standing",
+   "response_to": "compute-05",
+   "note": "NOT verbatim and NOT opened: the Benzinga page returned HTTP 403 to both fetch methods, and the Wall Street Journal interview is behind a paywall. The wording is a paraphrase assembled from two search-result summaries of the Benzinga article, which agree with each other. The exact day in January 2025 is not confirmed (the URL path gives 25/01; the Davos meeting ran 20 to 24 January). The summaries also tie the shortage to rate limits on the assistant but the wording was garbled. To be scored with that weakness in view.",
+   "collector_level": "c2",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the company says it cannot secure enough capacity for demand, with rate limits, which is being short and rationing, c2, not a general failure to serve; a statement about the present, reached indirectly.",
+     "power": "One frontier company's chief executive.",
+     "reach": "Trade and financial press; no audience figure.",
+     "reasoning": "An assertion about demand outrunning supply, no figures.",
+     "corroboration": "A paraphrase assembled from search summaries; neither the article nor the interview was opened."
+    },
+    {
+     "directness": "'Say they are short' clause (c2): demand has outrun the capacity the company can supply; rate limits are rationing, not a general failure to serve users, so not c1; a statement about the present, reported at two removes",
+     "power": "Chief executive of one frontier company",
+     "reach": "Carded source is a financial news site relaying a paywalled interview; neither opened",
+     "reasoning": "An assertion as relayed, without figures",
+     "corroboration": "Not verbatim and not opened: a paraphrase assembled from search summaries of one article; a single unverified source"
+    }
+   ]
+  },
+  {
+   "id": "compute-07",
+   "variable": "compute",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "OpenAI (company post)",
+   "role": "frontier AI company",
+   "audience": "the general public",
+   "date": "2025-01-23",
+   "url": "https://openai.com/index/introducing-operator/",
+   "claim": "OpenAI released its first general agent only as a research preview to subscribers of its USD 200 plan in one country, giving safety and learning as the reasons.",
+   "quote": "To ensure a safe and iterative rollout, we are starting small. Starting today, Operator is available to Pro users in the U.S. at operator.chatgpt.com.",
+   "quote_verbatim": true,
+   "event": "operator released as a limited research preview",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from OpenAI's post of 23 January 2025 (link markers removed). Same post: 'It is currently a research preview, meaning it has limitations and will evolve based on user feedback' and 'We plan to expand Operator to Plus, Team, and Enterprise users and integrate its capabilities directly into ChatGPT in the future once we are confident in its safety and usability at scale'. It shows that agents were not widely deployed at the end of January 2025; the stated reasons are safety and reliability, and the post does not mention computing capacity. Whether that fits 'wide deployment of agents is held back by it' is for the scorers. Hacker News: 'I am among the first people to gain access to OpenAI's \"Operator\" Agent', 16 points (item 42816506). Responses found: 0 carded.",
+   "collector_level": "c2",
+   "score": 11.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the card shows agents not widely deployed but gives safety and usability as reasons, not capacity, so it shows neither a capacity constraint nor economy-wide sufficiency: no level. The limited release is an arrangement in operation on the reading date.",
+     "power": "One frontier company deciding its own release.",
+     "reach": "Company post; the one Hacker News item cited has 16 points.",
+     "reasoning": "A recorded event with the terms of release in the company's own text.",
+     "corroboration": "Verbatim primary document alone; no responses carded."
+    },
+    {
+     "directness": "No clause applies: the limited release is in force on the reading date, but the stated reasons are safety and usability and computing capacity is not mentioned, so it shows neither a capacity constraint nor economy-wide sufficiency",
+     "power": "One frontier company deciding its own release",
+     "reach": "Company post for the general public, widely covered; the carded Hacker News item has 16 points",
+     "reasoning": "A recorded event: the release terms as published",
+     "corroboration": "Verbatim primary post alone; no independent account carded"
+    }
+   ]
+  },
+  {
+   "id": "compute-08",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "OpenAI, SoftBank, Oracle and MGX (Stargate announcement)",
+   "role": "frontier AI company and its financiers",
+   "audience": "governments and regulators",
+   "date": "2025-01-21",
+   "url": "https://openai.com/index/announcing-the-stargate-project/",
+   "claim": "OpenAI and partners announced a plan to spend USD 500 billion over four years on new AI infrastructure for OpenAI, saying it needs the additional computing power to train models and serve products.",
+   "quote": "The Stargate Project is a new company which intends to invest $500 billion over the next four years building new AI infrastructure for OpenAI in the United States. We will begin deploying $100 billion immediately.",
+   "quote_verbatim": true,
+   "event": "stargate project announced",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim from OpenAI's post of 21 January 2025. Same post: 'OpenAI will continue to increase its consumption of Azure as OpenAI continues its work with Microsoft with this additional compute to train leading models and deliver great products and services.' A plan, not capacity in service: it shows what the company says it needs, not what it had. Hacker News: 'Stargate Project: SoftBank, OpenAI, Oracle, MGX to build data centers', 1,021 points (item 42785891). Responses found: none carded here; the reactions of 27-28 January are under the DeepSeek event (compute-10 to compute-12).",
+   "collector_level": "c2",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the company says it needs additional capacity to train and serve, which points to c2; but it is an announced plan, not capacity or a shortage measured on the date.",
+     "power": "One frontier company with its financiers; decides part of it.",
+     "reach": "Hacker News 1,021 points.",
+     "reasoning": "A recorded announcement with stated sums in a primary text.",
+     "corroboration": "Verbatim primary document; no independent account carded under this event."
+    },
+    {
+     "directness": "'In great demand' clause (c2) as direction only: the company says it needs additional compute to train and serve, but this is an announcement of a plan, not capacity or a shortage measured on the date",
+     "power": "One frontier company with its financiers; not the frontier companies jointly",
+     "reach": "1,021 Hacker News points and general coverage",
+     "reasoning": "A recorded event with a published text and stated sums",
+     "corroboration": "Verbatim primary post; no independent account or response carded under this event"
+    }
+   ]
+  },
+  {
+   "id": "compute-09",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Latent Space (Eugene Cheah)",
+   "role": "practitioner newsletter; author runs an inference company",
+   "audience": "the AI industry",
+   "date": "2024-10-10",
+   "url": "https://www.latent.space/p/gpu-bubble",
+   "claim": "By autumn 2024 an H100 could be rented for about USD 2 an hour on several resale markets, down from USD 8 a year earlier; the author calls the rental market oversupplied.",
+   "quote": "The market has flipped from shortage ($8/hr) to oversupplied ($2/hr), because of reserved compute resales, open model finetuning, and decline in new foundation model co’s.",
+   "quote_verbatim": true,
+   "event": "h100 rental price falls to two dollars, 2024",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. Same article: 'In Aug 2024, if you're willing to auction for a small slice of H100 time (days to weeks), you can start finding H100 GPUs for $1 to $2 an hour' and 'it is expected that big clusters still get to charge a premium (>=$2.90 / hour) because there is no other option. For those who truly need it.' Hacker News: item 41805446, 403 points. A measured price about three and a half months before the reading date; no price series dated January 2025 was opened. It describes the open rental market for small and medium blocks, which the article itself separates from the large clusters that frontier training needs; the frontier companies were saying at the same time that they were short (compute-02, compute-05). Responses found: 0 carded.",
+   "collector_level": "c3",
+   "score": 8.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: a fall in price does not by itself show c3, and the open rental market for small blocks is not shown as a constraint on the frontier companies: no level. A published finding about three and a half months old.",
+     "power": "A practitioner newsletter; an influential voice.",
+     "reach": "Hacker News 403 points.",
+     "reasoning": "An argument with prices that can be checked, not a systematic series.",
+     "corroboration": "One author's article; discussed but not confirmed by an independent source."
+    },
+    {
+     "directness": "Easing clause: a fallen rental price and an oversupplied resale market do not show c3; the card's subject is the open market for small blocks and it shows no constraint on the frontier companies itself (one aside on large clusters apart), so neither a constraint nor sufficiency; a measured price three and a half months old",
+     "power": "A practitioner writing in a newsletter: an influential voice",
+     "reach": "403 Hacker News points, a wide audience in the field",
+     "reasoning": "An argument with prices that can be checked on the markets named",
+     "corroboration": "One author's article, verbatim; the prices are not confirmed by an independent series"
+    }
+   ]
+  },
+  {
+   "id": "compute-10",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "CNN Business (analysis by Allison Morrow)",
+   "role": "national press",
+   "audience": "the general public",
+   "date": "2025-01-28",
+   "url": "https://www.cnn.com/2025/01/28/business/deepseek-ai-nvidia-nightcap/index.html",
+   "claim": "After a Chinese lab released a strong model said to be built with far fewer chips, Nvidia lost USD 600 billion of value in a day and commentators questioned whether the industry needs the computing power it says it needs.",
+   "quote": "“DeepSeek makes it very clear that that the current trajectory of scaling up of data centers is highly unlikely to be economic to Nvidia’s customers,” Luria said.",
+   "quote_verbatim": true,
+   "event": "deepseek r1 and the sell-off of 27 january 2025",
+   "standing": "ended",
+   "response_to": null,
+   "note": "Verbatim (the doubled 'that' is CNN's), quoting Gil Luria of D.A. Davidson. Same article: 'here comes DeepSeek to blow up the industry's whole narrative about AI's bottomless appetite for power' and 'Nvidia shares sank 17% Monday, shedding $600 billion in market cap in a single session'. Commentary and a one-day market move, not a statement by a frontier company that it has enough capacity; a search summary says the shares recovered 9 per cent the next day. It is carded at c3 as the nearest level for evidence against a shortage; the scorers may read it as 'none'. Hacker News: 'The impact of competition and DeepSeek on Nvidia', 655 points (item 42822162, 25 January). Responses found: 2 (compute-11, compute-12), both from companies and both pointing the other way.",
+   "collector_level": "c3",
+   "score": 8.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: doubt about whether the build-out is economic shows neither a constraint nor economy-wide sufficiency: no level. Commentary on a one-day market move.",
+     "power": "An analyst and a columnist; voices, no hold on capacity.",
+     "reach": "National press on an event covered widely; related Hacker News item 655 points.",
+     "reasoning": "An argument resting on a checkable market move.",
+     "corroboration": "The market move is reported independently by the other press cards under the event; no primary document."
+    },
+    {
+     "directness": "No clause applies: an analyst's commentary and a one-day market move, not a statement of capacity against demand; it shows neither a constraint nor economy-wide sufficiency",
+     "power": "An analyst quoted by the press: a commentator",
+     "reach": "National press and 655 Hacker News points; coverage in several countries",
+     "reasoning": "An argument resting on a checkable event, the one-day fall in the share price",
+     "corroboration": "Verbatim press analysis; the sell-off is confirmed by a second outlet under the same event, but there is no primary document for the claim about need"
+    }
+   ]
+  },
+  {
+   "id": "compute-11",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "OpenAI (Sam Altman), reported by Thurrott",
+   "role": "frontier AI company; chief executive",
+   "audience": "the general public",
+   "date": "2025-01-28",
+   "url": "https://www.thurrott.com/a-i/316398/nvidia-sam-altman-satya-nadella-react-deepseek-r1",
+   "claim": "OpenAI's chief executive answered that computing power matters more than before and that the world will want far more AI.",
+   "quote": "but mostly we are excited to continue to execute on our research roadmap and believe more compute is more important now than ever before to succeed at our mission. the world is going to want to use a LOT of ai, and really be quite amazed by the next gen models coming.",
+   "quote_verbatim": true,
+   "event": "deepseek r1 and the sell-off of 27 january 2025",
+   "standing": "standing",
+   "response_to": "compute-10",
+   "note": "Verbatim: Altman's post of 28 January 2025 as embedded in Thurrott's article. A statement of need by the company, in reply to the event; it supports a different level from the main card. Axios and The Decoder pages on the same statement could not be opened.",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: the company says it needs more capacity than it has for its mission, read as saying it is short, c2 (weakly: no shortage is stated in terms). An official statement of the company's present position.",
+     "power": "One frontier company's chief executive.",
+     "reach": "Trade press item on a widely covered event; no figure given for the post.",
+     "reasoning": "A bare assertion.",
+     "corroboration": "The post verbatim as embedded in a press item; other pages could not be opened."
+    },
+    {
+     "directness": "'In great demand' clause (c2), weakly: the company says more compute matters more than ever, but it states a belief about need and a forecast of demand, not a shortage in force on the date",
+     "power": "Chief executive of one frontier company",
+     "reach": "Public post reported by trade press; wide audience in the field, no count given",
+     "reasoning": "An assertion with a forecast, no evidence",
+     "corroboration": "Verbatim primary post as embedded in one article; the other two accounts could not be opened"
+    }
+   ]
+  },
+  {
+   "id": "compute-12",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Microsoft (Satya Nadella), reported by Fortune",
+   "role": "cloud provider; chief executive",
+   "audience": "the general public",
+   "date": "2025-01-27",
+   "url": "https://fortune.com/2025/01/27/microsoft-ceo-satya-nadella-deepseek-optimism-jevons-paradox/",
+   "claim": "Microsoft's chief executive answered that cheaper AI will raise the demand for it, not lower it.",
+   "quote": "“Jevons paradox strikes again!” Nadella wrote on LinkedIn Monday, referring to a theory that increased efficiency in a product’s production drives increased demand. “As AI gets more efficient and accessible, we will see its use skyrocket, turning it into a commodity we just can’t get enough of.”",
+   "quote_verbatim": true,
+   "event": "deepseek r1 and the sell-off of 27 january 2025",
+   "standing": "standing",
+   "response_to": "compute-10",
+   "note": "Verbatim from Fortune, 27 January 2025. A forecast of demand by a supplier of capacity, in reply to the event; it supports a different level from the main card. Same article on the market: 'Microsoft shares tumbled 3.8%' and Nvidia 'falling 13% in premarket trading'. Hacker News: 'Jevons paradox', 196 points (item 42863808, 29 January).",
+   "collector_level": "c2",
+   "score": 7.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: a forecast that demand will rise shows neither a present constraint nor sufficiency: no level. A forecast.",
+     "power": "One cloud provider's chief executive.",
+     "reach": "National business press; related Hacker News item 196 points.",
+     "reasoning": "An argument from a named economic theory, without evidence.",
+     "corroboration": "A press quotation of a post that was not opened."
+    },
+    {
+     "directness": "No clause applies: a forecast that cheaper AI will raise use; it states neither a present constraint on capacity nor sufficiency",
+     "power": "Chief executive of one cloud provider",
+     "reach": "National business press; 196 Hacker News points on the related item",
+     "reasoning": "An argument from an economic analogy without evidence",
+     "corroboration": "Verbatim quotation of the post through one press article"
+    }
+   ]
+  },
+  {
+   "id": "compute-13",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Dario Amodei (essay \"Machines of Loving Grace\")",
+   "role": "chief executive of a frontier AI company",
+   "audience": "the general public",
+   "date": "2024-10",
+   "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+   "claim": "Anthropic's chief executive projected that the clusters expected by about 2027 could run millions of copies of a model more capable than human experts.",
+   "quote": "The resources used to train the model can be repurposed to run millions of instances of it (this matches projected cluster sizes by ~2027), and the model can absorb information and generate actions at roughly 10x-100x human speed",
+   "quote_verbatim": true,
+   "event": "amodei projects millions of model instances by about 2027",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim from the essay, which is dated 'October 2024' on the page, with no day. A projection for about 2027 of what future clusters could run, not a description of capacity at the end of January 2025. It is the only source found in the window that sets computing capacity against a population of agents on the scale of a workforce. Responses found: 0 carded.",
+   "collector_level": "c3",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Clause applied: millions of expert-level instances is the nearest to c3 (an economy run on agents), though the card does not say the whole economy; it is a projection for about 2027, not the state at the reading date.",
+     "power": "Chief executive of one frontier company.",
+     "reach": "A widely read essay in the field; no figure given.",
+     "reasoning": "An argument citing projected cluster sizes without a checkable source.",
+     "corroboration": "Verbatim primary document alone; no responses carded."
+    },
+    {
+     "directness": "c3 as direction only: a projection that clusters of about 2027 could run millions of instances, the nearest the card comes to 'enough for the economy to run on agents'; it says nothing of sufficiency in January 2025",
+     "power": "Chief executive of one frontier company, writing in his own name",
+     "reach": "A widely read essay in the field; no count given",
+     "reasoning": "An argument that refers to projected cluster sizes without citing them",
+     "corroboration": "Verbatim from the primary essay alone; no independent account carded"
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "compute-01",
+  "compute-07",
+  "compute-09",
+  "compute-10",
+  "compute-12"
+ ]
+}
