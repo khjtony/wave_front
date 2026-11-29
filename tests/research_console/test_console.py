@@ -86,7 +86,9 @@ def test_a_state_can_be_stepped(version):
 def test_srt_differs_from_s0_only_by_dated_changes_and_overrides_reach_older_models():
     s = catalog.states()
     moved = {k: v for k, v in s["srt"]["levels"].items() if s["s0"]["levels"][k] != v}
-    dated = {h["variable"]: h["to"] for h in s["srt"]["history"] if h.get("variable")}
+    # the last dated entry of a variable is its level now; one that returned to S0 has not moved
+    last = {h["variable"]: h["to"] for h in s["srt"]["history"] if h.get("variable")}
+    dated = {k: v for k, v in last.items() if s["s0"]["levels"][k] != v}
     assert moved == dated and sim.origin_levels("srt") == moved
     begun = sim.begin({"version": "v0.5", "goal": "aligned", "origin": "srt"})
     assert all(begun["levels"][k] == v for k, v in moved.items())
