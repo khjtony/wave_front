@@ -1,0 +1,4386 @@
+{
+ "round": "2026-11",
+ "batch": "batch2",
+ "readings": [
+  {
+   "variable": "compute",
+   "name": "Computing power",
+   "levels": {
+    "c1": {
+     "total": 0,
+     "events": []
+    },
+    "c2": {
+     "total": 22.0,
+     "events": [
+      {
+       "event": "largest operating campus, epoch estimate of september",
+       "score": 8.0,
+       "actor": "Epoch AI",
+       "cards": [
+        "compute-01"
+       ],
+       "counted": true
+      },
+      {
+       "event": "stargate abilene build-out",
+       "score": 8.0,
+       "actor": "Epoch AI, on OpenAI's Stargate site at Abilene",
+       "cards": [
+        "compute-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "colossus 2 one-gigawatt claim of january",
+       "score": 6.0,
+       "actor": "Tom's Hardware, citing Epoch AI satellite analysis",
+       "cards": [
+        "compute-03"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "c3": {
+     "total": 24.0,
+     "events": [
+      {
+       "event": "colossus 2 above one gigawatt (epoch estimate of november)",
+       "score": 10.0,
+       "actor": "Epoch AI",
+       "cards": [
+        "compute-04",
+        "compute-05",
+        "compute-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "new carlisle above one gigawatt (epoch estimate of october)",
+       "score": 8.5,
+       "actor": "Epoch AI, New Carlisle directory entry (Amazon site used by Anthropic)",
+       "cards": [
+        "compute-07",
+        "compute-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "z.ai one-gigawatt data centre",
+       "score": 5.5,
+       "actor": "Z.AI (formerly Zhipu), reported by GuruFocus on Yahoo Finance",
+       "cards": [
+        "compute-09"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "c4": {
+     "total": 16.5,
+     "events": [
+      {
+       "event": "ohio ten-gigawatt campus lease",
+       "score": 7.0,
+       "actor": "OpenAI, SB Energy (SoftBank) and Nvidia, reported by SiliconANGLE",
+       "cards": [
+        "compute-10"
+       ],
+       "counted": true
+      },
+      {
+       "event": "openai ten-gigawatt total",
+       "score": 6.5,
+       "actor": "OpenAI, reported by The Decoder",
+       "cards": [
+        "compute-11"
+       ],
+       "counted": true
+      },
+      {
+       "event": "spacex ten-gigawatt forecast",
+       "score": 3.0,
+       "actor": "SemiAnalysis newsletter, submitted to Hacker News",
+       "cards": [
+        "compute-12"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "c5": {
+     "total": 2.5,
+     "events": [
+      {
+       "event": "case for 25 to 100 gw data centres",
+       "score": 2.5,
+       "actor": "Thunder Said Energy",
+       "cards": [
+        "compute-13"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "c3",
+   "share_of_top_two": 0.5217391304347826,
+   "uncertain": true,
+   "runner_up": "c2",
+   "s0_of_record": "c2",
+   "rules": [
+    "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
+   ]
+  },
+  {
+   "variable": "energy_slack",
+   "name": "Power supply",
+   "levels": {
+    "low": {
+     "total": 29.0,
+     "events": [
+      {
+       "event": "texas pause on data-centre grid connections",
+       "score": 11.0,
+       "actor": "Governor of Texas, ERCOT and the Public Utility Commission of Texas, described by Seyfarth Shaw",
+       "cards": [
+        "energy_slack-04",
+        "energy_slack-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "oracle force majeure over power in new mexico",
+       "score": 10.0,
+       "actor": "Oracle, reported by Reuters (carried by BNN Bloomberg)",
+       "cards": [
+        "energy_slack-01",
+        "energy_slack-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "openai pulls back from projects",
+       "score": 8.0,
+       "actor": "OpenAI, reported by The Decoder",
+       "cards": [
+        "energy_slack-07"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "med": {
+     "total": 52.5,
+     "events": [
+      {
+       "event": "stargate sites proceed around grid queues",
+       "score": 10.0,
+       "actor": "Epoch AI, on the seven US Stargate sites",
+       "cards": [
+        "energy_slack-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "colossus 2 powered by its own turbines",
+       "score": 10.0,
+       "actor": "Epoch AI, Colossus 2 directory entry",
+       "cards": [
+        "energy_slack-10"
+       ],
+       "counted": true
+      },
+      {
+       "event": "on-site gas as a way round the grid",
+       "score": 9.5,
+       "actor": "BloombergNEF, reported by Bloomberg Government",
+       "cards": [
+        "energy_slack-09"
+       ],
+       "counted": true
+      },
+      {
+       "event": "federal grid upgrade funding",
+       "score": 8.0,
+       "actor": "US Department of Energy, reported by The Register",
+       "cards": [
+        "energy_slack-14"
+       ],
+       "counted": true
+      },
+      {
+       "event": "national supply sufficient, bottlenecks local",
+       "score": 6.5,
+       "actor": "TechRepublic",
+       "cards": [
+        "energy_slack-12"
+       ],
+       "counted": true
+      },
+      {
+       "event": "texas air permit for an off-grid ai campus",
+       "score": 5.0,
+       "actor": "@bulldogholmes (chief executive of an investment firm and chairman of a data-centre operator)",
+       "cards": [
+        "energy_slack-11"
+       ],
+       "counted": true
+      },
+      {
+       "event": "texas pause on data-centre grid connections",
+       "score": 3.5,
+       "actor": "@MarcusWallStX",
+       "cards": [
+        "energy_slack-06"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "high": {
+     "total": 5.0,
+     "events": [
+      {
+       "event": "spare grid capacity off-peak",
+       "score": 5.0,
+       "actor": "Information Technology and Innovation Foundation",
+       "cards": [
+        "energy_slack-13"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "med",
+   "share_of_top_two": 0.6441717791411042,
+   "uncertain": false,
+   "runner_up": "low",
+   "s0_of_record": "med",
+   "rules": [
+    "announced frontier builds proceed with multi-year interconnection queues -> med; builds delayed now for want of power -> low"
+   ]
+  },
+  {
+   "variable": "dependence",
+   "name": "Society's reliance on AI",
+   "levels": {
+    "low": {
+     "total": 12.0,
+     "events": [
+      {
+       "event": "census count of firms using ai",
+       "score": 12.0,
+       "actor": "US Census Bureau, Business Trends and Outlook Survey",
+       "cards": [
+        "dependence-01",
+        "dependence-02",
+        "dependence-03",
+        "dependence-04"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "med": {
+     "total": 38.5,
+     "events": [
+      {
+       "event": "coding agents in software work",
+       "score": 9.0,
+       "actor": "JetBrains Research, Developer Ecosystem Survey",
+       "cards": [
+        "dependence-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "enterprise agents in production",
+       "score": 8.5,
+       "actor": "Zapier, survey of 513 enterprise leaders",
+       "cards": [
+        "dependence-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "simultaneous ai outages of 3 september",
+       "score": 8.5,
+       "actor": "Forrester analysts",
+       "cards": [
+        "dependence-07"
+       ],
+       "counted": true
+      },
+      {
+       "event": "financial-stability warnings on ai concentration",
+       "score": 7.5,
+       "actor": "Cloud Security Alliance research note, on warnings by the IMF, ESRB, FSB and Moody's",
+       "cards": [
+        "dependence-12"
+       ],
+       "counted": true
+      },
+      {
+       "event": "pentagon on reliance on one ai provider",
+       "score": 5.0,
+       "actor": "US Department of Defense official, reported by Nextgov, submitted to Hacker News",
+       "cards": [
+        "dependence-13"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "high": {
+     "total": 0,
+     "events": []
+    },
+    "lock_in": {
+     "total": 4.0,
+     "events": [
+      {
+       "event": "gartner forecast of ai lock-in",
+       "score": 4.0,
+       "actor": "Gartner",
+       "cards": [
+        "dependence-14"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "med",
+   "share_of_top_two": 0.7623762376237624,
+   "uncertain": false,
+   "runner_up": "low",
+   "s0_of_record": "low",
+   "rules": [
+    "assistive use by a minority of firms -> low",
+    "for dependence: one sector's routine work run by agents, withdrawal a costly disruption -> med; for a_autonomy: multi-step tasks with human review of results -> supervised, each action approved -> tool"
+   ]
+  },
+  {
+   "variable": "coord",
+   "name": "International coordination",
+   "levels": {
+    "race": {
+     "total": 41.5,
+     "events": [
+      {
+       "event": "us remote-access chip rule of 16 november",
+       "score": 13.0,
+       "actor": "US administration (Commerce Department rule), reported by the Associated Press (carried by BNN Bloomberg)",
+       "cards": [
+        "coord-01",
+        "coord-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "us president: no brakes on ai",
+       "score": 11.5,
+       "actor": "US President, reported by the Associated Press (carried by PBS News)",
+       "cards": [
+        "coord-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "us asks partners to pick sides",
+       "score": 9.0,
+       "actor": "US State Department (draft letter), reported by Reuters (carried by CNBC)",
+       "cards": [
+        "coord-03",
+        "coord-04"
+       ],
+       "counted": true
+      },
+      {
+       "event": "us-china super intelligence dialogue",
+       "score": 8.0,
+       "actor": "US Treasury Secretary, reported by Let's Data Science citing CNBC",
+       "cards": [
+        "coord-06",
+        "coord-08"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "detente": {
+     "total": 23.5,
+     "events": [
+      {
+       "event": "us-china super intelligence dialogue",
+       "score": 14.0,
+       "actor": "White House fact sheet on the Xi state visit, quoted by The Next Web",
+       "cards": [
+        "coord-07",
+        "coord-09"
+       ],
+       "counted": true
+      },
+      {
+       "event": "leaders' readout: ai kept under human control",
+       "score": 9.5,
+       "actor": "War on the Rocks, quoting the Chinese readout of the Trump-Xi meeting",
+       "cards": [
+        "coord-10"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "treaty": {
+     "total": 8.5,
+     "events": [
+      {
+       "event": "world ai cooperation organization founded",
+       "score": 8.5,
+       "actor": "China and 28 other states, reported by The Next Web citing Reuters",
+       "cards": [
+        "coord-11"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "race",
+   "share_of_top_two": 0.6384615384615384,
+   "uncertain": false,
+   "runner_up": "detente",
+   "s0_of_record": "race",
+   "rules": [
+    "principal states frame policy as a race and no joint constraint is in force -> race",
+    "policy stated as a race -> race"
+   ]
+  },
+  {
+   "variable": "opinion",
+   "name": "Public opinion",
+   "levels": {
+    "pro": {
+     "total": 11.0,
+     "events": [
+      {
+       "event": "gallup global poll on ai optimism",
+       "score": 11.0,
+       "actor": "Gallup, survey of 37 countries",
+       "cards": [
+        "opinion-01",
+        "opinion-02"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "mixed": {
+     "total": 61.0,
+     "events": [
+      {
+       "event": "cbs news poll on slowing ai",
+       "score": 11.0,
+       "actor": "CBS News poll",
+       "cards": [
+        "opinion-03"
+       ],
+       "counted": true
+      },
+      {
+       "event": "pew global poll on concern and excitement",
+       "score": 11.0,
+       "actor": "Pew Research Center, survey of 36 countries",
+       "cards": [
+        "opinion-04"
+       ],
+       "counted": true
+      },
+      {
+       "event": "bentley-gallup poll on harm and good",
+       "score": 11.0,
+       "actor": "Bentley University and Gallup",
+       "cards": [
+        "opinion-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "pew poll of americans on ai",
+       "score": 11.0,
+       "actor": "Pew Research Center, survey of US adults",
+       "cards": [
+        "opinion-06",
+        "opinion-07"
+       ],
+       "counted": true
+      },
+      {
+       "event": "majorities for slowing or pausing ai in national polls",
+       "score": 11.0,
+       "actor": "AP-NORC poll, carried by KSAT",
+       "cards": [
+        "opinion-10",
+        "opinion-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "data-centre ballot measures of 3 november",
+       "score": 6.0,
+       "actor": "Industrial Info Resources",
+       "cards": [
+        "opinion-12"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "backlash": {
+     "total": 41.5,
+     "events": [
+      {
+       "event": "new york moratorium on hyperscale data centres",
+       "score": 13.0,
+       "actor": "Governor of New York",
+       "cards": [
+        "opinion-15",
+        "opinion-16"
+       ],
+       "counted": true
+      },
+      {
+       "event": "data-centre ballot measures of 3 november",
+       "score": 12.0,
+       "actor": "Voters in 41 local ballot measures in 10 US states, reported by Venable LLP",
+       "cards": [
+        "opinion-11",
+        "opinion-13"
+       ],
+       "counted": true
+      },
+      {
+       "event": "edinburgh march against ai data centres",
+       "score": 8.5,
+       "actor": "Protesters in Edinburgh, reported by BBC News",
+       "cards": [
+        "opinion-14"
+       ],
+       "counted": true
+      },
+      {
+       "event": "majorities for slowing or pausing ai in national polls",
+       "score": 8.0,
+       "actor": "Data for Progress poll, reported by Common Dreams",
+       "cards": [
+        "opinion-09"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "mixed",
+   "share_of_top_two": 0.5951219512195122,
+   "uncertain": true,
+   "runner_up": "backlash",
+   "s0_of_record": "mixed",
+   "rules": [
+    "concern without an organised majority demand for restriction -> mixed"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "compute-01",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-09-04",
+   "url": "https://epoch.ai/data-insights/frontier-data-center-power",
+   "claim": "In early September 2026 the largest operating AI data centre was estimated at 950 MW, just under one gigawatt.",
+   "quote": "Since mid-2024, the record for the largest AI data center by IT power capacity has doubled every ten months. The current record-holder is xAI’s Colossus 2, at an estimated 950 MW.",
+   "quote_verbatim": true,
+   "event": "largest operating campus, epoch estimate of september",
+   "standing": "ended",
+   "response_to": null,
+   "note": "The state in September, not on 29 November: the same source's chart updated 27 November puts Colossus 2 at 1,246 MW (compute-04). The data table on this page lists New Carlisle at 1,037 MW dated 19 October as 'Future frontier'. The figure is IT power, an estimate; facility power is higher. No independent responses carded.",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Epoch's September figure of 950 MW falls under the clause '100 MW to 1 GW -> c2', but the card's own note says it was superseded in November; a state that has ended, so 1 (agree with 'ended').",
+     "power": "An independent tracker: an influential voice, no hold on what is built.",
+     "reach": "A tracker's data page with no audience measure given; niche, field readers.",
+     "reasoning": "A documented estimate from imagery and filings with a stated figure.",
+     "corroboration": "A verbatim primary page; no independent response carded."
+    },
+    {
+     "directness": "A measured 950 MW in September, under the 1 GW clause; superseded by the same source's November figure, so an ended state (agree with 'ended').",
+     "power": "Epoch is an outside tracker: an influential voice, no hold on what is built.",
+     "reach": "A specialist data page; no audience measure given.",
+     "reasoning": "A documented estimate with a data table (IT power, from imagery and filings).",
+     "corroboration": "Verbatim primary page; no independent responses carded."
+    }
+   ]
+  },
+  {
+   "id": "compute-02",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI, on OpenAI's Stargate site at Abilene",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-04-17",
+   "url": "https://epoch.ai/publications/openai-stargate-where-the-us-sites-stand",
+   "claim": "In April 2026 the most advanced Stargate site was operating at about 0.3 GW, with 1.2 GW expected in the fourth quarter of 2026.",
+   "quote": "The most advanced—in Abilene, Texas—is already operating at an estimated capacity of 0.3 gigawatts (GW).",
+   "quote_verbatim": true,
+   "event": "stargate abilene build-out",
+   "standing": "ended",
+   "response_to": null,
+   "note": "The state in April (report of 17 April, corrected 23 April: 'We now estimate that the 0.6 GW will be achieved in late May, while the full 1.2 GW will be achieved in Q4 2026'). The Epoch chart updated 27 November gives Abilene about 824 MW, still under 1 GW. One independent response found (Tom's Hardware headline 'OpenAI and Anthropic scramble for smaller data centers as massive gigawatt projects lag', not opened).",
+   "collector_level": "c2",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Abilene at 0.3 GW in April fits '100 MW to 1 GW -> c2'; it is the April state, since changed (824 MW in November per the note), so 1.",
+     "power": "An independent tracker, no hold on the matter.",
+     "reach": "A tracker's report; niche audience, no measure given.",
+     "reasoning": "A documented estimate with a dated correction.",
+     "corroboration": "A verbatim primary report; the one response named was a headline, not opened."
+    },
+    {
+     "directness": "0.3 GW operating at Abilene in April, between 100 MW and 1 GW; an April state since overtaken (agree with 'ended').",
+     "power": "Outside tracker, no hold on the build.",
+     "reach": "Specialist publication; no audience measure.",
+     "reasoning": "A dated estimate in a published report with a stated correction.",
+     "corroboration": "Verbatim primary page plus one response known only by headline, not opened."
+    }
+   ]
+  },
+  {
+   "id": "compute-03",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Tom's Hardware, citing Epoch AI satellite analysis",
+   "role": "trade press",
+   "audience": "the AI industry",
+   "date": "2026-01-21",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/elon-musks-xai-colossus-2-is-nowhere-near-1-gigawatt-capacity-satellite-imagery-suggests-despite-claims-site-only-has-350-megawatts-of-cooling-capacity",
+   "claim": "In January 2026 the owner's claim that Colossus 2 had reached 1 GW was contradicted by satellite analysis that found cooling for about 350 MW.",
+   "quote": "Despite Elon Musk's announcement on Monday that xAI's Colossus 2 data center had reached a 1 GW scale, the supercomputer is not even close to that, a satellite image published by Epoch AI researchers reveals.",
+   "quote_verbatim": true,
+   "event": "colossus 2 one-gigawatt claim of january",
+   "standing": "ended",
+   "response_to": null,
+   "note": "The state in January; superseded by later estimates (compute-04). Kept because it shows that owners' capacity claims have run ahead of measured capacity. The date is the Hacker News submission date (item 46710657, 5 points); the article refers to an announcement 'on Monday' 19 January. Two responses found: this article and an Epoch post quoted in it.",
+   "collector_level": "c2",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Cooling for about 350 MW in January fits '100 MW to 1 GW -> c2'; a January state since superseded, so 1.",
+     "power": "Trade press relaying a tracker; a voice, no hold.",
+     "reach": "Trade press; the Hacker News submission has 5 points.",
+     "reasoning": "An argument resting on a published satellite image that can be checked.",
+     "corroboration": "A press report that repeats Epoch's post; the two accounts are one source."
+    },
+    {
+     "directness": "January state: cooling for about 350 MW against a 1 GW claim; superseded (agree with 'ended').",
+     "power": "Trade press relaying a tracker's analysis.",
+     "reach": "Trade press; 5 Hacker News points.",
+     "reasoning": "An argument resting on a satellite image that can be checked, reported second-hand.",
+     "corroboration": "The article and the Epoch post it quotes are one source repeated."
+    }
+   ]
+  },
+  {
+   "id": "compute-04",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-11-27",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "claim": "As of November 2026 two AI data centres are estimated to operate above 1 GW of IT power: Colossus 2 at about 1,246 MW and New Carlisle at about 1,037 MW.",
+   "quote": "Epoch AI estimates that as of November 2026, Colossus 2 is the largest tracked AI data center at about 1,246 MW of current IT power, followed by Anthropic-Amazon New Carlisle at about 1,037 MW and OpenAI Stargate Abilene at about 824 MW. These figures are operational capacity (power the facilities can already draw), not planned end-state capacity, which for several sites is substantially larger.",
+   "quote_verbatim": true,
+   "event": "colossus 2 above one gigawatt (epoch estimate of november)",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Page marked 'Updated Nov. 27, 2026'. The figures are estimates from imagery and filings, not metered power; search snippets of earlier versions of the same page (6 November) gave Colossus 2 as 946 MW and New Carlisle as the largest. Independent responses found: 2 (an X post by a radar-imagery analyst, compute-06; an X reply by the Grok account giving '0.9–1.8 GW' for the largest US campuses, not carded). No press report of the crossing was found.",
+   "collector_level": "c3",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Two campuses estimated as operating above 1 GW on a page updated 27 November: 'a campus operating at 1 GW or more -> c3'; a measured condition that holds on the reading date (agree with 'standing').",
+     "power": "An independent tracker, no hold on the matter.",
+     "reach": "A tracker's chart page; no press report of the crossing was found.",
+     "reasoning": "Documented estimates of operating capacity; estimates from imagery, not metered, and the same page read 946 MW three weeks earlier.",
+     "corroboration": "A verbatim primary page and one independent account (the radar analyst, compute-06); the Grok reply is not an independent account and compute-05 is the same source, so short of two."
+    },
+    {
+     "directness": "A measured condition holding on the reading date: two campuses estimated above 1 GW of operating IT power, page updated 27 November ('a campus operating at 1 GW or more').",
+     "power": "Outside tracker, no hold on the matter.",
+     "reach": "Specialist data page; no press report of the crossing.",
+     "reasoning": "Documented estimates with stated basis (operational capacity, not planned).",
+     "corroboration": "Verbatim primary page and one independent account by another method (compute-06); the second response is an uncarded chatbot reply, so short of two."
+    }
+   ]
+  },
+  {
+   "id": "compute-05",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI, Colossus 2 directory entry",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-11-23",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+   "claim": "The tracker's entry for Colossus 2 lists it as operational with 1,246 MW of IT power, based on imagery of 10 November.",
+   "quote": "Colossus 2 is an operational AI data center with AI chips owned by SpaceXAI and used by Anthropic, Cursor, SpaceXAI, and Reflection. It hosts an estimated 1,475k H100-equivalents of AI compute, supported by 1,246 MW of IT power at a capital cost of $47.2 B.",
+   "quote_verbatim": true,
+   "event": "colossus 2 above one gigawatt (epoch estimate of november)",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Same source as compute-04, so not an independent response; it is the underlying entry ('Updated Nov. 23, 2026', latest satellite imagery 10 November). The entry's timeline shows 946 MW on 20 August and 16 September. One campus is shared by several users, so it is not one training cluster.",
+   "collector_level": "c3",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The entry lists Colossus 2 as operational at 1,246 MW on imagery of 10 November: 'operating at 1 GW or more -> c3'; a standing condition.",
+     "power": "An independent tracker, no hold on the matter.",
+     "reach": "A directory entry; niche.",
+     "reasoning": "A documented entry with a timeline and imagery date.",
+     "corroboration": "A verbatim primary entry; same source as compute-04, with one independent account (compute-06)."
+    },
+    {
+     "directness": "Directory entry lists the campus operational at 1,246 MW on imagery of 10 November: a measured condition that persists.",
+     "power": "Outside tracker.",
+     "reach": "Specialist directory page.",
+     "reasoning": "Documented entry with imagery date, chip count and timeline.",
+     "corroboration": "Same source as compute-04, a verbatim primary page; one independent response (compute-06)."
+    }
+   ]
+  },
+  {
+   "id": "compute-06",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "X",
+   "actor": "@th_s4m0ht (founder of a satellite-radar analysis firm)",
+   "role": "independent analyst using radar imagery and filings",
+   "audience": "the AI industry",
+   "date": "2026-11-27",
+   "url": "https://x.com/th_s4m0ht/status/2126423968059908401",
+   "claim": "An analyst using radar imagery and company filings says about 1 GW is live at Colossus 2 and the campus is still growing.",
+   "quote": "Even with ~1 GW live, the Colossus 2 campus is still adding structure: radar index 100 -> 144 since January.",
+   "quote_verbatim": true,
+   "event": "colossus 2 above one gigawatt (epoch estimate of november)",
+   "standing": "standing",
+   "response_to": "compute-04",
+   "note": "4 likes; the author has 8,943 followers. Verbatim from the post. An independent method (radar), but a small account and the method is not documented in the post.",
+   "collector_level": "c3",
+   "score": 7.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Says about 1 GW is live now, a standing condition, but '~1 GW' does not itself state 'at 1 GW or more'; read as c3 with the threshold not shown, so 2.",
+     "power": "An analyst with a small following; a voice at most.",
+     "reach": "4 likes.",
+     "reasoning": "Cites a radar index but gives no method that can be checked.",
+     "corroboration": "An independent method that agrees with Epoch's estimate: one independent source."
+    },
+    {
+     "directness": "A published statement that about 1 GW is live now; standing, but an unmeasured round figure rather than a documented measurement.",
+     "power": "An independent analyst with a small account.",
+     "reach": "4 likes.",
+     "reasoning": "A radar index is cited for growth, but the method and the 1 GW figure are not documented in the post.",
+     "corroboration": "An independent method that agrees with Epoch's estimate: one independent confirmation."
+    }
+   ]
+  },
+  {
+   "id": "compute-07",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI, New Carlisle directory entry (Amazon site used by Anthropic)",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-10-19",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-amazon-new-carlisle",
+   "claim": "A second campus, Amazon's New Carlisle site used by Anthropic, is listed as operational with 1,037 MW of IT power.",
+   "quote": "Anthropic-Amazon New Carlisle is an operational AI data center with AI chips owned by Amazon and used by Anthropic. It hosts an estimated 818k H100-equivalents of AI compute, supported by 1,037 MW of IT power at a capital cost of $39.3 B.",
+   "quote_verbatim": true,
+   "event": "new carlisle above one gigawatt (epoch estimate of october)",
+   "standing": "standing",
+   "response_to": null,
+   "note": "'Updated Oct. 19, 2026', but the latest satellite imagery on the entry is 3 June 2026, so the October figure rests partly on projection; Epoch's September data table lists the same 1,037 MW figure for 19 October as 'Future frontier'. Independent responses found: 1 (an X post, compute-08). No company statement of the site's power was found.",
+   "collector_level": "c3",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Listed as operational at 1,037 MW (c3 clause), but the note shows the latest imagery is of June and the September table called the same figure 'Future frontier'; I disagree in part with 'standing': the figure rests partly on projection, so 2.",
+     "power": "An independent tracker, no hold on the matter.",
+     "reach": "A directory entry; niche.",
+     "reasoning": "An estimate with data, weakened by the projection behind the October figure.",
+     "corroboration": "A verbatim primary entry; the one response (compute-08) repeats the same source and no company statement was found."
+    },
+    {
+     "directness": "Entry says operational at 1,037 MW, over the 1 GW clause; I mark down from 'standing' because the note shows the latest imagery is of June and the figure was listed as a projection in September.",
+     "power": "Outside tracker.",
+     "reach": "Specialist directory page.",
+     "reasoning": "Documented entry with chip count and cost, though part projection.",
+     "corroboration": "Verbatim primary page; the one response (compute-08) repeats the same source."
+    }
+   ]
+  },
+  {
+   "id": "compute-08",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "X",
+   "actor": "@jamescoder12",
+   "role": "AI educator account, no hold on the matter",
+   "audience": "the general public",
+   "date": "2026-11-23",
+   "url": "https://x.com/jamescoder12/status/2124872609456337321",
+   "claim": "A general-audience account describes Project Rainier (New Carlisle) as the largest operating AI data centre and the multi-gigawatt sites as planned or under construction.",
+   "quote": "Project Rainier is the largest operational AI data center. But it's not the largest planned one.",
+   "quote_verbatim": true,
+   "event": "new carlisle above one gigawatt (epoch estimate of october)",
+   "standing": "standing",
+   "response_to": "compute-07",
+   "note": "7 likes; the author has 32,378 followers. Verbatim from the post. It relays an Epoch ranking (an earlier version, with Colossus 2 second), so it is repetition of the same source, not independent confirmation.",
+   "collector_level": "c3",
+   "score": 3.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "c3"
+    },
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Says New Carlisle is the largest operating site and that multi-gigawatt sites are only planned; the quote gives no power figure, so the c3 reading rests on the event's Epoch figure, not on the post.",
+     "power": "A general-audience account with no hold on the matter.",
+     "reach": "7 likes.",
+     "reasoning": "A bare assertion.",
+     "corroboration": "It relays an earlier Epoch ranking: repetition of the same source."
+    },
+    {
+     "directness": "A relayed ranking: says New Carlisle is the largest operating site, gives no power figure; read as c3 only through the Epoch ranking it relays (thin).",
+     "power": "An educator account with no hold on the matter.",
+     "reach": "7 likes.",
+     "reasoning": "A bare assertion with no figure.",
+     "corroboration": "Repeats an earlier version of the Epoch ranking, not independent."
+    }
+   ]
+  },
+  {
+   "id": "compute-09",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Z.AI (formerly Zhipu), reported by GuruFocus on Yahoo Finance",
+   "role": "Chinese AI developer",
+   "audience": "the AI industry",
+   "date": "2026-07-20",
+   "url": "https://finance.yahoo.com/technology/ai/articles/chinas-z-ai-completes-1-205515769.html",
+   "claim": "A Chinese developer is reported to have finished building a 1 GW data centre that has started partial operations.",
+   "quote": "has completed construction of a massive 1-gigawatt data center powered entirely by Chinese-made chips. The facility has started partial operations",
+   "quote_verbatim": true,
+   "event": "z.ai one-gigawatt data centre",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Construction complete but only 'partial operations', so the operating power is under 1 GW by an unknown amount; it supports c3 only as a site of that class coming into use. A company claim relayed by a finance site; no independent measurement found. Hacker News item 48988630, 5 points. Responses found: 0.",
+   "collector_level": "c3",
+   "score": 5.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c3"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A 1 GW site with construction complete but only 'partial operations': the c3 clause needs a campus operating at 1 GW, which is not yet realised, and the operating power is not stated; read as c3 in direction only, so 1.",
+     "power": "One developer deciding its own site.",
+     "reach": "A finance-site relay; Hacker News 5 points.",
+     "reasoning": "A company claim relayed without measurement.",
+     "corroboration": "A single source with no independent measurement or response."
+    },
+    {
+     "directness": "Construction of a 1 GW site complete but only 'partial operations': the 'operating at 1 GW or more' clause is not yet met, so it shows direction; I disagree with 'standing' for c3.",
+     "power": "One developer deciding its own site.",
+     "reach": "Finance site relay; 5 Hacker News points.",
+     "reasoning": "A company claim with no measurement of operating power.",
+     "corroboration": "A press relay of the company's claim; no independent measurement or response."
+    }
+   ]
+  },
+  {
+   "id": "compute-10",
+   "variable": "compute",
+   "level": "c4",
+   "source_type": "industry actions",
+   "actor": "OpenAI, SB Energy (SoftBank) and Nvidia, reported by SiliconANGLE",
+   "role": "frontier developer and its infrastructure partners",
+   "audience": "the AI industry",
+   "date": "2026-08-17",
+   "url": "https://siliconangle.com/2026/08/17/openai-leases-10-gigawatt-ai-data-center-campus-from-softbanks-sb-energy/",
+   "claim": "OpenAI signed a 20-year lease for an Ohio campus to be backed by at least 10 GW of new power, with the first 800 MW due in 2028.",
+   "quote": "According to OpenAI, the site will be supported by at least 10 gigawatts of new energy infrastructure.",
+   "quote_verbatim": true,
+   "event": "ohio ten-gigawatt campus lease",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "A signed lease for a campus not yet built: the same article says 'The first 800 megawatts of computing capacity is scheduled to come online in 2028.' Nothing of this size operates. Independent responses found: several trade reports (Data Center Frontier, StorageReview, Channel Insider) and an X post calling it 'the largest announced AI data center project in the world'; not carded as they repeat the announcement.",
+   "collector_level": "c4",
+   "score": 7.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c4"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c4"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A signed lease for a campus to be backed by 10 GW, first 800 MW due in 2028; no rule for c4, read as the 10 GW class by the units of the c2/c3 rule; not yet built, so 1 (agree with 'proposed').",
+     "power": "A frontier developer and its infrastructure partners decide this campus, not the field.",
+     "reach": "Trade press, several outlets.",
+     "reasoning": "A lease reported with dates and figures that can be checked.",
+     "corroboration": "A press report of the company's statement; the other reports repeat the announcement."
+    },
+    {
+     "directness": "A signed lease for a campus not built, first 800 MW due 2028: an announcement not yet realised (agree with 'proposed'). c4 has no rule; read as a campus of 10 GW class by the units of the c2/c3 rule.",
+     "power": "One frontier developer and its partners decide this campus.",
+     "reach": "Trade press reports.",
+     "reasoning": "A reported lease with checkable terms; the 10 GW is the company's stated plan.",
+     "corroboration": "A press report of the company's statement, repeated by other trade reports of the same announcement."
+    }
+   ]
+  },
+  {
+   "id": "compute-11",
+   "variable": "compute",
+   "level": "c4",
+   "source_type": "industry actions",
+   "actor": "OpenAI, reported by The Decoder",
+   "role": "frontier developer",
+   "audience": "the AI industry",
+   "date": "2026-04-30",
+   "url": "https://the-decoder.com/openai-says-it-hit-its-10-gigawatt-compute-goal-years-ahead-of-schedule/",
+   "claim": "OpenAI says it has reached 10 GW of AI compute capacity in the United States, counted across contracts and not at one site.",
+   "quote": "OpenAI says it has reached its goal of 10 gigawatts of AI compute capacity in the United States several years ahead of schedule. The target was originally set for 2029, the company said in a blog post . Three of those 10 gigawatts were contracted in the last 90 days alone, including 2 gigawatts from Amazon .",
+   "quote_verbatim": true,
+   "event": "openai ten-gigawatt total",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Contracted capacity across many sites, not an operating campus or cluster; the company's blog post was not opened. The level rule is about the largest operating campus, so this supports c4 only as direction. Responses found: 0 carded.",
+   "collector_level": "c4",
+   "score": 6.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c4"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c4"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "10 GW contracted across many sites, not an operating campus; the rule's unit is the largest operating campus, so this supports c4 only as direction and scores as not realised.",
+     "power": "One frontier developer.",
+     "reach": "Trade press.",
+     "reasoning": "A company's assertion with a few figures, no evidence shown.",
+     "corroboration": "A press report of a blog post that was not opened; no responses."
+    },
+    {
+     "directness": "Contracted capacity across many sites, not an operating campus: the rule's unit is not met, so direction only (agree with 'proposed'). c4 by plain meaning of 10 GW, flagged as a unit mismatch.",
+     "power": "One frontier developer.",
+     "reach": "Trade press.",
+     "reasoning": "A company claim with checkable figures (3 GW in 90 days, 2 GW from Amazon).",
+     "corroboration": "A press report of a company blog post that was not opened; no responses."
+    }
+   ]
+  },
+  {
+   "id": "compute-12",
+   "variable": "compute",
+   "level": "c4",
+   "source_type": "Hacker News",
+   "actor": "SemiAnalysis newsletter, submitted to Hacker News",
+   "role": "industry analyst",
+   "audience": "the AI industry",
+   "date": "2026-08-08",
+   "url": "https://news.ycombinator.com/item?id=49217941",
+   "claim": "An industry analyst argues that SpaceX will have 10 GW of AI compute in 2027.",
+   "quote": "SpaceX 10GW in 2027 – Why It's Real, Will Drive $300B ARR for SpaceX",
+   "quote_verbatim": true,
+   "event": "spacex ten-gigawatt forecast",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "The quote is the story title from the Hacker News API (7 points, 3 comments); the newsletter (newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real) was not opened. A forecast for 2027 across a company's sites. Responses found: 0.",
+   "collector_level": "c4",
+   "score": 3.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 0,
+     "level": "c4"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 0,
+     "level": "c4"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A forecast of 10 GW for 2027 across a company's sites; a forecast, so 1.",
+     "power": "An industry analyst.",
+     "reach": "7 Hacker News points.",
+     "reasoning": "A title only; the argument was not read.",
+     "corroboration": "A title-only source with no responses."
+    },
+    {
+     "directness": "A forecast for 2027 across one company's sites, not a campus and not realised.",
+     "power": "An industry analyst.",
+     "reach": "7 Hacker News points.",
+     "reasoning": "Only a title; the argument was not read.",
+     "corroboration": "A single title-only source."
+    }
+   ]
+  },
+  {
+   "id": "compute-13",
+   "variable": "compute",
+   "level": "c5",
+   "source_type": "news and primary pages",
+   "actor": "Thunder Said Energy",
+   "role": "energy research consultancy",
+   "audience": "the AI industry",
+   "date": "2026-09-17",
+   "url": "https://thundersaidenergy.com/downloads/ai-scale-up-the-case-for-25-100gw-data-centers/",
+   "claim": "A consultancy report argues for single AI data centres of 25 to 100 GW; none exists or is announced.",
+   "quote": "1 x 25GW AI data center could be much more valuable for AI training than 25 x 1GW data centers, especially as frontier models get bigger.",
+   "quote_verbatim": true,
+   "event": "case for 25 to 100 gw data centres",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Commentary on what could be built, from the public summary of a paid report. The only item found for c5; no plan or site of this size was found. Responses found: 0.",
+   "collector_level": "c5",
+   "score": 2.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c5"
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 0,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c5"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Commentary on what could be built (25 to 100 GW sites); no site or plan exists; c5 by the plain meaning of the top of the ladder.",
+     "power": "A research consultancy; a voice.",
+     "reach": "The public summary of a paid report; niche.",
+     "reasoning": "An argument whose evidence sits behind a paywall.",
+     "corroboration": "A single source, no responses."
+    },
+    {
+     "directness": "Commentary on what could be built; no site or plan of this size exists.",
+     "power": "A research consultancy.",
+     "reach": "Public summary of a paid report; no audience shown.",
+     "reasoning": "An argument for scale without evidence shown in the summary.",
+     "corroboration": "A single source, no responses."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-01",
+   "variable": "energy_slack",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "Oracle, reported by Reuters (carried by BNN Bloomberg)",
+   "role": "cloud provider building for a frontier developer",
+   "audience": "the AI industry",
+   "date": "2026-09-24",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/09/24/oracle-triggers-force-majeure-on-data-centre-project-over-power-delays-source-says/",
+   "claim": "Oracle issued a force majeure notice on a large New Mexico data centre, citing possible delays in securing power.",
+   "quote": "Oracle issued a “force majeure” notice to a Blue Owl unit, the developer of a large New Mexico data centre, citing potential delays in securing power for the project, a person familiar with the matter told Reuters on Thursday.",
+   "quote_verbatim": true,
+   "event": "oracle force majeure over power in new mexico",
+   "standing": "standing",
+   "response_to": null,
+   "note": "From one unnamed source; the notice cites potential, not realised, delay, and no report was found that it was withdrawn. The New Mexico site is listed by Epoch as a Stargate site with on-site gas. Independent responses found: 3 (Semafor, energy_slack-02; The Register of 2 October, energy_slack-03, which repeats it; a Foley law-firm note of September on who pays when power does not arrive, page not opened, 403). Hacker News items 49876568 and 49836395, 2 points each.",
+   "collector_level": "low",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A force majeure notice citing delays in securing power, applied under 'builds delayed now for want of power -> low'; the notice is an act not known to be withdrawn, but it cites potential, not realised, delay, so 2 and not 3.",
+     "power": "A cloud provider building for a frontier developer decides its own project.",
+     "reach": "A Reuters report carried in national press.",
+     "reasoning": "A recorded act reported from one unnamed source.",
+     "corroboration": "No primary document; one independent account (Semafor) adds to it, The Register repeats it."
+    },
+    {
+     "directness": "A force majeure notice issued and not known withdrawn, but it cites potential delay in securing power, not a delay now; nearest clause is 'builds delayed now for want of power'.",
+     "power": "One cloud provider deciding its project.",
+     "reach": "Reuters wire carried by national business press, also Semafor and The Register.",
+     "reasoning": "A reported event from one unnamed person; no document.",
+     "corroboration": "No primary document, but Semafor adds independent reporting; The Register repeats."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-02",
+   "variable": "energy_slack",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "Semafor",
+   "role": "national press",
+   "audience": "the AI industry",
+   "date": "2026-09-25",
+   "url": "https://semafor.com/article/09/25/2026/oracle-force-majeure-on-us-data-center-showcases-ai-infrastructure-risks",
+   "claim": "Semafor reports that local officials delayed the permits needed to power the Oracle project.",
+   "quote": "Officials where the facility is being built have delayed permits necessary to power the project, and Oracle may seek to delay lease payments .",
+   "quote_verbatim": true,
+   "event": "oracle force majeure over power in new mexico",
+   "standing": "standing",
+   "response_to": "energy_slack-01",
+   "note": "Gives the cause as delayed permits for power, not a shortage of supply as such.",
+   "collector_level": "low",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Officials have delayed the permits needed to power the project: a delay now for want of power (low clause), though the cause is permits and not supply; its state on 29 November is not shown, so 2.",
+     "power": "National press reporting others' acts.",
+     "reach": "National press.",
+     "reasoning": "A reported fact that can be checked, without documents.",
+     "corroboration": "A second account of the Reuters event that adds the cause: one independent source."
+    },
+    {
+     "directness": "Reports permits for power already delayed by officials (a delay now), as of September; the cause is permitting, not shortage of supply, so the 'want of power' clause is applied loosely.",
+     "power": "National press as the card's actor.",
+     "reach": "National press.",
+     "reasoning": "Reported facts that can be checked, without a document.",
+     "corroboration": "An independent account of the event in energy_slack-01; no primary document."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-03",
+   "variable": "energy_slack",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "The Register, citing research firm Aterio",
+   "role": "trade press",
+   "audience": "the AI industry",
+   "date": "2026-10-02",
+   "url": "https://www.theregister.com/on-prem/2026/10/02/power-approval-set-to-delay-oracles-wisconsin-ai-datacenter/5300832",
+   "claim": "A Stargate site in Wisconsin may miss its 2027 start because the transmission line that would power it awaits regulatory approval.",
+   "quote": "Oracle's Wisconsin AI datacenter could miss its planned 2027 start date because the transmission infrastructure needed to power it is awaiting regulatory approval.",
+   "quote_verbatim": true,
+   "event": "oracle wisconsin site awaiting power approval",
+   "standing": "standing",
+   "response_to": null,
+   "note": "A risk of delay stated by an outside research firm, not a delay announced by the company. The article also repeats the New Mexico force majeure. Hacker News item 49934569: 51 points, 23 comments. Independent responses found: 1 (the Hacker News discussion).",
+   "collector_level": "low",
+   "score": 6.0,
+   "flags": [
+    "the scorers choose different levels (med, low)"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The site 'could miss' its 2027 start while a transmission line awaits approval: a build proceeding against a long grid wait (med clause), with delay as a forecast risk and not a delay now; a forecast, so 1.",
+     "power": "Trade press and an outside research firm.",
+     "reach": "Trade press; Hacker News 51 points.",
+     "reasoning": "An argument resting on a regulatory docket that can be checked.",
+     "corroboration": "One research firm relayed by one outlet; the forum thread is discussion, not confirmation."
+    },
+    {
+     "directness": "A risk that a 2027 start is missed while a transmission line awaits approval: a forecast of delay, not a delay now; I disagree with 'standing' for the delay itself. Could also be read as med (a build proceeding while it waits).",
+     "power": "A research firm quoted by trade press.",
+     "reach": "Trade press; 51 Hacker News points.",
+     "reasoning": "An outside firm's analysis tied to a named pending approval.",
+     "corroboration": "One research firm's reading through one outlet; the Hacker News thread discusses the same article."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-04",
+   "variable": "energy_slack",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "Governor of Texas, ERCOT and the Public Utility Commission of Texas, described by Seyfarth Shaw",
+   "role": "state government and grid operator; law firm as source",
+   "audience": "governments and regulators",
+   "date": "2026-08-07",
+   "url": "https://www.seyfarth.com/news-insights/texas-pauses-pending-data-center-grid-interconnections-for-project-by-project-audit.html",
+   "claim": "Texas paused all pending data-centre grid connection requests in August 2026 until each project passes an audit.",
+   "quote": "On August 6, the Governor’s office described the directive as a pause on all pending data center interconnection requests until each project successfully completes the audit.",
+   "quote_verbatim": true,
+   "event": "texas pause on data-centre grid connections",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Whether it still holds on 29 November is not settled: ERCOT said it would finish the audit by December (energy_slack-05), web search found no report of resumption, and two X posts of 27 and 28 November say Texas has resumed reviews (energy_slack-06). The same note says 'the directive is not a moratorium on data center development in Texas' and that projects with their own power can proceed. It reflects 474 GW of requests, more than five times ERCOT's record peak. Independent responses found: many law-firm notes (Akin, Greenberg Traurig, Gibson Dunn, Troutman, White & Case, Holland & Knight), Utility Dive, DCD; two carded.",
+   "collector_level": "low",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A pause on all pending data-centre grid connections: read under 'builds delayed now' (low), noting the pause is for an audit and exempts self-powered projects; whether it holds on 29 November is unsettled by the card's own note, so I do not take 'standing' as shown and score 2.",
+     "power": "A state government and its grid operator: they decide the Texas part of the matter.",
+     "reach": "Many law-firm notes and trade outlets; wide in the field.",
+     "reasoning": "A recorded official directive, quoted from the Governor's office.",
+     "corroboration": "A law-firm description, not the directive itself, with many independent accounts; no primary document on the card."
+    },
+    {
+     "directness": "A directive pausing all pending grid connection requests: a rule that delays grid-fed builds for want of grid capacity. Whether it still holds on 29 November is unsettled (two posts say reviews resumed), so not 3; self-powered projects may proceed, which leans to med.",
+     "power": "A state government and its grid operator: jurisdiction over one region's grid.",
+     "reach": "Many law-firm notes and trade press.",
+     "reasoning": "A recorded government directive, with the request volume stated.",
+     "corroboration": "Described by a law firm, not the directive itself, and confirmed by ERCOT's statement and many notes; no primary text seen."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-05",
+   "variable": "energy_slack",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "ERCOT, reported by Data Center Dynamics",
+   "role": "Texas grid operator; trade press",
+   "audience": "the AI industry",
+   "date": "2026-09-07",
+   "url": "https://datacenterdynamics.com/en/news/ercot-to-complete-texas-data-center-audit-by-december",
+   "claim": "The Texas grid operator said it would finish the audit of data centres seeking a connection by December.",
+   "quote": "The Electric Reliability Council of Texas (ERCOT) has said it intends to complete Governor Greg Abbott's audit of all data centers seeking a grid connection by December.",
+   "quote_verbatim": true,
+   "event": "texas pause on data-centre grid connections",
+   "standing": "standing",
+   "response_to": "energy_slack-04",
+   "note": "A search summary of Utility Dive gives the date as 10 December (page not opened, 403).",
+   "collector_level": "low",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The grid operator's stated intention to finish the audit by December, which implies the pause still ran in September (low clause); an official statement, so 2.",
+     "power": "The Texas grid operator, a regional body.",
+     "reach": "Trade press.",
+     "reasoning": "A reported statement with a date that can be checked.",
+     "corroboration": "A press report of the statement, with a second outlet giving the same date in summary."
+    },
+    {
+     "directness": "The operator's statement that the audit runs to December: the pause was in operation and expected to continue to about the reading date.",
+     "power": "The regional grid operator.",
+     "reach": "Trade press.",
+     "reasoning": "A reported official statement with a date.",
+     "corroboration": "Confirms the pause independently of the law-firm note; a second outlet gives the same date in a summary."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-06",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "X",
+   "actor": "@MarcusWallStX",
+   "role": "stock commentator, no hold on the matter",
+   "audience": "the AI industry",
+   "date": "2026-11-28",
+   "url": "https://x.com/MarcusWallStX/status/2126654851232956887",
+   "claim": "An investor account says Texas has resumed data-centre permit reviews after months of restrictions.",
+   "quote": "Texas has resumed data center-related permit reviews after months of restrictions.",
+   "quote_verbatim": true,
+   "event": "texas pause on data-centre grid connections",
+   "standing": "ended",
+   "response_to": "energy_slack-04",
+   "note": "149 likes; the author has 624 followers. Verbatim from the post. It says the pause has ended, which would make the main card 'ended'; not confirmed by web search. A second post (@bulldogholmes, energy_slack-11) also says Texas 'resumed data-center permitting after a brief pause'; a third (@Bare_Birk, 47 likes) says 'Texas just elected a governor who wants to pause new data center approvals'.",
+   "collector_level": "low",
+   "score": 3.5,
+   "flags": [
+    "both scorers choose med, the collector low"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "med"
+    },
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Says Texas has resumed reviews, so builds proceed again through the queue (med clause); a report of a present state by an observer.",
+     "power": "A stock commentator with no hold.",
+     "reach": "149 likes.",
+     "reasoning": "A bare assertion.",
+     "corroboration": "Unconfirmed by web search; a second post says the same and a third points the other way."
+    },
+    {
+     "directness": "An unconfirmed report that the pause has ended, which would leave builds proceeding through the queue; a relayed claim, not a shown act.",
+     "power": "A stock commentator with no hold on the matter.",
+     "reach": "149 likes.",
+     "reasoning": "A bare assertion.",
+     "corroboration": "A second unconfirmed post says the same; no press or official confirmation."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-07",
+   "variable": "energy_slack",
+   "level": "low",
+   "source_type": "industry actions",
+   "actor": "OpenAI, reported by The Decoder",
+   "role": "frontier developer",
+   "audience": "the AI industry",
+   "date": "2026-04-30",
+   "url": "https://the-decoder.com/openai-says-it-hit-its-10-gigawatt-compute-goal-years-ahead-of-schedule/",
+   "claim": "OpenAI paused a UK data-centre project because of high energy costs and dropped a site in Norway.",
+   "quote": "At the same time, the company has pulled back from several projects: an expansion of the Stargate data center in Texas was rejected , a project in the UK was paused due to high energy costs, and a site in Norway was dropped entirely.",
+   "quote_verbatim": true,
+   "event": "openai pulls back from projects",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Cost of energy, not absence of supply, and outside the United States; the same sentence reports 10 GW contracted, so it also fits 'med'. Whether the UK pause still holds was not checked. Responses found: 0 carded.",
+   "collector_level": "low",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A UK project paused for high energy costs and a Norway site dropped: read under 'builds delayed now for want of power', though the cause is price and the sites are outside the United States; whether the pause still holds was not checked, so 2.",
+     "power": "One frontier developer deciding its own projects.",
+     "reach": "Trade press.",
+     "reasoning": "Reported acts that can be checked.",
+     "corroboration": "A press report of company statements; no responses."
+    },
+    {
+     "directness": "A project paused and a site dropped: acts taken, read under 'builds delayed now for want of power', though the cause is the cost of energy and the sites are outside the US; whether the pause still holds was not checked.",
+     "power": "One frontier developer.",
+     "reach": "Trade press.",
+     "reasoning": "Reported events without detail.",
+     "corroboration": "A press report of company statements; no responses."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-08",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI, on the seven US Stargate sites",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-04-17",
+   "url": "https://epoch.ai/publications/openai-stargate-where-the-us-sites-stand",
+   "claim": "The seven Stargate sites are all under active development, and at least three use on-site gas plants to avoid long grid queues.",
+   "quote": "To sidestep lengthy queues for connecting to energy grids, at least three of the seven sites will make use of on-site natural gas plants.",
+   "quote_verbatim": true,
+   "event": "stargate sites proceed around grid queues",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Matches the 'med' rule's wording (builds proceed, queues are multi-year). Published in April; the sites were still listed as under construction on Epoch's pages in November. The same report says 'all of which are now showing active development'. Responses found: 0 carded.",
+   "collector_level": "med",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "All seven sites under active development and at least three using on-site gas to avoid long grid queues: the med clause almost word for word; still listed as under construction in November, a condition that holds.",
+     "power": "An independent tracker.",
+     "reach": "A tracker's report; niche.",
+     "reasoning": "A documented site-by-site finding.",
+     "corroboration": "A verbatim primary report; no responses carded."
+    },
+    {
+     "directness": "Sites in active development using on-site gas to avoid long grid queues: the med clause almost word for word, still the state in November per the note.",
+     "power": "Outside tracker.",
+     "reach": "Specialist publication.",
+     "reasoning": "A documented site-by-site review.",
+     "corroboration": "Verbatim primary page; no responses carded."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-09",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "BloombergNEF, reported by Bloomberg Government",
+   "role": "energy research firm",
+   "audience": "the AI industry",
+   "date": "2026-03-09",
+   "url": "https://news.bgov.com/health-law-and-business/data-centers-plan-to-boost-on-site-gas-power-57-fold-bnef-says",
+   "claim": "Data-centre operators plan about 114 GW of on-site gas generation while they wait for grid connections; 2 GW operates today.",
+   "quote": "While just 2 gigawatts of on-site gas power generation is currently operating at data centers globally, about 114 gigawatts are planned for the coming years across 115 projects, a BNEF analysis of permits, news reports and company announcements finds.",
+   "quote_verbatim": true,
+   "event": "on-site gas as a way round the grid",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The article's first sentence says the plans are made 'as they wait for grid connections'. Mostly plans: 2 GW operating against 114 GW planned. Independent counts in search summaries (Cleanview, Global Energy Monitor, 451 Research) point the same way; not opened. Responses found: 3, none carded.",
+   "collector_level": "med",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "On-site gas planned 'as they wait for grid connections' (med clause); 2 GW operates and 114 GW is plans, so the condition is mostly intention: 2.",
+     "power": "An energy research firm.",
+     "reach": "A specialist news service.",
+     "reasoning": "A count from permits and announcements: data.",
+     "corroboration": "A press report of the analysis, with other independent counts said to point the same way but not opened."
+    },
+    {
+     "directness": "Operators plan on-site gas while they wait for grid connections: the waiting is a standing condition, but 114 GW of the 116 are plans.",
+     "power": "An energy research firm.",
+     "reach": "Bloomberg outlet.",
+     "reasoning": "An analysis of permits and announcements with counts.",
+     "corroboration": "A press report of the analysis; other counts in search summaries point the same way but were not opened."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-10",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI, Colossus 2 directory entry",
+   "role": "independent tracker of AI data centres",
+   "audience": "the AI industry",
+   "date": "2026-11-23",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+   "claim": "The largest operating campus was powered quickly with its own gas turbines and is still being expanded.",
+   "quote": "To power the site quickly, xAI installed natural gas turbines just across the state border in Mississippi, possibly to secure faster approval for their operation.",
+   "quote_verbatim": true,
+   "event": "colossus 2 powered by its own turbines",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The entry projects 1,776 MW in the first quarter of 2027 and records a utility agreement for 'more than 100 MW of firm power'. A build proceeding by going round the grid; reports of turbines installed without permits (Hacker News items 48911855, 20 points; 46676376) show the cost of that route. Responses found: 2 (the Hacker News items), not carded.",
+   "collector_level": "med",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The largest operating campus was powered with its own turbines and is being expanded: a build proceeding round the grid (med clause); a facility in operation.",
+     "power": "An independent tracker.",
+     "reach": "A directory entry; niche.",
+     "reasoning": "A documented entry; the motive ('possibly') is conjecture, the turbines are not.",
+     "corroboration": "A verbatim primary entry; the forum items named concern permits and were not carded."
+    },
+    {
+     "directness": "The largest operating campus was powered by its own turbines and is expanding: a build that proceeded round the grid, a facility in operation.",
+     "power": "Outside tracker.",
+     "reach": "Specialist directory page.",
+     "reasoning": "A documented entry with projections and a recorded utility agreement.",
+     "corroboration": "Verbatim primary page; Hacker News items on the turbines noted, not carded."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-11",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "X",
+   "actor": "@bulldogholmes (chief executive of an investment firm and chairman of a data-centre operator)",
+   "role": "industry executive with an interest in the matter",
+   "audience": "the AI industry",
+   "date": "2026-11-27",
+   "url": "https://x.com/bulldogholmes/status/2126414259219312826",
+   "claim": "A Texas regulator issued an air permit on 16 November for 35 gas turbines, about 750 MW off-grid, for an AI campus that does not wait in the grid queue.",
+   "quote": "Texas issued the air permit for the 35 natural-gas turbines (~750 MW, off-grid) on November 16. The project is framed as a $24 billion+ AI supercompute campus that trains systems for medical research, manufacturing, national security, and space-related computing, and that deliberately does not wait in the public-grid queue.",
+   "quote_verbatim": true,
+   "event": "texas air permit for an off-grid ai campus",
+   "standing": "standing",
+   "response_to": null,
+   "note": "538 likes; the author has 14,739 followers. Verbatim from the post; the permit itself was not found or opened, so the act is unconfirmed. The author runs a company that sells data-centre capacity. Responses found: 0.",
+   "collector_level": "med",
+   "score": 5.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "med"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An air permit said to be issued on 16 November for off-grid turbines for a campus that does not wait in the queue (med clause); the permit is a step and the campus remains a plan, so 2.",
+     "power": "An industry executive with an interest, not the regulator.",
+     "reach": "538 likes.",
+     "reasoning": "Specific figures but no document shown.",
+     "corroboration": "A single post; the permit was not found."
+    },
+    {
+     "directness": "A reported permit for off-grid turbines for a campus that 'does not wait in the public-grid queue': an act said to be taken on 16 November, but the permit was not found.",
+     "power": "An industry executive with an interest; not the regulator.",
+     "reach": "538 likes.",
+     "reasoning": "Specific figures given, but the document is not shown.",
+     "corroboration": "A single unconfirmed post."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-12",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "TechRepublic",
+   "role": "trade press",
+   "audience": "the AI industry",
+   "date": "2026-08-10",
+   "url": "https://www.techrepublic.com/article/news-ai-data-centers-us-power-grid-capacity/",
+   "claim": "An analysis of US grid data finds national generation sufficient and the shortfalls local.",
+   "quote": "New data centers can arrive faster than power plants, transmission lines, and grid connections, creating capacity bottlenecks in individual regions even when national electricity generation remains sufficient.",
+   "quote_verbatim": true,
+   "event": "national supply sufficient, bottlenecks local",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Cuts both ways: sufficiency nationally (towards 'high') and regional bottlenecks (towards 'med' or 'low'). Staff-written analysis of public data. Responses found: 0.",
+   "collector_level": "high",
+   "score": 6.5,
+   "flags": [
+    "both scorers choose med, the collector high"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 0,
+     "level": "med"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Data centres arrive faster than grid connections, with regional bottlenecks and sufficient national generation: read under the med clause (builds proceed, connections lag); the 'sufficient' half points to high, so the reading is not clean.",
+     "power": "Trade press.",
+     "reach": "Trade press.",
+     "reasoning": "An analysis of public grid data that can be checked.",
+     "corroboration": "A single source with no responses."
+    },
+    {
+     "directness": "Describes the standing condition: connections and lines lag in regions while national generation suffices. Read as med (bottleneck in connection, not absence of power); the sufficiency half leans to high.",
+     "power": "Trade press.",
+     "reach": "Trade press.",
+     "reasoning": "A staff analysis of public grid data.",
+     "corroboration": "A single analysis; the underlying public data can be checked."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-13",
+   "variable": "energy_slack",
+   "level": "high",
+   "source_type": "news and primary pages",
+   "actor": "Information Technology and Innovation Foundation",
+   "role": "technology policy think tank",
+   "audience": "governments and regulators",
+   "date": "2026-11-18",
+   "url": "https://itif.org/publications/2026/11/18/data-centers-and-electricity-costs-assessment-leads-to-bad-policy/",
+   "claim": "A think tank argues that the grid has plenty of spare capacity outside a few peak hours a year.",
+   "quote": "Figure 3 shows that the California grid hits maximum utilization for only a few hours a year; most of the time there is plenty of spare capacity.",
+   "quote_verbatim": true,
+   "event": "spare grid capacity off-peak",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Advocacy; the figure it cites uses 2022 data for California, and it concerns off-peak hours, not firm supply for a gigawatt site. Responses found: 0.",
+   "collector_level": "high",
+   "score": 5.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 0,
+     "level": "high"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 0,
+     "level": "high"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Spare capacity most hours of the year; no rule for high, read as ample supply. The figure is 2022 data for California inside an advocacy piece, so it does not show what holds on the reading date: 1.",
+     "power": "A policy think tank; a voice.",
+     "reach": "A think-tank publication; niche.",
+     "reasoning": "An argument with a figure that can be checked, though old and off-peak only.",
+     "corroboration": "A single source, no responses."
+    },
+    {
+     "directness": "Claims plenty of spare capacity off-peak, on 2022 California data inside an advocacy piece: shows a direction of argument, not the standing state for firm gigawatt supply.",
+     "power": "A policy think tank.",
+     "reach": "Think-tank publication; no audience shown.",
+     "reasoning": "An argument with a cited figure that can be checked, though dated and narrow.",
+     "corroboration": "A single source, no responses."
+    }
+   ]
+  },
+  {
+   "id": "energy_slack-14",
+   "variable": "energy_slack",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "US Department of Energy, reported by The Register",
+   "role": "federal government",
+   "audience": "governments and regulators",
+   "date": "2026-09-25",
+   "url": "https://www.theregister.com/systems/2026/09/25/uncle-sam-coughs-up-19b-for-grid-upgrades-as-datacenters-hit-a-power-wall/5299276",
+   "claim": "The US Department of Energy announced $5.25 billion for grid upgrades expected to unlock 23 GW of capacity.",
+   "quote": "this week the US Department of Energy (DoE) announced $5.25 billion — including $1.9 billion of federal funds and $3.35 billion in cost-share funding — to support dozens of grid improvements across the nation expected to unlock an additional 23 gigawatts of capacity.",
+   "quote_verbatim": true,
+   "event": "federal grid upgrade funding",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Funding announced; the capacity is not yet built. The article's headline says data centres 'hit a power wall', which points to 'low' or 'med' for the present. Hacker News item 49853726, 18 points. Responses found: 1 (the Hacker News item).",
+   "collector_level": "high",
+   "score": 8.0,
+   "flags": [
+    "both scorers choose med, the collector high"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    },
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Funding announced for upgrades 'expected to unlock' 23 GW: capacity not yet built, so 1; read as med (the grid is the constraint being worked on while builds proceed), since the quote shows no delay now and no present abundance.",
+     "power": "The federal government.",
+     "reach": "Trade press; Hacker News 18 points.",
+     "reasoning": "A recorded announcement with figures; the 23 GW is an expectation.",
+     "corroboration": "A press report of a primary announcement."
+    },
+    {
+     "directness": "Funding announced for upgrades 'expected to unlock' 23 GW: not yet built (agree with 'proposed'). Read as med: capacity is locked behind grid work; the headline's 'power wall' leans to low.",
+     "power": "The federal government.",
+     "reach": "Trade press; 18 Hacker News points.",
+     "reasoning": "A reported announcement with figures; the capacity is an expectation.",
+     "corroboration": "A press report of the announcement; the Hacker News item is of the same article."
+    }
+   ]
+  },
+  {
+   "id": "dependence-01",
+   "variable": "dependence",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "US Census Bureau, Business Trends and Outlook Survey",
+   "role": "national statistics office",
+   "audience": "governments and regulators",
+   "date": "2026-05-26",
+   "url": "https://census.gov/library/stories/2026/05/ai-use-businesses.html",
+   "claim": "Between 17% and 20% of US businesses said they used AI in the previous two weeks, in data to 3 May 2026.",
+   "quote": "The BTOS data (December 2025 to May 2026) show that overall AI usage hovered between 17% and 20% — and that between 20% and 23% of businesses expected to be using it in the next six months",
+   "quote_verbatim": true,
+   "event": "census count of firms using ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The newest official count that could be opened; six months old. The question covers any use of AI, not agents doing routine work. The same page: '37% of firms with at least 250 employees reported using AI in their business operations.' An X post (dependence-04) gives 25% for October 2026 without a source. Independent responses found: 2 (Federal Reserve note, dependence-03; Minneapolis Fed, dependence-02).",
+   "collector_level": "low",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "low"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "17% to 20% of businesses using AI: 'assistive use by a minority of firms -> low'; an official measurement to May 2026, a condition that persists.",
+     "power": "A statistics office measures; it does not decide the matter.",
+     "reach": "A national statistics release taken up by the central bank.",
+     "reasoning": "Survey data from the statistics office.",
+     "corroboration": "A verbatim primary document and two separate official accounts that take up the figure (dependence-02, dependence-03); they read the same survey, which I count as accounts, not as new measurement."
+    },
+    {
+     "directness": "A measured condition, 17 to 20% of firms using AI in data to May 2026: 'assistive use by a minority of firms'. Six months old, no later official count opened.",
+     "power": "A statistics office measures; it has no hold on reliance.",
+     "reach": "An official statistic taken up by two Federal Reserve bodies.",
+     "reasoning": "Survey data from a national statistics office.",
+     "corroboration": "Verbatim primary page and two responses by separate official bodies (dependence-02, dependence-03), though both read the same survey."
+    }
+   ]
+  },
+  {
+   "id": "dependence-02",
+   "variable": "dependence",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "Federal Reserve Bank of Minneapolis",
+   "role": "regional central bank",
+   "audience": "governments and regulators",
+   "date": "2026-05-29",
+   "url": "https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly",
+   "claim": "A regional Federal Reserve bank describes business use of AI as largely experimental, with about 10% of firms using it to produce goods or services in late 2025.",
+   "quote": "Overall, AI use remains largely experimental, and many businesses remain on the sidelines. The trends In late 2025, the share of businesses that reported using AI in producing goods or services was about 10 percent, double the rate in mid-2024, according to the BTOS.",
+   "quote_verbatim": true,
+   "event": "census count of firms using ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Uses the same Census survey, so it is a reading of that source and not a separate measurement. 'The trends' in the quote is a section heading that falls between the two sentences.",
+   "collector_level": "low",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Use 'largely experimental', about 10% of firms using AI to produce goods or services: minority assistive use (low clause); the figure is of late 2025, so 2.",
+     "power": "A regional central bank as observer.",
+     "reach": "A regional bank's article.",
+     "reasoning": "Survey data cited with its source.",
+     "corroboration": "A verbatim primary page that rests on the same Census survey."
+    },
+    {
+     "directness": "A published assessment that use 'remains largely experimental', with 10% using AI in production in late 2025: a minority of firms; the figure is a year old.",
+     "power": "A regional central bank as observer.",
+     "reach": "A bank publication; no audience shown.",
+     "reasoning": "Cites survey data.",
+     "corroboration": "Verbatim primary page, confirmed by the Census page and the Federal Reserve note under the same event; not a separate measurement."
+    }
+   ]
+  },
+  {
+   "id": "dependence-03",
+   "variable": "dependence",
+   "level": "low",
+   "source_type": "news and primary pages",
+   "actor": "Federal Reserve Board staff (FEDS Notes)",
+   "role": "central bank staff",
+   "audience": "governments and regulators",
+   "date": "2026-04-03",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html",
+   "claim": "A Federal Reserve note puts AI adoption at about 18% of firms at the end of 2025 and work-related use by individuals at about 41%.",
+   "quote": "Business survey data from the Census Bureau show that about 18 percent of firms have adopted AI as of year-end 2025.",
+   "quote_verbatim": true,
+   "event": "census count of firms using ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Describes the end of 2025. The next sentence but one gives a much higher figure for individuals: 'Work-related Generative AI adoption reported by individuals in the Real-Time Population Survey stands at about 41 percent as of November', which sits between 'low' and 'med'.",
+   "collector_level": "low",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "About 18% of firms at year-end 2025 (low clause); the 41% of individuals in the note sits between low and med, but the quoted finding is the firm count. A year-end 2025 state, so 2.",
+     "power": "Central bank staff as observers.",
+     "reach": "A staff note; field readers.",
+     "reasoning": "Data from two named surveys.",
+     "corroboration": "A verbatim primary note; the firm figure comes from the Census survey."
+    },
+    {
+     "directness": "About 18% of firms at the end of 2025: a minority; a year-end 2025 state that the Census page shows persisting. The 41% for individuals sits higher.",
+     "power": "Central bank staff as observers.",
+     "reach": "A staff note; no audience shown.",
+     "reasoning": "Survey data from two surveys.",
+     "corroboration": "Verbatim primary page; the Census page and the Minneapolis article agree, and it adds a second survey."
+    }
+   ]
+  },
+  {
+   "id": "dependence-04",
+   "variable": "dependence",
+   "level": "low",
+   "source_type": "X",
+   "actor": "@MikeLongTerm",
+   "role": "retail investor, no hold on the matter",
+   "audience": "the general public",
+   "date": "2026-11-26",
+   "url": "https://x.com/MikeLongTerm/status/2125776280255701120",
+   "claim": "An investor account says about 25% of US businesses used AI in any function as of October 2026 and that most firms are still piloting.",
+   "quote": "Official data shows roughly 25% of U.S. businesses used small SI in any function as of October 2026 (up from 18% ), while even among larger organizations, full enterprise wide scaling is far lower; surveys indicate many firms are still exploring, experimenting, or piloting rather than embedding SI deeply.",
+   "quote_verbatim": true,
+   "event": "census count of firms using ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "75 likes; the author has 28,349 followers. Verbatim from the post ('SI' is the post's word for AI). The 25% figure is unsourced and was not found on census.gov; treat as unconfirmed.",
+   "collector_level": "low",
+   "score": 3.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "low"
+    },
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "low"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "About 25% of businesses using AI and most still piloting: a minority of firms (low clause); a relayed, unsourced figure.",
+     "power": "A retail investor with no hold.",
+     "reach": "75 likes.",
+     "reasoning": "Cites 'official data' without a source.",
+     "corroboration": "The figure was not found on census.gov; a single unverified post."
+    },
+    {
+     "directness": "A relayed figure of 25% of businesses and 'most still piloting': still a minority.",
+     "power": "A retail investor with no hold on the matter.",
+     "reach": "75 likes.",
+     "reasoning": "Appeals to 'official data' without a source.",
+     "corroboration": "The 25% figure was not found at its claimed source."
+    }
+   ]
+  },
+  {
+   "id": "dependence-05",
+   "variable": "dependence",
+   "level": "med",
+   "source_type": "industry actions",
+   "actor": "JetBrains Research, Developer Ecosystem Survey",
+   "role": "maker of developer tools; survey of over 15,000 developers",
+   "audience": "the AI industry",
+   "date": "2026-08-26",
+   "url": "https://blog.jetbrains.com/research/2026/08/26/how-much-code-do-developers-really-let-agents-write/",
+   "claim": "Professional developers report that about 47% of their code is written entirely by agents and about 27% entirely by hand.",
+   "quote": "On average, professional developers report that: ~47% of their code is fully written by agents . ~38% is written with some AI assistance. ~27% is written fully manually.",
+   "quote_verbatim": true,
+   "event": "coding agents in software work",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The closest match found to the 'med' rule's 'one sector's routine work run by agents' (software). Self-reported, from a vendor of coding tools; the three shares do not sum to 100 as published. Other surveys in search summaries give lower shares (Sonar 42% of committed code; DX about 30% of merged code); not opened. Independent responses found: 2 (those surveys), not carded. A companion JetBrains post of 18 August (blog.jetbrains.com/research/2026/08/18/ai-coding-agent-adoption-2026, opened) says: 'As of May–July 2026, 90% of professional developers were using AI coding agents at work at least weekly in one form or another (local agents or remote cloud agents), with 68% using them daily.'",
+   "collector_level": "med",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "med"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "About 47% of professional developers' code written fully by agents and 90% using agents weekly: 'one sector's routine work run by agents -> med' for software; the cost of withdrawal is not shown. A measured condition of 2026.",
+     "power": "A tool vendor's research arm; a voice.",
+     "reach": "A vendor research blog; no audience measure.",
+     "reasoning": "Survey data of over 15,000 developers, self-reported and with shares that do not sum to 100.",
+     "corroboration": "A verbatim primary page; two other surveys named in the note give lower shares on different measures and were not opened."
+    },
+    {
+     "directness": "A measured condition in one sector: developers report about 47% of code fully written by agents, 90% using agents weekly ('one sector's routine work run by agents'). The clause 'withdrawal a costly disruption' is not shown.",
+     "power": "A tool maker surveying its users.",
+     "reach": "A company research blog.",
+     "reasoning": "A survey of over 15,000, self-reported, from an interested vendor, with shares that do not sum to 100.",
+     "corroboration": "Verbatim primary page; two other surveys in summaries give lower shares of the same order, not opened."
+    }
+   ]
+  },
+  {
+   "id": "dependence-06",
+   "variable": "dependence",
+   "level": "med",
+   "source_type": "industry actions",
+   "actor": "Zapier, survey of 513 enterprise leaders",
+   "role": "automation software vendor",
+   "audience": "the AI industry",
+   "date": "2026-11-09",
+   "url": "https://zapier.com/blog/ai-agents-survey/",
+   "claim": "In a vendor survey, 71% of enterprise leaders said their organisation has AI agents in production, up from 40% a year earlier, and most agents still need a person to finish the job.",
+   "quote": "In 2025, 40% of enterprise leaders said their organizations had AI agents in production, while 32% were still piloting or testing them. In 2026, production use reached 71%, and testing fell to 17%.",
+   "quote_verbatim": true,
+   "event": "enterprise agents in production",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Vendor survey of large enterprises, fielded September 2026; the page's own contents line says 'Adoption is up, but autonomy is limited: most AI agents still need a human to finish the job'. Far above the Census count because the sample and the question differ. Search summaries give KPMG 54% and Deloitte 25% on related questions; not opened. Responses found: 2, not carded.",
+   "collector_level": "med",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "71% of enterprise leaders report agents in production, most agents still needing a person to finish: more than 'a minority of firms' but short of 'one sector's routine work run by agents'; read as med on the production-use figure, the clause fitting loosely.",
+     "power": "An automation vendor; a voice.",
+     "reach": "A vendor blog; niche.",
+     "reasoning": "A vendor survey of 513 leaders; data with an interested sponsor.",
+     "corroboration": "A primary page, but the other surveys named give 54% and 25% on related questions, which does not confirm the figure."
+    },
+    {
+     "directness": "A measured condition: 71% of surveyed enterprises have agents in production, but most agents need a person to finish. Read as med, short of 'run by agents'; a large-enterprise sample.",
+     "power": "An automation vendor.",
+     "reach": "A company blog.",
+     "reasoning": "A vendor survey of 513 leaders with year-on-year figures.",
+     "corroboration": "Verbatim primary page; other surveys in summaries give 54% and 25% on related questions, so only loosely confirmed."
+    }
+   ]
+  },
+  {
+   "id": "dependence-07",
+   "variable": "dependence",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "Forrester analysts",
+   "role": "industry research firm",
+   "audience": "the AI industry",
+   "date": "2026-09-15",
+   "url": "https://www.forrester.com/blogs/the-triple-ai-outage-is-a-wake-up-call-for-enterprises/",
+   "claim": "Simultaneous outages of ChatGPT, Claude and Grok in early September 2026 caused widespread disruption to users and to tools built on them.",
+   "quote": "Last week, simultaneous outages affecting ChatGPT, Claude, and Grok created widespread disruption. Users lost access to ChatGPT, Codex, Grok, and several Claude models. GitHub Copilot users experienced degraded access to Grok models, while AI development platforms such as Cursor reported impacts tied to outages at upstream model providers.",
+   "quote_verbatim": true,
+   "event": "simultaneous ai outages of 3 september",
+   "standing": "ended",
+   "response_to": null,
+   "note": "A single event that ended the same day; it shows that withdrawal is a disruption, and says nothing of its cost. Independent responses found: 4 (OECD incident monitor, dependence-08; Hacker News, dependence-09; a Cloud Security Alliance note and a CIO.com article, not opened).",
+   "collector_level": "med",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "med"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Simultaneous outages disrupted users and the coding tools built on the models: 'withdrawal a costly disruption' (med) for software, cost not stated; a single event that ended the same day, so 1.",
+     "power": "An industry research firm.",
+     "reach": "An analyst blog; no measure.",
+     "reasoning": "An account of a recorded event with named services, no cost figures.",
+     "corroboration": "The providers' status pages (named under this event) and several independent accounts: the OECD register, Wired via Hacker News, two more articles."
+    },
+    {
+     "directness": "A single outage that ended the same day: shows withdrawal disrupts coding tools ('withdrawal a costly disruption'), not a standing state; cost not shown (agree with 'ended').",
+     "power": "An industry research firm.",
+     "reach": "An analyst blog.",
+     "reasoning": "A recorded event with the affected services named.",
+     "corroboration": "A provider status page cited in dependence-09's note and at least two independent accounts (OECD register, Wired on Hacker News, others)."
+    }
+   ]
+  },
+  {
+   "id": "dependence-08",
+   "variable": "dependence",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "OECD AI Incidents Monitor",
+   "role": "intergovernmental body's automated incident register",
+   "audience": "governments and regulators",
+   "date": "2026-09-03",
+   "url": "https://oecd.ai/en/incidents/2026-09-03-cf8a",
+   "claim": "The OECD incident register recorded the simultaneous outages as an incident that stopped thousands of users from reaching the services.",
+   "quote": "On Thursday, major AI chatbots including ChatGPT, Claude, Gemini, and Grok experienced simultaneous outages, preventing thousands of users worldwide from accessing services or using key features.",
+   "quote_verbatim": true,
+   "event": "simultaneous ai outages of 3 september",
+   "standing": "ended",
+   "response_to": "dependence-07",
+   "note": "The entry is marked '[AI generated]' and carries the notice that it does not represent the OECD's official views. 'Thousands of users' is a small number.",
+   "collector_level": "med",
+   "score": 6.5,
+   "flags": [
+    "the scorers choose different levels (low, med)"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "low"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The register records chatbots unavailable to 'thousands of users worldwide': a small disruption of assistive use, which fits low better than 'a costly disruption'; an event that ended, so 1.",
+     "power": "An automated register entry that disclaims the body's view.",
+     "reach": "A register page; niche.",
+     "reasoning": "A recorded event in an AI-generated summary.",
+     "corroboration": "A derivative entry on an event that other accounts confirm."
+    },
+    {
+     "directness": "The same ended outage, recorded in a register.",
+     "power": "An automated register that disclaims the OECD's official view.",
+     "reach": "A register entry; no audience shown.",
+     "reasoning": "An AI-generated summary of a recorded event; 'thousands of users' is small.",
+     "corroboration": "A summary, but the event is confirmed by independent accounts under the same event."
+    }
+   ]
+  },
+  {
+   "id": "dependence-09",
+   "variable": "dependence",
+   "level": null,
+   "source_type": "Hacker News",
+   "actor": "Wired, submitted to Hacker News",
+   "role": "national press; practitioner forum",
+   "audience": "the AI industry",
+   "date": "2026-09-04",
+   "url": "https://news.ycombinator.com/item?id=49567594",
+   "claim": "The outages drew wide attention among practitioners.",
+   "quote": "Nobody is saying why OpenAI and Anthropic had outages",
+   "quote_verbatim": true,
+   "event": "simultaneous ai outages of 3 september",
+   "standing": "ended",
+   "response_to": "dependence-07",
+   "note": "The quote is the story title from the Hacker News API: 207 points, 4 comments. The status-page story 'Claude outage – Resolved' of 3 September has 205 points and 151 comments (item 49549676). The Wired article was not opened.",
+   "collector_level": "med",
+   "score": 6.0,
+   "flags": [
+    "the scorers choose different levels (None, med)"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The title says only that outages happened and were unexplained; it shows attention, not a degree of reliance. An event that ended.",
+     "power": "National press and a forum.",
+     "reach": "207 Hacker News points.",
+     "reasoning": "A title only.",
+     "corroboration": "A title-only source; the article was not opened."
+    },
+    {
+     "directness": "A title showing attention to the ended outage; supports med only as a response to dependence-07 (thin).",
+     "power": "National press on a practitioner forum.",
+     "reach": "207 Hacker News points.",
+     "reasoning": "Title only; the article was not opened.",
+     "corroboration": "Title-only, but the status-page story on the same forum confirms the outage."
+    }
+   ]
+  },
+  {
+   "id": "dependence-10",
+   "variable": "dependence",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Fortune",
+   "role": "national business press",
+   "audience": "the AI industry",
+   "date": "2026-11-18",
+   "url": "https://fortune.com/2026/11/18/week-of-outages-put-resiliency-to-the-test-cios/",
+   "claim": "A Microsoft outage on 12 November disrupted workplace services including the Copilot assistant, and firms spoke of fallback channels.",
+   "quote": "It all started on Thursday when a Microsoft outage disrupted workplace services including Outlook, Teams, and Copilot.",
+   "quote_verbatim": true,
+   "event": "microsoft 365 outage of 12 and 13 november",
+   "standing": "ended",
+   "response_to": null,
+   "note": "A cloud and office-software outage in which an AI assistant was one of the services lost; evidence of reliance on a few providers more than on AI. Search summaries say AI assistants' connectors to Microsoft 365 also failed. Independent responses found: 3 (an X post, dependence-11; InfoWorld and Khaleej Times articles, not opened).",
+   "collector_level": "med",
+   "score": 8.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An outage of office and cloud services in which an AI assistant was one of several services lost; it shows reliance on a cloud provider, not on AI. An event that ended.",
+     "power": "National business press.",
+     "reach": "National press.",
+     "reasoning": "A recorded event reported with detail.",
+     "corroboration": "Other articles on the same outage are named in the note."
+    },
+    {
+     "directness": "An ended outage of office and cloud services in which an AI assistant was one service lost; it shows reliance on a cloud provider, not on AI, so no clause of the dependence rules applies.",
+     "power": "National business press.",
+     "reach": "National business press.",
+     "reasoning": "A recorded event reported with firms' reactions.",
+     "corroboration": "Other press articles report the same outage; no primary document."
+    }
+   ]
+  },
+  {
+   "id": "dependence-11",
+   "variable": "dependence",
+   "level": null,
+   "source_type": "X",
+   "actor": "@yabhishekhd",
+   "role": "technology news account",
+   "audience": "the general public",
+   "date": "2026-11-25",
+   "url": "https://x.com/yabhishekhd/status/2125420690388193473",
+   "claim": "A technology news account reports that Microsoft declared a 'Code Red' after the outage, the worst ever for Microsoft 365.",
+   "quote": "Microsoft declared a Code Red on 24 Nov after its 12-13 Nov outage, the worst ever for Microsoft 365, and set a target of worldwide recovery within 1 hour next time.",
+   "quote_verbatim": true,
+   "event": "microsoft 365 outage of 12 and 13 november",
+   "standing": "ended",
+   "response_to": "dependence-10",
+   "note": "52 likes; the author has 184,319 followers. Verbatim from the post; the 'Code Red' was not confirmed elsewhere. Several promotional posts used the outage to say users have 'become dependent' on AI services; not carded.",
+   "collector_level": "med",
+   "score": 3.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 0,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A reported internal 'Code Red' after an office-software outage; it does not bear on reliance on AI. A single act, unconfirmed.",
+     "power": "A technology news account.",
+     "reach": "52 likes.",
+     "reasoning": "An assertion with no source.",
+     "corroboration": "Not confirmed elsewhere."
+    },
+    {
+     "directness": "A reported company reaction to an office-software outage; nothing about reliance on AI.",
+     "power": "A technology news account.",
+     "reach": "52 likes.",
+     "reasoning": "A claim with a date and target, no source.",
+     "corroboration": "The 'Code Red' was not confirmed elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "dependence-12",
+   "variable": "dependence",
+   "level": "med",
+   "source_type": "news and primary pages",
+   "actor": "Cloud Security Alliance research note, on warnings by the IMF, ESRB, FSB and Moody's",
+   "role": "industry body; financial-stability authorities as subject",
+   "audience": "governments and regulators",
+   "date": "2026-09-27",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-concentration-systemic-risk-20260927-cs/",
+   "claim": "Between May and September 2026 the main financial-stability authorities issued formal warnings about reliance on a few AI providers.",
+   "quote": "Between May and September 2026, the concept of AI concentration risk moved from independent analyst and industry commentary into formal warnings issued by the world’s leading financial-stability authorities, including the International Monetary Fund, the European Systemic Risk Board, the Joint Committee of the European Supervisory Authorities, the Financial Stability Board, and the credit rating agency Moody’s.",
+   "quote_verbatim": true,
+   "event": "financial-stability warnings on ai concentration",
+   "standing": "standing",
+   "response_to": null,
+   "note": "A warning about risk, not a finding that sectors cannot run without AI; the authorities' own documents were not opened. A secondary note that a search summary says is AI-assisted. Responses found: 0 carded (trade reports of the FSB letter exist).",
+   "collector_level": "high",
+   "score": 7.5,
+   "flags": [
+    "both scorers choose med, the collector high"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Formal warnings by financial-stability authorities about reliance on a few AI providers: read as med for one sector (finance) where withdrawal is treated as a systemic risk; a warning, not a finding that the work runs on agents. Published positions, so 2.",
+     "power": "Financial-stability authorities as subject; they decide part of it for finance.",
+     "reach": "An industry body's research note.",
+     "reasoning": "Names the documents, which can be checked; they were not opened.",
+     "corroboration": "A secondary summary; no response carded."
+    },
+    {
+     "directness": "Formal warnings by financial-stability authorities about reliance on a few AI providers: published positions about a risk in one sector, read under 'withdrawal a costly disruption'; a risk, not a finding of reliance.",
+     "power": "An industry body summarising; the authorities' own words are not on the card.",
+     "reach": "A research note for a specialist audience.",
+     "reasoning": "Names the bodies and the period, which can be checked.",
+     "corroboration": "A secondary summary; the authorities' documents were not opened."
+    }
+   ]
+  },
+  {
+   "id": "dependence-13",
+   "variable": "dependence",
+   "level": "med",
+   "source_type": "Hacker News",
+   "actor": "US Department of Defense official, reported by Nextgov, submitted to Hacker News",
+   "role": "defence ministry",
+   "audience": "governments and regulators",
+   "date": "2026-05-08",
+   "url": "https://news.ycombinator.com/item?id=48068983",
+   "claim": "A Pentagon official said the department will never again rely on a single AI provider.",
+   "quote": "Pentagon will 'never again' rely on a single AI provider, official says",
+   "quote_verbatim": true,
+   "event": "pentagon on reliance on one ai provider",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The quote is the story title from the Hacker News API (10 points, 1 comment); the Nextgov article was not opened. It implies that a part of government had come to rely on one provider; it does not show that the work cannot run a quarter without AI. Weak support. Responses found: 0.",
+   "collector_level": "high",
+   "score": 5.0,
+   "flags": [
+    "both scorers choose med, the collector high"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 0,
+     "level": "med"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "med"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official's statement that the department will never again rely on one AI provider implies that part of government had come to rely on one; weak support for med (a sector for which withdrawal was a disruption).",
+     "power": "A defence ministry decides its own procurement.",
+     "reach": "10 Hacker News points.",
+     "reasoning": "A title only.",
+     "corroboration": "A title-only source, article not opened, no responses."
+    },
+    {
+     "directness": "A stated intention ('never again') that implies one department had relied on one provider; weak for any level, med by the withdrawal clause.",
+     "power": "A defence department official, deciding for that department.",
+     "reach": "10 Hacker News points.",
+     "reasoning": "Title only.",
+     "corroboration": "A title of a press report of an official's remark; the article was not opened."
+    }
+   ]
+  },
+  {
+   "id": "dependence-14",
+   "variable": "dependence",
+   "level": "lock_in",
+   "source_type": "news and primary pages",
+   "actor": "Gartner",
+   "role": "industry research firm",
+   "audience": "the AI industry",
+   "date": "2026-01-01",
+   "url": "https://www.gartner.com/en/articles/ai-lock-in",
+   "claim": "Gartner forecasts that by 2030 half of enterprises will face irreversible skill shortages in at least two critical roles because of unchecked automation.",
+   "quote": "by 2030, half of enterprises will face irreversible skill shortages in at least two critical roles",
+   "quote_verbatim": false,
+   "event": "gartner forecast of ai lock-in",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Not verbatim: the page returned 403 and the wording is from a search summary. The day and month of the date are placeholders; the page's publication date is not known. A forecast for 2030, not a present condition. The only item found for lock_in. Responses found: 0.",
+   "collector_level": "lock_in",
+   "score": 4.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "lock_in"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "lock_in"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A forecast for 2030 of irreversible skill shortages; lock_in by the plain meaning of the level; a forecast, so 1.",
+     "power": "An industry research firm.",
+     "reach": "A firm's article; no measure.",
+     "reasoning": "A forecast stated without the evidence, and not verbatim.",
+     "corroboration": "Wording from a search summary; the page was not opened."
+    },
+    {
+     "directness": "A forecast for 2030, not a present condition (agree with 'proposed').",
+     "power": "An industry research firm.",
+     "reach": "No audience shown; page not opened.",
+     "reasoning": "A forecast with no evidence on the card.",
+     "corroboration": "Not verbatim, taken from a search summary; no responses."
+    }
+   ]
+  },
+  {
+   "id": "coord-01",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "news and primary pages",
+   "actor": "US administration (Commerce Department rule), reported by the Associated Press (carried by BNN Bloomberg)",
+   "role": "government with jurisdiction over the leading chips",
+   "audience": "governments and regulators",
+   "date": "2026-11-16",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/16/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/",
+   "claim": "On 16 November 2026 the US issued rules restricting remote access to advanced US chips, to limit China's ability to train its best models.",
+   "quote": "The Trump administration on Monday issued new rules to restrict remote access to advanced U.S. computing chips and servers, marking the latest step to limit China’s abilities to use U.S. chips to train their best artificial intelligence models.",
+   "quote_verbatim": true,
+   "event": "us remote-access chip rule of 16 november",
+   "standing": "standing",
+   "response_to": null,
+   "note": "A rule issued two weeks before the reading date, after the September summit; the rule text was not opened and its effective date is not known. A one-sided restriction, not a joint constraint. Independent responses found: 3 (Hacker News, coord-02; an X post by Freedom House reporting China's Commerce Ministry warning, coord-08; a Christian Science Monitor report of 18 November on a split inside the administration, not opened).",
+   "collector_level": "race",
+   "score": 13.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "race"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "New rules restricting remote access to US chips to limit China's models, 'the latest step': a one-sided restriction with no joint constraint (race clause). A rule issued and one of repeated acts within the year; its effective date is not known.",
+     "power": "A government with jurisdiction over the leading chips.",
+     "reach": "A wire report carried in national press.",
+     "reasoning": "A recorded government act.",
+     "corroboration": "A wire report, not the rule text, with further independent accounts (Reuters, a report of China's reaction)."
+    },
+    {
+     "directness": "A rule issued on 16 November to limit China's use of US chips: a one-sided restriction, with 'no joint constraint'; one of a repeated line of controls. The effective date was not checked.",
+     "power": "The government with jurisdiction over the chips.",
+     "reach": "Wire service carried by national press in more than one country.",
+     "reasoning": "A recorded regulatory act.",
+     "corroboration": "A press report, rule text not opened; independent accounts from Reuters, a report of China's ministry response and one further paper."
+    }
+   ]
+  },
+  {
+   "id": "coord-02",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "Hacker News",
+   "actor": "Reuters, submitted to Hacker News",
+   "role": "wire service; practitioner forum",
+   "audience": "the AI industry",
+   "date": "2026-11-17",
+   "url": "https://news.ycombinator.com/item?id=50527329",
+   "claim": "Reuters reported the rule as the US curbing China's access to AI chips.",
+   "quote": "US to curb China's access to AI chips",
+   "quote_verbatim": true,
+   "event": "us remote-access chip rule of 16 november",
+   "standing": "standing",
+   "response_to": "coord-01",
+   "note": "The quote is the story title from the Hacker News API (7 points, 2 comments). The Reuters article was not opened.",
+   "collector_level": "race",
+   "score": 6.5,
+   "flags": [
+    "totals differ by 3"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "race"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The title reports the same rule as curbing China's access (race clause); 'to curb' in a headline, so 2.",
+     "power": "A wire service and a forum.",
+     "reach": "7 Hacker News points.",
+     "reasoning": "A title only.",
+     "corroboration": "A title-only source for an event reported elsewhere."
+    },
+    {
+     "directness": "A wire headline reporting the same rule ('to curb'), read with coord-01.",
+     "power": "A wire service on a practitioner forum.",
+     "reach": "A wire report, though only 7 Hacker News points.",
+     "reasoning": "Title only.",
+     "corroboration": "An independent wire account of coord-01's event; title only."
+    }
+   ]
+  },
+  {
+   "id": "coord-03",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "news and primary pages",
+   "actor": "US State Department (draft letter), reported by Reuters (carried by CNBC)",
+   "role": "foreign ministry of a leading state",
+   "audience": "governments and regulators",
+   "date": "2026-08-15",
+   "url": "https://www.cnbc.com/2026/08/15/us-to-tell-allies-they-must-pick-sides-in-ai-race-with-china-reuters.html",
+   "claim": "The US prepared to tell dozens of countries that they must choose between its AI coalition and China's.",
+   "quote": "The U.S. is preparing to tell dozens of countries they must pick sides in the artificial intelligence race with China, warning they will be excluded from a U.S.-led AI coalition if they also sign up for Beijing's competing framework, according to a U.S. official and an internal draft reviewed by Reuters.",
+   "quote_verbatim": true,
+   "event": "us asks partners to pick sides",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "A draft letter in August, before the September summit; whether it was sent was not found. The coalitions themselves (the US 'Pax Silica' initiative and China's framework) are standing arrangements. Independent responses found: 1 (Hacker News, coord-04).",
+   "collector_level": "race",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "race"
+    },
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A draft letter telling countries to pick sides 'in the artificial intelligence race with China': 'policy stated as a race -> race'; a draft not known to be sent, so 1.",
+     "power": "The foreign ministry of a leading state.",
+     "reach": "A wire report in national press.",
+     "reasoning": "A reviewed internal draft and a named official role.",
+     "corroboration": "One wire report; the forum item repeats it."
+    },
+    {
+     "directness": "A draft letter telling states to pick sides in 'the AI race with China': 'policy stated as a race', but a draft not known sent (agree with 'proposed').",
+     "power": "The foreign ministry of a leading state.",
+     "reach": "Wire service carried by national press.",
+     "reasoning": "Rests on an internal draft seen by the agency and one official.",
+     "corroboration": "One wire report; the Hacker News item repeats it."
+    }
+   ]
+  },
+  {
+   "id": "coord-04",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "Hacker News",
+   "actor": "Reuters, submitted to Hacker News",
+   "role": "wire service; practitioner forum",
+   "audience": "the AI industry",
+   "date": "2026-08-15",
+   "url": "https://news.ycombinator.com/item?id=49311888",
+   "claim": "The report was discussed on Hacker News.",
+   "quote": "US to tell partners they must pick sides in AI race with China",
+   "quote_verbatim": true,
+   "event": "us asks partners to pick sides",
+   "standing": "proposed",
+   "response_to": "coord-03",
+   "note": "The quote is the story title from the Hacker News API: 25 points, 8 comments; two further submissions have 13 and 9 points.",
+   "collector_level": "race",
+   "score": 4.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "race"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The title repeats the draft plan to make partners pick sides (race clause); a reported intention.",
+     "power": "A wire service and a forum.",
+     "reach": "25 Hacker News points.",
+     "reasoning": "A title only.",
+     "corroboration": "Repeats the same Reuters report."
+    },
+    {
+     "directness": "The same draft, as a headline.",
+     "power": "A wire service on a practitioner forum.",
+     "reach": "25 Hacker News points.",
+     "reasoning": "Title only.",
+     "corroboration": "Repeats coord-03's source."
+    }
+   ]
+  },
+  {
+   "id": "coord-05",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "news and primary pages",
+   "actor": "US President, reported by the Associated Press (carried by PBS News)",
+   "role": "head of government of a leading state",
+   "audience": "the general public",
+   "date": "2026-09-26",
+   "url": "https://www.pbs.org/newshour/world/china-and-u-s-agree-to-establish-ai-safety-channel-and-continue-trade-and-military-talks",
+   "claim": "On the day the AI channel with China was announced, the US President said the United States would not slow its AI efforts.",
+   "quote": "Trump indicated on Saturday that there would be limits on what the U.S. would share with China and said that Washington would not slow its AI efforts. WATCH: AI, trade, Iran and Taiwan top agenda at Trump-Xi summit The \"United States of America is not going to be putting on brakes,\" Trump told reporters outside the White House.",
+   "quote_verbatim": true,
+   "event": "us president: no brakes on ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "A stated policy, made at the same summit as coord-07. The words 'WATCH: ... summit' inside the quote are a link caption on the page. The President's sentence continues: 'They want to stop our progress because we're leading Chi' (cut off in the text that was read). Responses found: 1 (coord-06).",
+   "collector_level": "race",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "race"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The President says the United States 'is not going to be putting on brakes': 'policy stated as a race -> race'; an official statement, so 2.",
+     "power": "The head of government of a leading state.",
+     "reach": "A wire report on national public television.",
+     "reasoning": "A recorded statement to reporters.",
+     "corroboration": "A wire report, with the Treasury Secretary's later account pointing the same way."
+    },
+    {
+     "directness": "The head of government's statement, at the summit itself, that the US 'is not going to be putting on brakes': 'policy stated as a race'. A statement, not an act.",
+     "power": "The head of government of a leading state.",
+     "reach": "Wire service carried by a national broadcaster.",
+     "reasoning": "An on-record quotation that can be checked.",
+     "corroboration": "A press report of the statement; the Treasury Secretary's later account (coord-06) agrees."
+    }
+   ]
+  },
+  {
+   "id": "coord-06",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "news and primary pages",
+   "actor": "US Treasury Secretary, reported by Let's Data Science citing CNBC",
+   "role": "finance minister leading the talks with China",
+   "audience": "governments and regulators",
+   "date": "2026-11-11",
+   "url": "https://letsdatascience.com/news/bessent-outlines-us-china-super-intelligence-dialogue-withou-c6db69a0",
+   "claim": "The Treasury Secretary described the dialogue with China as an exchange of testing practices and incident alerts, with no commitment to limit AI development.",
+   "quote": "Bessent made no commitment to limit AI advancement, and the two leaders are expected to meet at APEC on Nov. 18 to 19.",
+   "quote_verbatim": true,
+   "event": "us-china super intelligence dialogue",
+   "standing": "standing",
+   "response_to": null,
+   "note": "A secondary summary of a CNBC report (not opened); the sentence is the summariser's, not the Secretary's words. It bears on the line between 'race' and 'detente': a dialogue exists, declared limits do not.",
+   "collector_level": "race",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "race"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "No commitment to limit AI advancement inside the dialogue: applied the clause 'no joint constraint is in force' (race); the dialogue itself points to detente, so the card sits on that line.",
+     "power": "The minister leading the talks.",
+     "reach": "A niche site summarising a broadcaster.",
+     "reasoning": "A summariser's sentence, not the minister's words.",
+     "corroboration": "A summary of a press report that was not opened."
+    },
+    {
+     "directness": "An official's account of the dialogue with 'no commitment to limit AI advancement': the 'no joint constraint is in force' clause. The exchange of practices it describes leans to detente.",
+     "power": "The minister leading the talks.",
+     "reach": "A small news summary site.",
+     "reasoning": "The sentence is the summariser's, not the Secretary's.",
+     "corroboration": "A secondary summary of a press report that was not opened."
+    }
+   ]
+  },
+  {
+   "id": "coord-07",
+   "variable": "coord",
+   "level": "detente",
+   "source_type": "news and primary pages",
+   "actor": "White House fact sheet on the Xi state visit, quoted by The Next Web",
+   "role": "governments of the two leading states",
+   "audience": "governments and regulators",
+   "date": "2026-09-28",
+   "url": "https://thenextweb.com/news/us-china-super-intelligence-dialogue-ai-incident-channel",
+   "claim": "In September 2026 the US and China set up a standing dialogue on advanced AI and agreed a channel for AI incidents.",
+   "quote": "“The two countries established the U.S.-China Super Intelligence (SI) Dialogue to exchange views on risks and benefits related to SI,” the White House said. The next exchange will take place by November 2026.",
+   "quote_verbatim": true,
+   "event": "us-china super intelligence dialogue",
+   "standing": "standing",
+   "response_to": null,
+   "note": "An arrangement established by both governments; it sets up talks and an incident channel, and states no limit on either side. The White House fact sheet itself was not opened; the sentence in quotation marks is the article's quotation of it. An X post of 23 November (coord-08) refers to 'last week's US-China summit on AI', which suggests the November exchange took place; no press report of it was found. Independent responses found: 5 (AP/PBS; SIPRI, coord-09; War on the Rocks, coord-10; CSIS; The Economist of 17 September, 'Deep mutual distrust will scupper US-China co-operation on AI', Hacker News item 49777026, 3 points); two carded.",
+   "collector_level": "detente",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "detente"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "detente"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A standing dialogue and incident channel set up by both governments; no rule for detente, read as a standing arrangement between the rivals short of a joint limit. An arrangement in operation (agree with 'standing').",
+     "power": "The governments of the two leading states.",
+     "reach": "Trade and national press and several institutes.",
+     "reasoning": "A government fact sheet, quoted.",
+     "corroboration": "The fact sheet as quoted by the article (not opened) and at least two independent accounts (AP on PBS, SIPRI, War on the Rocks)."
+    },
+    {
+     "directness": "A standing dialogue and incident channel set up by both governments, with a next exchange due by November: an arrangement in operation. It states no limit, so detente by plain meaning (no rule written).",
+     "power": "The governments of the two leading states.",
+     "reach": "Technology press here; wire, journal and institute accounts noted.",
+     "reasoning": "A recorded event with the official fact sheet quoted.",
+     "corroboration": "The fact sheet is quoted (not opened) and five independent accounts are noted, two carded."
+    }
+   ]
+  },
+  {
+   "id": "coord-08",
+   "variable": "coord",
+   "level": "race",
+   "source_type": "X",
+   "actor": "@freedomhouse (Freedom House)",
+   "role": "advocacy organisation",
+   "audience": "governments and regulators",
+   "date": "2026-11-23",
+   "url": "https://x.com/freedomhouse/status/2124932492637397019",
+   "claim": "An advocacy group reports that at a US-China meeting on AI in mid-November, China's Commerce Ministry warned the US over chip export controls.",
+   "quote": "At last week's US-China summit on AI, the Chinese Ministry of Commerce warned that if the US continues to utilize its export control authorities to block American chips from landing in China, the CCP will “safeguard its national sovereignty, security and development interests.”",
+   "quote_verbatim": true,
+   "event": "us-china super intelligence dialogue",
+   "standing": "standing",
+   "response_to": "coord-07",
+   "note": "8 likes; the author has 122,486 followers. Verbatim from the post. It is the only item found that says the November exchange was held; it also shows the two sides trading warnings there, which fits 'race' as well. Not confirmed by a press report.",
+   "collector_level": "detente",
+   "score": 5.0,
+   "flags": [
+    "both scorers choose race, the collector detente"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "race"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "race"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "At a November meeting China's Commerce Ministry warned the US over chip controls: the content shown is an exchange of warnings with no joint constraint (race clause); the fact that a meeting was held points to detente.",
+     "power": "An advocacy organisation relaying a ministry.",
+     "reach": "8 likes.",
+     "reasoning": "Quotes a ministry without a source.",
+     "corroboration": "Not confirmed by a press report."
+    },
+    {
+     "directness": "Reports a ministry warning of counter-measures over export controls at the November meeting: the two sides trading warnings, no joint constraint. It is also the only sign the dialogue met, which leans to detente.",
+     "power": "An advocacy organisation relaying the statement.",
+     "reach": "8 likes.",
+     "reasoning": "Quotes a ministry phrase without a source.",
+     "corroboration": "A single post, not confirmed by any press report."
+    }
+   ]
+  },
+  {
+   "id": "coord-09",
+   "variable": "coord",
+   "level": "detente",
+   "source_type": "news and primary pages",
+   "actor": "Stockholm International Peace Research Institute",
+   "role": "independent research institute",
+   "audience": "governments and regulators",
+   "date": "2026-11-05",
+   "url": "https://www.sipri.org/node/8041",
+   "claim": "SIPRI notes that the September summit left the disputes over chips and critical minerals untouched.",
+   "quote": "Both the Chinese and US official summaries of the September 2026 summit indicate that neither side addressed contentious AI-related trade issues that dominated earlier summits, such as US limits on China’s access to semiconductors, advanced chips and computing power, and Chinese limits on exports of critical minerals",
+   "quote_verbatim": true,
+   "event": "us-china super intelligence dialogue",
+   "standing": "standing",
+   "response_to": "coord-07",
+   "note": "Titled 'Building on progress in China–USA talks on AI'; it treats the channel as progress and the export controls as unresolved.",
+   "collector_level": "detente",
+   "score": 7.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "detente"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "detente"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Both official summaries show the summit left the chip and mineral disputes aside while the talks went on: read as detente (dialogue in place, disputes parked, no limit); the unresolved controls also fit the race clause.",
+     "power": "An independent research institute.",
+     "reach": "An institute's commentary; niche.",
+     "reasoning": "Refers to both official summaries, which can be checked.",
+     "corroboration": "An independent account that draws on both governments' summaries."
+    },
+    {
+     "directness": "An institute's analysis that treats the channel as progress while the chip and mineral disputes went unaddressed; read as detente (talks proceed, disputes set aside), though the quote alone also fits 'no joint constraint'.",
+     "power": "An independent research institute.",
+     "reach": "A specialist publication.",
+     "reasoning": "Rests on both governments' official summaries.",
+     "corroboration": "An independent account consistent with the fact sheet in coord-07."
+    }
+   ]
+  },
+  {
+   "id": "coord-10",
+   "variable": "coord",
+   "level": "detente",
+   "source_type": "news and primary pages",
+   "actor": "War on the Rocks, quoting the Chinese readout of the Trump-Xi meeting",
+   "role": "specialist security press; government readout as subject",
+   "audience": "governments and regulators",
+   "date": "2026-11-06",
+   "url": "https://warontherocks.com/can-washington-and-china-build-confidence-around-ai-and-stability/",
+   "claim": "The readout of the leaders' meeting said the two countries can continue their AI dialogue and affirmed that AI must be kept under human control.",
+   "quote": "stated the two countries “can continue their dialogue on AI, exchange views on its risks and benefits, and jointly prevent the misuse and abuse of AI,” and affirmed that “AI must be kept under human control.”",
+   "quote_verbatim": true,
+   "event": "leaders' readout: ai kept under human control",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The nearest thing found to a declared mutual principle; it is a sentence in a readout, with no stated limit or verification. The article says it echoes the 2024 statement on human control over nuclear weapons. The start of the sentence (which side's readout) was not captured; a search summary attributes 'AI must be kept under human control' to the US President.",
+   "collector_level": "detente",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "detente"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "detente"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A leaders' readout that the two countries can continue their AI dialogue and that AI must be kept under human control: a declared common principle with no limit; detente by plain meaning. A statement, so 2.",
+     "power": "The two governments, as the subject of the readout.",
+     "reach": "Specialist security press.",
+     "reasoning": "A quoted readout; which side's readout is not captured.",
+     "corroboration": "A press quotation of a primary text with the attribution unsettled."
+    },
+    {
+     "directness": "A readout sentence that the two 'can continue their dialogue' and that AI 'must be kept under human control': an official declared principle with no limit or verification.",
+     "power": "The leaders' readout, a government text quoted.",
+     "reach": "Specialist security press.",
+     "reasoning": "Quoted official text; which side's readout was not captured.",
+     "corroboration": "A government text quoted by one outlet; a search summary gives a matching attribution."
+    }
+   ]
+  },
+  {
+   "id": "coord-11",
+   "variable": "coord",
+   "level": "treaty",
+   "source_type": "news and primary pages",
+   "actor": "China and 28 other states, reported by The Next Web citing Reuters",
+   "role": "governments; China as convenor",
+   "audience": "governments and regulators",
+   "date": "2026-07-16",
+   "url": "https://thenextweb.com/news/china-world-ai-cooperation-organization-waico-signed",
+   "claim": "Twenty-nine countries signed an agreement in July 2026 to found a World AI Cooperation Organization based in Shanghai; the United States is not among the members named.",
+   "quote": "Twenty-nine countries signed an agreement on 16 July to establish the World AI Cooperation Organization (WAICO), Reuters reported . China says the intergovernmental body aims to promote international cooperation and global governance in AI.",
+   "quote_verbatim": true,
+   "event": "world ai cooperation organization founded",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "A treaty that founds an organisation, signed; entry into force was not found, and it sets no constraint on development. The members named are 'Russia, Belarus, Serbia, Cuba, Brazil, and Venezuela, along with 10 African and 12 Asian countries', so it is one bloc's body, and the US 'pick sides' letter (coord-03) is aimed at it. The only item found for 'treaty'; the Council of Europe convention of 2024 was found only in 2024 sources, with no evidence of entry into force or US ratification. Responses found: 1 (China's foreign ministry page, not opened).",
+   "collector_level": "treaty",
+   "score": 8.5,
+   "flags": [
+    "totals differ by 3"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "treaty"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "treaty"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A signed agreement founding an intergovernmental AI body; no rule for treaty, read by the plain meaning of the name. It is signed, not shown in force, sets no constraint and excludes the United States, so it is weak support: 1.",
+     "power": "29 states with one principal state as convenor; they decide part of it.",
+     "reach": "Trade press citing a wire.",
+     "reasoning": "A recorded signing, second-hand.",
+     "corroboration": "A press report citing Reuters; the ministry page was not opened."
+    },
+    {
+     "directness": "A founding agreement signed by 29 states: treaty in form, but not shown in force, without the United States and with no constraint on development, so direction only (agree with 'proposed'). It could equally be read as bloc-building, that is race.",
+     "power": "One bloc of states; not the principal states jointly.",
+     "reach": "Wire report carried by technology press.",
+     "reasoning": "A recorded signing with members named.",
+     "corroboration": "A wire report relayed; the convenor's own page noted, not opened."
+    }
+   ]
+  },
+  {
+   "id": "opinion-01",
+   "variable": "opinion",
+   "level": "pro",
+   "source_type": "news and primary pages",
+   "actor": "Gallup, survey of 37 countries",
+   "role": "polling organisation",
+   "audience": "the general public",
+   "date": "2026-09-22",
+   "url": "https://news.gallup.com/poll/714593/optimism-globally-widespread-despite-uneven.aspx",
+   "claim": "In 25 of 37 countries surveyed, majorities of adults who are aware of AI expect it to improve their daily lives.",
+   "quote": "In 25 of the 37 countries surveyed, majorities of AI-aware adults expect AI to improve their daily lives. In 32 countries, optimists outnumber pessimists. Views of AI’s impact on the country are somewhat less positive: Optimists outnumber pessimists in 29 countries, but they only constitute an absolute majority in 18.",
+   "quote_verbatim": true,
+   "event": "gallup global poll on ai optimism",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Covers only adults aware of AI, and many countries; the leading states' publics differ (China 93% positive per the same page; US polls are carded under 'mixed' and 'backlash'). The date is the first date printed on the page. Independent responses found: 1 (press report, opinion-02).",
+   "collector_level": "pro",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "pro"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "pro"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Majorities of AI-aware adults in 25 of 37 countries expect AI to improve their lives; no rule for pro, read as majority optimism. A measured condition of 2026.",
+     "power": "A polling organisation measures; it does not decide.",
+     "reach": "A major pollster with national press pickup.",
+     "reasoning": "Survey data across 37 countries.",
+     "corroboration": "A verbatim primary page and one press report."
+    },
+    {
+     "directness": "A measured condition: majorities expect AI to improve daily life in 25 of 37 countries. Only AI-aware adults, and optimists are an absolute majority on national impact in 18.",
+     "power": "A polling organisation.",
+     "reach": "A major pollster, reported in national press.",
+     "reasoning": "Survey data.",
+     "corroboration": "Verbatim primary page and one press report."
+    }
+   ]
+  },
+  {
+   "id": "opinion-02",
+   "variable": "opinion",
+   "level": "pro",
+   "source_type": "news and primary pages",
+   "actor": "The Star (Malaysia)",
+   "role": "national press",
+   "audience": "the general public",
+   "date": "2026-09-24",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/09/24/many-countries-are-optimistic-about-ai-poll-finds",
+   "claim": "A national newspaper reported the poll under the headline that many countries are optimistic about AI.",
+   "quote": "Many countries are optimistic about AI, poll finds",
+   "quote_verbatim": true,
+   "event": "gallup global poll on ai optimism",
+   "standing": "standing",
+   "response_to": "opinion-01",
+   "note": "The quote is the page title; the body was fetched but not read in detail, and that it reports the Gallup poll is inferred from the date and subject.",
+   "collector_level": "pro",
+   "score": 6.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "pro"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "pro"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A headline that many countries are optimistic about AI; a relay of the poll.",
+     "power": "National press.",
+     "reach": "A national newspaper.",
+     "reasoning": "A title only.",
+     "corroboration": "Repeats the same poll; the link to it is inferred."
+    },
+    {
+     "directness": "A headline reporting the same poll.",
+     "power": "National press.",
+     "reach": "A national newspaper.",
+     "reasoning": "Title only.",
+     "corroboration": "Repeats the Gallup poll; the link to it is inferred."
+    }
+   ]
+  },
+  {
+   "id": "opinion-03",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "CBS News poll",
+   "role": "national broadcaster's poll",
+   "audience": "the general public",
+   "date": "2026-09-18",
+   "url": "https://www.cbsnews.com/news/will-a-i-harm-humans-opinion-poll/",
+   "claim": "A national poll finds Americans more pessimistic than optimistic about AI, wanting to slow development but not to stop it.",
+   "quote": "There is optimism on some fronts — but pessimism outweighs it today. Most Americans do worry AI models will act on their own to harm people, and even more that models will be used by people to harm others. Yet Americans do not want to stop AI altogether, because most do think the U.S. needs to develop AI to be competitive, and must do so faster than China.",
+   "quote_verbatim": true,
+   "event": "cbs news poll on slowing ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Headline: 'CBS News poll finds Americans want to slow development but not stop it'. 'Slow' is a demand for restriction of a kind, so the poll sits on the line between 'mixed' and 'backlash'. Responses found: 0 carded.",
+   "collector_level": "mixed",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Pessimism outweighs optimism and people want to slow but not stop AI, while wanting to outpace China: applied 'concern without an organised majority demand for restriction -> mixed'; 'slow' is a wish in a poll, not an organised demand.",
+     "power": "A broadcaster's poll.",
+     "reach": "A national broadcaster.",
+     "reasoning": "Poll data.",
+     "corroboration": "A verbatim primary page; no response carded."
+    },
+    {
+     "directness": "A measured condition: pessimism outweighs optimism, most want to slow and not to stop. Read as mixed because the majority wish is not 'organised'; 'slow' is a restriction, so it sits on the line with backlash.",
+     "power": "A broadcaster's poll.",
+     "reach": "A national broadcaster.",
+     "reasoning": "Survey data.",
+     "corroboration": "Verbatim primary page; no responses carded."
+    }
+   ]
+  },
+  {
+   "id": "opinion-04",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "Pew Research Center, survey of 36 countries",
+   "role": "polling organisation",
+   "audience": "the general public",
+   "date": "2026-09-17",
+   "url": "https://pewresearch.org/global/2026/09/17/globally-more-people-expect-ai-to-cause-job-loss-than-growth",
+   "claim": "Across 37 countries a median of 37% are more concerned than excited about AI and 41% are equally concerned and excited.",
+   "quote": "Across 37 countries, a 37% median are more concerned than excited, while a 41% median are equally concerned and excited. This dual sense of concern and excitement is the most common sentiment in around half of the countries surveyed.",
+   "quote_verbatim": true,
+   "event": "pew global poll on concern and excitement",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Fieldwork 8 February to 13 May 2026. The page says both '37 countries' and '36 countries' in different places. Responses found: 0 carded.",
+   "collector_level": "mixed",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A 37% median more concerned than excited and 41% equally both: concern without a majority demand (mixed clause); measured in 2026.",
+     "power": "A polling organisation.",
+     "reach": "A major pollster.",
+     "reasoning": "Survey data.",
+     "corroboration": "A verbatim primary page; no response carded."
+    },
+    {
+     "directness": "A measured condition: 37% more concerned, 41% equally concerned and excited: concern without a majority demand.",
+     "power": "A polling organisation.",
+     "reach": "A major international pollster.",
+     "reasoning": "Survey data from 36 or 37 countries.",
+     "corroboration": "Verbatim primary page; no responses carded."
+    }
+   ]
+  },
+  {
+   "id": "opinion-05",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "Bentley University and Gallup",
+   "role": "polling organisation",
+   "audience": "the general public",
+   "date": "2026-07-28",
+   "url": "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+   "claim": "A narrow majority of Americans say AI does equal amounts of harm and good; 39% say more harm, up from 31%, and 9% say more good.",
+   "quote": "The percentage of Americans who believe AI does more harm than good has increased from 31% in 2025 to 39% in 2026, nearly matching the 40% recorded in 2023. At the same time, a somewhat smaller majority of U.S. adults (52%) than in the past say AI does equal amounts of harm and good, while the percentage who believe AI does more good than harm has fallen slightly, to 9%.",
+   "quote_verbatim": true,
+   "event": "bentley-gallup poll on harm and good",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The date is the first date printed on the page. Responses found: 0 carded.",
+   "collector_level": "mixed",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "52% say equal harm and good, 39% more harm, 9% more good: concern rising without a majority demand (mixed clause).",
+     "power": "A polling organisation.",
+     "reach": "A major pollster.",
+     "reasoning": "Survey data with a trend.",
+     "corroboration": "A verbatim primary page; no response carded."
+    },
+    {
+     "directness": "A measured condition: 52% say equal harm and good, 39% more harm, 9% more good.",
+     "power": "A polling organisation.",
+     "reach": "A major pollster.",
+     "reasoning": "Survey data with a year-on-year series.",
+     "corroboration": "Verbatim primary page; no responses carded."
+    }
+   ]
+  },
+  {
+   "id": "opinion-06",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "Pew Research Center, survey of US adults",
+   "role": "polling organisation",
+   "audience": "the general public",
+   "date": "2026-06-17",
+   "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/",
+   "claim": "Americans use AI more and remain deeply sceptical: more expect a negative than a positive effect on society, and majorities think it is advancing too quickly.",
+   "quote": "But Americans —including younger adults— are deeply skeptical of AI. More adults predict that AI will have a negative rather than positive impact on them and on society. And majorities think AI is advancing too quickly and will put their personal information at risk.",
+   "quote_verbatim": true,
+   "event": "pew poll of americans on ai",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Fieldwork 17 to 23 February 2026. Concern, with no question on halting development. Independent responses found: 1 (TechCrunch report on Hacker News, opinion-07).",
+   "collector_level": "mixed",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Deep scepticism and majorities saying AI advances too quickly, with no question on restriction: mixed clause.",
+     "power": "A polling organisation.",
+     "reach": "A major pollster.",
+     "reasoning": "Survey data.",
+     "corroboration": "A verbatim primary page and one press response."
+    },
+    {
+     "directness": "A measured condition: more expect harm than good and majorities think AI advances too quickly; concern, with no question on restriction. Fieldwork of February.",
+     "power": "A polling organisation.",
+     "reach": "A major pollster; discussed at length on Hacker News.",
+     "reasoning": "Survey data.",
+     "corroboration": "Verbatim primary page and one response (opinion-07)."
+    }
+   ]
+  },
+  {
+   "id": "opinion-07",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "Hacker News",
+   "actor": "TechCrunch, submitted to Hacker News",
+   "role": "trade press; practitioner forum",
+   "audience": "the AI industry",
+   "date": "2026-06-17",
+   "url": "https://news.ycombinator.com/item?id=48573332",
+   "claim": "The poll's finding that 16% of Americans expect a positive effect on society drew a large discussion among practitioners.",
+   "quote": "Only 16 Percent of Americans Think AI Will Have a Positive Impact on Society",
+   "quote_verbatim": true,
+   "event": "pew poll of americans on ai",
+   "standing": "standing",
+   "response_to": "opinion-06",
+   "note": "The quote is the story title from the Hacker News API: 399 points, 502 comments. The TechCrunch page returned 404.",
+   "collector_level": "mixed",
+   "score": 7.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "mixed"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A headline that 16% expect a positive effect on society: concern (mixed clause); a relay of the poll.",
+     "power": "Trade press and a forum.",
+     "reach": "399 Hacker News points.",
+     "reasoning": "A title carrying one figure from the carded poll.",
+     "corroboration": "Repeats the Pew poll; the article returned 404."
+    },
+    {
+     "directness": "A headline reporting the same poll (16% expect a positive effect).",
+     "power": "Trade press on a practitioner forum.",
+     "reach": "399 Hacker News points.",
+     "reasoning": "A title with one figure; the article returned 404.",
+     "corroboration": "Repeats the Pew poll."
+    }
+   ]
+  },
+  {
+   "id": "opinion-08",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "Quinnipiac University poll, reported by XenoSpectrum",
+   "role": "university polling institute; technology news site as source",
+   "audience": "the general public",
+   "date": "2026-09-30",
+   "url": "https://xenospectrum.com/en/quinnipiac-ai-safety-development-poll/",
+   "claim": "In a national poll, 77% of US adults said development of powerful AI should be slowed or paused until its safety can be assessed.",
+   "quote": "77% of Americans Back Slowing or Pausing Powerful AI Until Safety Can Be Assessed, Poll Finds",
+   "quote_verbatim": true,
+   "event": "majorities for slowing or pausing ai in national polls",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The quote is the article title; the poll release (poll.qu.edu) was opened but the passage was not located. The 77% adds 'pause' and 'slow down': by the article's table 'pause' alone ranges from 20% (65 and older) to 42% (18 to 34), so there is no majority for pausing in any age group. Poll of 24 to 27 September, released 30 September. Independent polls on the same question: 4 (Data for Progress, opinion-09; AP-NORC, opinion-10; Politico/Public First 48% for a pause and Just Capital 72% for 'pausing or slowing', from search summaries, not opened).",
+   "collector_level": "backlash",
+   "score": 9.0,
+   "flags": [
+    "both scorers choose mixed, the collector backlash"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "77% back slowing or pausing powerful AI until safety is assessed: a majority wish for restriction in a poll, but not organised, and no age group has a majority for a pause; applied the word 'organised' in the mixed clause. It sits on the line with backlash.",
+     "power": "A university poll.",
+     "reach": "A technology news site.",
+     "reasoning": "Poll figures from an article's title and table; the passage was not located in the release.",
+     "corroboration": "Other national polls on the same question point the same way; the primary passage was not verified."
+    },
+    {
+     "directness": "A measured condition: 77% for slowing or pausing, but 'pause' alone is 20 to 42% by age group. Read as mixed: a majority wish for restriction that is not 'organised' and not for a halt; it sits on the line with backlash.",
+     "power": "A university polling institute.",
+     "reach": "A technology news site.",
+     "reasoning": "Poll figures taken from an article title and table; the passage was not found in the release.",
+     "corroboration": "The release was opened without locating the passage; independent polls (opinion-09, opinion-10 and two in summaries) show similar majorities."
+    }
+   ]
+  },
+  {
+   "id": "opinion-09",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "news and primary pages",
+   "actor": "Data for Progress poll, reported by Common Dreams",
+   "role": "polling firm; advocacy news site as source",
+   "audience": "the general public",
+   "date": "2026-09-10",
+   "url": "https://www.commondreams.org/news/sanders-casar-ai-bill-poll",
+   "claim": "68% of likely voters said they would support a bill to pause advanced AI development for a time and ban superintelligence.",
+   "quote": "68% of them said they would support the proposal to temporarily pause advanced AI development and permanently prohibit the development of superintelligent programs, while just 25% said they'd oppose it.",
+   "quote_verbatim": true,
+   "event": "majorities for slowing or pausing ai in national polls",
+   "standing": "standing",
+   "response_to": "opinion-08",
+   "note": "A majority for a halt, the first half of the 'backlash' definition in the ontology. Reported by an advocacy site; the pollster's page was not opened; a search summary says the poll did not name the bill. The bill (Sanders and Casar, September) is itself a response: Hacker News item 49553463, 62 points, 83 comments.",
+   "collector_level": "backlash",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "backlash"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "68% of likely voters would support a bill to pause advanced AI and ban superintelligence: a majority for a halt attached to a bill in the legislature, which I read as an organised majority demand (backlash).",
+     "power": "A polling firm.",
+     "reach": "An advocacy news site.",
+     "reasoning": "A poll figure reported second-hand; the pollster's page was not opened.",
+     "corroboration": "A press report of the poll; another poll in the notes gives 48% for a pause."
+    },
+    {
+     "directness": "A measured condition: 68% of likely voters back a bill to pause advanced AI and ban superintelligence: a majority for a halt, tied to a bill in Congress, which I read as past the 'organised majority demand' line.",
+     "power": "A polling firm.",
+     "reach": "An advocacy news site.",
+     "reasoning": "Poll figures reported second-hand; the question did not name the bill.",
+     "corroboration": "An advocacy site's report, pollster's page not opened; other polls put support for a pause lower (48%, and 20 to 42%)."
+    }
+   ]
+  },
+  {
+   "id": "opinion-10",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "AP-NORC poll, carried by KSAT",
+   "role": "wire service and university polling centre",
+   "audience": "the general public",
+   "date": "2026-10-08",
+   "url": "https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/",
+   "claim": "64% of Americans think AI is developing too fast.",
+   "quote": "A new poll from The Associated Press-NORC Center for Public Affairs Research finds that most Americans, 64%, think AI is developing “too fast,” while 27% say its development has been “about right” and only 8% say it's moving “too slow.”",
+   "quote_verbatim": true,
+   "event": "majorities for slowing or pausing ai in national polls",
+   "standing": "standing",
+   "response_to": "opinion-08",
+   "note": "'Too fast' is concern, not a demand to halt, so this response fits 'mixed' as well. Poll of 2,140 adults, 24 to 28 September. Relayed on X on 25 and 27 November (@MTSlive, 38 likes; @NewsHour, 11 likes).",
+   "collector_level": "backlash",
+   "score": 11.0,
+   "flags": [
+    "both scorers choose mixed, the collector backlash"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "64% say AI is developing too fast: concern, not a demand for restriction (mixed clause).",
+     "power": "A wire service and polling centre.",
+     "reach": "A wire report in national press.",
+     "reasoning": "Poll data with sample and dates.",
+     "corroboration": "The sponsor's own report, relayed by others."
+    },
+    {
+     "directness": "A measured condition: 64% say AI is developing too fast: concern, not a demand to restrict.",
+     "power": "A wire service and university polling centre.",
+     "reach": "A wire report in national and local press.",
+     "reasoning": "Survey data with sample and dates.",
+     "corroboration": "A verbatim wire report of the poll; other polls agree on the direction."
+    }
+   ]
+  },
+  {
+   "id": "opinion-11",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "news and primary pages",
+   "actor": "Voters in 41 local ballot measures in 10 US states, reported by Venable LLP",
+   "role": "local electorates; law firm as source",
+   "audience": "governments and regulators",
+   "date": "2026-11-04",
+   "url": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions",
+   "claim": "On 3 November 2026 voters in 10 states decided 41 local measures on data centres, and almost all went against data-centre development.",
+   "quote": "voters in 10 states decided 41 local ballot measures on data center development. These results almost unanimously skewed against data center development.",
+   "quote_verbatim": true,
+   "event": "data-centre ballot measures of 3 november",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Electoral mobilisation, the second half of the 'backlash' definition, but local and about data centres, not about halting AI development. Counts differ by tracker (38 of 41; 44 passed per a Stateline summary; not opened). Independent responses found: many (Stateline, Fast Company, Fox Business, Ballotpedia, Anadolu); two carded.",
+   "collector_level": "backlash",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "backlash"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "41 local ballot measures, almost all decided against data-centre development: an organised majority demand for restriction expressed at the ballot (backlash), though local and about data centres, not AI development. Votes taken, with effect.",
+     "power": "Local electorates decide their own localities.",
+     "reach": "National press coverage named in the note.",
+     "reasoning": "A recorded electoral event.",
+     "corroboration": "Many independent accounts; no official results on the card."
+    },
+    {
+     "directness": "Votes cast on 41 local measures, almost all against data centres: an organised majority demand for restriction, carried at the ballot. Local, and about data centres, not AI development.",
+     "power": "Local electorates, each deciding its own area.",
+     "reach": "Many national outlets noted.",
+     "reasoning": "Recorded election results, with counts that differ a little by tracker.",
+     "corroboration": "A law firm's summary and many press accounts; no official results page seen."
+    }
+   ]
+  },
+  {
+   "id": "opinion-12",
+   "variable": "opinion",
+   "level": "mixed",
+   "source_type": "news and primary pages",
+   "actor": "Industrial Info Resources",
+   "role": "industry intelligence firm",
+   "audience": "the AI industry",
+   "date": "2026-11-10",
+   "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/data-center-ballot-measures-pass-by-wide-margins-in-dozens-of-communities--364689",
+   "claim": "An industry analyst reads the ballot results as strong local resistance in small communities, with no state-wide or national measure on the ballot.",
+   "quote": "The local results are best read as strong, place-specific NIMBY (\"Not in My Backyard\") resistance in communities where the issue was salient enough to reach the ballot, typically in smaller and rural communities.",
+   "quote_verbatim": true,
+   "event": "data-centre ballot measures of 3 november",
+   "standing": "standing",
+   "response_to": "opinion-11",
+   "note": "A response to opinion-11 that reads the same event as short of a national turn; carded at 'mixed'. The same page: voters 'turned decisively against data centers , voting to either pause, impede or ban them by 3-to-1 or 4-to-1 margins'.",
+   "collector_level": "mixed",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "mixed"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "mixed"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Reads the same results as place-specific resistance in small communities, with nothing state-wide or national: short of an organised majority demand (mixed clause); an interpretation of a recorded event, not a measurement.",
+     "power": "An industry intelligence firm.",
+     "reach": "An industry news page.",
+     "reasoning": "An argument from the results, which can be checked.",
+     "corroboration": "One firm's reading; the results beneath it are confirmed elsewhere."
+    },
+    {
+     "directness": "An analyst's reading of the votes as place-specific resistance with no state or national measure: an interpretation, short of a national turn.",
+     "power": "An industry intelligence firm.",
+     "reach": "Trade publication.",
+     "reasoning": "An argument citing the margins and the places.",
+     "corroboration": "One reading of the event in opinion-11, same underlying results."
+    }
+   ]
+  },
+  {
+   "id": "opinion-13",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "X",
+   "actor": "@MTSlive",
+   "role": "technology commentary account",
+   "audience": "the general public",
+   "date": "2026-11-25",
+   "url": "https://x.com/MTSlive/status/2125386918548697527",
+   "claim": "A commentary account links the polls, the ballot results, the Sanders bill and protests in San Francisco as one movement.",
+   "quote": "Voters have rejected all but one of more than 40 data center proposals",
+   "quote_verbatim": true,
+   "event": "data-centre ballot measures of 3 november",
+   "standing": "standing",
+   "response_to": "opinion-11",
+   "note": "38 likes; the author has 597,400 followers. Verbatim from the post, which also says 'Protests have mostly stayed in San Francisco, from a July march between OpenAI, Anthropic and Google to a hunger strike outside Anthropic's HQ this month'; those protests were not confirmed by a search.",
+   "collector_level": "backlash",
+   "score": 5.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "backlash"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Says voters rejected all but one of more than 40 data-centre proposals and links it with polls, a bill and protests (backlash); a relay.",
+     "power": "A commentary account.",
+     "reach": "38 likes.",
+     "reasoning": "Facts asserted without sources; the protests were not confirmed.",
+     "corroboration": "Repeats the ballot results reported elsewhere."
+    },
+    {
+     "directness": "A relayed claim that voters rejected all but one of 40-odd proposals, linked to a wider movement.",
+     "power": "A commentary account.",
+     "reach": "38 likes.",
+     "reasoning": "An assertion with a count; the protests it mentions were not confirmed.",
+     "corroboration": "Repeats the ballot results reported in opinion-11."
+    }
+   ]
+  },
+  {
+   "id": "opinion-14",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "news and primary pages",
+   "actor": "Protesters in Edinburgh, reported by BBC News",
+   "role": "street demonstration; public broadcaster as source",
+   "audience": "the general public",
+   "date": "2026-11-14",
+   "url": "https://www.bbc.co.uk/news/articles/c8n50w445zgpo",
+   "claim": "Thousands marched in Edinburgh on 14 November 2026 against large AI data centres, as part of protests across Europe.",
+   "quote": "Thousands of people have joined a protest in Edinburgh against the building of large-scale AI data centres.",
+   "quote_verbatim": true,
+   "event": "edinburgh march against ai data centres",
+   "standing": "ended",
+   "response_to": null,
+   "note": "A single march; the article says it 'is part of a wave of protests across Europe'. Against data centres, not for halting AI development, and outside the leading states. Hacker News item 50499627, 8 points; an anti-AI protest in Montreal on 18 September has 53 points and 87 comments (item 49755162). Independent responses found: 1 (the Hacker News item), not carded.",
+   "collector_level": "backlash",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "backlash"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Thousands marching against AI data centres: organised resistance, read as backlash by the plain meaning of the level, though not a majority, not about AI development and outside the leading states. A single march that has ended, so 1.",
+     "power": "Protesters; a voice.",
+     "reach": "A national public broadcaster.",
+     "reasoning": "A recorded event.",
+     "corroboration": "One broadcaster's report; the forum item is the same article."
+    },
+    {
+     "directness": "A single march of thousands that has ended: organised demand for restriction, with no majority shown, so direction only (agree with 'ended'). By the 'majority' wording it could be read as mixed.",
+     "power": "Protesters: an advocacy voice.",
+     "reach": "A national public broadcaster.",
+     "reasoning": "A recorded event.",
+     "corroboration": "One broadcaster's report; the Hacker News item is of the same report."
+    }
+   ]
+  },
+  {
+   "id": "opinion-15",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "industry actions",
+   "actor": "Governor of New York",
+   "role": "state government",
+   "audience": "governments and regulators",
+   "date": "2026-07-14",
+   "url": "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
+   "claim": "New York's governor ordered a pause of up to one year on state environmental permits for new hyperscale data centres, the first state-wide moratorium.",
+   "quote": "Governor Kathy Hochul today signed an Executive Order to create the nation’s first moratorium on new hyperscale data centers, establishing the strongest standards for data center development and creating a blueprint to support localities. The Governor is temporarily pausing State environmental permits for up to one year",
+   "quote_verbatim": true,
+   "event": "new york moratorium on hyperscale data centres",
+   "standing": "standing",
+   "response_to": null,
+   "note": "An order in force (up to one year from 14 July 2026); the governor was re-elected on 3 November per a search summary. A government act that answers public pressure, about data centres and not about AI development. Independent responses found: many press reports (Reuters, Axios, Inside Climate News, Route Fifty); one carded.",
+   "collector_level": "backlash",
+   "score": 13.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "backlash"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An executive order pausing state permits for new hyperscale data centres, in force for up to a year from July: a government act answering public pressure, taken as indirect evidence of backlash; it is about data centres, not AI development.",
+     "power": "A state government.",
+     "reach": "National press; 161 Hacker News points.",
+     "reasoning": "An official release describing a signed order.",
+     "corroboration": "The governor's own release and many independent press accounts (Reuters, Axios and others)."
+    },
+    {
+     "directness": "An executive order in force pausing state permits for up to a year from July 2026: a restriction enacted in answer to public pressure. About data centres, and a governor's act rather than a measure of opinion.",
+     "power": "A state government.",
+     "reach": "Wire and national press; 161 Hacker News points.",
+     "reasoning": "A legal act quoted from the governor's page.",
+     "corroboration": "Verbatim primary page, with many press reports and a carded response."
+    }
+   ]
+  },
+  {
+   "id": "opinion-16",
+   "variable": "opinion",
+   "level": "backlash",
+   "source_type": "Hacker News",
+   "actor": "Reuters, submitted to Hacker News",
+   "role": "wire service; practitioner forum",
+   "audience": "the AI industry",
+   "date": "2026-07-14",
+   "url": "https://news.ycombinator.com/item?id=48907296",
+   "claim": "The moratorium was widely discussed among practitioners.",
+   "quote": "New York becomes the first state to impose a data center moratorium",
+   "quote_verbatim": true,
+   "event": "new york moratorium on hyperscale data centres",
+   "standing": "standing",
+   "response_to": "opinion-15",
+   "note": "The quote is the story title from the Hacker News API: 161 points, 233 comments. The Reuters article was not opened.",
+   "collector_level": "backlash",
+   "score": 7.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "backlash"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "backlash"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The title reports the moratorium (backlash as for opinion-15); a relay.",
+     "power": "A wire service and a forum.",
+     "reach": "161 Hacker News points.",
+     "reasoning": "A title only.",
+     "corroboration": "A title-only source for an event confirmed by the primary release."
+    },
+    {
+     "directness": "A wire headline reporting the same moratorium.",
+     "power": "A wire service on a practitioner forum.",
+     "reach": "161 Hacker News points, 233 comments.",
+     "reasoning": "Title only.",
+     "corroboration": "An independent wire account of the order in opinion-15; title only."
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "energy_slack-03",
+  "energy_slack-06",
+  "energy_slack-12",
+  "energy_slack-14",
+  "dependence-08",
+  "dependence-09",
+  "dependence-10",
+  "dependence-11",
+  "dependence-12",
+  "dependence-13",
+  "coord-02",
+  "coord-08",
+  "coord-11",
+  "opinion-08",
+  "opinion-10"
+ ]
+}
