@@ -1,0 +1,384 @@
+{
+ "queries": [
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "open source LLM",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "410 stories; top by points among the 12 kept: InternLM – new open source 7B LLM (308 pts, 2023-07-06); DeepSeek v2.5 – open-source LLM comparable to GPT-4, but 95% less expensive (193 pts, 2024-10-30); How long can open-source LLMs truly promise on context length? (189 pts, 2023-06-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "open weights model",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "25 stories; top by points among the 12 kept: Banning open weight models would be a disaster (244 pts, 2024-04-02); Nvidia releases NVLM 1.0 72B open weight model (167 pts, 2024-10-02); OpenAI's comment to the NTIA on open model weights (108 pts, 2024-04-01)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "query": "DeepSeek R1",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "144 stories; top by points among the 12 kept: DeepSeek-R1 (1843 pts, 2025-01-20); DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL (1351 pts, 2025-01-25); Promising results from DeepSeek R1 for code (979 pts, 2025-01-28)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "agi",
+   "query": "open source AGI",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "204 stories; top by points among the 12 kept: Meta is developing open source AGI, says Zuckerberg (27 pts, 2024-01-18); Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI and the Future of AI [video] (14 pts, 2024-03-07); Show HN: Extrapolate – Open-Source AI Aging App (5 pts, 2023-01-20)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "si1",
+   "query": "open source superintelligence",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "si2",
+   "query": "open model recursive self-improvement",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "all",
+   "query": "uncensored",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "82 stories; top by points among the 12 kept: Run Llama 2 uncensored locally (722 pts, 2023-08-02); Uncensored Models (382 pts, 2023-05-15); Run Llama 2 uncensored locally (109 pts, 2024-02-17)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "all",
+   "query": "open source model safety",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "1 stories; top by points among the 12 kept: Roblox Open Sources Real-Time Voice Safety Model (148 pts, 2024-07-08)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "query": "Llama Guard",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "6 stories; top by points among the 12 kept: Using LLaMA Guard to Moderate ChatGPT (8 pts, 2023-12-09); Exploring Llama Guard on Cloudflare Workers AI (4 pts, 2024-02-07); Llama Guard 3-1B-INT4: Compact and Efficient Safeguard for Human-AI Conversation (2 pts, 2024-11-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "query": "abliteration",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "12 stories; top by points among the 12 kept: Uncensor any LLM with abliteration (586 pts, 2024-06-13); Show HN: I Created ErisForge, a Python Library for Abliteration of LLMs (140 pts, 2025-01-27); Diet impacts metabolic disease via gut microbiota alterations (19 pts, 2024-07-31)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "all",
+   "query": "open source AI agent",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "72 stories; top by points among the 12 kept: Launch HN: Skyvern (YC S23) – open-source AI agent for browser automations (327 pts, 2024-10-24); Goose: An open-source, extensible AI agent that goes beyond code suggestions (249 pts, 2025-01-30); Show HN: Rivet – open-source AI Agent dev env with real-world applications (176 pts, 2023-09-08)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "all",
+   "query": "self-replicating AI",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "3 stories; top by points among the 12 kept: Self-Replicating AI (lab experiments) (3 pts, 2025-01-29); Frontier AI systems have surpassed the self-replicating red line (1 pts, 2024-12-28); Frontier AI systems have surpassed the self-replicating red line (1 pts, 2025-01-24)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "none",
+   "query": "AI incident database",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "3 stories; top by points among the 12 kept: AI Incident Database (187 pts, 2023-04-19); AI Incident Database (2 pts, 2023-04-14); AI Incident Database (2 pts, 2023-03-06)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "partial",
+   "query": "AI agent takes control",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "majority",
+   "query": "AI controls infrastructure",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "total",
+   "query": "AI takeover",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "46 stories; top by points among the 12 kept: AI Can't Take over Everyone's Jobs Soon (If Ever) (46 pts, 2023-04-10); Duolingo's Layoff: AI Takeover, Impacting Human Translators (19 pts, 2023-12-31); New Claude AI can take over your computer (12 pts, 2024-10-23)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "all",
+   "query": "open source AI regulation",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "2 stories; top by points among the 12 kept: EU's AI Act could exclude open-source models from regulation (7 pts, 2023-12-07); A transparent AI future: a call for less regulation on open-source AI in Europe (3 pts, 2023-09-21)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "all",
+   "query": "open weights",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "44 stories; top by points among the 12 kept: Banning open weight models would be a disaster (244 pts, 2024-04-02); Nvidia releases NVLM 1.0 72B open weight model (167 pts, 2024-10-02); OpenAI's comment to the NTIA on open model weights (108 pts, 2024-04-01)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "query": "open source exemption AI Act",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "query": "ban open source AI",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "Llama 3",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "480 stories; top by points among the 12 kept: Meta Llama 3 (2199 pts, 2024-04-18); Llama3 implemented from scratch (1041 pts, 2024-05-19); Llama 3.2: Revolutionizing edge AI and vision with open, customizable models (924 pts, 2024-09-25)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "query": "abliterated",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "5 stories; top by points among the 12 kept: Uncensor any LLM with abliteration (586 pts, 2024-06-13); Show HN: I Created ErisForge, a Python Library for Abliteration of LLMs (140 pts, 2025-01-27); Uncensor Any LLM with Abliteration (5 pts, 2024-06-07)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "query": "DeepSeek ban",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "2 stories; top by points among the 12 kept: U.S. Navy bans use of DeepSeek due to 'security and ethical concerns' (16 pts, 2025-01-29); Deutsche Bank has published a bunch of memes about DeepSeek (2 pts, 2025-01-31)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "query": "Hugging Face China",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "0 stories; top by points among the 12 kept: nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "query": "jailbreak Llama",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "4 stories; top by points among the 12 kept: A Trivial Llama 3 Jailbreak (70 pts, 2024-04-20); Ask HN: Do any jailbreak prompts exist for LLaMa 2? (9 pts, 2023-07-26); Jailbreak ALERT,Llama-3-405B: LIBERATED (7 pts, 2024-07-24)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_control",
+   "level": "partial",
+   "query": "Truth Terminal",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "1 stories; top by points among the 12 kept: Free Truth Terminal (Tweet) (1 pts, 2024-10-15)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "all",
+   "query": "SB 1047",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "45 stories; top by points among the 12 kept: Gavin Newsom vetoes SB 1047 (778 pts, 2024-09-29); SB-1047 will stifle open-source AI and decrease safety (225 pts, 2024-04-29); Call-to-Action on SB 1047 – Frontier Artificial Intelligence Models Act (148 pts, 2024-04-28)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "Qwen",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "993 stories; top by points among the 12 kept: Qwen2.5-1M: Deploy your own Qwen with context length up to 1M tokens (307 pts, 2025-01-26); Qwen2 LLM Released (261 pts, 2024-06-06); Trying out QvQ – Qwen's new visual reasoning model (236 pts, 2024-12-24)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "query": "Italy DeepSeek",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "4 stories; Italy's privacy regulator goes after DeepSeek (40 pts, 2025-01-29); Italy's regulator blocks Chinese AI app DeepSeek on data protection (6 pts, 2025-01-31); the same (3 pts); DeepSeek's app becomes unavailable on Apple's and Google's app stores in Italy (2 pts, 2025-01-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "query": "AI diffusion",
+   "window": "2023-01-01 to 2025-01-31 (created_at_i > 1672531200 and <= 1738367999)",
+   "returned": "99 stories, nearly all about image diffusion models; the one on the export rule: Nvidia Statement on the Biden Administration's Misguided 'AI Diffusion' Rule (29 pts, 2025-01-13)"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "most capable open-weight AI model January 2025 compared with closed models",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "Epoch AI pages on open and closed models (the report of November 2024 opened and carded); later commentary (2026) dropped. Pointer to DeepSeek-R1 as the model of the month"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_cap",
+   "level": "all",
+   "query": "how far behind are open models than closed models months lag report 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "Epoch AI 'How far behind are open models?' (4 November 2024; carded); later posts on the gap dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_cap",
+   "level": "sub_agi",
+   "query": "DeepSeek-R1 open weights MIT licence benchmark performance comparable OpenAI o1 January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "DeepSeek release note of 20 January 2025 (opened, carded); TechCrunch, VentureBeat, Computerworld and The Batch reports of the release (not opened)"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_cap",
+   "level": "agi",
+   "query": "open-source model \"AGI\" achieved claim DeepSeek Llama January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "no claim that open weights had reached general intelligence; statements of the goal only (Meta, DeepSeek); a South China Morning Post article could not be opened (403)"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_cap",
+   "level": "si1 and si2",
+   "query": "open-weight model superintelligence superhuman research automation claim 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "nothing dated inside the window; all results are from late 2025 and 2026 and were dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_mode",
+   "level": "all",
+   "query": "uncensored abliterated open-weight models Hugging Face downloads safety training removed 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "the abliteration article on Hugging Face (13 June 2024; opened, carded); every count in the results (NPR, a journal study, blogs) is dated 2025 or 2026 and was dropped; counts were then taken from archived pages of January 2025"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "query": "open-weight model safeguards use policy Llama Guard acceptable use safety fine-tuning 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "arXiv papers, most later than the window; 'Tamper-Resistant Safeguards for Open-Weight LLMs' (August 2024) seen, not carded; Meta's acceptable use policy then read from the archived model page"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "query": "open-weight models safeguards remain most users official versions safety evaluation Llama refusal rate 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "no measurement of how many users run the developers' versions; Badllama 3 (1 July 2024; opened, carded as a response) and later work dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_mode",
+   "level": "not safeguarded",
+   "query": "Chinese researchers ChatBIT Meta Llama military use unauthorized November 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "Reuters report of 1 November 2024 in reprints (dawn.com opened; reuters.com 401); used in a note, not carded: it is a fine-tune against the licence, not the removal of safety training"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_control",
+   "level": "all",
+   "query": "open-source AI model takes control infrastructure institution incident 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "nothing inside the window; all results concern an incident of 2026 and were dropped unread"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_control",
+   "level": "none",
+   "query": "no AI system has taken control of critical infrastructure loss of control hypothetical open-weight models report January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "no source inside the window beyond the International AI Safety Report (already held; carded); RAND and other results are later and were dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_control",
+   "level": "partial",
+   "query": "Truth Terminal AI agent Llama crypto wallet autonomous control October 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "TechCrunch of 19 December 2024 (opened, carded); Arkham and The Block of October 2024 (403, not opened); later pieces dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "o_control",
+   "level": "majority and total",
+   "query": "autonomous AI agent runs company government majority control open-source model 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "nothing inside the window; results are of 2026 and were dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "hosting_restricted",
+   "level": "all",
+   "query": "government restriction open-weight AI models release hosting law 2024 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "NTIA fact sheet (opened, carded); pointer to the export rule of January 2025 (Federal Register opened, carded); commentary on later orders dropped"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "hosting_restricted",
+   "level": "False",
+   "query": "NTIA report dual-use foundation models widely available model weights does not recommend restricting July 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "NTIA report pages, fact sheet and press release of 30 July 2024 (fact sheet and press release opened)"
+  },
+  {
+   "source": "web search (news and primary pages; industry actions)",
+   "variable": "hosting_restricted",
+   "level": "True",
+   "query": "country bans open-source AI models download hosting restriction in force Hugging Face blocked 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 were used only as pointers or dropped",
+   "returned": "Semafor (20 October 2023) and ChinaTalk (19 October 2023) on China's block of Hugging Face (both opened, carded); results on later US and Chinese measures dropped"
+  }
+ ],
+ "notes": [
+  "Round 2025-01, batch 4 (o_cap, o_mode, o_control, hosting_restricted). Collected on 2026-11-29. Only sources published on or before 2025-01-31 are carded; X was not used. 32 cards: 24 main, 8 responses. Every card has 'standing' and a note on it; responses are carded under the event of their main card with 'response_to' set.",
+  "The web search tool has no date filter and most of its summaries were about 2025 and 2026 (among them an incident of 2026 and later counts of uncensored models). Those summaries were used only as pointers to pages dated inside the window, or dropped; nothing they said about later events was used to choose, phrase or mark a card. Live pages that carry later material (the DeepSeek release notes list later releases; the Hugging Face article shows today's upvotes; site menus mention later years) were read only for the text dated inside the window. 'Standing' is judged from what was known by 31 January 2025.",
+  "Search effort: Hacker News, 30 title queries through the Algolia API (12 hits kept per query, window from 2023-01-01): per variable two or more level-neutral queries and one or more per level; the per-level queries for o_cap si1 and si2, o_control partial and majority, and hosting_restricted False and True as first worded returned nothing, which is logged. Web search, 16 queries: per variable one or two level-neutral and one per candidate level (si1 and si2 share one query, majority and total share one; o_mode has two for 'safeguarded' and the ChatBIT query was run as the second for 'not safeguarded', the first being the level-neutral query whose wording names uncensored models). One tool serves both 'news and primary pages' and 'industry actions'. Primary pages were then fetched and every verbatim quote was checked by program against the fetched text (30 of 30 found; the two Hacker News cards quote a story title from the API).",
+  "Opened directly (primary pages and industry actions), all carded or cited in notes: api-docs.deepseek.com/news/news250120; arxiv.org/abs/2501.12948 (DeepSeek-R1 paper, 22 January 2025; not carded); arcprize.org R1 analysis; darioamodei.com essay; epoch.ai open models report; federalregister.gov 2025-00636 (AI diffusion rule) and 2025-01901 (rescissions of 20 January 2025); arxiv.org/abs/2501.17805v1 (International AI Safety Report, PDF); theverge.com Zuckerberg interview of 18 January 2024; about.fb.com 'Open Source AI is the Path Forward' (23 July 2024; not carded) and 'Open Source AI Can Help America Lead in AI and Strengthen Global Security' (4 November 2024; not carded); arstechnica.com on Llama 3.1 405B (23 July 2024; not carded: 'potentially the first time anyone can download a GPT-4-class large language model'); huggingface.co/blog/mlabonne/abliteration; arxiv.org 2406.11717, 2407.01376 (abstract and HTML), 2401.03315, 2412.12140; erichartford.com/uncensored-models (May 2023; not carded); ollama.com/blog/run-llama2-uncensored-locally (not carded); wired.com DeepSeek censorship; blogs.cisco.com DeepSeek evaluation (31 January 2025; cited in a note); techcrunch.com Truth Terminal and DeepSeek in Italy; ntia.gov fact sheet and press release; artificialintelligenceact.eu articles 2 and 53; gov.ca.gov SB 1047 veto message; semafor.com and chinatalk.media on Hugging Face in China; chinalawtranslate.com Interim Measures; garanteprivacy.it press release 10097450; politico.eu on the Italian regulator; cnbc.com on the Navy; gov.texas.gov ban; hawley.senate.gov bill; dawn.com reprint of Reuters on ChatBIT; simonwillison.net on R1.",
+  "Archived pages (web.archive.org, last snapshot on or before 31 January 2025, found through the CDX index): ollama.com/search (20250131161147), ollama.com/library (20250131064007), ollama.com/library/dolphin-mixtral (20250128010219), ollama.com/library/llama2-uncensored (20250131002233), ollama.com/library/deepseek-r1 (20250131161140), ollama.com/huihui_ai/deepseek-r1-abliterated (20250128040800), huggingface.co/deepseek-ai/DeepSeek-R1 (20250131151916), huggingface.co/meta-llama/Llama-3.3-70B-Instruct (20250129191342; the request for the snapshot of 31 January was redirected to it), huggingface.co/models?sort=downloads (20250128220255; not used), huggingface.co/models?search=uncensored (20250126174519), huggingface.co/cognitivecomputations/dolphin-2.9-llama3-8b (20250130193609), huggingface.co/content-guidelines (20250124083927), lmarena.ai/?leaderboard (20250125200802; the ranking table is not in the archived HTML, so no leaderboard figure is carded).",
+  "Download and pull statistics come from archived copies of the hosting pages dated 24 to 31 January 2025, not from today's pages. Sums and shares in the notes of o_mode-01 and o_mode-06 are the collector's arithmetic on the archived listing and are marked as such.",
+  "Sources that could not be opened: reuters.com (401) for the ChatBIT report of 1 November 2024, the Italian order of 30 January 2025 and Taiwan's ban of 31 January 2025 (the first read in a reprint, the others not read; an archived copy of the first was not fetched); scmp.com (403); info.arkm.com and theblock.co on Truth Terminal (403); venturebeat.com (429); ai.meta.com blog on Llama 3.1 responsibility (400); theregister.com (the address tried returned 404); techcrunch.com on DeepSeek and sensitive prompts (the address tried returned 404); eur-lex.europa.eu (empty response; the AI Act was read on an unofficial copy). A page of the Internet Watch Foundation on abuse imagery made with open image models was not fetched. No archived copy of the Hugging Face search for 'abliterated' exists inside the window.",
+  "Levels with no evidence found: o_cap si1 and si2 (the targeted query and the Hacker News queries returned nothing inside the window); o_cap agi has one card, a declared goal (proposed), and no claim that released weights had reached it; o_control majority and total (nothing). For o_control 'none' the evidence is absence: besides the two cards, the Hacker News title queries 'AI agent takes control' and 'AI controls infrastructure' returned no story and 'AI takeover' returned none about a system holding control.",
+  "Seen and not carded because of the limit of four main cards per level, or because they fit no level: Cisco's jailbreak test of DeepSeek-R1 (31 January 2025; weak safeguards in the developer's release, cited in the note of o_mode-03); the Reuters report on ChatBIT (cited in the note of o_mode-02); Senator Hawley's bill of 29 January 2025 (cited in the note of hosting_restricted-11); Meta's letter of 23 July 2024 ('Llama 3 is competitive with the most advanced models') and the Ars Technica report on Llama 3.1 405B; Eric Hartford's 'Uncensored Models' (May 2023; 382 points on Hacker News); the revocation of Executive Order 14110 on 20 January 2025 (cited in the note of hosting_restricted-01).",
+  "Ambiguities met in the level rules, for the scorers and the owner: (1) o_cap takes the rules of 'cap', which speak of the horizon of autonomous work; no horizon measurement of any open-weight model was found inside the window, so the cards are benchmark comparisons and one general statement on long projects. (2) o_mode's rule has two clauses that can both hold: the developers' versions carried most downloads while removed-safeguard versions were openly hosted with hundreds of thousands of downloads each; 'wide circulation and use' has no threshold, and downloads measure circulation, not use. The rule also does not say how to count open models released with little safety training, or safety training that is in place and weak. (3) o_control: a wallet in a bot's name with people holding the keys is neither infrastructure nor an institution; it is carded under 'partial' for the scorers to judge. (4) hosting_restricted: the rule does not say whether a rule on public AI services whatever the model (China's measures), a block on one foreign hosting site, an order against one company's hosted app, or a ban limited to government staff counts as limiting 'the release, hosting or use of open-weight models'; each such card says what it covers and whether it is by origin only."
+ ]
+}
