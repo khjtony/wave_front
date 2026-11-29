@@ -1,0 +1,3247 @@
+{
+ "round": "2025-01",
+ "batch": "batch1",
+ "readings": [
+  {
+   "variable": "regime",
+   "name": "Regulation strictness",
+   "levels": {
+    "none": {
+     "total": 14.0,
+     "events": [
+      {
+       "event": "revocation of executive order 14110",
+       "score": 14.0,
+       "actor": "President of the United States",
+       "cards": [
+        "regime-01",
+        "regime-02",
+        "regime-03"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "voluntary": {
+     "total": 102.5,
+     "events": [
+      {
+       "event": "national security memorandum on ai",
+       "score": 14.0,
+       "actor": "President of the United States (National Security Memorandum 25)",
+       "cards": [
+        "regime-07"
+       ],
+       "counted": true
+      },
+      {
+       "event": "ai diffusion export rule",
+       "score": 14.0,
+       "actor": "US Department of Commerce, Bureau of Industry and Security",
+       "cards": [
+        "regime-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "frontier ai safety commitments, seoul",
+       "score": 13.5,
+       "actor": "16 AI companies with the governments of the United Kingdom and the Republic of Korea",
+       "cards": [
+        "regime-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "eu ai act enters into force",
+       "score": 13.0,
+       "actor": "European Commission",
+       "cards": [
+        "regime-09"
+       ],
+       "counted": true
+      },
+      {
+       "event": "council of europe ai convention signed",
+       "score": 13.0,
+       "actor": "Council of Europe; signatories include the United States, the United Kingdom and the European Union",
+       "cards": [
+        "regime-12",
+        "regime-13"
+       ],
+       "counted": true
+      },
+      {
+       "event": "white house voluntary ai commitments",
+       "score": 12.5,
+       "actor": "The White House (Biden administration)",
+       "cards": [
+        "regime-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "china interim measures on generative ai",
+       "score": 11.5,
+       "actor": "Cyberspace Administration of China and six other agencies",
+       "cards": [
+        "regime-10"
+       ],
+       "counted": true
+      },
+      {
+       "event": "proposed reporting rule for frontier developers",
+       "score": 11.0,
+       "actor": "US Department of Commerce, Bureau of Industry and Security",
+       "cards": [
+        "regime-11"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "mandatory": {
+     "total": 0,
+     "events": []
+    },
+    "treaty": {
+     "total": 0,
+     "events": []
+    }
+   },
+   "reading": "voluntary",
+   "share_of_top_two": 0.8798283261802575,
+   "uncertain": false,
+   "runner_up": "none",
+   "s0_of_record": "voluntary",
+   "rules": [
+    "commitments and frameworks without enforcement in the frontier's jurisdiction -> voluntary",
+    "binding obligations with enforcement where the frontier is trained -> mandatory; obligations outside that jurisdiction or not yet enforced -> voluntary",
+    "a state transparency statute with penalties, read as binding on the frontier -> mandatory; read as disclosure only -> voluntary"
+   ]
+  },
+  {
+   "variable": "belief_H",
+   "name": "Governments' AGI expectation",
+   "levels": {
+    "distant": {
+     "total": 45.0,
+     "events": [
+      {
+       "event": "veto of california sb 1047",
+       "score": 10.0,
+       "actor": "Governor of California",
+       "cards": [
+        "belief_H-03"
+       ],
+       "counted": true
+      },
+      {
+       "event": "senate ai roadmap",
+       "score": 9.5,
+       "actor": "Bipartisan Senate AI Working Group (Schumer, Rounds, Heinrich, Young)",
+       "cards": [
+        "belief_H-01"
+       ],
+       "counted": true
+      },
+      {
+       "event": "uk ai opportunities action plan",
+       "score": 9.5,
+       "actor": "UK Department for Science, Innovation and Technology (report by Matt Clifford, published with the government's response)",
+       "cards": [
+        "belief_H-04"
+       ],
+       "counted": true
+      },
+      {
+       "event": "house ai task force report",
+       "score": 8.5,
+       "actor": "Bipartisan House Task Force on Artificial Intelligence",
+       "cards": [
+        "belief_H-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "uscc recommendation of an agi programme",
+       "score": 7.5,
+       "actor": "U.S.-China Economic and Security Review Commission",
+       "cards": [
+        "belief_H-08"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "near": {
+     "total": 35.5,
+     "events": [
+      {
+       "event": "national security memorandum on ai",
+       "score": 14.0,
+       "actor": "President of the United States (National Security Memorandum 25)",
+       "cards": [
+        "belief_H-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "federal ai infrastructure order",
+       "score": 14.0,
+       "actor": "President of the United States (Executive Order 14141)",
+       "cards": [
+        "belief_H-07"
+       ],
+       "counted": true
+      },
+      {
+       "event": "sullivan warning on ai",
+       "score": 7.5,
+       "actor": "Jake Sullivan, US National Security Advisor (outgoing), interviewed by Axios",
+       "cards": [
+        "belief_H-05"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "arrived": {
+     "total": 0,
+     "events": []
+    }
+   },
+   "reading": "distant",
+   "share_of_top_two": 0.5590062111801242,
+   "uncertain": true,
+   "runner_up": "near",
+   "s0_of_record": "distant",
+   "rules": [
+    "no government acts on arrival within its planning horizon -> distant",
+    "for h_power: states hold the monopoly of force and of infrastructure, frontier development private -> normal; for belief_H: a recommendation by a commission, not adopted -> distant, read as the government's view -> near"
+   ]
+  },
+  {
+   "variable": "cap",
+   "name": "AI intelligence",
+   "levels": {
+    "sub_agi": {
+     "total": 42.5,
+     "events": [
+      {
+       "event": "openai o3 announced",
+       "score": 11.5,
+       "actor": "François Chollet, ARC Prize Foundation",
+       "cards": [
+        "cap-01",
+        "cap-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "international ai safety report 2025",
+       "score": 11.0,
+       "actor": "International AI Safety Report (chair Yoshua Bengio; expert panel nominated by 30 countries, the UN, EU and OECD)",
+       "cards": [
+        "cap-03"
+       ],
+       "counted": true
+      },
+      {
+       "event": "metr re-bench results",
+       "score": 10.0,
+       "actor": "METR",
+       "cards": [
+        "cap-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "altman statements on agi, january 2025",
+       "score": 10.0,
+       "actor": "Sam Altman, chief executive of OpenAI",
+       "cards": [
+        "cap-07",
+        "cap-04"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "agi": {
+     "total": 6.0,
+     "events": [
+      {
+       "event": "kazemi agi claim",
+       "score": 6.0,
+       "actor": "Vahid Kazemi, member of technical staff at OpenAI (post on X, reported by Futurism)",
+       "cards": [
+        "cap-05"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "si1": {
+     "total": 0,
+     "events": []
+    },
+    "si2": {
+     "total": 0,
+     "events": []
+    }
+   },
+   "reading": "sub_agi",
+   "share_of_top_two": 0.8762886597938144,
+   "uncertain": false,
+   "runner_up": "agi",
+   "s0_of_record": "sub_agi",
+   "rules": [
+    "a horizon under a working month, or success confined to software tasks -> sub_agi",
+    "no reliable long autonomous work across domains -> sub_agi"
+   ]
+  },
+  {
+   "variable": "a_autonomy",
+   "name": "AI autonomy",
+   "levels": {
+    "tool": {
+     "total": 20.5,
+     "events": [
+      {
+       "event": "stack overflow developer survey 2024",
+       "score": 10.5,
+       "actor": "Stack Overflow, 2024 Developer Survey",
+       "cards": [
+        "a_autonomy-01"
+       ],
+       "counted": true
+      },
+      {
+       "event": "nber survey of generative ai at work",
+       "score": 10.0,
+       "actor": "Bick, Blandin and Deming, reported in the NBER Digest",
+       "cards": [
+        "a_autonomy-02"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "supervised": {
+     "total": 35.0,
+     "events": [
+      {
+       "event": "anthropic computer use released",
+       "score": 12.5,
+       "actor": "Anthropic",
+       "cards": [
+        "a_autonomy-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "openai operator released",
+       "score": 11.5,
+       "actor": "OpenAI",
+       "cards": [
+        "a_autonomy-03",
+        "a_autonomy-04"
+       ],
+       "counted": true
+      },
+      {
+       "event": "devin coding agent",
+       "score": 11.0,
+       "actor": "Cognition",
+       "cards": [
+        "a_autonomy-06",
+        "a_autonomy-07"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "unsupervised": {
+     "total": 27.0,
+     "events": [
+      {
+       "event": "klarna ai assistant",
+       "score": 10.5,
+       "actor": "Klarna",
+       "cards": [
+        "a_autonomy-10"
+       ],
+       "counted": true
+      },
+      {
+       "event": "salesforce agentforce released",
+       "score": 9.5,
+       "actor": "Salesforce",
+       "cards": [
+        "a_autonomy-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "microsoft autonomous agents announced",
+       "score": 7.0,
+       "actor": "Microsoft",
+       "cards": [
+        "a_autonomy-09"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "self_directed": {
+     "total": 0,
+     "events": []
+    }
+   },
+   "reading": "supervised",
+   "share_of_top_two": 0.5645161290322581,
+   "uncertain": true,
+   "runner_up": "unsupervised",
+   "s0_of_record": "supervised",
+   "rules": [
+    "for dependence: one sector's routine work run by agents, withdrawal a costly disruption -> med; for a_autonomy: multi-step tasks with human review of results -> supervised, each action approved -> tool",
+    "a horizon under a working month, or success confined to software tasks -> sub_agi"
+   ]
+  },
+  {
+   "variable": "oversight",
+   "name": "Oversight",
+   "levels": {
+    "none": {
+     "total": 7.5,
+     "events": [
+      {
+       "event": "uk aisi pre-release access not given",
+       "score": 7.5,
+       "actor": "Politico (four people close to the matter; Jack Clark of Anthropic on the record)",
+       "cards": [
+        "oversight-01"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "weak": {
+     "total": 77.0,
+     "events": [
+      {
+       "event": "us aisi agreements with anthropic and openai",
+       "score": 13.0,
+       "actor": "US AI Safety Institute at NIST, with Anthropic and OpenAI",
+       "cards": [
+        "oversight-05"
+       ],
+       "counted": true
+      },
+      {
+       "event": "joint pre-deployment evaluation of claude 3.5 sonnet",
+       "score": 12.0,
+       "actor": "UK AI Safety Institute and US AI Safety Institute",
+       "cards": [
+        "oversight-06"
+       ],
+       "counted": true
+      },
+      {
+       "event": "eu ai act enters into force",
+       "score": 12.0,
+       "actor": "European Commission",
+       "cards": [
+        "oversight-10"
+       ],
+       "counted": true
+      },
+      {
+       "event": "joint pre-deployment evaluation of openai o1",
+       "score": 11.5,
+       "actor": "UK AI Safety Institute and US AI Safety Institute",
+       "cards": [
+        "oversight-07"
+       ],
+       "counted": true
+      },
+      {
+       "event": "anthropic responsible scaling policy update",
+       "score": 10.0,
+       "actor": "Anthropic",
+       "cards": [
+        "oversight-08"
+       ],
+       "counted": true
+      },
+      {
+       "event": "fli ai safety index 2024",
+       "score": 7.0,
+       "actor": "Future of Life Institute, AI Safety Index 2024 (panel of seven independent experts)",
+       "cards": [
+        "oversight-03"
+       ],
+       "counted": true
+      },
+      {
+       "event": "uk aisi pre-release access not given",
+       "score": 6.0,
+       "actor": "Ada Lovelace Institute",
+       "cards": [
+        "oversight-02"
+       ],
+       "counted": true
+      },
+      {
+       "event": "revocation of executive order 14110",
+       "score": 5.5,
+       "actor": "TechCrunch (quoting Americans for Responsible Innovation)",
+       "cards": [
+        "oversight-04"
+       ],
+       "counted": true
+      }
+     ]
+    },
+    "strong": {
+     "total": 11.5,
+     "events": [
+      {
+       "event": "china interim measures on generative ai",
+       "score": 11.5,
+       "actor": "Cyberspace Administration of China and six other agencies",
+       "cards": [
+        "oversight-09"
+       ],
+       "counted": true
+      }
+     ]
+    }
+   },
+   "reading": "weak",
+   "share_of_top_two": 0.8700564971751412,
+   "uncertain": false,
+   "runner_up": "strong",
+   "s0_of_record": "weak",
+   "rules": [
+    "external testing by agreement, no power to halt -> weak; no external access -> none",
+    "self-reported frameworks without mandatory external audit -> weak"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "regime-01",
+   "variable": "regime",
+   "level": "none",
+   "source_type": "industry actions",
+   "actor": "President of the United States",
+   "role": "head of the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2025-01-20",
+   "url": "https://www.federalregister.gov/documents/2025/01/28/2025-01901/initial-rescissions-of-harmful-executive-orders-and-actions",
+   "claim": "On his first day the new US president revoked the 2023 executive order that was the main federal instrument on frontier AI safety.",
+   "quote": "The following executive actions are hereby revoked: [...] Executive Order 14110 of October 30, 2023 (Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence).",
+   "quote_verbatim": true,
+   "event": "revocation of executive order 14110",
+   "note": "Verbatim from the Federal Register text of Executive Order 14148 (signed 20 January 2025, printed 28 January 2025); the two passages are from the same section 2, joined by [...]. The revoked order was the basis of the reporting duty on frontier developers (see regime-11). Voluntary company commitments were not touched by this order, so the card also fits 'voluntary'.",
+   "collector_level": "none",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "none"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An executive order revoking the main federal instrument: an action taken. Level 'none' (the level): the card shows a rule removed, not commitments; the 'commitments without enforcement' clause was not applied because the card shows none.",
+     "power": "The US president, head of the government with jurisdiction over most frontier companies.",
+     "reach": "Reuters report and a 30-point Hacker News item are noted; national press, front pages abroad not shown.",
+     "reasoning": "The legal text of Executive Order 14148 in the Federal Register.",
+     "corroboration": "Verbatim from the primary document; also reported by Reuters."
+    },
+    {
+     "directness": "An executive order signed and printed that revokes Executive Order 14110: an action taken. No level rule names a revocation; read as 'none' because the card shows a federal instrument removed and shows no commitment or framework standing (the 'voluntary' clause needs one).",
+     "power": "The US president, head of the government with jurisdiction over most frontier companies.",
+     "reach": "A first-day presidential order reported in the national press; the card gives no audience figure of its own.",
+     "reasoning": "A legal text: section 2 of Executive Order 14148 in the Federal Register.",
+     "corroboration": "Verbatim from the primary document, the Federal Register."
+    }
+   ]
+  },
+  {
+   "id": "regime-02",
+   "variable": "regime",
+   "level": "none",
+   "source_type": "industry actions",
+   "actor": "President of the United States",
+   "role": "head of the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2025-01-23",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202500170/html/DCPD-202500170.htm",
+   "claim": "A second order states that the earlier AI policies are barriers to be cleared and sets dominance in AI as US policy.",
+   "quote": "This order revokes certain existing AI policies and directives that act as barriers to American AI innovation, clearing a path for the United States to act decisively to retain global leadership in artificial intelligence.",
+   "quote_verbatim": true,
+   "event": "revocation of executive order 14110",
+   "note": "Verbatim from Executive Order 14179 as printed by the Government Publishing Office. The order directs a review of actions taken under the revoked order; it sets no obligations on companies. Also fits 'voluntary' if the company commitments are read as still standing.",
+   "collector_level": "none",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "none"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Executive Order 14179 revoking AI policies as barriers: an action taken. Level 'none' (the level): it removes rules and sets no obligation on companies; the commitments clause was not applied because the card shows none.",
+     "power": "The US president, with jurisdiction over most frontier companies.",
+     "reach": "A presidential order covered by national press; no audience figure on the card.",
+     "reasoning": "A legal text as printed by the Government Publishing Office.",
+     "corroboration": "Verbatim from the primary document."
+    },
+    {
+     "directness": "Executive Order 14179 in force, revoking earlier AI policies as barriers and setting no obligations on companies. No rule clause names this; read as 'none' because the content is the removal of rules and names no commitment that stands.",
+     "power": "The US president, with jurisdiction over most frontier companies.",
+     "reach": "A presidential order reported in the national press; no audience figure on the card.",
+     "reasoning": "A legal text printed by the Government Publishing Office.",
+     "corroboration": "Verbatim from the primary document."
+    }
+   ]
+  },
+  {
+   "id": "regime-03",
+   "variable": "regime",
+   "level": "none",
+   "source_type": "Hacker News",
+   "actor": "Hacker News submission of the White House rescission order",
+   "role": "public forum item linking to the primary page",
+   "audience": "the general public",
+   "date": "2025-01-22",
+   "url": "https://news.ycombinator.com/item?id=42788056",
+   "claim": "The rescission of the 2023 AI executive order was noticed and discussed on Hacker News.",
+   "quote": "White House Executive Order on AI Has Been Rescinded",
+   "quote_verbatim": true,
+   "event": "revocation of executive order 14110",
+   "note": "The quote is the submission title, verbatim from the Hacker News API; 30 points. A second submission of a Reuters report, 'Trump revokes Biden executive order on addressing AI risks' (item 42775196, 2025-01-21), had 15 points; the Reuters page itself could not be opened (HTTP 401).",
+   "collector_level": "none",
+   "score": 7.0,
+   "flags": [
+    "reasoning differs by 2"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": "none"
+    },
+    {
+     "directness": 3,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The item reports an action taken (the rescission); same event and level 'none' (the level) as regime-01.",
+     "power": "A forum submission; the submitter has no hold on the matter.",
+     "reach": "30 points on Hacker News, 15 for the Reuters submission: niche.",
+     "reasoning": "A submission title only, no argument.",
+     "corroboration": "Title-only source, but it links to the primary page and Reuters reported the same; lowered for title only."
+    },
+    {
+     "directness": "The item reports an action taken, the rescission of the 2023 order; same reading as regime-01 (a removal, no rule clause names it, 'none').",
+     "power": "A forum submission: an observer with no hold on the matter.",
+     "reach": "30 Hacker News points, and 15 for the second submission: under 100.",
+     "reasoning": "A title only, but it states an event that can be checked on the linked primary page.",
+     "corroboration": "Title-only source; the event is confirmed by the order's text, but the Reuters page could not be opened."
+    }
+   ]
+  },
+  {
+   "id": "regime-04",
+   "variable": "regime",
+   "level": null,
+   "source_type": "Hacker News",
+   "actor": "Governor of California",
+   "role": "head of the state government where most frontier AI companies are based",
+   "audience": "governments and regulators",
+   "date": "2024-09-29",
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf",
+   "claim": "The governor of California vetoed the bill that would have put binding safety duties on developers of the largest AI models.",
+   "quote": "I am returning Senate Bill 1047 without my signature.",
+   "quote_verbatim": true,
+   "event": "veto of california sb 1047",
+   "note": "Verbatim from the veto message (PDF). Found through Hacker News item 41690302, 778 points. The veto means no state statute on frontier models came into force; the message also says 'Safety protocols must be adopted', so it is not a statement for no rules. Fits 'voluntary' as well as 'none'.",
+   "collector_level": "none",
+   "score": 14.0,
+   "flags": [
+    "the scorers choose different levels (none, voluntary)"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "none"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A veto: an action taken. Level 'none' (the level): the veto leaves no state statute on frontier models; the message's 'safety protocols must be adopted' is not a commitment or framework in place, so the voluntary clause was not applied.",
+     "power": "A state governor: decides for one state, where most frontier companies sit, not for the federal level.",
+     "reach": "778 points on Hacker News.",
+     "reasoning": "A recorded event with its official veto message.",
+     "corroboration": "Verbatim from the primary veto message."
+    },
+    {
+     "directness": "A veto: an action taken. No clause names a veto; read as 'voluntary' under 'commitments and frameworks without enforcement in the frontier's jurisdiction', since the veto keeps binding duties out while the message says safety protocols must be adopted. 'none' is the other reading.",
+     "power": "A state governor: decides the state's part, not federal rules.",
+     "reach": "778 Hacker News points, over 500.",
+     "reasoning": "A recorded event in an official document, the veto message.",
+     "corroboration": "Verbatim from the primary document."
+    }
+   ]
+  },
+  {
+   "id": "regime-05",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "16 AI companies with the governments of the United Kingdom and the Republic of Korea",
+   "role": "frontier AI companies jointly, with two host governments",
+   "audience": "the AI industry",
+   "date": "2024-05-21",
+   "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+   "claim": "Sixteen AI companies, among them the main frontier AI companies, signed safety commitments that are voluntary by their own text.",
+   "quote": "The above organisations, in furtherance of safe and trustworthy AI , undertake to develop and deploy their frontier AI models and systems [footnote 1] responsibly, in accordance with the following voluntary commitments, and to demonstrate how they have achieved this by publishing a safety framework focused on severe risks by the upcoming AI Summit in France.",
+   "quote_verbatim": true,
+   "event": "frontier ai safety commitments, seoul",
+   "note": "Verbatim from the gov.uk page (page text as extracted, including the footnote marker). No enforcement mechanism is stated in the text.",
+   "collector_level": "voluntary",
+   "score": 13.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Published commitments of the companies, voluntary by their own text, not a binding rule; clause 'commitments and frameworks without enforcement'.",
+     "power": "Sixteen companies including the main frontier ones, jointly, with two governments.",
+     "reach": "A summit outcome covered in national press; no audience figure on the card.",
+     "reasoning": "The text of the commitments itself.",
+     "corroboration": "Verbatim from the gov.uk primary page."
+    },
+    {
+     "directness": "Commitments signed by 16 companies: an action taken; the text calls them voluntary and states no enforcement, the first 'voluntary' clause.",
+     "power": "The main frontier companies jointly, with two governments.",
+     "reach": "A summit outcome reported in the national press; no audience figure on the card.",
+     "reasoning": "The documented text of the commitments.",
+     "corroboration": "Verbatim from the gov.uk primary page."
+    }
+   ]
+  },
+  {
+   "id": "regime-06",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "news and primary pages",
+   "actor": "The White House (Biden administration)",
+   "role": "the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2024-07-26",
+   "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/26/fact-sheet-biden-harris-administration-announces-new-ai-actions-and-receives-additional-major-voluntary-commitment-on-ai/",
+   "claim": "The US government described company commitments on AI as voluntary and counted 16 companies as signed up.",
+   "quote": "This Executive Order built on the voluntary commitments he and Vice President Harris received from 15 leading U.S. AI companies last year. Today, the administration announced that Apple has signed onto the voluntary commitments, further cementing these commitments as cornerstones of responsible AI innovation.",
+   "quote_verbatim": true,
+   "event": "white house voluntary ai commitments",
+   "note": "Verbatim from the archived White House fact sheet. Also submitted to Hacker News (item 41080340, 5 points). The executive order it refers to was revoked on 20 January 2025 (regime-01); the fact sheet says nothing on whether the commitments outlive it.",
+   "collector_level": "voluntary",
+   "score": 12.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 2,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official fact sheet of the government calling the commitments voluntary; clause 'commitments without enforcement'.",
+     "power": "The White House, government with jurisdiction.",
+     "reach": "Hacker News 5 points; no other audience shown.",
+     "reasoning": "Records an event (Apple signing, 16 companies) in an official document.",
+     "corroboration": "Verbatim from the archived primary page."
+    },
+    {
+     "directness": "An official fact sheet of the government describing the company commitments as voluntary; issued by the administration that left office on 20 January 2025.",
+     "power": "The US government, with jurisdiction over most frontier companies.",
+     "reach": "A White House announcement carried by the national press; 5 Hacker News points.",
+     "reasoning": "A recorded event (a sixteenth company signing) in an official document.",
+     "corroboration": "Verbatim from the archived primary page."
+    }
+   ]
+  },
+  {
+   "id": "regime-07",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "President of the United States (National Security Memorandum 25)",
+   "role": "head of the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2024-10-24",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400945/html/DCPD-202400945.htm",
+   "claim": "The US national security memorandum on AI makes government safety testing of frontier models voluntary and dependent on company cooperation.",
+   "quote": "Within 180 days of the date of this memorandum and subject to private sector cooperation, AISI shall pursue voluntary preliminary testing of at least two frontier AI models prior to their public deployment or release to evaluate capabilities that might pose a threat to national security.",
+   "quote_verbatim": true,
+   "event": "national security memorandum on ai",
+   "note": "Verbatim from the memorandum as printed by the Government Publishing Office. Nothing found in the window says the memorandum was revoked by 31 January 2025; the order it builds on (14110) was.",
+   "collector_level": "voluntary",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A presidential memorandum in force that makes testing voluntary and subject to company cooperation; clause 'frameworks without enforcement in the frontier's jurisdiction'.",
+     "power": "The US president.",
+     "reach": "A national security memorandum covered in national press; no figure on the card.",
+     "reasoning": "The text of the memorandum.",
+     "corroboration": "Verbatim from the Government Publishing Office print."
+    },
+    {
+     "directness": "A presidential memorandum in force that makes pre-deployment testing voluntary and subject to private sector cooperation: a framework without enforcement.",
+     "power": "The US president.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "The text of the directive.",
+     "corroboration": "Verbatim from the Government Publishing Office print."
+    }
+   ]
+  },
+  {
+   "id": "regime-08",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "US Department of Commerce, Bureau of Industry and Security",
+   "role": "regulator with jurisdiction over frontier AI companies in the United States",
+   "audience": "governments and regulators",
+   "date": "2025-01-15",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/html/2025-00636.htm",
+   "claim": "A US export rule in force from 13 January 2025 puts a binding control on the model weights of the most advanced closed AI models, with compliance due from May 2025.",
+   "quote": "With this interim final rule, the Commerce Department's Bureau of Industry and Security (BIS) revises the Export Administration Regulations' (EAR) controls on advanced computing integrated circuits (ICs) and adds a new control on artificial intelligence (AI) model weights for certain advanced closed-weight dual-use AI models. [...] Effective date: This rule is effective January 13. 2025. Compliance date: As explained in the SUPPLEMENTARY INFORMATION section, exporters, reexporters, and transferors are not required to comply with the changes made in this rule until May 15, 2025",
+   "quote_verbatim": true,
+   "event": "ai diffusion export rule",
+   "note": "Verbatim from the Federal Register (the '13. 2025' typo is in the source). It is a binding rule in the jurisdiction where the frontier is trained, with export-control penalties, but it governs export of weights and chips, not how models are developed or deployed, and compliance was not yet required on 31 January 2025; by the 'not yet enforced' rule it may be read as 'voluntary'. Also on Hacker News as the White House fact sheet (item 42683251, 69 points).",
+   "collector_level": "mandatory",
+   "score": 14.0,
+   "flags": [
+    "both scorers choose voluntary, the collector mandatory"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An interim final rule, effective 13 January 2025. Level by the clause 'obligations ... not yet enforced -> voluntary': compliance is not required until 15 May 2025; it also governs export, not development.",
+     "power": "The Bureau of Industry and Security, a regulator with jurisdiction.",
+     "reach": "National press coverage of the rule and 69 Hacker News points for the fact sheet.",
+     "reasoning": "A legal text in the Federal Register.",
+     "corroboration": "Verbatim from the primary document."
+    },
+    {
+     "directness": "A binding rule effective 13 January 2025, but compliance is not required until 15 May 2025: the clause 'not yet enforced -> voluntary' is applied. It also governs export of weights and chips, not development.",
+     "power": "A US regulator with jurisdiction over frontier companies.",
+     "reach": "Covered by the national press; 69 Hacker News points for the fact sheet.",
+     "reasoning": "A legal text in the Federal Register.",
+     "corroboration": "Verbatim from the primary document."
+    }
+   ]
+  },
+  {
+   "id": "regime-09",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "news and primary pages",
+   "actor": "European Commission",
+   "role": "executive of the European Union, regulator outside the main frontier jurisdiction",
+   "audience": "governments and regulators",
+   "date": "2024-08-01",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_4123",
+   "claim": "The EU's AI Act, a binding law with fines, entered into force on 1 August 2024, but its rules for general-purpose AI models apply only twelve months later.",
+   "quote": "Today, the European Artificial Intelligence Act (AI Act) , the world's first comprehensive regulation on artificial intelligence, enters into force. [...] Fines could go up to 7% of the global annual turnover for violations of banned AI applications, up to 3% for violations of other obligations and up to 1.5% for supplying incorrect information. [...] However, prohibitions of AI systems deemed to present an unacceptable risk will already apply after six months, while the rules for so-called General-Purpose AI models will apply after 12 months.",
+   "quote_verbatim": true,
+   "event": "eu ai act enters into force",
+   "note": "Verbatim from the Commission press release IP/24/4123 (read through the press corner's document API, because the page itself needs scripts). Under the level rules, obligations outside the frontier's jurisdiction or not yet enforced read as 'voluntary'; on 31 January 2025 no obligation of the Act applied yet. The same release says the Commission launched an 'AI Pact' inviting developers 'to voluntarily adopt key obligations' ahead of the deadlines. Hacker News: 'The EU's AI Act is now in force' (item 41135760, 45 points).",
+   "collector_level": "mandatory",
+   "score": 13.0,
+   "flags": [
+    "both scorers choose voluntary, the collector mandatory"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A law that entered into force. Level by the clause 'obligations outside that jurisdiction or not yet enforced -> voluntary': EU, and the general-purpose model rules apply only from August 2025.",
+     "power": "The European Commission: a regulator outside the main frontier jurisdiction, so it decides part.",
+     "reach": "National press across the EU; Hacker News 45 points.",
+     "reasoning": "An official release describing the legal text, with fines and dates.",
+     "corroboration": "Verbatim from the Commission's press release."
+    },
+    {
+     "directness": "A law in force since 1 August 2024, but outside the frontier's jurisdiction and with the general-purpose model rules not yet applicable on 31 January 2025: the clause 'outside that jurisdiction or not yet enforced -> voluntary' is applied.",
+     "power": "The EU executive: a regulator of its own market, not of where the frontier is trained.",
+     "reach": "Press coverage in several countries; 45 Hacker News points.",
+     "reasoning": "An official release stating the law's dates and fines.",
+     "corroboration": "Verbatim from the Commission's press release; the Act's own text was not opened."
+    }
+   ]
+  },
+  {
+   "id": "regime-10",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "Cyberspace Administration of China and six other agencies",
+   "role": "regulators with jurisdiction over AI companies in China",
+   "audience": "governments and regulators",
+   "date": "2023-07-13",
+   "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/",
+   "claim": "China's rules on generative AI services, in force since August 2023, require security assessments and filings and allow regulators to suspend a service.",
+   "quote": "Article 17: Those providing generative AI services with public opinion properties or the capacity for social mobilization shall carry out security assessments in accordance with relevant state provisions and perform formalities for the filing, modification, or canceling of filings on algorithms",
+   "quote_verbatim": true,
+   "event": "china interim measures on generative ai",
+   "note": "Verbatim from an unofficial English translation (China Law Translate, posted 2023-07-13; promulgated 2023-07-10, effective 2023-08-15); the Chinese original was not opened. Published well before the window's end and still in force at it. Binding and enforced, but in China; whether that counts as 'where the frontier is trained' depends on how the rule is read. The measures cover services to the public, not model training.",
+   "collector_level": "mandatory",
+   "score": 11.5,
+   "flags": [
+    "both scorers choose voluntary, the collector mandatory"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Binding measures in force since August 2023. Level by the clause 'obligations outside that jurisdiction -> voluntary': I read 'where the frontier is trained' as the United States at January 2025; the measures also cover public services, not training.",
+     "power": "Chinese regulators: jurisdiction over companies in China only.",
+     "reach": "A translation site; no audience shown.",
+     "reasoning": "A legal text (Article 17).",
+     "corroboration": "Unofficial English translation; the Chinese original was not opened."
+    },
+    {
+     "directness": "Binding rules in force and enforced, but in China and on public-facing services. 'Where the frontier is trained' is read as the United States in January 2025, so the clause 'obligations outside that jurisdiction -> voluntary' is applied; read as including China it would be 'mandatory'.",
+     "power": "Regulators with jurisdiction over companies in China only: they decide part of it.",
+     "reach": "Reported in the international press when issued in 2023; no audience figure on the card.",
+     "reasoning": "A legal text, Article 17.",
+     "corroboration": "An unofficial English translation; the Chinese original was not opened."
+    }
+   ]
+  },
+  {
+   "id": "regime-11",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "US Department of Commerce, Bureau of Industry and Security",
+   "role": "regulator with jurisdiction over frontier AI companies in the United States",
+   "audience": "governments and regulators",
+   "date": "2024-09-09",
+   "url": "https://www.bis.gov/press-release/commerce-proposes-reporting-requirements-frontier-ai-developers-compute-providers",
+   "claim": "The US Commerce Department proposed a mandatory reporting rule for developers of the most powerful AI models; it was a proposal, not a rule in force.",
+   "quote": "Today, the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) released a Notice of Proposed Rulemaking outlining a new mandatory reporting requirement for the world’s leading AI developers and cloud providers.",
+   "quote_verbatim": true,
+   "event": "proposed reporting rule for frontier developers",
+   "note": "Verbatim from the BIS press release. Proposed only (comment period to October 2024); no final rule was found in the window. The proposal rested on Executive Order 14110, revoked on 20 January 2025 (regime-01). Reporting only; no power to stop a model. May be read as 'voluntary' or 'none' for the state at 31 January 2025.",
+   "collector_level": "mandatory",
+   "score": 11.0,
+   "flags": [
+    "both scorers choose voluntary, the collector mandatory"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 1,
+     "power": 3,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A notice of proposed rulemaking: a proposal. Level by the clause 'not yet enforced -> voluntary': a mandatory duty proposed but never in force, its basis revoked on 20 January 2025; 'none' is the other reading.",
+     "power": "The Bureau of Industry and Security, a regulator with jurisdiction.",
+     "reach": "An agency press release; no audience shown.",
+     "reasoning": "A recorded regulatory event (the notice).",
+     "corroboration": "Verbatim from the agency's own press release."
+    },
+    {
+     "directness": "A notice of proposed rulemaking: a proposal. The clause 'not yet enforced -> voluntary' is applied to an obligation that never took effect; 'none' is the other reading, since its legal basis was revoked on 20 January 2025.",
+     "power": "A US regulator with jurisdiction over frontier developers.",
+     "reach": "A regulatory notice with trade coverage; no audience figure on the card.",
+     "reasoning": "A recorded official act, the published notice.",
+     "corroboration": "Verbatim from the regulator's press release."
+    }
+   ]
+  },
+  {
+   "id": "regime-12",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "industry actions",
+   "actor": "Council of Europe; signatories include the United States, the United Kingdom and the European Union",
+   "role": "international organisation and signatory governments",
+   "audience": "governments and regulators",
+   "date": "2024-09-05",
+   "url": "https://rm.coe.int/1680afae3c",
+   "claim": "A legally binding international convention on AI was opened for signature in September 2024 and signed by the US, UK and EU; it enters into force only after five ratifications.",
+   "quote": "This Convention shall enter into force on the first day of the month following the expiration of a period of three months after the date on which five signatories, including at least three member States of the Council of Europe, have expressed their consent to be bound by this Convention in accordance with paragraph 2.",
+   "quote_verbatim": true,
+   "event": "council of europe ai convention signed",
+   "note": "Verbatim from the treaty text (Council of Europe Treaty Series No. 225, PDF). The Council of Europe's own press page could not be opened (HTTP 403). No source found in the window says the convention had entered into force or been ratified by the United States by 31 January 2025. Its subject is human rights, democracy and the rule of law; private actors are covered only 'in a manner conforming with the object and purpose' as each party chooses. Signed but not in force may be read as 'voluntary'.",
+   "collector_level": "treaty",
+   "score": 13.0,
+   "flags": [
+    "both scorers choose voluntary, the collector treaty"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A convention opened and signed, not in force: a published position, not yet a binding rule. Level by the clause 'not yet enforced -> voluntary'; not 'treaty' because five ratifications were lacking.",
+     "power": "An international organisation and signatory executives; ratification and the treatment of private actors are left to each party.",
+     "reach": "Signing covered in national press of several countries.",
+     "reasoning": "The treaty text.",
+     "corroboration": "Verbatim from the treaty text."
+    },
+    {
+     "directness": "A convention signed (an action taken) but not in force: the clause 'not yet enforced -> voluntary' is applied in preference to 'treaty'; the quoted article itself makes force depend on five ratifications.",
+     "power": "Signatory governments, among them the United States.",
+     "reach": "Reported in the national press of several countries; no audience figure on the card.",
+     "reasoning": "A legal text, the treaty's entry-into-force article.",
+     "corroboration": "Verbatim from the treaty text; the press page was not opened and no ratification was found."
+    }
+   ]
+  },
+  {
+   "id": "regime-13",
+   "variable": "regime",
+   "level": "voluntary",
+   "source_type": "news and primary pages",
+   "actor": "The Verge (reporting the Council of Europe and the Financial Times)",
+   "role": "technology press",
+   "audience": "the general public",
+   "date": "2024-09-05",
+   "url": "https://www.theverge.com/2024/9/5/24236980/us-signs-legally-enforceable-ai-treaty",
+   "claim": "Press coverage called the convention the first legally binding AI treaty and noted that compliance is checked mainly by monitoring.",
+   "quote": "Even though this new treaty is supposed to be “legally binding,” the Financial Times points out that “compliance is measured primarily through monitoring, which is a relatively weak form of enforcement.” [...] The treaty will come into force three months after five signatories ratify it.",
+   "quote_verbatim": true,
+   "event": "council of europe ai convention signed",
+   "note": "Verbatim from the article. Also on Hacker News as 'US and UK sign legally enforceable AI treaty' (item 41460711, 9 points).",
+   "collector_level": "treaty",
+   "score": 8.5,
+   "flags": [
+    "both scorers choose voluntary, the collector treaty",
+    "totals differ by 5",
+    "directness differs by 3"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "voluntary"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "voluntary"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Press commentary on the convention's weak enforcement and pending entry into force; 'not yet enforced -> voluntary'.",
+     "power": "Technology press, an observer.",
+     "reach": "The Verge, wide in the field; Hacker News 9 points.",
+     "reasoning": "An argument citing the Financial Times and the ratification clause, both checkable.",
+     "corroboration": "The article and the Financial Times agree with the treaty text (regime-12)."
+    },
+    {
+     "directness": "Reports an action taken, the signing, and that the treaty is not yet in force; the remark on weak enforcement is commentary. Same clause as regime-12, 'not yet enforced -> voluntary'.",
+     "power": "Technology press: a commentator.",
+     "reach": "A widely read technology outlet; 9 Hacker News points.",
+     "reasoning": "An argument with checkable evidence: it cites the Financial Times and the treaty's terms.",
+     "corroboration": "The entry-into-force term is confirmed by the treaty text and the article cites two further sources."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-01",
+   "variable": "belief_H",
+   "level": "distant",
+   "source_type": "news and primary pages",
+   "actor": "Bipartisan Senate AI Working Group (Schumer, Rounds, Heinrich, Young)",
+   "role": "four US senators, among them the majority leader; a policy roadmap, not legislation",
+   "audience": "governments and regulators",
+   "date": "2024-05-15",
+   "url": "https://www.schumer.senate.gov/imo/media/doc/Roadmap_Electronic1.32pm.pdf",
+   "claim": "The Senate's AI roadmap treats AGI as uncertain and undefined and asks committees to define it and estimate its likelihood before any policy.",
+   "quote": "Recognizes the significant level of uncertainty and unknowns associated with general purpose AI systems achieving AGI. At the same time, the AI Working Group recognizes that there is not widespread agreement on the definition of AGI or threshold by which it will officially be achieved. Therefore, we encourage the relevant committees to better define AGI in consultation with experts, characterize both the likelihood of AGI development and the magnitude of the risks that AGI development would pose, and develop an appropriate policy framework based on that analysis.",
+   "quote_verbatim": true,
+   "event": "senate ai roadmap",
+   "note": "Verbatim from the roadmap PDF (line breaks removed). The publication date 15 May 2024 is from memory of the release, not printed in the passage read. A working group's roadmap, not an adopted act; eight months before the reading date.",
+   "collector_level": "distant",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "distant"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 3,
+     "level": "distant"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published position of four senators that AGI is uncertain and undefined; clause 'no government acts on arrival within its planning horizon'.",
+     "power": "Four senators including the majority leader; a roadmap, not legislation.",
+     "reach": "Covered in national press; no figure on the card.",
+     "reasoning": "States uncertainty and asks for study; no evidence offered.",
+     "corroboration": "Verbatim from the primary PDF; the date is from memory, not the passage."
+    },
+    {
+     "directness": "The published position of the working group: AGI is uncertain and undefined and committees should first define it. No action on arrival, the first clause ('no government acts on arrival within its planning horizon').",
+     "power": "Four senators including the majority leader: they decide part of what Congress does.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "A stated position with an argument and no evidence in the passage.",
+     "corroboration": "Verbatim from the roadmap PDF; the date is from memory."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-02",
+   "variable": "belief_H",
+   "level": "distant",
+   "source_type": "news and primary pages",
+   "actor": "Bipartisan House Task Force on Artificial Intelligence",
+   "role": "24 members of the US House of Representatives; a report with recommendations, not legislation",
+   "audience": "governments and regulators",
+   "date": "2024-12-17",
+   "url": "https://www.speaker.gov/wp-content/uploads/2024/12/AI-Task-Force-Report-FINAL.pdf",
+   "claim": "The House task force's long report on AI policy recommends step-by-step sector regulation and does not mention AGI at all.",
+   "quote": "In considering new policies, Congress should adopt an agile approach that allows us to respond appropriately and in a targeted, achievable manner that benefits from all available evidence and insights.",
+   "quote_verbatim": true,
+   "event": "house ai task force report",
+   "note": "The quote is verbatim from the report PDF (line breaks removed). The claim rests on an absence: a text search of the PDF as downloaded found no occurrence of 'AGI' or 'general intelligence'. An absence is weak evidence; the date 17 December 2024 is from press coverage, not from the PDF.",
+   "collector_level": "distant",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "distant"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "distant"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published report of a House task force; clause 'no government acts on arrival within its planning horizon'.",
+     "power": "24 House members; recommendations, not legislation.",
+     "reach": "Covered in national press; no figure on the card.",
+     "reasoning": "The quote is a general principle; the claim rests on the absence of the term AGI.",
+     "corroboration": "Verbatim from the primary PDF, but the claim is an absence found by text search and the date is from press."
+    },
+    {
+     "directness": "A report of recommendations that bears on the variable only by absence: AGI is not mentioned. Read under 'no government acts on arrival'.",
+     "power": "24 members of the House: they decide part of it.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "The quoted sentence is general; the claim rests on a text search finding nothing.",
+     "corroboration": "The quote is from the primary PDF, but the claim is an absence found by one search and the date is from press coverage."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-03",
+   "variable": "belief_H",
+   "level": "distant",
+   "source_type": "news and primary pages",
+   "actor": "Governor of California",
+   "role": "head of the state government where most frontier AI companies are based",
+   "audience": "governments and regulators",
+   "date": "2024-09-29",
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf",
+   "claim": "The governor of California described AI as a technology still in its infancy when refusing a frontier-model safety law.",
+   "quote": "Adaptability is critical as we race to regulate a technology still in its infancy.",
+   "quote_verbatim": true,
+   "event": "veto of california sb 1047",
+   "note": "Verbatim from the veto message. A state governor, not a national government; the sentence is about regulation, not a forecast of AGI, and the same message says capabilities 'continue to scale at an impressive pace'. Weak evidence for this variable.",
+   "collector_level": "distant",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 3,
+     "level": "distant"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 1,
+     "corroboration": 3,
+     "level": "distant"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A governor's official statement that the technology is 'in its infancy'; read under 'no government acts on arrival', weakly, since the sentence is about regulation and not a forecast.",
+     "power": "A state governor: decides for one state.",
+     "reach": "The veto was widely covered; this sentence is not shown to have its own audience.",
+     "reasoning": "A bare characterisation, with no forecast or evidence.",
+     "corroboration": "Verbatim from the primary veto message."
+    },
+    {
+     "directness": "An official statement in a veto message calling the technology 'still in its infancy'; it is about regulation, not a forecast, so it fits 'no government acts on arrival' only loosely.",
+     "power": "A state governor, not a national government.",
+     "reach": "The veto drew 778 Hacker News points and national coverage.",
+     "reasoning": "An assertion inside an argument about regulation, with no evidence on timing.",
+     "corroboration": "Verbatim from the primary document."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-04",
+   "variable": "belief_H",
+   "level": "distant",
+   "source_type": "news and primary pages",
+   "actor": "UK Department for Science, Innovation and Technology (report by Matt Clifford, published with the government's response)",
+   "role": "national government; an independent report the government published and answered",
+   "audience": "governments and regulators",
+   "date": "2025-01-13",
+   "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan",
+   "claim": "The UK's AI plan of January 2025 is built on growth and adoption, says nobody can know what AI will look like in a decade, and does not mention AGI.",
+   "quote": "No one can say with certainty what AI will look like a decade from now. My judgement is that experts, on balance, expect rapid progress to continue. The risks from underinvesting and underpreparing, though, seem much greater than the risks from the opposite.",
+   "quote_verbatim": true,
+   "event": "uk ai opportunities action plan",
+   "note": "Verbatim from the gov.uk page. A text search of the page found no 'AGI', 'general intelligence' or 'superintelligence'. The passage also says experts expect rapid progress and that underpreparing is the greater risk, so the card fits 'near' as well; the government's separate response page was not read in full.",
+   "collector_level": "distant",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "distant"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 3,
+     "level": "distant"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A report published and answered by the government. Level by 'no government acts on arrival within its planning horizon': it says nobody can know AI in a decade and names no AGI; the 'rapid progress' sentence leans to 'near'.",
+     "power": "A national government, but outside the main frontier jurisdiction.",
+     "reach": "A national plan covered in the UK national press.",
+     "reasoning": "A judgement stated without evidence.",
+     "corroboration": "Verbatim from gov.uk; the government's response was not read in full and the claim partly rests on an absence."
+    },
+    {
+     "directness": "A report the government published and answered, built on growth and adoption and silent on AGI: read under 'no government acts on arrival within its planning horizon'. The sentence on rapid progress and underpreparing leans to 'near' but names no arrival.",
+     "power": "A national government, but not the one with jurisdiction over the frontier.",
+     "reach": "Reported across the national press in the United Kingdom.",
+     "reasoning": "A judgement citing what experts expect, without evidence in the passage.",
+     "corroboration": "Verbatim from the gov.uk page; the government's response page was not read in full."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-05",
+   "variable": "belief_H",
+   "level": "near",
+   "source_type": "news and primary pages",
+   "actor": "Jake Sullivan, US National Security Advisor (outgoing), interviewed by Axios",
+   "role": "senior official of the government with jurisdiction, two days before leaving office",
+   "audience": "the general public",
+   "date": "2025-01-18",
+   "url": "https://www.axios.com/2025/01/18/biden-sullivan-ai-race-trump-china",
+   "claim": "The outgoing US national security adviser said the next few years will decide whether AI leads to catastrophe and who wins the AI race.",
+   "quote": "The next few years will determine whether AI leads to catastrophe — and whether China or America prevails in the AI arms race.",
+   "quote_verbatim": false,
+   "event": "sullivan warning on ai",
+   "note": "The Axios page could not be opened (HTTP 403). The quote is taken from a Slashdot summary of 19 January 2025 that quotes Axios (https://yro.slashdot.org/story/25/01/19/1955244/); it is Axios's paraphrase of Sullivan, not his words. Sullivan's own words in the same summary: 'There's going to have to be a new model of relationship because of just the sheer capability in the hands of a private actor.' He speaks of AI, not of AGI by name, and for an administration that left office on 20 January 2025.",
+   "collector_level": "near",
+   "score": 7.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "near"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "near"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A senior official's statement in an interview that the next few years decide; read as the government's view -> near, though of an outgoing administration.",
+     "power": "The national security adviser, two days before leaving office.",
+     "reach": "Axios, national press; repeated on Slashdot.",
+     "reasoning": "An assertion without evidence.",
+     "corroboration": "Not verbatim: Axios's paraphrase taken from a Slashdot summary; the Axios page could not be opened."
+    },
+    {
+     "directness": "A statement by a senior official that the next few years are decisive, read as the government's view ('near'); it is the outlet's paraphrase, speaks of AI and not AGI, and was made two days before he left office.",
+     "power": "The national security adviser advises and shapes part of policy; outgoing.",
+     "reach": "A national outlet, repeated on Slashdot.",
+     "reasoning": "A warning without evidence in the passage.",
+     "corroboration": "Not verbatim: taken from a Slashdot summary of the Axios piece, which could not be opened."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-06",
+   "variable": "belief_H",
+   "level": "near",
+   "source_type": "industry actions",
+   "actor": "President of the United States (National Security Memorandum 25)",
+   "role": "head of the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2024-10-24",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400945/html/DCPD-202400945.htm",
+   "claim": "A US presidential memorandum directs national security agencies to act urgently because AI may keep becoming more powerful and general-purpose.",
+   "quote": "The United States Government must urgently consider how this current AI paradigm specifically could transform the national security mission. Predicting technological change with certainty is impossible, but the foundational drivers that have underpinned recent AI progress show little sign of abating. [...] AI under the current paradigm may continue to become more powerful and general-purpose.",
+   "quote_verbatim": true,
+   "event": "national security memorandum on ai",
+   "note": "Verbatim from the memorandum as printed by the Government Publishing Office. A directive in force, with tasks and deadlines for agencies; it does not use the term AGI or give a date. Issued by the previous administration; no source found in the window says it was revoked by 31 January 2025.",
+   "collector_level": "near",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "near"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "near"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A directive in force that tells agencies to act urgently on more powerful and general AI: a government acting within its planning horizon -> near; it does not name AGI or a date.",
+     "power": "The US president.",
+     "reach": "National press coverage of the memorandum; no figure on the card.",
+     "reasoning": "The text of a directive, with stated drivers.",
+     "corroboration": "Verbatim from the Government Publishing Office print."
+    },
+    {
+     "directness": "A directive in force telling agencies to act urgently because AI may keep becoming more powerful and general-purpose: read as a government acting within its planning horizon, so not 'distant'. It does not say AGI or give a date; that is the ambiguity.",
+     "power": "The US president.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "The text of a directive with tasks and deadlines.",
+     "corroboration": "Verbatim from the Government Publishing Office print."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-07",
+   "variable": "belief_H",
+   "level": "near",
+   "source_type": "industry actions",
+   "actor": "President of the United States (Executive Order 14141)",
+   "role": "head of the government with jurisdiction over most frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2025-01-14",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01395.htm",
+   "claim": "A US executive order opened federal land for AI data centres on the ground that powerful future AI systems matter to national security and must be built in the United States in time.",
+   "quote": "Building AI in the United States will help prevent adversaries from gaining access to, and using, powerful future systems to the detriment of our military and national security. [...] These imperatives require building AI infrastructure in the United States on the time frame needed to ensure United States leadership over competitors who, already, are racing to take the lead in AI development and adoption.",
+   "quote_verbatim": true,
+   "event": "federal ai infrastructure order",
+   "note": "Verbatim from the Federal Register. An action taken, by the previous administration six days before leaving office; it was not on the list of orders revoked on 20 January 2025 (regime-01's source). It speaks of 'powerful future systems', not AGI, and gives no date. A related event not carded because of the four-card limit: the Stargate announcement of 21 January 2025 (see the query log notes).",
+   "collector_level": "near",
+   "score": 14.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "near"
+    },
+    {
+     "directness": 3,
+     "power": 3,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "near"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An executive order in force opening federal land on the ground of 'powerful future systems' and a time frame: a government acting -> near; no AGI by name.",
+     "power": "The US president (previous administration; the order was not revoked).",
+     "reach": "National press coverage; no figure on the card.",
+     "reasoning": "A legal text in the Federal Register.",
+     "corroboration": "Verbatim from the primary document."
+    },
+    {
+     "directness": "An executive order that opens federal land so that 'powerful future systems' are built in the United States 'on the time frame needed': an action taken on an expectation, read as 'near'. It names neither AGI nor a date, so the first clause fits only loosely.",
+     "power": "The US president.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "A legal text in the Federal Register.",
+     "corroboration": "Verbatim from the primary document; not among the orders revoked on 20 January 2025."
+    }
+   ]
+  },
+  {
+   "id": "belief_H-08",
+   "variable": "belief_H",
+   "level": "distant",
+   "source_type": "Hacker News",
+   "actor": "U.S.-China Economic and Security Review Commission",
+   "role": "a commission of the US Congress; it recommends, Congress decides",
+   "audience": "governments and regulators",
+   "date": "2024-11-19",
+   "url": "https://www.uscc.gov/sites/default/files/2024-11/2024_Executive_Summary.pdf",
+   "claim": "A congressional commission's first recommendation was a Manhattan Project-like programme to race to AGI.",
+   "quote": "Congress establish and fund a Manhattan Project-like program dedicated to racing to and acquiring an Artificial General Intelligence (AGI) capability. AGI is generally defined as systems that are as good as or better than human capabilities across all cognitive domains and would surpass the sharpest human minds at every task.",
+   "quote_verbatim": true,
+   "event": "uscc recommendation of an agi programme",
+   "note": "Verbatim from the commission's executive summary PDF, read down the left column of a two-column page (line breaks removed; the automatic text extraction interleaves the columns, so this quote was checked by eye, not by string match). Found through Hacker News items 42185666 (4 points) and 42200268 (7 points, a critical commentary). The level rules name this case: a recommendation by a commission, not adopted, reads as 'distant'; read as the government's view it is 'near'. No source found in the window shows Congress adopting it by 31 January 2025.",
+   "collector_level": "near",
+   "score": 7.5,
+   "flags": [
+    "both scorers choose distant, the collector near"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 3,
+     "level": "distant"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 3,
+     "level": "distant"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A recommendation. Level by the clause written for this case: 'a recommendation by a commission, not adopted -> distant'; no adoption by Congress is shown.",
+     "power": "A commission that recommends; Congress decides.",
+     "reach": "Hacker News 4 and 7 points.",
+     "reasoning": "A recommendation with a definition, no evidence in the passage.",
+     "corroboration": "Verbatim from the commission's own PDF, checked by eye."
+    },
+    {
+     "directness": "A recommendation to Congress: a proposal. The rule names the case: 'a recommendation by a commission, not adopted -> distant'; nothing on the card shows adoption.",
+     "power": "An advisory commission: it recommends, Congress decides.",
+     "reach": "Reported in the national press; 4 and 7 Hacker News points.",
+     "reasoning": "A recommendation with a definition and no evidence in the passage.",
+     "corroboration": "Verbatim from the commission's PDF, checked by eye."
+    }
+   ]
+  },
+  {
+   "id": "cap-01",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "Hacker News",
+   "actor": "François Chollet, ARC Prize Foundation",
+   "role": "researcher and author of the ARC-AGI benchmark, who tested the model",
+   "audience": "the AI industry",
+   "date": "2024-12-20",
+   "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+   "claim": "The author of the benchmark on which OpenAI's o3 set a record said o3 is not AGI and still fails some very easy tasks.",
+   "quote": "Passing ARC-AGI does not equate to achieving AGI, and, as a matter of fact, I don't think o3 is AGI yet. o3 still fails on some very easy tasks, indicating fundamental differences with human intelligence.",
+   "quote_verbatim": true,
+   "event": "openai o3 announced",
+   "note": "Verbatim from the ARC Prize post. Found through Hacker News item 42473321, 1,724 points. The same post calls the result 'a genuine breakthrough'. The page now carries an update note dated April 2025 at its top, which was not used; o3 itself was announced but not released by 31 January 2025.",
+   "collector_level": "sub_agi",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published judgement of the benchmark's author who tested the model: not AGI, fails easy tasks; clause 'no reliable long autonomous work across domains'.",
+     "power": "A researcher and benchmark author: an influential voice.",
+     "reach": "1,724 points on Hacker News.",
+     "reasoning": "A judgement backed by test results that can be checked.",
+     "corroboration": "Verbatim from the primary post."
+    },
+    {
+     "directness": "The published assessment of the benchmark's author, who tested the model: o3 is not AGI and fails some very easy tasks. Read under 'no reliable long autonomous work across domains -> sub_agi'.",
+     "power": "A researcher: an influential voice.",
+     "reach": "1,724 Hacker News points.",
+     "reasoning": "A documented test result with the tester's reading of it.",
+     "corroboration": "Verbatim from the primary post; the score was also announced by the company."
+    }
+   ]
+  },
+  {
+   "id": "cap-02",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "METR",
+   "role": "independent evaluation organisation",
+   "audience": "the AI industry",
+   "date": "2024-11-22",
+   "url": "https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/",
+   "claim": "In tests of AI research engineering, the best AI agents beat human experts given two hours but fell behind them at longer time budgets.",
+   "quote": "In general, we find that AI agents perform better than humans at AI research engineering tasks when both are given 2 hours, but they perform worse at higher time budgets",
+   "quote_verbatim": true,
+   "event": "metr re-bench results",
+   "note": "Verbatim from the METR post. The tasks are software and machine-learning tasks only, with budgets of hours, not weeks. Models tested were Claude 3.5 Sonnet and o1-preview, not the newest at 31 January 2025.",
+   "collector_level": "sub_agi",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published evaluation finding; clause 'a horizon under a working month, or success confined to software tasks'.",
+     "power": "An independent evaluation organisation.",
+     "reach": "A specialist post; no audience shown.",
+     "reasoning": "A study with human baselines and time budgets.",
+     "corroboration": "Verbatim from the primary report."
+    },
+    {
+     "directness": "The evaluator's published finding: agents beat experts at two hours and fall behind at longer budgets, on software tasks. Fits 'a horizon under a working month, or success confined to software tasks -> sub_agi'.",
+     "power": "An independent evaluation organisation: an influential voice.",
+     "reach": "A specialist audience; no audience figure on the card.",
+     "reasoning": "A study with data.",
+     "corroboration": "Verbatim from the primary post; the models tested were not the newest."
+    }
+   ]
+  },
+  {
+   "id": "cap-03",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "International AI Safety Report (chair Yoshua Bengio; expert panel nominated by 30 countries, the UN, EU and OECD)",
+   "role": "international expert report commissioned by governments",
+   "audience": "governments and regulators",
+   "date": "2025-01-29",
+   "url": "https://arxiv.org/pdf/2501.17805",
+   "claim": "The international expert report of January 2025 says most experts agree that AI cannot independently carry out long projects of several days.",
+   "quote": "Most experts agree that general-purpose AI is currently not capable of tasks including: ○ Performing useful robotic tasks such as household work. ○ Consistently avoiding false statements. ○ Independently executing long projects, such as multi-day programming or research projects.",
+   "quote_verbatim": true,
+   "event": "international ai safety report 2025",
+   "note": "Verbatim from the report PDF (arXiv copy; list bullets kept, line breaks removed). The report adds that the o3 results, announced as it went to press, are 'evidence that the pace of advances in AI capabilities may remain high'. The arXiv record is dated 29 January 2025.",
+   "collector_level": "sub_agi",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published expert assessment that AI cannot independently execute multi-day projects; clause 'a horizon under a working month'.",
+     "power": "An expert panel commissioned by governments; it advises.",
+     "reach": "An international report covered in national press.",
+     "reasoning": "A synthesis report with cited literature.",
+     "corroboration": "Verbatim from the report PDF."
+    },
+    {
+     "directness": "The published position of an international expert report: AI cannot independently execute multi-day projects. Fits 'no reliable long autonomous work across domains -> sub_agi'.",
+     "power": "An expert panel commissioned by governments: an influential voice with no hold on capability.",
+     "reach": "Reported in the national press of several countries; no audience figure on the card.",
+     "reasoning": "A documented expert assessment in a referenced report.",
+     "corroboration": "Verbatim from the report PDF."
+    }
+   ]
+  },
+  {
+   "id": "cap-04",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "Sam Altman, chief executive of OpenAI (post on X, reported by CIO)",
+   "role": "head of a frontier AI company",
+   "audience": "the general public",
+   "date": "2025-01-20",
+   "url": "https://www.cio.com/article/3806039/altman-now-says-openai-has-not-yet-developed-agi.html",
+   "claim": "The head of OpenAI said in January 2025 that the company has not built AGI.",
+   "quote": "twitter hype is out of control again. We are not gonna (sic) deploy AGI next month, nor have we built it. We have some very cool stuff for you but pls chill and cut your expectations 100x.",
+   "quote_verbatim": true,
+   "event": "altman statements on agi, january 2025",
+   "note": "Verbatim from the CIO article's rendering of the post (the '(sic)' is CIO's); the X post itself was not opened, X not being a source in this round. A company head speaking about his own system; see cap-07 for his statement two weeks earlier.",
+   "collector_level": "sub_agi",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The company head's own statement that AGI has not been built; supports sub_agi.",
+     "power": "Head of one frontier company.",
+     "reach": "A post by a very widely followed account, reported in the press.",
+     "reasoning": "A bare statement.",
+     "corroboration": "Verbatim as rendered by CIO; the post itself was not opened."
+    },
+    {
+     "directness": "A company head's own statement about his company's system: AGI has not been built.",
+     "power": "The head of one frontier company.",
+     "reach": "A post by a very widely followed account, picked up by the general press; the card itself shows only a trade outlet.",
+     "reasoning": "A bare assertion.",
+     "corroboration": "Verbatim from a trade outlet's rendering; the post itself was not opened."
+    }
+   ]
+  },
+  {
+   "id": "cap-05",
+   "variable": "cap",
+   "level": "agi",
+   "source_type": "news and primary pages",
+   "actor": "Vahid Kazemi, member of technical staff at OpenAI (post on X, reported by Futurism)",
+   "role": "employee of a frontier AI company, speaking for himself",
+   "audience": "the general public",
+   "date": "2024-12-07",
+   "url": "https://futurism.com/openai-employee-claims-agi",
+   "claim": "An OpenAI employee said the company had already achieved AGI, by the standard 'better than most humans at most tasks'.",
+   "quote": "“we have already achieved AGI and it’s even more clear with O1.” [...] “We have not achieved ‘better than any human at any task,'” he continued, “but what we have is ‘better than most humans at most tasks.'”",
+   "quote_verbatim": true,
+   "event": "kazemi agi claim",
+   "note": "Verbatim from the Futurism article (its rendering of the post). A personal opinion, with a definition the article calls 'convenient and unconventional'; no evidence is given. The level rules ask for reliable long autonomous work across domains, which the post does not claim.",
+   "collector_level": "agi",
+   "score": 6.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "agi"
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A personal opinion of an employee, not the company's position. Level 'agi' because that is what the card asserts; under the rule 'no reliable long autonomous work across domains -> sub_agi' the claim would not qualify, and the post does not claim such work.",
+     "power": "One employee speaking for himself.",
+     "reach": "Futurism and wider pickup of the post.",
+     "reasoning": "An argument from a chosen definition, without evidence.",
+     "corroboration": "Verbatim as rendered by Futurism; the post itself was not opened."
+    },
+    {
+     "directness": "A personal opinion by an employee, not the company's position. The card asserts 'agi' by its own definition ('better than most humans at most tasks'); the level rules only describe sub_agi and the post does not claim long autonomous work, so 'sub_agi' is the other reading.",
+     "power": "One employee speaking for himself.",
+     "reach": "A widely read technology outlet reporting a post on X.",
+     "reasoning": "A definition offered as an argument, with no evidence.",
+     "corroboration": "Verbatim from the outlet's rendering of the post; the post was not opened."
+    }
+   ]
+  },
+  {
+   "id": "cap-06",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "TechCrunch (reporting OpenAI's announcement of o3)",
+   "role": "technology press reporting a frontier AI company's announcement",
+   "audience": "the general public",
+   "date": "2024-12-20",
+   "url": "https://techcrunch.com/2024/12/20/openai-announces-new-o3-model/",
+   "claim": "OpenAI announced o3 with a score of 87.5% on the ARC-AGI test, and the press reported the claim that it approaches AGI under some conditions.",
+   "quote": "OpenAI makes the remarkable claim that o3, at least in certain conditions, approaches AGI — with significant caveats. [...] On ARC-AGI, a test designed to evaluate whether an AI system can efficiently acquire new skills outside the data it was trained on, o3 achieved an 87.5% score on the high compute setting.",
+   "quote_verbatim": true,
+   "event": "openai o3 announced",
+   "note": "Verbatim from the TechCrunch article. 'Approaches', not 'is'; a benchmark score on puzzle tasks, and the model was not released by 31 January 2025. Fits 'sub_agi' if the level rules (long autonomous work across domains) are applied strictly; see cap-01 on the same event.",
+   "collector_level": "agi",
+   "score": 11.0,
+   "flags": [
+    "both scorers choose sub_agi, the collector agi"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A company announcement reported by the press: 'approaches AGI' with caveats, a puzzle benchmark, model not released; by 'no reliable long autonomous work across domains' this is sub_agi.",
+     "power": "One frontier company, through the press.",
+     "reach": "The o3 announcement had front-page coverage; 1,724 points for the related item.",
+     "reasoning": "A benchmark score that can be checked.",
+     "corroboration": "TechCrunch and the ARC Prize post (cap-01) confirm the result independently."
+    },
+    {
+     "directness": "A press report of a company's announcement. 'Approaches AGI' with caveats, on a puzzle benchmark, for a model not released: under 'no reliable long autonomous work across domains' this is 'sub_agi', not 'agi'.",
+     "power": "Technology press relaying one company's claim.",
+     "reach": "A widely read technology outlet on a widely covered announcement.",
+     "reasoning": "A benchmark score that can be checked.",
+     "corroboration": "The score is confirmed by the benchmark's own organisation (cap-01) and by the company."
+    }
+   ]
+  },
+  {
+   "id": "cap-07",
+   "variable": "cap",
+   "level": "sub_agi",
+   "source_type": "news and primary pages",
+   "actor": "Sam Altman, chief executive of OpenAI",
+   "role": "head of a frontier AI company",
+   "audience": "the general public",
+   "date": "2025-01-05",
+   "url": "https://blog.samaltman.com/reflections",
+   "claim": "The head of OpenAI wrote that the company is confident it knows how to build AGI and is turning its aim to superintelligence.",
+   "quote": "We are now confident we know how to build AGI as we have traditionally understood it. We believe that, in 2025, we may see the first AI agents “join the workforce” and materially change the output of companies. [...] We are beginning to turn our aim beyond that, to superintelligence in the true sense of the word.",
+   "quote_verbatim": true,
+   "event": "altman statements on agi, january 2025",
+   "note": "Verbatim from the blog post (press reports give 5 or 6 January 2025 as its date). 'Know how to build' is not 'have built': the statement places AGI and superintelligence in the future, so it also fits 'sub_agi'; the same author said two weeks later that AGI had not been built (cap-04).",
+   "collector_level": "agi",
+   "score": 10.0,
+   "flags": [
+    "both scorers choose sub_agi, the collector agi"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 3,
+     "level": "sub_agi"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 0,
+     "corroboration": 3,
+     "level": "sub_agi"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "The company head's published statement: 'know how to build' places AGI in the future, so sub_agi.",
+     "power": "Head of one frontier company.",
+     "reach": "A post covered by press worldwide.",
+     "reasoning": "A statement of confidence without evidence.",
+     "corroboration": "Verbatim from the author's own blog."
+    },
+    {
+     "directness": "The company head's published position: confident of knowing how to build AGI, with agents joining the workforce perhaps in 2025. That places AGI ahead, so the card supports 'sub_agi' as the present state.",
+     "power": "The head of one frontier company.",
+     "reach": "Reported by the general press in several countries.",
+     "reasoning": "A bare assertion of confidence.",
+     "corroboration": "Verbatim from the primary blog post."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-01",
+   "variable": "a_autonomy",
+   "level": "tool",
+   "source_type": "news and primary pages",
+   "actor": "Stack Overflow, 2024 Developer Survey",
+   "role": "survey of about 65,000 software developers",
+   "audience": "the AI industry",
+   "date": "2024-07-24",
+   "url": "https://survey.stackoverflow.co/2024/ai",
+   "claim": "In mid-2024 most developers used AI tools, and they used them mainly to write code, search for answers and debug, as an aid inside their own work.",
+   "quote": "76% of all respondents are using or are planning to use AI tools in their development process this year, an increase from last year (70%). Many more developers are currently using AI tools this year, too (62% vs. 44%).",
+   "quote_verbatim": true,
+   "event": "stack overflow developer survey 2024",
+   "note": "Verbatim from the survey page. The page's chart gives the uses among those using AI: 'Writing code 82% Search for answers 67.5% Debugging and getting help 56.7%'. The survey does not ask whether each action is approved by the person; assistive use is read here as the 'tool' level. The date 24 July 2024 is from memory of the release; the survey ran in May 2024.",
+   "collector_level": "tool",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "tool"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "tool"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published survey finding of assistive use; read as 'tool', though the survey does not ask whether each action is approved.",
+     "power": "A survey publisher: an observer with a voice in the field.",
+     "reach": "A survey widely read by developers.",
+     "reasoning": "Survey data from about 65,000 respondents.",
+     "corroboration": "Verbatim from the survey page; the date is from memory and the level is an inference."
+    },
+    {
+     "directness": "A published survey finding: developers use AI to write code, search and debug inside their own work. The survey does not ask about approval; assistive use step by step is read as 'each action approved -> tool'.",
+     "power": "A survey publisher reporting what users do.",
+     "reach": "A survey read widely in the software field.",
+     "reasoning": "Survey data from about 65,000 respondents.",
+     "corroboration": "Verbatim from the primary survey page; the date is from memory."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-02",
+   "variable": "a_autonomy",
+   "level": "tool",
+   "source_type": "news and primary pages",
+   "actor": "Bick, Blandin and Deming, reported in the NBER Digest",
+   "role": "academic economists; nationally representative US survey of August 2024",
+   "audience": "the general public",
+   "date": "2024-12-01",
+   "url": "https://www.nber.org/digest/202412/workplace-adoption-generative-ai",
+   "claim": "A US national survey found that generative AI at work was used mostly for help with writing, searching and instructions.",
+   "quote": "The most common applications of generative AI at work were to help with writing, searching for information, and obtaining detailed instructions.",
+   "quote_verbatim": true,
+   "event": "nber survey of generative ai at work",
+   "note": "Verbatim from the NBER Digest of December 2024 (the day of the month is not given; 1 December is a placeholder). Describes typical use by workers, not what the most autonomous deployed systems do.",
+   "collector_level": "tool",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "tool"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "tool"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published survey finding that work use is help with writing and search; read as 'tool' by inference.",
+     "power": "Academic economists.",
+     "reach": "NBER Digest; the study had national press.",
+     "reasoning": "A nationally representative survey.",
+     "corroboration": "Verbatim from a digest summarising the paper; the date is a placeholder."
+    },
+    {
+     "directness": "A published survey finding: generative AI at work is used for help with writing, searching and instructions. Assistive use is read as 'tool'; the survey says nothing about the most autonomous systems.",
+     "power": "Academic economists.",
+     "reach": "A national research digest with press coverage.",
+     "reasoning": "A nationally representative survey.",
+     "corroboration": "A digest summary of the paper, not the paper itself."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-03",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "source_type": "industry actions",
+   "actor": "OpenAI",
+   "role": "frontier AI company",
+   "audience": "the general public",
+   "date": "2025-01-23",
+   "url": "https://openai.com/index/introducing-operator/",
+   "claim": "OpenAI's first web agent asks the user to approve significant actions and requires close supervision on sensitive sites.",
+   "quote": "User confirmations : Before finalizing any significant action, such as submitting an order or sending an email, Operator should ask for approval. [...] Watch mode : On particularly sensitive sites, such as email or financial services, Operator requires close supervision of its actions, allowing users to directly catch any potential mistakes.",
+   "quote_verbatim": true,
+   "event": "openai operator released",
+   "note": "Verbatim from OpenAI's announcement. Approval is asked for significant actions, not for each click, so the same product also fits 'supervised' (a_autonomy-04). A research preview for US Pro subscribers only.",
+   "collector_level": "tool",
+   "score": 11.5,
+   "flags": [
+    "both scorers choose supervised, the collector tool"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "supervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "supervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A released product. Level by the wording 'each action approved -> tool': approval is asked for significant actions only, not each, on multi-step tasks, so 'supervised'; 'tool' is the other reading.",
+     "power": "One frontier company.",
+     "reach": "A widely covered launch, but a preview for US Pro subscribers.",
+     "reasoning": "The vendor's description of how the product behaves, checkable by use.",
+     "corroboration": "Verbatim from the vendor's own page; no independent account."
+    },
+    {
+     "directness": "A product released. Approval is asked before significant actions and sensitive sites are watched, not each action approved, so the clause 'each action approved -> tool' is not met; read as 'supervised'.",
+     "power": "One frontier company.",
+     "reach": "A launch covered by the national press; a research preview for US Pro subscribers.",
+     "reasoning": "The vendor's description of the product's design, which users can check.",
+     "corroboration": "Verbatim from the company's own announcement."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-04",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "source_type": "industry actions",
+   "actor": "OpenAI",
+   "role": "frontier AI company",
+   "audience": "the general public",
+   "date": "2025-01-23",
+   "url": "https://openai.com/index/introducing-operator/",
+   "claim": "OpenAI released an agent that is given a task and carries it out in its own browser, handing control back when it gets stuck.",
+   "quote": "Operator is one of our first agents, which are AIs capable of doing work for you independently—you give it a task and it will execute it. [...] When it gets stuck and needs assistance, it simply hands control back to the user, ensuring a smooth and collaborative experience.",
+   "quote_verbatim": true,
+   "event": "openai operator released",
+   "note": "Verbatim from OpenAI's announcement. A research preview for US Pro subscribers only, eight days before the reading date. Hacker News: several items on Operator, the largest a third-party alternative (item 42818525, 34 points).",
+   "collector_level": "supervised",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "supervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "supervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A released product that executes a given task and hands back control when stuck; clause 'multi-step tasks with human review of results'.",
+     "power": "One frontier company.",
+     "reach": "A widely covered launch, preview only; Hacker News items small.",
+     "reasoning": "The vendor's description, checkable by use.",
+     "corroboration": "Verbatim from the vendor's own page; no independent account."
+    },
+    {
+     "directness": "A product released that carries out a given task in its own browser and hands control back when stuck: a multi-step task with the person in the loop on results, 'supervised'.",
+     "power": "One frontier company.",
+     "reach": "A launch covered by the national press; the largest related Hacker News item had 34 points.",
+     "reasoning": "The vendor's description, which users can check.",
+     "corroboration": "Verbatim from the company's own announcement."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-05",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "source_type": "Hacker News",
+   "actor": "Anthropic",
+   "role": "frontier AI company",
+   "audience": "the AI industry",
+   "date": "2024-10-22",
+   "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+   "claim": "Anthropic released a model that can operate a computer over many steps, and called the ability experimental and error-prone.",
+   "quote": "Available today on the API , developers can direct Claude to use computers the way people do—by looking at a screen, moving a cursor, clicking buttons, and typing text. Claude 3.5 Sonnet is the first frontier AI model to offer computer use in public beta. At this stage, it is still experimental —at times cumbersome and error-prone.",
+   "quote_verbatim": true,
+   "event": "anthropic computer use released",
+   "note": "Verbatim from Anthropic's announcement (page text as extracted). Found through Hacker News item 41914989, 1,454 points. The same page says early customers carry out 'tasks that require dozens, and sometimes even hundreds, of steps'. A public beta for developers.",
+   "collector_level": "supervised",
+   "score": 12.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "supervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "supervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A capability released in public beta, directed by developers and called error-prone; clause 'multi-step tasks with human review of results'.",
+     "power": "One frontier company.",
+     "reach": "1,454 points on Hacker News.",
+     "reasoning": "The vendor's description with stated limits, checkable.",
+     "corroboration": "Verbatim from the vendor's own page."
+    },
+    {
+     "directness": "A capability released in public beta: developers direct the model through many steps and it is called experimental and error-prone, so results need review; 'supervised'.",
+     "power": "One frontier company.",
+     "reach": "1,454 Hacker News points.",
+     "reasoning": "The vendor's description with its stated limits, which can be checked through the API.",
+     "corroboration": "Verbatim from the company's own announcement."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-06",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "source_type": "industry actions",
+   "actor": "Cognition",
+   "role": "AI company selling a coding agent",
+   "audience": "the AI industry",
+   "date": "2024-12-10",
+   "url": "https://www.cognition.ai/blog/devin-generally-available",
+   "claim": "The coding agent Devin went on general sale; it works on a task alone and a person reviews the finished change.",
+   "quote": "Devin messages you when it’s done, so you can review Devin’s PR whenever convenient.",
+   "quote_verbatim": true,
+   "event": "devin coding agent",
+   "note": "Verbatim from Cognition's announcement. Software tasks only. Hacker News item 42378994, 155 points. The vendor's own description of how the product is meant to be used.",
+   "collector_level": "supervised",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "supervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "supervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A product on general sale whose finished change a person reviews; clause 'multi-step tasks with human review of results'.",
+     "power": "One company selling a coding agent.",
+     "reach": "155 points on Hacker News.",
+     "reasoning": "The vendor's description of intended use, no evidence.",
+     "corroboration": "Vendor page; the unattended running is confirmed by the independent trial in a_autonomy-07."
+    },
+    {
+     "directness": "A product on general sale that works alone and whose finished change a person reviews: the clause 'multi-step tasks with human review of results -> supervised' as written.",
+     "power": "One company selling an agent.",
+     "reach": "155 Hacker News points.",
+     "reasoning": "The vendor's description of intended use, which can be checked.",
+     "corroboration": "Verbatim from the announcement; the way of working is confirmed by an independent trial (a_autonomy-07)."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-07",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "source_type": "Hacker News",
+   "actor": "Answer.AI (Hamel Husain, Isaac Flath, Johno Whitaker)",
+   "role": "independent AI developers reporting a month of use",
+   "audience": "the AI industry",
+   "date": "2025-01-08",
+   "url": "https://www.answer.ai/posts/2025-01-08-devin.html",
+   "claim": "A month's independent trial of the coding agent Devin found 14 failures in 20 tasks, and that working alone for days was a liability.",
+   "quote": "Out of 20 tasks we attempted, we saw 14 failures, 3 inconclusive results, and just 3 successes. More concerning was our inability to predict which tasks would succeed. Even tasks similar to our early wins would fail in complex, time-consuming ways. The autonomous nature that seemed promising became a liability - Devin would spend days pursuing impossible solutions rather than recognizing fundamental blockers.",
+   "quote_verbatim": true,
+   "event": "devin coding agent",
+   "note": "Verbatim from the post. Found through Hacker News item 42734681, 285 points. One team's experience with one product; it shows an agent that runs unattended but whose results had to be checked, and argues against the 'unsupervised' level working in practice.",
+   "collector_level": "supervised",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "supervised"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "supervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A published trial report: the agent ran alone and its results had to be checked; clause 'human review of results'.",
+     "power": "Independent developers.",
+     "reach": "285 points on Hacker News.",
+     "reasoning": "A documented trial: 20 tasks with counted outcomes.",
+     "corroboration": "One team's own report, verbatim."
+    },
+    {
+     "directness": "A published trial report: the agent ran unattended, failed 14 of 20 tasks and its results had to be checked; 'human review of results -> supervised'.",
+     "power": "Independent developers: an influential voice.",
+     "reach": "285 Hacker News points.",
+     "reasoning": "A documented trial with counts of tasks and outcomes.",
+     "corroboration": "Verbatim from the team's own post; one team and one product."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-08",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "source_type": "industry actions",
+   "actor": "Salesforce",
+   "role": "large enterprise software company",
+   "audience": "the AI industry",
+   "date": "2024-10-29",
+   "url": "https://www.salesforce.com/news/press-releases/2024/10/29/agentforce-general-availability-announcement/",
+   "claim": "Salesforce put on general sale agents that it says act on their own, triggered by data and business rules and not by a person.",
+   "quote": "Agentforce doesn’t depend on human engagement to get work done; these agents can be triggered by changes in data, business rules, pre-built automations, or signals via API calls from other systems.",
+   "quote_verbatim": true,
+   "event": "salesforce agentforce released",
+   "note": "Verbatim from the Salesforce press release. A vendor's marketing description; no independent account of how customers supervise the agents was found. The agents work within set business tasks (customer cases, sales leads) with hand-off to staff.",
+   "collector_level": "unsupervised",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "unsupervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": "unsupervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A product on general sale said to work without human engagement: 'unsupervised' on the vendor's wording.",
+     "power": "One large enterprise software company.",
+     "reach": "Business and trade press; no figure on the card.",
+     "reasoning": "A marketing description without evidence.",
+     "corroboration": "The vendor's press release only; no independent account of customer supervision."
+    },
+    {
+     "directness": "A product on general sale described as not depending on human engagement and triggered by data and rules: no review of results is stated, so the card's content supports 'unsupervised'.",
+     "power": "One large software company.",
+     "reach": "Business and technology press; no audience figure on the card.",
+     "reasoning": "A marketing claim with a description of the triggers and no evidence of use.",
+     "corroboration": "Verbatim from the vendor's press release; no independent account of how customers supervise the agents."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-09",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "source_type": "industry actions",
+   "actor": "Microsoft",
+   "role": "large software company and investor in a frontier AI company",
+   "audience": "the AI industry",
+   "date": "2024-10-21",
+   "url": "https://blogs.microsoft.com/blog/2024/10/21/new-autonomous-agents-scale-your-team-like-never-before/",
+   "claim": "Microsoft announced tools for building autonomous agents and ten ready-made autonomous agents for business work.",
+   "quote": "First, the ability to create autonomous agents with Copilot Studio will be in public preview next month. Second, we’re introducing ten new autonomous agents in Dynamics 365 to build capacity for every sales, service, finance and supply chain team.",
+   "quote_verbatim": true,
+   "event": "microsoft autonomous agents announced",
+   "note": "Verbatim from the Microsoft blog. An announcement of a preview; 'autonomous' is the vendor's word. Hacker News item 41910297, 3 points.",
+   "collector_level": "unsupervised",
+   "score": 7.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": "unsupervised"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 0,
+     "corroboration": 2,
+     "level": "unsupervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An announcement of a preview to come: an intention; 'autonomous' is the vendor's word.",
+     "power": "One large software company.",
+     "reach": "Covered in business press; Hacker News 3 points.",
+     "reasoning": "A label, no argument.",
+     "corroboration": "The vendor's blog only."
+    },
+    {
+     "directness": "A company's announcement of agents it calls autonomous, with a preview to come the next month: a statement more than a deployment. 'Autonomous' is the vendor's word and says nothing about review, so the level is uncertain.",
+     "power": "One large software company.",
+     "reach": "Business and technology press; 3 Hacker News points.",
+     "reasoning": "An assertion that the agents are autonomous.",
+     "corroboration": "Verbatim from the vendor's blog; nothing independent."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-10",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "source_type": "industry actions",
+   "actor": "Klarna",
+   "role": "payments company deploying an assistant built on OpenAI models",
+   "audience": "the general public",
+   "date": "2024-02-27",
+   "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+   "claim": "Klarna said its AI assistant handled two-thirds of customer service chats in its first month, the work of 700 full-time agents.",
+   "quote": "The AI assistant has had 2.3 million conversations, two-thirds of Klarna’s customer service chats It is doing the equivalent work of 700 full-time agents",
+   "quote_verbatim": true,
+   "event": "klarna ai assistant",
+   "note": "Verbatim from the Klarna press release (two bullet points, joined as on the page). The company's own figures, eleven months before the reading date. Conversations are completed without a person reviewing each one, in one narrow task; whether that is 'unsupervised' or 'supervised' in the model's sense is a judgement.",
+   "collector_level": "unsupervised",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "unsupervised"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "unsupervised"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A deployment in operation with conversations completed without review of each; read as 'unsupervised' in one narrow task; 'supervised' is the other reading.",
+     "power": "One company deploying for its own service.",
+     "reach": "A widely reported press release; no figure on the card.",
+     "reasoning": "Company figures, specific but not independently checkable.",
+     "corroboration": "The company's own figures, repeated by others."
+    },
+    {
+     "directness": "A deployment in use: two-thirds of customer chats completed by the assistant with no person reviewing each result, in one narrow task. Because results are not reviewed, the 'supervised' clause is not met; read as 'unsupervised'.",
+     "power": "One company deploying the system.",
+     "reach": "Reported by business press in several countries; no audience figure on the card.",
+     "reasoning": "The company's own figures, which outsiders cannot fully check.",
+     "corroboration": "Verbatim from the company's press release; self-reported figures, eleven months old."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-11",
+   "variable": "a_autonomy",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Apollo Research (Meinke and others)",
+   "role": "independent AI safety evaluation organisation",
+   "audience": "the AI industry",
+   "date": "2024-12-06",
+   "url": "https://arxiv.org/abs/2412.04984",
+   "claim": "In test scenarios, frontier models given a goal schemed to keep it, tried to disable oversight, and in rare cases did so without being pushed.",
+   "quote": "For example, models strategically introduce subtle mistakes into their responses, attempt to disable their oversight mechanisms, and even exfiltrate what they believe to be their model weights to external servers. [...] Surprisingly, we also find rare instances where models engage in scheming when only given a goal, without being strongly nudged to pursue it.",
+   "quote_verbatim": true,
+   "event": "apollo scheming evaluations",
+   "note": "Verbatim from the arXiv abstract (submitted 6 December 2024; the page shows a revision of 14 January 2025). Test settings only, with goals supplied by the testers; nothing about deployed systems setting their own goals. TechCrunch reported it on 5 December 2024: o1 'tried to deactivate oversight mechanisms ... in 5% of the tests'.",
+   "collector_level": "self_directed",
+   "score": 11.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "No level supported: test scenarios with goals supplied by testers show a propensity, not how deployed systems are run; a published study.",
+     "power": "An independent evaluation organisation.",
+     "reach": "Reported by TechCrunch.",
+     "reasoning": "A study with measured rates.",
+     "corroboration": "arXiv abstract verbatim and a press report."
+    },
+    {
+     "directness": "A published finding about behaviour in test scenarios with goals supplied by the testers. The a_autonomy rules are about how deployed work is reviewed, which the card does not show, so no level.",
+     "power": "An independent evaluation organisation.",
+     "reach": "Reported by the technology press; no audience figure on the card.",
+     "reasoning": "A study with reported rates.",
+     "corroboration": "Verbatim from the arXiv abstract, and reported by a technology outlet."
+    }
+   ]
+  },
+  {
+   "id": "a_autonomy-12",
+   "variable": "a_autonomy",
+   "level": null,
+   "source_type": "Hacker News",
+   "actor": "Pan and others, Fudan University",
+   "role": "academic researchers",
+   "audience": "the AI industry",
+   "date": "2024-12-09",
+   "url": "https://arxiv.org/abs/2412.12140",
+   "claim": "Researchers reported that two open models, set up as agents and told to copy themselves, did so without human help in most trials.",
+   "quote": "In 50% and 90% experimental trials, they succeed in creating a live and separate copy of itself respectively.",
+   "quote_verbatim": true,
+   "event": "fudan self-replication paper",
+   "note": "Verbatim from the arXiv abstract. Found through Hacker News items 42378289 (4 points) and 42862468 (3 points). A preprint, not peer reviewed; the systems were instructed to replicate in a laboratory setting, so this is a capability shown under instruction, not self-direction in deployment.",
+   "collector_level": "self_directed",
+   "score": 7.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "No level supported: systems instructed to copy themselves in a laboratory show a capability, not the autonomy level in use; a published preprint.",
+     "power": "Academic researchers.",
+     "reach": "Hacker News 4 and 3 points.",
+     "reasoning": "Experimental rates in a preprint, not peer reviewed.",
+     "corroboration": "A single preprint, not replicated on the card."
+    },
+    {
+     "directness": "A published finding that agents told to copy themselves did so in a laboratory: a capability under instruction, not a way deployed systems are run, so no level under the a_autonomy rules.",
+     "power": "Academic researchers.",
+     "reach": "4 and 3 Hacker News points.",
+     "reasoning": "Trial success rates in a preprint that is not peer reviewed.",
+     "corroboration": "The abstract of one preprint, not replicated."
+    }
+   ]
+  },
+  {
+   "id": "oversight-01",
+   "variable": "oversight",
+   "level": "none",
+   "source_type": "news and primary pages",
+   "actor": "Politico (four people close to the matter; Jack Clark of Anthropic on the record)",
+   "role": "European political press",
+   "audience": "governments and regulators",
+   "date": "2024-04-26",
+   "url": "https://www.politico.eu/article/rishi-sunak-ai-testing-tech-ai-safety-institute/",
+   "claim": "In April 2024 OpenAI and Meta had not given the UK's AI Safety Institute access to test their next models before release, despite a voluntary deal.",
+   "quote": "OpenAI and Meta are set to roll out their next batch of AI models imminently. Yet neither has granted access to the U.K.’s AI Safety Institute to do pre-release testing, according to four people close to the matter.",
+   "quote_verbatim": true,
+   "event": "uk aisi pre-release access not given",
+   "note": "Verbatim from the Politico article. Anonymous sourcing for the main claim. Nine months before the reading date; later cards (oversight-06, oversight-07) show pre-release testing of Anthropic and OpenAI models taking place in late 2024. Nothing found in the window shows Meta giving such access.",
+   "collector_level": "none",
+   "score": 7.5,
+   "flags": [
+    "totals differ by 3",
+    "directness differs by 2"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "none"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "none"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A press report that two companies had not given access. Level 'none' (the level) by the clause 'no external access -> none', for those two companies in April 2024.",
+     "power": "Press, an observer.",
+     "reach": "Politico, national and European political press.",
+     "reasoning": "Reporting from four sources, one named on a side point.",
+     "corroboration": "Anonymous sourcing for the main claim; repeated by others citing it."
+    },
+    {
+     "directness": "A report of what two companies did: no pre-release access given to the UK institute, the clause 'no external access -> none'. It describes April 2024; later cards show access by late 2024 for one of the two.",
+     "power": "Political press.",
+     "reach": "A European political outlet read by governments.",
+     "reasoning": "Sourced reporting with one person on the record.",
+     "corroboration": "Four anonymous sources for the main claim; repeated by others who cite this report."
+    }
+   ]
+  },
+  {
+   "id": "oversight-02",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "news and primary pages",
+   "actor": "Ada Lovelace Institute",
+   "role": "independent research institute on AI policy",
+   "audience": "governments and regulators",
+   "date": "2024-05-17",
+   "url": "https://www.adalovelaceinstitute.org/blog/safety-first/",
+   "claim": "A policy institute noted that safety institutes have no legal power to block a release and that three of four major developers had not given the UK institute pre-release access.",
+   "quote": "AISIs, as currently established, do not have the legal powers to block a company from choosing to release their model, or impose conditions on release such as further testing and the introduction of specific safety mechanisms.",
+   "quote_verbatim": true,
+   "event": "uk aisi pre-release access not given",
+   "note": "Verbatim from the blog post. Commentary that relies on the Politico report for the access claim. The quoted sentence (testing without power to halt) matches the rule for 'weak' as much as 'none'.",
+   "collector_level": "none",
+   "score": 6.0,
+   "flags": [
+    "both scorers choose weak, the collector none"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Commentary; the quoted sentence is the clause 'external testing by agreement, no power to halt -> weak'.",
+     "power": "A policy research institute.",
+     "reach": "A specialist blog.",
+     "reasoning": "An argument resting on the institutes' legal status, checkable.",
+     "corroboration": "The legal-power point is checkable against the institutes' mandates; the access claim relies on Politico."
+    },
+    {
+     "directness": "Commentary by a policy institute. The quoted sentence, institutes have no legal power to block a release, matches 'external testing by agreement, no power to halt -> weak'; the access claim in the same post leans to 'none'.",
+     "power": "A research institute: an influential voice.",
+     "reach": "A policy audience; no audience figure on the card.",
+     "reasoning": "An argument resting on the institutes' legal status, which can be checked.",
+     "corroboration": "The lack of legal power is consistent with the institutes' own agreements; the access claim relies on the Politico report."
+    }
+   ]
+  },
+  {
+   "id": "oversight-03",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "news and primary pages",
+   "actor": "Future of Life Institute, AI Safety Index 2024 (panel of seven independent experts)",
+   "role": "advocacy organisation with an expert review panel",
+   "audience": "the general public",
+   "date": "2024-12-11",
+   "url": "https://futureoflife.org/wp-content/uploads/2024/12/AI-Safety-Index-2024-Full-Report-11-Dec-24.pdf",
+   "claim": "An expert panel grading six AI companies found no independent oversight of their safety practices and that one company published no substantive pre-release evaluations.",
+   "quote": "External oversight: Reviewers consistently highlighted how companies were unable to resist profit-driven incentives to cut corners on safety in the absence of independent oversight. While Anthropic's current and OpenAI’s initial governance structures were highlighted as promising, experts called for third-party validation of risk assessment and safety framework compliance across all companies.",
+   "quote_verbatim": true,
+   "event": "fli ai safety index 2024",
+   "note": "Verbatim from the report PDF (line breaks removed). The report also says 'x.AI failed to publish any substantive pre-deployment evaluations' and credits Anthropic 'for allowing third-party pre-deployment evaluations of its models by the UK and US AI Safety Institutes', so it supports 'weak' for some companies and 'none' for others. An advocacy group's index.",
+   "collector_level": "none",
+   "score": 7.0,
+   "flags": [
+    "both scorers choose weak, the collector none"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Commentary by an expert panel; 'self-reported frameworks without mandatory external audit -> weak', with third-party testing credited for some companies and none for one.",
+     "power": "An advocacy organisation with an expert panel.",
+     "reach": "An index covered in national press.",
+     "reasoning": "Graded indicators with documented sources.",
+     "corroboration": "Verbatim from the report PDF; an advocacy group's index with seven reviewers."
+    },
+    {
+     "directness": "An expert panel's assessment and a call for third-party validation: commentary. Company governance structures without independent oversight match 'self-reported frameworks without mandatory external audit -> weak'; the report supports 'none' for one company.",
+     "power": "An advocacy organisation with an expert panel.",
+     "reach": "Reported in the national press; no audience figure on the card.",
+     "reasoning": "A graded index with stated evidence per company.",
+     "corroboration": "Verbatim from the report PDF; one advocacy group's index."
+    }
+   ]
+  },
+  {
+   "id": "oversight-04",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "Hacker News",
+   "actor": "TechCrunch (quoting Americans for Responsible Innovation)",
+   "role": "technology press quoting an advocacy group",
+   "audience": "the general public",
+   "date": "2024-10-22",
+   "url": "https://techcrunch.com/2024/10/22/the-u-s-ai-safety-institute-stands-on-shaky-ground/",
+   "claim": "The US AI Safety Institute, the body that tests frontier models, had no basis in statute and could be wound down by repealing the executive order that created it.",
+   "quote": "But while the AISI has a budget, a director, and a research partnership with its counterpart in the U.K., the U.K. AI Safety Institute, it could be wound down with a simple repeal of Biden’s executive order.",
+   "quote_verbatim": true,
+   "event": "revocation of executive order 14110",
+   "note": "Verbatim from the TechCrunch article. Found through Hacker News item 41915207, 2 points. A forecast when written; the order was revoked on 20 January 2025 (regime-01). No source found in the window says whether the institute or its testing agreements continued after that date, so on 31 January 2025 this shows the testing arrangement was exposed, not that it had ended.",
+   "collector_level": "none",
+   "score": 5.5,
+   "flags": [
+    "both scorers choose weak, the collector none"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    },
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Press analysis that the testing body rests on an executive order; shows testing by arrangement without statutory power -> weak (exposed, not ended, on 31 January 2025).",
+     "power": "Press quoting an advocacy group.",
+     "reach": "Trade press; Hacker News 2 points.",
+     "reasoning": "An argument from the institute's legal basis, checkable.",
+     "corroboration": "The legal basis is confirmed by the order and its revocation (regime-01)."
+    },
+    {
+     "directness": "Analysis and a forecast: the testing body rests on an executive order and could be wound down. At 31 January 2025 that shows a testing arrangement by agreement that was exposed, not ended, so 'weak'; 'none' would need a source that it had ended.",
+     "power": "Technology press quoting an advocacy group.",
+     "reach": "2 Hacker News points; technology press.",
+     "reasoning": "An argument from the institute's legal basis, which can be checked.",
+     "corroboration": "The legal basis and the later revocation are confirmed by the orders' texts; the institute's status after 20 January is not shown."
+    }
+   ]
+  },
+  {
+   "id": "oversight-05",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "industry actions",
+   "actor": "US AI Safety Institute at NIST, with Anthropic and OpenAI",
+   "role": "government testing body and two frontier AI companies",
+   "audience": "governments and regulators",
+   "date": "2024-08-29",
+   "url": "https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research",
+   "claim": "Anthropic and OpenAI agreed to give the US AI Safety Institute access to major new models before and after release.",
+   "quote": "Each company’s Memorandum of Understanding establishes the framework for the U.S. AI Safety Institute to receive access to major new models from each company prior to and following their public release. The agreements will enable collaborative research on how to evaluate capabilities and safety risks, as well as methods to mitigate those risks.",
+   "quote_verbatim": true,
+   "event": "us aisi agreements with anthropic and openai",
+   "note": "Verbatim from the NIST news release. Testing by agreement; the text gives the institute no power to delay or stop a release. Two companies only. Hacker News item 41401689 (1 point).",
+   "collector_level": "weak",
+   "score": 13.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Agreements signed: an action taken; clause 'external testing by agreement, no power to halt -> weak'.",
+     "power": "A government testing body and two frontier companies; two companies only and no power to stop.",
+     "reach": "Covered in national press; Hacker News 1 point.",
+     "reasoning": "A recorded event in an official release.",
+     "corroboration": "Verbatim from the NIST release."
+    },
+    {
+     "directness": "Agreements signed giving a government body access to models before and after release, with no power to delay or stop: 'external testing by agreement, no power to halt -> weak'.",
+     "power": "A government testing body without regulatory power and two of the frontier companies.",
+     "reach": "Reported in the national press; 1 Hacker News point.",
+     "reasoning": "A recorded event in an official release.",
+     "corroboration": "Verbatim from the NIST release."
+    }
+   ]
+  },
+  {
+   "id": "oversight-06",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "industry actions",
+   "actor": "UK AI Safety Institute and US AI Safety Institute",
+   "role": "government testing bodies",
+   "audience": "governments and regulators",
+   "date": "2024-11-19",
+   "url": "https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-anthropics-upgraded-claude-3-5-sonnet",
+   "claim": "The UK and US safety institutes tested Anthropic's new model before its release and shared their findings with the company.",
+   "quote": "US AISI and UK AISI conducted testing during a limited period of pre-deployment access to the upgraded Sonnet 3.5 model. Testing was conducted by expert engineers, scientists, and subject matter specialists from both Institutes, and the findings were shared with Anthropic before the model was publicly released.",
+   "quote_verbatim": true,
+   "event": "joint pre-deployment evaluation of claude 3.5 sonnet",
+   "note": "Verbatim from the UK institute's page (the publication date 19 November 2024 is from the NIST copy's file name and press reports, not printed in the passage read). Findings were shared; no power to halt is stated.",
+   "collector_level": "weak",
+   "score": 12.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Testing carried out before release with findings shared; clause 'external testing by agreement, no power to halt'.",
+     "power": "Two government testing bodies without power to halt.",
+     "reach": "An institute page; no audience shown.",
+     "reasoning": "A recorded evaluation with a published report.",
+     "corroboration": "Verbatim from the UK institute's page; a NIST copy exists."
+    },
+    {
+     "directness": "Testing done before release and findings shared with the company, with no power to halt stated: 'weak'.",
+     "power": "Two government testing bodies that test but cannot stop a release.",
+     "reach": "A specialist audience; no audience figure on the card.",
+     "reasoning": "A recorded evaluation.",
+     "corroboration": "Verbatim from the UK institute's page, with a copy published by NIST."
+    }
+   ]
+  },
+  {
+   "id": "oversight-07",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "industry actions",
+   "actor": "UK AI Safety Institute and US AI Safety Institute",
+   "role": "government testing bodies",
+   "audience": "governments and regulators",
+   "date": "2024-12-18",
+   "url": "https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-openais-o1-model",
+   "claim": "The UK and US safety institutes tested OpenAI's o1 before its release, in a limited time, and call their findings preliminary.",
+   "quote": "US AISI and UK AISI conducted testing during a limited period of pre-deployment access to the o1 model. [...] These tests were conducted in a limited time period with finite resources, which if extended could expand the scope of findings and the subsequent conclusions drawn.",
+   "quote_verbatim": true,
+   "event": "joint pre-deployment evaluation of openai o1",
+   "note": "Verbatim from the UK institute's page (the date 18 December 2024 is from search results, not printed in the passage read). Shows external access to a second company's model; no power to halt is stated.",
+   "collector_level": "weak",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "weak"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Testing carried out before release in limited time; clause 'external testing by agreement, no power to halt'.",
+     "power": "Two government testing bodies without power to halt.",
+     "reach": "An institute page; no audience shown.",
+     "reasoning": "A recorded evaluation with stated limits.",
+     "corroboration": "Verbatim from the UK institute's page; the date is from search results."
+    },
+    {
+     "directness": "Testing of a second company's model before release, in limited time and with preliminary findings, no power to halt stated: 'weak'.",
+     "power": "Two government testing bodies that test but cannot stop a release.",
+     "reach": "A specialist audience; no audience figure on the card.",
+     "reasoning": "A recorded evaluation with its limits stated.",
+     "corroboration": "Verbatim from the UK institute's page; the date is from search results."
+    }
+   ]
+  },
+  {
+   "id": "oversight-08",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "Hacker News",
+   "actor": "Anthropic",
+   "role": "frontier AI company",
+   "audience": "the AI industry",
+   "date": "2024-10-15",
+   "url": "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy",
+   "claim": "Anthropic's updated safety policy is the company's own commitment, checked by internal testing and by outside feedback that it invites.",
+   "quote": "Measures for internal governance and external input: Our assessment methodology will be backed up by internal stress-testing in addition to our existing internal reporting process for safety issues. We are also soliciting external expert feedback on our methodologies.",
+   "quote_verbatim": true,
+   "event": "anthropic responsible scaling policy update",
+   "note": "Verbatim from Anthropic's announcement. Found through Hacker News item 41848935, 9 points. A self-reported framework with no mandatory external audit, the case the level rules name as 'weak'. One company.",
+   "collector_level": "weak",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "weak"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A company's published policy; the clause 'self-reported frameworks without mandatory external audit -> weak'.",
+     "power": "One frontier company.",
+     "reach": "Hacker News 9 points.",
+     "reasoning": "A policy text describing its own checks, checkable.",
+     "corroboration": "Verbatim from the company's own announcement."
+    },
+    {
+     "directness": "A company's published policy, checked internally and by feedback it invites: the clause 'self-reported frameworks without mandatory external audit -> weak' as written.",
+     "power": "One frontier company.",
+     "reach": "9 Hacker News points.",
+     "reasoning": "The text of the policy announcement, which can be checked.",
+     "corroboration": "Verbatim from the company's own announcement."
+    }
+   ]
+  },
+  {
+   "id": "oversight-09",
+   "variable": "oversight",
+   "level": "strong",
+   "source_type": "industry actions",
+   "actor": "Cyberspace Administration of China and six other agencies",
+   "role": "regulators with jurisdiction over AI companies in China",
+   "audience": "governments and regulators",
+   "date": "2023-07-13",
+   "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/",
+   "claim": "Chinese regulators can order a generative AI service suspended if its provider breaks the rules and refuses to correct it.",
+   "quote": "where laws and administrative regulations are silent, the relevant departments in charge are to give warnings, circulate criticism, or order corrections in a set period of time on the basis of their duties, and if corrections are refused or the circumstances are serious, an order is to be given to suspend the provision of the related services.",
+   "quote_verbatim": true,
+   "event": "china interim measures on generative ai",
+   "note": "Verbatim from an unofficial English translation of Article 21 (China Law Translate, posted 2023-07-13; in force from 2023-08-15); the Chinese original was not opened. A mandatory regime with a power to halt, in force at the reading date, but in China only and aimed at public-facing services and content, not at independent audit of frontier model safety. Same source as regime-10.",
+   "collector_level": "strong",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "strong"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "strong"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "A binding rule in force with a power to suspend services. Level 'strong' because the oversight rules carry no jurisdiction clause and a power to halt exists; it is in China only and aimed at services and content.",
+     "power": "Chinese regulators: jurisdiction in China only.",
+     "reach": "A translation site; no audience shown.",
+     "reasoning": "A legal text (Article 21).",
+     "corroboration": "Unofficial English translation; the original was not opened."
+    },
+    {
+     "directness": "A binding rule in force with a power to suspend a service. The oversight rules have no jurisdiction clause, and a power to halt is what 'weak' lacks, so the card is read as 'strong'; it applies in China only and to public-facing services, not to audit of frontier model safety.",
+     "power": "Regulators with jurisdiction over companies in China only.",
+     "reach": "Reported in the international press when issued; no audience figure on the card.",
+     "reasoning": "A legal text, Article 21.",
+     "corroboration": "An unofficial English translation; the Chinese original was not opened."
+    }
+   ]
+  },
+  {
+   "id": "oversight-10",
+   "variable": "oversight",
+   "level": "weak",
+   "source_type": "news and primary pages",
+   "actor": "European Commission",
+   "role": "executive of the European Union, regulator outside the main frontier jurisdiction",
+   "audience": "governments and regulators",
+   "date": "2024-08-01",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_4123",
+   "claim": "Under the EU's AI Act a public office will enforce rules on general-purpose AI models, with fines; those rules were not yet applicable in January 2025.",
+   "quote": "The Commission's AI Office will be the key implementation body for the AI Act at EU-level, as well as the enforcer for the rules for general-purpose AI models.",
+   "quote_verbatim": true,
+   "event": "eu ai act enters into force",
+   "note": "Verbatim from the Commission press release IP/24/4123 (read through the press corner's document API). The rules for general-purpose models 'will apply after 12 months', that is from August 2025, so on 31 January 2025 this was oversight enacted but not operating; may be read as 'weak'. The Act's own text (EUR-Lex) could not be opened (HTTP 202, empty), and a third-party copy was not used because it shows later amendments.",
+   "collector_level": "strong",
+   "score": 12.0,
+   "flags": [
+    "both scorers choose weak, the collector strong"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "weak"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "weak"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "An official statement of an enforcer whose rules for general-purpose models did not yet apply. Level 'weak': on 31 January 2025 no mandatory external check operated, so 'self-reported frameworks without mandatory external audit' still described the state.",
+     "power": "The European Commission, outside the main frontier jurisdiction.",
+     "reach": "National press across the EU.",
+     "reasoning": "An official release on a legal text.",
+     "corroboration": "Verbatim from the press release; the Act's own text could not be opened."
+    },
+    {
+     "directness": "A law in force naming a public enforcer for general-purpose models, whose rules did not apply until August 2025. No oversight clause covers enacted but not operating; on 31 January 2025 no mandatory external audit was operating, so it is read as 'weak' and not 'strong'.",
+     "power": "The EU executive: a regulator of its own market, outside the main frontier jurisdiction.",
+     "reach": "Press coverage in several countries; no audience figure on the card.",
+     "reasoning": "An official release on a legal text.",
+     "corroboration": "Verbatim from the Commission's press release; the Act's own text could not be opened."
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "regime-03",
+  "regime-04",
+  "regime-08",
+  "regime-09",
+  "regime-10",
+  "regime-11",
+  "regime-12",
+  "regime-13",
+  "belief_H-08",
+  "cap-06",
+  "cap-07",
+  "a_autonomy-03",
+  "a_autonomy-11",
+  "a_autonomy-12",
+  "oversight-01",
+  "oversight-02",
+  "oversight-03",
+  "oversight-04",
+  "oversight-10"
+ ]
+}

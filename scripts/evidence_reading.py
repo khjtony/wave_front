@@ -34,18 +34,24 @@ def combine(folder: Path) -> dict:
     out = []
     for c in cards:
         a, b = one[c["id"]], two[c["id"]]
+        # "no level" marks a card that supports no level. "none" is a real level of some
+        # variables (regulation strictness, oversight); elsewhere it means the same as
+        # "no level" (the first scorers were asked to write "none" for both).
+        for s in (a, b):
+            if s["level"] == "no level" or s["level"] not in spec[c["variable"]]["levels"]:
+                s["level"] = None
         totals = [sum(s[p] for p in PARTS) for s in (a, b)]
         flags = []
         if a["level"] != b["level"]:
             flags.append(f"the scorers choose different levels ({a['level']}, {b['level']})")
-        elif a["level"] == "none":
+        elif a["level"] is None:
             flags.append("both scorers: supports no level")
         elif a["level"] != c["level"]:
             flags.append(f"both scorers choose {a['level']}, the collector {c['level']}")
         if abs(totals[0] - totals[1]) >= 3:
             flags.append(f"totals differ by {abs(totals[0] - totals[1])}")
         flags += [f"{p} differs by {abs(a[p] - b[p])}" for p in PARTS if abs(a[p] - b[p]) >= 2]
-        agreed = a["level"] if a["level"] == b["level"] and a["level"] != "none" else None
+        agreed = a["level"] if a["level"] == b["level"] else None
         out.append(
             {**c, "level": agreed, "collector_level": c["level"], "score": sum(totals) / 2}
             | {"event": " ".join(c["event"].lower().split()), "flags": flags}
