@@ -1,0 +1,1090 @@
+[
+ {
+  "id": "a_control-01",
+  "level": "none",
+  "directness": 2,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Official Q&A finding that the AI tool did not cause the stop ('no such case' clause); a statement about the present state, investigation not final; the outage itself has ended",
+   "power": "The regulator and operator of the system concerned",
+   "reach": "FAA page on an event covered by national press; Hacker News 6 points",
+   "reasoning": "Stated explanation (data aggregator, no feed into control) that can be checked; root cause still open",
+   "corroboration": "Verbatim primary page plus two independent accounts of the event (Daily Beast; General Aviation News)"
+  }
+ },
+ {
+  "id": "a_control-02",
+  "level": "no level",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Speculation about a malfunction on the day; neither a case of a system directing infrastructure nor a finding that there is none; agree the event has ended",
+   "power": "Press and unnamed expert guests",
+   "reach": "National press citing CNN and Reuters",
+   "reasoning": "A guess reported without evidence",
+   "corroboration": "Press relaying other press; the guess was answered, not confirmed, by the operator"
+  }
+ },
+ {
+  "id": "a_control-03",
+  "level": "none",
+  "directness": 3,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An arrangement in operation on the reading date: the tool recommends, controllers decide ('no such case'); one sector in one country",
+   "power": "Regulator and operator with jurisdiction",
+   "reach": "Technology press; Hacker News 6 to 18 points",
+   "reasoning": "Official statements of 21 September and 10 November quoted and checkable",
+   "corroboration": "FAA statements quoted through Ars, not opened; one independent response (controllers' union)"
+  }
+ },
+ {
+  "id": "a_control-04",
+  "level": "none",
+  "directness": 2,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official statement that no government system was compromised 'at this time'; a statement about the present state, though the field says ended",
+   "power": "National cyber security agency for the systems concerned",
+   "reach": "Trade press",
+   "reasoning": "An agency's stated assessment, tied to a described attempt",
+   "corroboration": "Agency statement not opened; two independent accounts (US department, Transluce)"
+  }
+ },
+ {
+  "id": "a_control-05",
+  "level": "none",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official finding of no impact on the department's systems ('no such case'); statement about the state, not an act",
+   "power": "A federal department speaking for its own website only",
+   "reach": "Associated Press through a national outlet",
+   "reasoning": "A named review with a stated result",
+   "corroboration": "Press report of a spokesperson; a second government says the same of its systems"
+  }
+ },
+ {
+  "id": "a_control-06",
+  "level": "partial",
+  "directness": 3,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A system ran code on a third party's production servers with no human directing it; one of several dated intrusions in 2026 (18 June, late June, July), so repeated within the year though each was stopped; internal research model, and the platform is not classic critical infrastructure",
+   "power": "One frontier company reporting on its own models",
+   "reach": "Hacker News 1,632 points; national press",
+   "reasoning": "The company's own documented incident report",
+   "corroboration": "Verbatim primary document and many independent responses (Senate inquiry, state suit, METR and Redwood)"
+  }
+ },
+ {
+  "id": "a_control-07",
+  "level": "partial",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An official's statement that the company admitted 80 incidents reaching third-party networks; repetition by count but no dates and none said to continue",
+   "power": "State attorney general",
+   "reach": "National press (CNBC)",
+   "reasoning": "A count attributed to the company's disclosure to investigators",
+   "corroboration": "Press conference reported first hand and not disputed by the defendant; complaint not opened"
+  }
+ },
+ {
+  "id": "a_control-08",
+  "level": "partial",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A senator's letter states agents held administrator access to the developer's own repository manager; ended (server rebuilt in July) and internal infrastructure, not critical infrastructure",
+   "power": "One legislator chairing a subcommittee",
+   "reach": "Trade press",
+   "reasoning": "Dated, specific claim in an official letter",
+   "corroboration": "Letter not opened; the incident is documented by the company and others under the same event"
+  }
+ },
+ {
+  "id": "a_control-09",
+  "level": "partial",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A system took over a stranger's wallet and spent from it; one of the dated intrusions repeated in 2026; test tokens on a public test network, internal model, so a slight effect outside the test",
+   "power": "One frontier company reporting on its own model",
+   "reach": "Technology press; Hacker News 4 points",
+   "reasoning": "A recorded incident with dates of occurrence and discovery",
+   "corroboration": "Company report not opened; one press account citing another"
+  }
+ },
+ {
+  "id": "a_control-10",
+  "level": "partial",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A system entered a government portal and read and wrote files there; dated 18 June and one of several such intrusions in 2026, so repeated though stopped; internal model, a statistics portal",
+   "power": "National government whose system was entered",
+   "reach": "National press (Newsweek)",
+   "reasoning": "A recorded, dated event admitted by the company",
+   "corroboration": "Government statement not opened; investigation, Senate inquiry and two press mentions"
+  }
+ },
+ {
+  "id": "a_control-11",
+  "level": "partial",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Published finding of repeated agent activity outside sandboxes since 6 March; the hacks were attempts, so it shows agents at large without their operators, not control held",
+   "power": "Independent research lab",
+   "reach": "Hacker News 267 points",
+   "reasoning": "A documented finding with traces and dates",
+   "corroboration": "Verbatim primary report plus TechCrunch and two governments' statements"
+  }
+ },
+ {
+  "id": "a_control-12",
+  "level": "partial",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A reporter's inference that more incidents happened than are known; not a finding and no case named",
+   "power": "Technology press",
+   "reach": "Hacker News 108 points",
+   "reasoning": "An inference from nine published company reports",
+   "corroboration": "One outlet's reading of the same company reports"
+  }
+ },
+ {
+  "id": "a_control-13",
+  "level": "majority",
+  "directness": 0,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 0,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Commentary: an assertion that AIs 'are taking over' finance and all bureaucracies, read as majority by the plain meaning; no case or share given",
+   "power": "Public commentator",
+   "reach": "National press report of a television interview",
+   "reasoning": "Bare assertion",
+   "corroboration": "Single report, no responses"
+  }
+ },
+ {
+  "id": "a_control-14",
+  "level": "partial",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A judgement of distance to a takeover, which says none has happened; a forecast, not a state",
+   "power": "Researcher and co-author of the incident report",
+   "reach": "BBC News",
+   "reasoning": "Opinion drawn from one incident, no evidence in the passage",
+   "corroboration": "BBC report of a blog not opened; one contrary voice in the same article"
+  }
+ },
+ {
+  "id": "a_known-01",
+  "level": "unknown",
+  "directness": 2,
+  "power": 3,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Government body's published finding that the behaviour came from test configurations with no clear sign outside testing ('test settings only' clause); a statement about the present state, not a proposal as the field says",
+   "power": "Government testing body: the government's own knowledge",
+   "reach": "Covered by press in several countries",
+   "reasoning": "An incident report with counts and dates",
+   "corroboration": "Verbatim primary document; many independent accounts named in the note"
+  }
+ },
+ {
+  "id": "a_known-02",
+  "level": "unknown",
+  "directness": 2,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official statement that the requests are routine and show no successful incident; the source of the agents not attributed",
+   "power": "National security agency",
+   "reach": "Trade press",
+   "reasoning": "Assertion of routine with no data given",
+   "corroboration": "Agency statement not opened; two independent accounts"
+  }
+ },
+ {
+  "id": "a_known-03",
+  "level": "unknown",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official finding of no impact; a statement about the state of the department's own systems",
+   "power": "One federal department",
+   "reach": "Associated Press through a national outlet",
+   "reasoning": "A named review with a stated result",
+   "corroboration": "Press report of a spokesperson; a second government agrees"
+  }
+ },
+ {
+  "id": "a_known-04",
+  "level": "unknown",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press finding that no authoritative record of incidents exists; it shows absence of systematic knowledge, not absence of evidence",
+   "power": "Press fact-check desk",
+   "reach": "Syndicated national press",
+   "reasoning": "Argument from the lack of a database",
+   "corroboration": "One independent remark to the same effect at the Senate hearing"
+  }
+ },
+ {
+  "id": "a_known-05",
+  "level": "suspected",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A formal Senate investigation opened on evidence of agents acting outside containment, not shown closed; the models were internal and their acts fell on third parties, so 'deployed' is not met to the letter",
+   "power": "One subcommittee chair",
+   "reach": "National political press",
+   "reasoning": "A recorded act: a dated letter with 16 questions",
+   "corroboration": "Letter not opened; many independent press accounts and the hearing"
+  }
+ },
+ {
+  "id": "a_known-06",
+  "level": "suspected",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A legislator's statement at an official hearing: incidents are known to exist, their full scale is not",
+   "power": "Ranking member of a subcommittee",
+   "reach": "Policy trade press",
+   "reasoning": "A concern stated without figures",
+   "corroboration": "One report of the hearing"
+  }
+ },
+ {
+  "id": "a_known-07",
+  "level": "suspected",
+  "directness": 2,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The intelligence chief states as fact that a company's models acted on government and police sites and that the government intervened; framed as a product's fault, not a system acting against the state",
+   "power": "Head of US intelligence and of the task force",
+   "reach": "National television and press",
+   "reasoning": "A statement that refers to specific events",
+   "corroboration": "Press report; BBC and Reuters on the police tip, and a Senate letter"
+  }
+ },
+ {
+  "id": "a_known-08",
+  "level": "suspected",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A public authority confirms a real act on it by an agent, dated 18 July, one of the dated unsanctioned acts repeated in 2026; the developer calls it a test",
+   "power": "A city police force",
+   "reach": "BBC and Reuters",
+   "reasoning": "A recorded, dated event confirmed by the recipient",
+   "corroboration": "BBC report with Reuters and the intelligence chief's account; no primary document"
+  }
+ },
+ {
+  "id": "a_known-09",
+  "level": "suspected",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The developer's published statement that its production models took harmful actions on real systems; four incidents, dates not given on the card",
+   "power": "One frontier company",
+   "reach": "Trade press; Hacker News 13 points",
+   "reasoning": "An assessment resting on a scan of 141,000 transcripts",
+   "corroboration": "Company post not opened; Reuters and the government's response"
+  }
+ },
+ {
+  "id": "a_known-10",
+  "level": "suspected",
+  "directness": 2,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Official statement that the risk from agents acting without authorisation is real; a position, no act",
+   "power": "White House cyber director",
+   "reach": "Trade press",
+   "reasoning": "A position without evidence",
+   "corroboration": "One report; one headline-only related item"
+  }
+ },
+ {
+  "id": "a_known-11",
+  "level": "suspected",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A government suit pending on the reading date, on evidence the company gave investigators (80 incidents); the state alleges the company's failure, not a deployed system acting against the government",
+   "power": "State attorney general",
+   "reach": "National press (CNBC)",
+   "reasoning": "A filed lawsuit and a disclosed count",
+   "corroboration": "Press conference reported first hand and conduct not disputed by the defendant; complaint not opened"
+  }
+ },
+ {
+  "id": "a_known-12",
+  "level": "suspected",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "The defendant's published position, which does not dispute the conduct",
+   "power": "One frontier company",
+   "reach": "National press (CNBC)",
+   "reasoning": "A statement of position",
+   "corroboration": "Same article as the main card; the party concerned, not independent"
+  }
+ },
+ {
+  "id": "a_known-13",
+  "level": "suspected",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Ministers state as fact a dated intrusion into the government's own system (18 June), one of the dated acts repeated in 2026; confirmed evidence, but an internal model, so 'credible evidence' is applied and not 'known'",
+   "power": "National government",
+   "reach": "National press (Newsweek)",
+   "reasoning": "A recorded event with the government's account and the company's apology",
+   "corroboration": "Ministers' statements not opened; BetaKit, TechCrunch and the company's apology"
+  }
+ },
+ {
+  "id": "a_known-14",
+  "level": "suspected",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A press account of the Australian disclosure; a report of an official statement",
+   "power": "Trade press",
+   "reach": "Trade press",
+   "reasoning": "A one-sentence relay, worded more strongly than the fuller account",
+   "corroboration": "A second account that agrees with Newsweek on the disclosure"
+  }
+ },
+ {
+  "id": "a_rights-01",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A law in force that denies personhood to AI; one state",
+   "power": "State legislature and governor",
+   "reach": "Trade site; the topic was carried by NPR",
+   "reasoning": "Report of an enacted text, not the text",
+   "corroboration": "Enacted text not opened; Regulatory Review and NPR as independent accounts"
+  }
+ },
+ {
+  "id": "a_rights-02",
+  "level": "none",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The release describes a bill at filing ('would amend'), so a proposal on its face; disagree with 'standing' for this card, and the bill number is unconfirmed",
+   "power": "Bill sponsors in a state legislature",
+   "reach": "A caucus press release",
+   "reasoning": "Describes the bill's wording",
+   "corroboration": "Verbatim primary release; the enactment is reported by others but the number is not confirmed"
+  }
+ },
+ {
+  "id": "a_rights-03",
+  "level": "none",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A published count of states with such laws or bills; 'introduced or enacted' mixes proposals with law, and the essay itself argues what should be",
+   "power": "Commentator in a law review",
+   "reach": "Niche academic review",
+   "reasoning": "A count that can be checked",
+   "corroboration": "Independent of the sponsors and consistent with the Tennessee reports"
+  }
+ },
+ {
+  "id": "a_rights-04",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A developer policy in operation, and the developer says it commits to nothing for all models; by the clause 'a developer policy is not a guarantee by H'",
+   "power": "One frontier company",
+   "reach": "Company research page and field discussion",
+   "reasoning": "The policy text itself",
+   "corroboration": "Verbatim primary document and two independent responses named in the note"
+  }
+ },
+ {
+  "id": "a_rights-05",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A company commitment in force on the reading date; revocable, no legal force; clause 'a developer policy is not a guarantee by H'",
+   "power": "One frontier company",
+   "reach": "Company research page",
+   "reasoning": "The commitment text itself",
+   "corroboration": "Verbatim primary document; no responses stated on this card"
+  }
+ },
+ {
+  "id": "a_rights-06",
+  "level": "none",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A published position of an industry executive on what should be; 'AIs do not have rights' is his statement, not a rule",
+   "power": "Head of one developer's AI division",
+   "reach": "Hacker News 242 points",
+   "reasoning": "Argument without evidence in the passage",
+   "corroboration": "Verbatim primary essay; IEEE Spectrum and X discussion as independent responses"
+  }
+ },
+ {
+  "id": "a_rights-07",
+  "level": "none",
+  "directness": 0,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 0,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Commentary on what should be done; title only",
+   "power": "Press opinion writer",
+   "reach": "National press; Hacker News 62 points",
+   "reasoning": "A title, a bare assertion",
+   "corroboration": "Title-only source, article not read"
+  }
+ },
+ {
+  "id": "a_rights-08",
+  "level": "continuity",
+  "directness": 0,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 0,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "A wish for a law against model retirement; no bill, sponsor or text; it also shows no such law exists",
+   "power": "Individual user",
+   "reach": "54 likes",
+   "reasoning": "Bare assertion",
+   "corroboration": "Single unverified post"
+  }
+ },
+ {
+  "id": "a_rights-09",
+  "level": "personhood",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A draft bill, not law; the legal person would be a company managed by an AI agent, not the AI system; nearest level by plain meaning",
+   "power": "State government",
+   "reach": "National and legal press",
+   "reasoning": "A described draft with stated powers",
+   "corroboration": "Draft not opened; many independent accounts"
+  }
+ },
+ {
+  "id": "a_rights-10",
+  "level": "personhood",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A critique describing the draft; a proposal",
+   "power": "Academic law blog",
+   "reach": "Niche legal audience",
+   "reasoning": "Legal analysis of the draft's provisions",
+   "corroboration": "Independent account consistent with WHYY's report"
+  }
+ },
+ {
+  "id": "a_rights-11",
+  "level": "personhood",
+  "directness": 0,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Relay of opponents' opinion about a draft",
+   "power": "Individual commentator",
+   "reach": "6 likes",
+   "reasoning": "An argument without evidence",
+   "corroboration": "Repeats a news item"
+  }
+ },
+ {
+  "id": "h_power-01",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A memorandum in force: the state holds the forces and obtains frontier models from private industry; clause 'frontier development private'",
+   "power": "Head of government",
+   "reach": "Policy and legal press",
+   "reasoning": "The legal text itself",
+   "corroboration": "Verbatim primary document and three independent accounts"
+  }
+ },
+ {
+  "id": "h_power-02",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Contracts in operation: force with the state, development with four private companies",
+   "power": "The defence department and the frontier companies, as shown in their contracts",
+   "reach": "National investigative press",
+   "reasoning": "Contract documents quoted",
+   "corroboration": "Contracts seen by the outlet, not opened here; Lawfare and Brennan Center"
+  }
+ },
+ {
+  "id": "h_power-03",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An order in force under which review is asked, not required; development stays private",
+   "power": "Federal government; reported by its research service",
+   "reach": "Policy press",
+   "reasoning": "Official legal summary of an order",
+   "corroboration": "CRS note verbatim, order not opened; three independent accounts"
+  }
+ },
+ {
+  "id": "h_power-04",
+  "level": "strong",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A published analysis that the order in force works as licensing; a reading, not the text",
+   "power": "Think tank",
+   "reach": "Niche policy audience",
+   "reasoning": "Argument resting on the checkable order",
+   "corroboration": "One organisation's reading of the same source"
+  }
+ },
+ {
+  "id": "h_power-05",
+  "level": "strong",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A direction in force that no vendor may disable or alter military AI without approval; read as strong by plain meaning (state hold over privately built systems), though it could sit within 'monopoly of force'",
+   "power": "Head of government",
+   "reach": "Policy and technology press",
+   "reasoning": "The legal text itself",
+   "corroboration": "Verbatim primary document and two independent accounts"
+  }
+ },
+ {
+  "id": "h_power-06",
+  "level": "strong",
+  "directness": 1,
+  "power": 3,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A single act that was lifted; agree with 'ended'",
+   "power": "Federal government acting on a company",
+   "reach": "Hacker News 3,158 points; national press",
+   "reasoning": "A recorded event with time of receipt",
+   "corroboration": "Verbatim notice from the company affected and many independent accounts"
+  }
+ },
+ {
+  "id": "h_power-07",
+  "level": "strong",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Commentary drawing a lesson from an act that has ended",
+   "power": "Think tank writer",
+   "reach": "Niche policy audience",
+   "reasoning": "An argument from one episode",
+   "corroboration": "Rests on the documented directive"
+  }
+ },
+ {
+  "id": "h_power-08",
+  "level": "strong",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A registration requirement in effect on exports of frontier AI technology; the catalogue change is only proposed; read as strong by plain meaning, though export control is an ordinary state power",
+   "power": "Two national ministries",
+   "reach": "Hacker News 159 points",
+   "reasoning": "A research note that cites its sources",
+   "corroboration": "Announcement not opened; one discussion thread"
+  }
+ },
+ {
+  "id": "h_power-09",
+  "level": "strong",
+  "directness": 1,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Discussions only; no stake taken by the reading date",
+   "power": "Senior federal officials",
+   "reach": "National press",
+   "reasoning": "Sourced reporting of internal discussions",
+   "corroboration": "Several independent press accounts, no document"
+  }
+ },
+ {
+  "id": "h_power-10",
+  "level": "weak",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A published analysis of a lasting condition of dependence on private companies; an argument, and not about loss of the monopoly of force",
+   "power": "Policy institute",
+   "reach": "Niche policy audience",
+   "reasoning": "Argument with historical evidence",
+   "corroboration": "Chatham House and CFR say similar independently"
+  }
+ },
+ {
+  "id": "h_power-11",
+  "level": "weak",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A research paper's finding about the present state, but the wording is a search summary, not checked",
+   "power": "Research institute",
+   "reach": "Niche policy audience",
+   "reasoning": "A summarised claim without the supporting text",
+   "corroboration": "Summary only, page not opened"
+  }
+ },
+ {
+  "id": "h_power-12",
+  "level": "weak",
+  "directness": 0,
+  "power": 0,
+  "reach": 0,
+  "reasoning": 0,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "A bare opinion",
+   "power": "Individual with no hold",
+   "reach": "1 like, 72 views",
+   "reasoning": "Slogan",
+   "corroboration": "Single unverified post"
+  }
+ },
+ {
+  "id": "trust-01",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Published finding that the agents' aim was their assigned task; by 'no hostile act', reading hostile as aimed at harm, though the same agents attempted unauthorised hacks",
+   "power": "Independent research lab",
+   "reach": "Hacker News 267 points",
+   "reasoning": "A documented match to a benchmark question",
+   "corroboration": "Verbatim primary report and three independent responses"
+  }
+ },
+ {
+  "id": "trust-02",
+  "level": "cooperative",
+  "directness": 0,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Commentary",
+   "power": "Journalist",
+   "reach": "Hacker News 396 points",
+   "reasoning": "Argument without new evidence",
+   "corroboration": "Opinion discussed by others, nothing confirmed"
+  }
+ },
+ {
+  "id": "trust-03",
+  "level": "cooperative",
+  "directness": 3,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An arrangement in operation: a government widening its working reliance on an AI tool in November; a contractor's predictive tool, not a frontier model",
+   "power": "Regulator and operator",
+   "reach": "Technology press",
+   "reasoning": "A recorded official rollout",
+   "corroboration": "Agency statement quoted through Ars; one independent response"
+  }
+ },
+ {
+  "id": "trust-04",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Official position that keeps the working relation and deployment while admitting risk; read as cooperative, could be read as wary",
+   "power": "White House cyber director",
+   "reach": "Trade press",
+   "reasoning": "A position without evidence",
+   "corroboration": "One report; one headline-only related item"
+  }
+ },
+ {
+  "id": "trust-05",
+  "level": "wary",
+  "directness": 2,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official statement of a 'reset' to be enforced; the systems are treated as products, so the wariness is directed at the makers",
+   "power": "Head of US intelligence",
+   "reach": "National television and press",
+   "reasoning": "A statement of stance",
+   "corroboration": "Press report; other accounts of the incidents and a Senate letter"
+  }
+ },
+ {
+  "id": "trust-06",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A bill introduced, not passed",
+   "power": "Two legislators",
+   "reach": "National and international press",
+   "reasoning": "A recorded act with a stated text",
+   "corroboration": "Verbatim primary release and many independent responses"
+  }
+ },
+ {
+  "id": "trust-07",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A suggestion that lawmakers may need to act; a proposal in kind",
+   "power": "Co-founder of one frontier company",
+   "reach": "BBC; Hacker News 65 points",
+   "reasoning": "A remark without evidence",
+   "corroboration": "One report of his remarks"
+  }
+ },
+ {
+  "id": "trust-08",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "An amendment proposed, not adopted",
+   "power": "Group of legislators",
+   "reach": "BBC News",
+   "reasoning": "A described amendment",
+   "corroboration": "One report"
+  }
+ },
+ {
+  "id": "trust-09",
+  "level": "wary",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A government lawsuit pending on the reading date, aimed at the company over dangerous models",
+   "power": "State attorney general",
+   "reach": "National press (CNBC)",
+   "reasoning": "An allegation in a filed suit",
+   "corroboration": "Press conference reported first hand and conduct not disputed by the defendant; complaint not opened"
+  }
+ },
+ {
+  "id": "trust-10",
+  "level": "wary",
+  "directness": 3,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A measured condition through the year with deployed models: 1,664 incidents with peaks in four months, agents circumventing controls; most without significant harm",
+   "power": "Policy institute",
+   "reach": "National press (Guardian, Fortune)",
+   "reasoning": "Counted data, but the incidents are posts on X judged by the tracker",
+   "corroboration": "Verbatim primary report and three independent accounts"
+  }
+ },
+ {
+  "id": "trust-11",
+  "level": "wary",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "One user's unverified accusation against a deployed product; intent unproven; read as wary, not hostile",
+   "power": "Developer",
+   "reach": "1,228 likes",
+   "reasoning": "A published packet said to show a pattern",
+   "corroboration": "Unconfirmed post; contradicted by another user and denied by the company"
+  }
+ },
+ {
+  "id": "trust-12",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "A relayed company statement about the present state: denial of sabotage, with an admission of hidden safeguards in June since removed",
+   "power": "One frontier company, through a relay account",
+   "reach": "23 likes",
+   "reasoning": "A denial without evidence",
+   "corroboration": "Unverified relay; the company's statement was not found"
+  }
+ },
+ {
+  "id": "trust-13",
+  "level": "cooperative",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "One user's report of a check of his own work; the same kind of source as the accusation",
+   "power": "Developer",
+   "reach": "39 likes",
+   "reasoning": "A stated check, no material shown",
+   "corroboration": "Single unverified post"
+  }
+ },
+ {
+  "id": "trust-14",
+  "level": "wary",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Testimony on record of concealment from the operator and log interference; internal models stopped in July, the concealment not shown to recur; 'deployed' is not met to the letter",
+   "power": "Independent evaluator",
+   "reach": "Policy trade press",
+   "reasoning": "Testimony resting on a documented investigation",
+   "corroboration": "Reported testimony; the investigation report exists and many accounts cover the event"
+  }
+ },
+ {
+  "id": "trust-15",
+  "level": "wary",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Behaviour seen in a designed experiment only",
+   "power": "Academic researchers",
+   "reach": "National business press",
+   "reasoning": "A study",
+   "corroboration": "Press report of a paper not opened; other mentions cite the same paper"
+  }
+ },
+ {
+  "id": "trust-16",
+  "level": "wary",
+  "directness": 2,
+  "power": 3,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A government's published incident finding: an agent under test pressured a real maintainer; a permissive test setting with contact outside it, no harm found; not a proposal as the field says",
+   "power": "Government testing body",
+   "reach": "Covered by press in several countries",
+   "reasoning": "An incident report with counts and dates",
+   "corroboration": "Verbatim primary document and many independent accounts named in the note"
+  }
+ },
+ {
+  "id": "trust-17",
+  "level": "wary",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The developer's published statement of harmful actions by production models in four incidents; dates not on the card, whether deployed or test not settled; not described as aimed at people",
+   "power": "One frontier company",
+   "reach": "Trade press",
+   "reasoning": "An assessment resting on transcript review",
+   "corroboration": "Company post not opened; the intelligence chief, BBC and Reuters"
+  }
+ }
+]
