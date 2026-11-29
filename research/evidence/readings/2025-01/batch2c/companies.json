@@ -1,0 +1,73 @@
+[
+ {
+  "company": "OpenAI",
+  "in_operation": null,
+  "h100_equivalents": null,
+  "basis": [
+   "compute-08",
+   "compute-02"
+  ],
+  "confidence": "none",
+  "note": "Rented from Microsoft, whose whole Nvidia stock was estimated at 500 to 660 thousand H100e in mid-2024 and 750 to 900 thousand at year end; no source within the window gives OpenAI's part."
+ },
+ {
+  "company": "Anthropic",
+  "in_operation": null,
+  "h100_equivalents": null,
+  "basis": [
+   "compute-14",
+   "compute-08"
+  ],
+  "confidence": "none",
+  "note": "Rented from Amazon and Google; a cluster of 'hundreds of thousands of Trainium2 chips' was announced in December 2024 and was not yet complete."
+ },
+ {
+  "company": "Google (including DeepMind)",
+  "in_operation": "over one million H100e owned by mid-2024 (Epoch medians: 920k from TPUs, 320k from Nvidia chips); 1 to 1.5 million at year end 2024 (forum estimate)",
+  "h100_equivalents": 1240000,
+  "basis": [
+   "compute-01",
+   "compute-02",
+   "compute-03"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Chips owned by all of Alphabet, partly rented out; not a measurement of capacity in operation or of the frontier developer's own use."
+ },
+ {
+  "company": "Meta",
+  "in_operation": "a cluster of over 100,000 H100 in use (company statement, October 2024); fleet estimated at about 400 thousand H100e in mid-2024 and 550 to 650 thousand at year end 2024; company target of nearly 600,000 H100e for end of 2024",
+  "h100_equivalents": 600000,
+  "basis": [
+   "compute-10",
+   "compute-08",
+   "compute-02"
+  ],
+  "confidence": "third-party estimate",
+  "note": "The 600,000 is the company's target and the midpoint of the forum estimate; no in-window confirmation that it was reached."
+ },
+ {
+  "company": "xAI",
+  "in_operation": "100,000 Nvidia Hopper GPUs (supplier and company statement, 28 October 2024); a second 100,000 being added, completion not confirmed within the window",
+  "h100_equivalents": 100000,
+  "basis": [
+   "compute-11",
+   "compute-12",
+   "compute-13",
+   "compute-04"
+  ],
+  "confidence": "company statement",
+  "note": "Exactly on the c1/c2 boundary as the rule words it; 'over 100,000' in December 2024."
+ },
+ {
+  "company": "Microsoft",
+  "in_operation": "about 500 to 660 thousand H100e of Nvidia chips owned by mid-2024 (Epoch: text says around 500k, table median 660k); 485,000 Hopper chips bought in 2024 (Omdia); 750 to 900 thousand H100e at year end 2024 (forum estimate)",
+  "h100_equivalents": 660000,
+  "basis": [
+   "compute-08",
+   "compute-09",
+   "compute-02"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Includes the capacity it rents to OpenAI and other customers; its own frontier use is not given."
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "company": "OpenAI",
+  "in_operation": "about 1.74 million H100e used at 31 December 2025 (Epoch median; 90% interval 1.25 to 2.19 million); tracker sites with OpenAI as only listed user sum to 1.93 million H100e in November 2026, 3.35 million with sites shared with Microsoft (collector's sums of Epoch's table)",
+  "h100_equivalents": 1743000,
+  "basis": [
+   "compute-01",
+   "compute-03"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Hardware is Oracle's, Microsoft's and CoreWeave's. The company's own statements give power: 1.9 GW at end of 2025; over 10 GW 'secured' (compute-13) is not in operation."
+ },
+ {
+  "company": "Anthropic",
+  "in_operation": "over 1 million Trainium2 chips in use in April 2026 (company statement; about 0.66 million H100e) as one part; about 1.19 million H100e used at 31 December 2025 (Epoch median); tracker sites with Anthropic as only listed user sum to 1.85 million H100e in November 2026 (collector's sum)",
+  "h100_equivalents": 1190000,
+  "basis": [
+   "compute-01",
+   "compute-09"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Hardware is Amazon's, Google's and SpaceXAI's. Colossus 2 (1.475 million H100e) is shared with three other users and is not in the 1.85 million."
+ },
+ {
+  "company": "Google (including DeepMind)",
+  "in_operation": "about 5.0 million H100e owned at 31 December 2025 (Epoch), of which about 3.42 million modelled as operating and 1.58 million as used by DeepMind; operating large sites tallied at 3.67 million H100e on 28 November 2026 (X post from Epoch's table)",
+  "h100_equivalents": 3424000,
+  "basis": [
+   "compute-07",
+   "compute-01",
+   "compute-08"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Which figure counts depends on whether the company is Google as a whole or the frontier developer inside it; part of Google's fleet is rented to others, including Anthropic."
+ },
+ {
+  "company": "Meta",
+  "in_operation": "about 2.3 million H100e owned at 31 December 2025 (Epoch), about 1.72 million modelled as operating and 1.0 million as used by Meta Superintelligence Labs; operating large sites tallied at 2.59 million H100e in November 2026; 'hundreds of thousands of GPUs' at Prometheus (company statement, 19 October 2026)",
+  "h100_equivalents": 2590000,
+  "basis": [
+   "compute-07",
+   "compute-08",
+   "compute-10",
+   "compute-01"
+  ],
+  "confidence": "third-party estimate",
+  "note": "The 2.59 million is a sum of tracked sites, for all of Meta's uses."
+ },
+ {
+  "company": "SpaceXAI (xAI)",
+  "in_operation": "780,000 GPUs operating on 25 September 2026 by the chief executive's count (150k H100, 50k H200, 140k GB200, 440k GB300); 1.7 GW nameplate at 30 September 2026",
+  "h100_equivalents": 1665000,
+  "basis": [
+   "compute-04",
+   "compute-05",
+   "compute-06"
+  ],
+  "confidence": "company statement",
+  "note": "Converted at 2.53 per Blackwell GPU. Hardware operated, not own use: Colossus 1 is rented to Anthropic and Colossus 2 is shared with three other users; Epoch put the company's own use at about 0.63 million H100e at end of 2025. Two further lots of 220k GB300 were announced for October and November, unconfirmed."
+ },
+ {
+  "company": "Microsoft",
+  "in_operation": "no figure for its own frontier work; about 3.4 million H100e owned at 31 December 2025 (Epoch); tracker sites listing Microsoft as a user sum to 1.56 million H100e, mostly shared with OpenAI; largest site 769k H100e",
+  "h100_equivalents": null,
+  "basis": [
+   "compute-07",
+   "compute-11",
+   "compute-08"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Much of the owned stock is rented to OpenAI and others, which the rule counts for the user."
+ },
+ {
+  "company": "Mistral AI",
+  "in_operation": "13,800 GB300 GPUs at one site (press report of March 2026; Epoch lists the site as operational)",
+  "h100_equivalents": 35000,
+  "basis": [
+   "compute-12"
+  ],
+  "confidence": "third-party estimate",
+  "note": "Converted at 2.53 per GPU."
+ }
+]
