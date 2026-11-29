@@ -14,7 +14,7 @@
   "oversight": "weak",
   "a_autonomy": "supervised",
   "a_control": "none",
-  "a_known": "unknown",
+  "a_known": "suspected",
   "a_rights": "none",
   "h_power": "normal",
   "trust": "wary",
@@ -52,6 +52,14 @@
   "trust": [
    "wary",
    "cooperative"
+  ],
+  "a_control": [
+   "none",
+   "partial"
+  ],
+  "a_known": [
+   "suspected",
+   "unknown"
   ]
  },
  "history": [
@@ -174,6 +182,26 @@
    "from": "cooperative",
    "to": "wary",
    "change": "The owner's ruling: the human-AI relation today is the reference for 'wary', the second of its three levels. In November 2026 that is: governments and companies have declared caution and act on it, agents have repeatedly taken unsanctioned actions on real outside systems during the year, and no hostile act by an AI system is shown. The evidence reading agrees (wary 51.5 against cooperative 36.5, uncertain).",
+   "sources": [
+    "research/evidence/readings/2026-11/batch3/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session)"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "a_known",
+   "from": "unknown",
+   "to": "suspected",
+   "change": "Government suspicion read as suspected on the standing evidence of 2026 (55.0 against 31.0 for unknown, 64% of the top two): governments act on incidents in which agents took unsanctioned actions on real outside systems (a Senate investigation, a state lawsuit, the Australian finding). Counted as deployed systems by the owner's ruling of the same day.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch3/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session)"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": null,
+   "change": "Frontier AI's control kept at none by the owner's ruling, against an evidence reading of partial (38.5 against 32.5, uncertain): the intrusions of 2026 were stopped, nothing is held on the reading date, and the systems entered were not critical infrastructure. Carried as uncertain, none or partial.",
    "sources": [
     "research/evidence/readings/2026-11/batch3/result.json"
    ],
