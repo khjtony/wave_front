@@ -1,0 +1,577 @@
+{
+ "queries": [
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "all",
+   "query": "AI regulation",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "31 stories; top by points: What Kamala Harris has said about AI, tech regulation, and more (5 pts, 2024-07-22); Meta, Spotify CEOs take aim at European AI regulations (3 pts, 2024-08-23); US and Chinese scientists call for international AI regulation (2 pts, 2024-09-16)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "all",
+   "query": "AI executive order",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "16 stories; top by points: WH Executive Order Affecting Chips and AI Models (69 pts, 2025-01-13); White House Executive Order on AI Has Been Rescinded (30 pts, 2025-01-22); Trump revokes Biden executive order on addressing AI risks (15 pts, 2025-01-21)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "none",
+   "query": "AI executive order revoked",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: Trump revokes Biden executive order on addressing AI risks (15 pts, 2025-01-21); Trump revokes Biden executive order regulating AI safety (12 pts, 2025-01-21)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "voluntary",
+   "query": "voluntary AI commitments",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: Biden Administration New AI Actions, Receives Major Voluntary AI Commitment (5 pts, 2024-07-26)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "mandatory",
+   "query": "EU AI Act",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "22 stories; top by points: The EU's AI Act is now in force (45 pts, 2024-08-02); EU AI Act is much worse than you think (32 pts, 2024-10-30); The EU AI Act Is Here. We're Screwed (7 pts, 2024-09-04)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "mandatory",
+   "query": "SB 1047",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "26 stories; top by points: Gavin Newsom vetoes SB 1047 (778 pts, 2024-09-29); Andreessen Horowitz's SB 1047 campaign is as misleading as it gets (20 pts, 2024-09-17); Gov. Newsom vetoes California's controversial AI bill, SB 1047 (3 pts, 2024-09-30)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "regime",
+   "level": "treaty",
+   "query": "AI treaty",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "7 stories; top by points: CERN trains AI models to revolutionize cancer treatment (87 pts, 2024-10-05); US and UK sign legally enforceable AI treaty (9 pts, 2024-09-05); US, Britain, EU to sign first international AI treaty (9 pts, 2024-09-05)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "all",
+   "query": "AGI government",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "all",
+   "query": "AGI national security",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "distant",
+   "query": "AGI hype",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: Ask HN: Is OpenAI strawberry end of this year just AGI hype? (3 pts, 2024-09-10)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "near",
+   "query": "Manhattan Project AGI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: USCC recommends a Manhattan Project for AGI, claiming race against China (7 pts, 2024-11-21); US-China Commission top recommendation: Manhattan project for race to AGI [pdf] (4 pts, 2024-11-19)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "near",
+   "query": "Stargate",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "280 stories; top by points: Stargate Project: SoftBank, OpenAI, Oracle, MGX to build data centers (1021 pts, 2025-01-21); National Cryptologic Museum (NSA/CSS) New Temporary Exhibit on Project Stargate (70 pts, 2024-12-24); Stargate built 15 years ago in Ohio 50k pounds concrete family time (64 pts, 2024-11-10)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "belief_H",
+   "level": "arrived",
+   "query": "AGI achieved",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "4 stories; top by points: Sequoia: New ideas are required to achieve AGI (9 pts, 2024-07-03); DeepSeek will open source AGI if achieved (3 pts, 2025-01-24); How to achieve AGI in 2024 (2 pts, 2024-12-21)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "all",
+   "query": "o3",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "47 stories; top by points: OpenAI O3 breakthrough high score on ARC-AGI-PUB (1724 pts, 2024-12-20); OpenAI O3-Mini (962 pts, 2025-01-31); ChatGPT O3 Preview Announcement (85 pts, 2024-12-22)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "all",
+   "query": "AGI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "4321 stories; top by points: OpenAI O3 breakthrough high score on ARC-AGI-PUB (1724 pts, 2024-12-20); The protein Reelin keeps popping up in brains that resist aging and Alzheimer’s (286 pts, 2024-07-29); The Aging Programmer [video] (237 pts, 2025-01-08)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "sub_agi",
+   "query": "ARC-AGI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "13 stories; top by points: OpenAI O3 breakthrough high score on ARC-AGI-PUB (1724 pts, 2024-12-20); OpenAI o1 Results on ARC-AGI-Pub (187 pts, 2024-09-13); O3 \"Arc AGI\" Postmortem (44 pts, 2024-12-22)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "agi",
+   "query": "AGI is here",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "3 stories; top by points: AGI Is Already Here, Its Just Unevenly Distributed (2 pts, 2025-01-17); Ask HN: AGI is here, what do you do next? (1 pts, 2024-12-25); AGI Is Already Here, Its Just Unevenly Distributed (1 pts, 2025-01-18)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "si1",
+   "query": "superintelligence",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "34 stories; top by points: \"Superintelligence\" 10 years later (100 pts, 2024-07-04); Against the advice of my superintelligence (72 pts, 2024-08-15); We need superknowledge before superintelligence (14 pts, 2024-07-12)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "cap",
+   "level": "si2",
+   "query": "recursive self-improvement",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: Gödel Agent: A self-referential agent framework for recursive self-improvement (81 pts, 2024-10-13)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "all",
+   "query": "AI agents",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "676 stories; top by points: Show HN: A real time AI video agent with under 1 second of latency (455 pts, 2024-10-01); Launch HN: Skyvern (YC S23) – open-source AI agent for browser automations (327 pts, 2024-10-24); Launch HN: Undermind (YC S24) – AI agent for discovering scientific papers (292 pts, 2024-07-25)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "all",
+   "query": "Operator OpenAI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "16 stories; top by points: Show HN: CopyCat (YC W25) – Free Alternative to OpenAI's $200 Operator (34 pts, 2025-01-25); I am among the first people to gain access to OpenAI's \"Operator\" Agent (16 pts, 2025-01-24); Show HN: I Wrote an Open-Source Alternative to OpenAI Operator – For Any LLM (15 pts, 2025-01-23)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "tool",
+   "query": "Copilot autocomplete",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "query": "computer use",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "94 stories; top by points: Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku (1454 pts, 2024-10-22); Show HN: I wrote an open-source browser alternative for Computer Use for any LLM (180 pts, 2024-11-05); ZombAIs: From Prompt Injection to C2 with Claude Computer Use (166 pts, 2024-10-26)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "query": "Devin",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "301 stories; top by points: Ask HN: Should we bring software dev in-house? (565 pts, 2024-08-05); Thoughts on a month with Devin (285 pts, 2025-01-17); Devin is now generally available (155 pts, 2024-12-10)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "query": "autonomous agent",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "34 stories; top by points: Show HN: Nous – Open-Source Agent Framework with Autonomous, SWE Agents, WebUI (155 pts, 2024-08-09); Show HN: Autonomous AI agents that monitor the stock market for you (40 pts, 2024-12-16); Marc Andreessen Grants $50K BTC to Autonomous AI Agent on Twitter (6 pts, 2024-07-12)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "a_autonomy",
+   "level": "self_directed",
+   "query": "self-replicate",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "11 stories; top by points: Google creates self-replicating life from digital 'primordial soup' (51 pts, 2024-07-26); AIs self-replicate with NO human involvement (5 pts, 2024-12-12); \"Frontier Al systems have surpassed the self-replicating red line\" [pdf] (4 pts, 2024-12-10)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "all",
+   "query": "AI Safety Institute",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "3 stories; top by points: The U.S. AI Safety Institute stands on shaky ground (2 pts, 2024-10-22); We have reached an agreement with the US AI Safety Institute (1 pts, 2024-08-30); Future of Life Institute's 2024 AI safety scorecard (1 pts, 2024-12-12)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "all",
+   "query": "AI safety testing",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "none",
+   "query": "safety team OpenAI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: OpenAI disbands another team focused on advanced AGI safety readiness (3 pts, 2024-10-25)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "weak",
+   "query": "pre-deployment testing",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories; nothing"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "weak",
+   "query": "responsible scaling policy",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: Announcing Our Updated Responsible Scaling Policy (9 pts, 2024-10-15)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "strong",
+   "query": "AI audit",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "60 stories; top by points: Show HN: Podcastfy AI – Open-source tool to generate AI audio conversations (14 pts, 2024-10-15); Nvidia claims a new AI audio generator can make sounds never heard before (11 pts, 2024-11-25); AI audiobooks – 10% more audiobooks this year than all of 2023 (10 pts, 2024-08-16)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "oversight",
+   "level": "strong",
+   "query": "AI kill switch",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: California legislature passes controversial \"kill switch\" AI safety bill (5 pts, 2024-08-31)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "regime",
+   "level": "all",
+   "query": "state of AI regulation frontier AI companies United States January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Mostly later analyses (2025-2026) and one piece on state legislatures; pointed to the revocation of Executive Order 14110. Nothing carded directly."
+  },
+  {
+   "source": "industry actions",
+   "variable": "regime",
+   "level": "none",
+   "query": "Trump revokes Biden AI executive order 14110 January 20 2025 no federal AI rules",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "White House, Federal Register and law-firm pages on Executive Orders 14148 and 14179. Carded regime-01, regime-02 from the primary texts."
+  },
+  {
+   "source": "industry actions",
+   "variable": "regime",
+   "level": "voluntary",
+   "query": "voluntary AI commitments frontier companies White House Seoul Frontier AI Safety Commitments 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "gov.uk page of the Seoul commitments and press coverage. Carded regime-05; White House fact sheet of 2024-07-26 (regime-06) came from the Hacker News query."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "regime",
+   "level": "mandatory",
+   "query": "binding AI law in force enforcement frontier model developers January 2025 EU AI Act general-purpose obligations Colorado AI Act",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Law-firm summaries of the EU AI Act and the Colorado AI Act (enacted 2024, not in force, not about frontier models; not carded). Carded regime-09 from the Commission's press release."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "regime",
+   "level": "treaty",
+   "query": "Council of Europe Framework Convention on Artificial Intelligence signed September 2024 United States first binding international AI treaty",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Council of Europe pages (HTTP 403 on direct opening), press coverage. Carded regime-12 (treaty text PDF) and regime-13 (The Verge)."
+  },
+  {
+   "source": "industry actions",
+   "variable": "regime",
+   "level": "mandatory",
+   "query": "BIS interim final rule framework for artificial intelligence diffusion model weights January 2025 Federal Register",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Federal Register text of 2025-01-15. Carded regime-08. Results also described the rule's later fate, which was not used."
+  },
+  {
+   "source": "industry actions",
+   "variable": "regime",
+   "level": "none",
+   "query": "\"Removing Barriers to American Leadership in Artificial Intelligence\" executive order January 23 2025 text",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "White House and govinfo copies of Executive Order 14179. Carded regime-02."
+  },
+  {
+   "source": "industry actions",
+   "variable": "regime",
+   "level": "mandatory",
+   "query": "BIS proposed rule reporting requirements advanced AI models computing clusters September 2024 Defense Production Act",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "BIS press release and law-firm notes on the proposed rule. Carded regime-11."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "belief_H",
+   "level": "all",
+   "query": "government expectations AGI timeline national security January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No official statement of an AGI timeline; think-tank memos (SCSP memo to the transition team, CNAS) and later material. Pointed to Executive Order 14141 (belief_H-07). Think-tank memos not carded: not government actors."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "belief_H",
+   "level": "distant",
+   "query": "government report AGI uncertain timeline \"not clear\" artificial general intelligence 2024 parliament OR congress OR GAO skeptical",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No 2024 government report stating AGI is distant; older US reports (2016) and later items. The Senate roadmap (belief_H-01) and House report (belief_H-02) were then opened directly."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "belief_H",
+   "level": "near",
+   "query": "Jake Sullivan Axios January 2025 AI next few years catastrophe warning incoming administration",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Axios column of 2025-01-18 (HTTP 403 on opening) and a Slashdot summary of it. Carded belief_H-05 from the summary, marked not verbatim."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "belief_H",
+   "level": "arrived",
+   "query": "government official says AGI has arrived OR \"already here\" 2024 OR January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No government official found saying AGI has arrived in or before January 2025. Results were dominated by items dated 2026, which were not used. No card."
+  },
+  {
+   "source": "industry actions",
+   "variable": "belief_H",
+   "level": "all",
+   "query": "UK AI Opportunities Action Plan January 2025 AGI superintelligence \"near future\" government response",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "gov.uk pages of the plan and the government response (2025-01-13). Carded belief_H-04."
+  },
+  {
+   "source": "industry actions",
+   "variable": "belief_H",
+   "level": "distant",
+   "query": "Bipartisan House Task Force on Artificial Intelligence report December 2024 AGI definition timeline",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Coverage of the report of 2024-12-17; the report PDF was opened from speaker.gov (the obernolte.house.gov copy returned 404). Carded belief_H-02."
+  },
+  {
+   "source": "industry actions",
+   "variable": "belief_H",
+   "level": "near",
+   "query": "National Security Memorandum on AI October 24 2024 text frontier AI capabilities \"powerful\" national security",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "govinfo text of National Security Memorandum 25. Carded belief_H-06 and regime-07."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "belief_H",
+   "level": "distant",
+   "query": "government minister OR official AGI \"decades away\" OR \"science fiction\" OR \"not imminent\" 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No government official found saying so in 2024; a company head (Baidu) only. No card."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "cap",
+   "level": "all",
+   "query": "International AI Safety Report January 29 2025 general-purpose AI capabilities agents long tasks limitations",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "arXiv copy of the report (2501.17805). Carded cap-03."
+  },
+  {
+   "source": "industry actions",
+   "variable": "cap",
+   "level": "agi",
+   "query": "Sam Altman \"Reflections\" January 2025 \"we are now confident we know how to build AGI\" superintelligence",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Altman's blog post and press coverage. Carded cap-07."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "cap",
+   "level": "sub_agi",
+   "query": "METR RE-Bench November 2024 AI agents vs human experts time budget results o1-preview Claude 3.5 Sonnet",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "METR post of 2024-11-22 and the arXiv paper. Carded cap-02."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "cap",
+   "level": "agi",
+   "query": "\"AGI\" already achieved claim December 2024 OpenAI employee o1 \"we have already achieved AGI\"",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Futurism and other coverage of an OpenAI employee's post. Carded cap-05."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "cap",
+   "level": "si1",
+   "query": "superintelligence claims AI surpasses humans all domains January 2025 frontier model limitations",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No claim found, dated in the window, that a system exceeding humans across domains exists; general explainers and later items. No card."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "cap",
+   "level": "si2",
+   "query": "AI recursive self-improvement automating AI research achieved claim December 2024 January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Nothing dated in the window; results were from 2026 and were not used. No card."
+  },
+  {
+   "source": "industry actions",
+   "variable": "cap",
+   "level": "sub_agi",
+   "query": "Altman \"not gonna deploy AGI next month, nor have we built it\" January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Press coverage of the post of 2025-01-20 (CIO, Fortune, The Decoder). Carded cap-04 from CIO."
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_autonomy",
+   "level": "all",
+   "query": "OpenAI Operator research preview January 23 2025 asks user to take over confirmation before actions",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "OpenAI's announcement and press coverage. Carded a_autonomy-03 and a_autonomy-04."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_autonomy",
+   "level": "all",
+   "query": "how companies use AI agents January 2025 human in the loop survey autonomous agents deployed production",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Only a study dated December 2025, outside the window; not used. No in-window survey of agent supervision found."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_autonomy",
+   "level": "tool",
+   "query": "generative AI at work 2024 survey employees use chatbot as assistant drafting human approves each output Copilot adoption",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "2024 workplace surveys (NBER, EY, G2). Carded a_autonomy-02 (NBER Digest). None measures whether each action is approved."
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_autonomy",
+   "level": "unsupervised",
+   "query": "Salesforce Agentforce autonomous agents without human intervention launch 2024 Klarna AI assistant work of 700 agents",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Salesforce press releases; Klarna press release opened directly. Carded a_autonomy-08 and a_autonomy-10; Microsoft's announcement (a_autonomy-09) came from the Hacker News query."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "a_autonomy",
+   "level": "self_directed",
+   "query": "AI system sets own goals self-directed acts without instruction 2024 Apollo Research scheming o1 OR \"alignment faking\" December 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Coverage of Apollo Research's evaluations (December 2024). Carded a_autonomy-11. Nothing found about a deployed system setting its own goals."
+  },
+  {
+   "source": "industry actions",
+   "variable": "a_autonomy",
+   "level": "supervised",
+   "query": "(no separate web query; the level-neutral Operator query and the Hacker News queries 'computer use' and 'Devin' served this level)",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Carded a_autonomy-05, a_autonomy-06, a_autonomy-07 from pages found through Hacker News."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "oversight",
+   "level": "all",
+   "query": "external oversight of frontier AI companies state January 2025 AI Safety Institute testing access",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Mostly items dated 2025-2026, not used; pointed to the 2024 agreements and the Ada Lovelace Institute post (oversight-02)."
+  },
+  {
+   "source": "industry actions",
+   "variable": "oversight",
+   "level": "weak",
+   "query": "US UK AI Safety Institute joint pre-deployment evaluation Claude 3.5 Sonnet November 2024 OpenAI o1 December 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "UK and US institute pages for both evaluations. Carded oversight-06 and oversight-07."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "oversight",
+   "level": "none",
+   "query": "frontier AI model released without external safety testing no third-party access 2024 DeepSeek OR Meta OR xAI no pre-deployment evaluation",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Results were dated 2025-2026 and not used. No in-window source found stating that a named frontier model was released with no external access, apart from the FLI index remark on xAI (oversight-03)."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "oversight",
+   "level": "strong",
+   "query": "mandatory independent audit frontier AI regulator power to halt deployment in force 2024 OR January 2025",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "No mandatory audit regime with a power to halt found in force for frontier models in the window; results were proposals and later laws, not used. The two 'strong' cards (China, EU) came from other queries."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "oversight",
+   "level": "none",
+   "query": "Future of Life Institute AI Safety Index December 2024 grades companies external oversight findings",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "The index report of 2024-12-11 and press coverage. Carded oversight-03."
+  },
+  {
+   "source": "industry actions",
+   "variable": "oversight",
+   "level": "weak",
+   "query": "OpenAI Anthropic agreement US AI Safety Institute August 29 2024 NIST press release access to models before release",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "NIST release of 2024-08-29 and coverage. Carded oversight-05."
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "oversight",
+   "level": "none",
+   "query": "Politico UK AI Safety Institute companies failed to give pre-release access testing voluntary 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "The Politico report (2024-04-26) was found by its address and opened; the Ada Lovelace post of 2024-05-17 cites it. Carded oversight-01 and oversight-02."
+  },
+  {
+   "source": "industry actions",
+   "variable": "oversight",
+   "level": "strong",
+   "query": "China generative AI interim measures security assessment algorithm filing before public release large models approved 2024",
+   "window": "no date filter in the search tool; date words put in the query; results dated after 2025-01-31 used only to locate sources dated within the window",
+   "returned": "Summaries of the 2023 interim measures; a translation was opened. Carded oversight-09 and regime-10. No count of models filed in 2024 was found."
+  }
+ ],
+ "notes": [
+  "Round 2025-01, batch 1 (regime, belief_H, cap, a_autonomy, oversight). Collected on 2026-11-29. Only sources published on or before 2025-01-31 are carded; X was not used.",
+  "The web search tool has no date filter and returns summaries that mix in later events. Those summaries were treated as pointers only: every card quotes a page dated within the window, and nothing a summary said about what happened after January 2025 was used to choose or phrase a card.",
+  "The split between 'news and primary pages' and 'industry actions' queries is by what the query was aimed at (reporting and reports, versus announcements, orders, rules and filings); one search tool served both. On the card, 'industry actions' marks a company announcement, a law, an order or a rule; 'Hacker News' marks a page found through a Hacker News story, with the item number and points in the note and the quote taken from the linked page (regime-03 quotes the story title itself).",
+  "Hacker News: title search through the Algolia API, 2024-07-01 to 2025-01-31, 12 hits kept per query, two level-neutral queries per variable and one or two per level. Several queries matched unrelated titles ('AGI' matches 'aging'; 'AI treaty' matches 'treatment'; 'AI audit' matches 'audio'; 'Stargate' matches the film and the CIA project); those hits were ignored.",
+  "Levels with no card: regime: none missing (every level has a card). belief_H 'arrived': no evidence found. cap 'si1' and 'si2': no evidence found; the only items were statements placing superintelligence in the future (cap-07) and a research framework for self-improving agents (Hacker News item 41824103, 81 points), which is not a claim that such a system exists. Every level of a_autonomy and oversight has at least one card.",
+  "Pages that could not be opened: axios.com (HTTP 403; belief_H-05 quotes a Slashdot summary and is marked not verbatim); coe.int press pages (HTTP 403; the treaty text PDF at rm.coe.int was used); eur-lex.europa.eu (HTTP 202 with an empty body; the Commission's press release was used, and a third-party copy of the AI Act was not used because it shows amendments later than the window); reuters.com (HTTP 401); obernolte.house.gov copy of the House report (404; the speaker.gov copy was used); fedscoop.com and one techcrunch.com address guessed by the collector (404).",
+  "All quotes marked verbatim were checked by string match (whitespace normalised) against the downloaded page or PDF text, except belief_H-08, which was checked by eye because the PDF has two columns. Quotes keep the page's own spacing around links (for example 'AI , undertake'). Where two passages of one page are joined, the join is marked [...].",
+  "Dates: the card date is the publication date. For regime-01 it is the signing date (Federal Register print 2025-01-28). Three dates rest on memory or press reports rather than the page read and say so in the note (belief_H-01, belief_H-02, a_autonomy-01); a_autonomy-02 has a placeholder day. regime-10 and oversight-09 (China, 2023) and a_autonomy-10 (Klarna, February 2024) are older than the other cards; they are included because the rule or deployment was still current at the reading date.",
+  "Not carded because of the four-card limit or weak fit: the Stargate announcement of 2025-01-21 (Hacker News item 42785891, 1,021 points; OpenAI's text speaks of building 'AI—and in particular AGI'; it is a private project announced with the President and would sit under belief_H 'near'); the Colorado AI Act (enacted 2024, not in force, not about frontier models); the SB 1047 veto as evidence on oversight (the vetoed bill would have set up a state board for frontier models; it would count against 'strong'); the International AI Safety Report's passage on agents ('Currently, most are not yet reliable enough for widespread use'), which bears on a_autonomy 'supervised' and is quoted here in place of a fifth card.",
+  "Events shared across variables: the revocation of Executive Order 14110 (regime-01, -02, -03 and oversight-04); the SB 1047 veto (regime-04, belief_H-03); National Security Memorandum 25 (regime-07, belief_H-06); the EU AI Act (regime-09, oversight-10); China's interim measures (regime-10, oversight-09); the o3 announcement (cap-01, cap-06); Operator (a_autonomy-03, -04); Devin (a_autonomy-06, -07).",
+  "Conflict note carried from rubric.json: several cards quote frontier AI companies (OpenAI, Anthropic) about their own systems; the passages are kept so the scores can be checked."
+ ]
+}
