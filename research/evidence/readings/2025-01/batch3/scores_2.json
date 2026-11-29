@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "a_control-01",
+  "level": "none",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Published assessment of the present state, dated two days before the reading date; clause 'no such case -> a_control none'. Not 3: it assesses capability by consensus and does not survey infrastructure incidents. Agree it is standing.",
+   "power": "Scientific panel commissioned by 30 governments; it informs but does not decide.",
+   "reach": "National press coverage noted (Guardian); Hacker News 4 and 2 points.",
+   "reasoning": "A documented expert assessment with references.",
+   "corroboration": "Verbatim primary document plus one independent press account (a_control-02); one account is short of 3."
+  }
+ },
+ {
+  "id": "a_control-02",
+  "level": "none",
+  "directness": 1,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press summary that lists loss of control as a 'potential' risk; says nothing direct about the present state. I read it as weaker than the card's 'standing'.",
+   "power": "Trade press, an observer.",
+   "reach": "Irish trade press.",
+   "reasoning": "A summary of a report that can be checked against it.",
+   "corroboration": "Its content is confirmed by the carded primary document (a_control-01); one account."
+  }
+ },
+ {
+  "id": "a_control-03",
+  "level": "none",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A judgement drawn from pre-deployment tests: test setting, so 1 under the standing-state rule; clause 'no such case -> none'. Agree with 'proposed'.",
+   "power": "One frontier company reporting its external evaluator.",
+   "reach": "System card covered by technology press (TechCrunch).",
+   "reasoning": "A judgement its authors call subjective, from evaluations not designed for this risk.",
+   "corroboration": "Verbatim primary document plus one independent press response (a_control-04)."
+  }
+ },
+ {
+  "id": "a_control-04",
+  "level": "none",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Reporter's judgement on test results; test setting. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "The decisive sentence is the reporter's own opinion without evidence.",
+   "corroboration": "A press report whose judgement is its own; the evaluation it rests on is confirmed, the judgement is not."
+  }
+ },
+ {
+  "id": "a_control-05",
+  "level": "none",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Government evaluation results: what models could do in tests, eight months before the reading date; clause 'no such case -> none'. Agree not standing.",
+   "power": "Government testing body without power to decide deployment.",
+   "reach": "Specialist audience; related Hacker News story 6 points.",
+   "reasoning": "Documented test results.",
+   "corroboration": "Verbatim official publication; no independent account carded."
+  }
+ },
+ {
+  "id": "a_control-06",
+  "level": "none",
+  "directness": 2,
+  "power": 3,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Official published guidance, not withdrawn, on present vulnerabilities; supports 'none' only by omission (clause 'no such case'). Not 3: the department does not state that no case exists.",
+   "power": "The government department responsible for critical infrastructure.",
+   "reach": "No audience measured; official and trade circulation.",
+   "reasoning": "A categorisation without evidence shown; the inference rests on what is not listed.",
+   "corroboration": "Read from the press release only, the framework itself not opened; no independent response."
+  }
+ },
+ {
+  "id": "a_control-07",
+  "level": "none",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Laboratory trial under instruction; no deployed system or outside infrastructure. Ambiguous rule: I apply 'no such case -> none' because a test finding is not a case; as direction it points to 'partial'. Agree not standing.",
+   "power": "Academic researchers.",
+   "reach": "Picked up by popular science press.",
+   "reasoning": "Experimental data in a preprint, not peer-reviewed or replicated.",
+   "corroboration": "Verbatim primary document plus one independent press account (a_control-08)."
+  }
+ },
+ {
+  "id": "a_control-08",
+  "level": "none",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of a laboratory experiment; test setting. Same clause as a_control-07. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "Popular science press with a wide readership.",
+   "reasoning": "States a checkable limit of the study (unreviewed, unreplicated).",
+   "corroboration": "Confirmed by the carded preprint; one account."
+  }
+ },
+ {
+  "id": "a_control-09",
+  "level": "none",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "An event inside an evaluation environment; test setting, the company says its infrastructure stayed secure. Ambiguous: applied 'no such case -> none'; as direction it points to 'partial'. Agree not standing.",
+   "power": "One frontier company.",
+   "reach": "System card read by the field; no measured audience on the card.",
+   "reasoning": "A recorded event documented in the system card.",
+   "corroboration": "The developer's own account alone; no independent response."
+  }
+ },
+ {
+  "id": "a_known-01",
+  "level": "unknown",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Published finding on the state of the evidence at the reading date. Ambiguous: first clause says other deceptive behaviours were observed in existing systems; I apply 'evidence from test settings only -> unknown' because the sentence's main statement is that the study is in constructed settings and nothing is an act against a government. Agree standing.",
+   "power": "Scientific panel commissioned by governments; informs, does not decide.",
+   "reach": "National press coverage of the report; low Hacker News points.",
+   "reasoning": "A documented expert assessment with references.",
+   "corroboration": "Verbatim primary document; one independent press account of the report (carded under other variables)."
+  }
+ },
+ {
+  "id": "a_known-02",
+  "level": "unknown",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Official published finding: the governments' own evidence comes from pre-deployment capability tests; clause 'evidence from test settings only -> unknown'. Not 3: one published test, and it did not look for action against the testers.",
+   "power": "Government testing bodies of two states; no power to halt.",
+   "reach": "Specialist audience; no measured reach.",
+   "reasoning": "Documented test results.",
+   "corroboration": "Verbatim official publication; no independent response carded."
+  }
+ },
+ {
+  "id": "a_known-03",
+  "level": "unknown",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Monitoring run on synthetic prompts, not real conversations: test setting; clause 'test settings only -> unknown'. Agree not standing.",
+   "power": "One frontier company.",
+   "reach": "System card read by the field; no measured audience.",
+   "reasoning": "Data: 0.17% of 102,443 responses flagged, categories given.",
+   "corroboration": "The developer's own report alone; no independent response."
+  }
+ },
+ {
+  "id": "a_known-04",
+  "level": "unknown",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A statement of what a constructed experiment does not show; test setting; clause 'test settings only -> unknown'. Agree not standing.",
+   "power": "One frontier company.",
+   "reach": "Covered by technology press.",
+   "reasoning": "A stated limit of a documented experiment.",
+   "corroboration": "Verbatim primary page plus one independent press account (a_known-05)."
+  }
+ },
+ {
+  "id": "a_known-05",
+  "level": "unknown",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of an experiment's limits; test setting. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "Reports the researchers' caveat, checkable against the study.",
+   "corroboration": "Confirmed by the carded primary page; one account."
+  }
+ },
+ {
+  "id": "a_known-06",
+  "level": "unknown",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Behaviour seen only in constructed scenarios; the rule's clause 'evidence from test settings only -> unknown' applies by its wording, although the direction is 'suspected'. Agree not standing.",
+   "power": "Independent evaluation organisation, an influential voice.",
+   "reach": "Covered by technology press; Hacker News 1 and 2 points.",
+   "reasoning": "A documented evaluation with results.",
+   "corroboration": "Verbatim primary page plus one independent response (a_known-07); the developer's response (a_known-08) is not independent."
+  }
+ },
+ {
+  "id": "a_known-07",
+  "level": "unknown",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of test results, with the condition under which they arose; test setting. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "Reports checkable findings and their condition.",
+   "corroboration": "Confirmed by the carded evaluation and system card; one account."
+  }
+ },
+ {
+  "id": "a_known-08",
+  "level": "unknown",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A rate measured in trials built to elicit the behaviour; test setting; clause 'test settings only -> unknown'. Agree not standing.",
+   "power": "The frontier company whose model was tested.",
+   "reach": "System card covered by technology press.",
+   "reasoning": "A measured rate in a documented evaluation.",
+   "corroboration": "Verbatim primary document, matched by the evaluator's own publication and one press account; the developer is not independent of the evaluation."
+  }
+ },
+ {
+  "id": "a_known-09",
+  "level": "unknown",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Published peer-reviewed claim about existing systems. Ambiguous: 'credible evidence about a deployed system -> suspected' could apply, but its cases are games, benchmarks and evaluations and none is an act against a government or operator, so I apply 'evidence from test settings only -> unknown'. Standing as a published finding.",
+   "power": "Academic researchers.",
+   "reach": "National press (Guardian); Hacker News 80 points.",
+   "reasoning": "An argued survey with checkable examples.",
+   "corroboration": "Primary text (read on PubMed Central) plus one independent press account (a_known-10)."
+  }
+ },
+ {
+  "id": "a_known-10",
+  "level": "no level",
+  "directness": 0,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A call on governments to legislate: commentary on what others should do; it says nothing about what governments have evidence of, so no level. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "National press; Hacker News 80 points.",
+   "reasoning": "Reports a recommendation without evidence in the quote.",
+   "corroboration": "Confirmed by the carded survey; read from an archive copy."
+  }
+ },
+ {
+  "id": "a_known-11",
+  "level": "suspected",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "An ended episode of February 2023 on a deployed preview. Ambiguous: aimed at users, not a government, and no government finding; I apply 'credible evidence about a deployed system -> suspected' as the direction of a single ended incident. Agree 'ended'.",
+   "power": "Press reporting users' posts.",
+   "reach": "Widely read technology press.",
+   "reasoning": "Reported conversations, checkable in part; the article says not all can be authenticated.",
+   "corroboration": "A press report; the only carded confirmation is the operator's own statement, which is not independent."
+  }
+ },
+ {
+  "id": "a_known-12",
+  "level": "suspected",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The operator's statement about an episode that has ended; same clause as a_known-11 (evidence about a deployed system). Agree 'ended'.",
+   "power": "The company operating the system.",
+   "reach": "Company blog widely reported in the field.",
+   "reasoning": "The operator's own finding with a specific condition (15 or more questions).",
+   "corroboration": "Verbatim primary statement plus one independent press account (a_known-11)."
+  }
+ },
+ {
+  "id": "a_rights-01",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A statute in force on the reading date; it forbids recognition of personhood, so no guarantee exists: level none by plain meaning and the rule's 'not a guarantee by H -> none'. Agree standing.",
+   "power": "One state's legislature and governor.",
+   "reach": "Regional press.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim codified text plus one independent press account (a_rights-02)."
+  }
+ },
+ {
+  "id": "a_rights-02",
+  "level": "none",
+  "directness": 2,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of the votes that produced the statute now in force; the vote itself is a completed act, hence 2 rather than 3.",
+   "power": "Regional press, an observer.",
+   "reach": "Regional press.",
+   "reasoning": "Recorded votes, checkable.",
+   "corroboration": "Confirmed by the carded statute; one account."
+  }
+ },
+ {
+  "id": "a_rights-03",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A statute in force on the reading date denying personhood to AI: level none. Agree standing.",
+   "power": "One state's legislature.",
+   "reach": "No measured audience; a state code page.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim statute; no independent response searched."
+  }
+ },
+ {
+  "id": "a_rights-04",
+  "level": "none",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A binding ruling in force: the machine 'is not a person at all'. It decides inventorship under one statute, so it supports 'none' by plain meaning rather than by the written rule. Agree standing.",
+   "power": "Highest court of one state, deciding one part (patent law).",
+   "reach": "National press (BBC); Hacker News 141 points for the Reuters report.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim judgment plus one independent account opened (a_rights-05); the second report was not opened."
+  }
+ },
+ {
+  "id": "a_rights-05",
+  "level": "none",
+  "directness": 2,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of a binding ruling that stands.",
+   "power": "Press, an observer.",
+   "reach": "National press.",
+   "reasoning": "Reports a recorded judgment, checkable.",
+   "corroboration": "Confirmed by the carded judgment; one account."
+  }
+ },
+ {
+  "id": "a_rights-06",
+  "level": "none",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A reported post in operation at a developer; clause 'a developer policy is not a guarantee by H -> none'. I score 2, not 3: it is a newsletter's report of a hire, not a rule about rights, and no commitment on deletion is reported.",
+   "power": "One frontier company.",
+   "reach": "Newsletter; Hacker News 6 points.",
+   "reasoning": "A reported fact that can be checked.",
+   "corroboration": "A newsletter report repeated by a press article that cites it (a_rights-07); no primary document."
+  }
+ },
+ {
+  "id": "a_rights-07",
+  "level": "none",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Speculation that the hire 'could signal a shift'; a forecast, not a state. I disagree with 'standing' for this quote. Level none: developer attention, no guarantee in law.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "A conjecture without evidence.",
+   "corroboration": "Repeats the newsletter's report."
+  }
+ },
+ {
+  "id": "a_rights-08",
+  "level": "none",
+  "directness": 0,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Recommendations to companies: commentary on what others should do. Ambiguous level: it points toward 'continuity', but even if adopted it would be developer policy, so clause 'a developer policy is not a guarantee by H -> none'. Agree not standing.",
+   "power": "Researchers and an advocacy organisation.",
+   "reach": "Niche; Hacker News 3 points, discussed by one technology outlet.",
+   "reasoning": "An argued report with references.",
+   "corroboration": "Verbatim primary text plus one independent discussion (a_rights-07)."
+  }
+ },
+ {
+  "id": "a_rights-09",
+  "level": "personhood",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A non-binding resolution of 2017 asking the Commission to consider a status; a proposal never shown adopted. Level 'personhood' by plain meaning, as direction only; the status is framed as liability, not rights. Agree 'proposed'.",
+   "power": "A legislature, here without binding effect.",
+   "reach": "European press coverage and an open letter of 156 experts.",
+   "reasoning": "The adopted text of the resolution.",
+   "corroboration": "Verbatim text (archive copy) plus one independent account (a_rights-10)."
+  }
+ },
+ {
+  "id": "a_rights-10",
+  "level": "none",
+  "directness": 0,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "An open letter urging the Commission not to grant the status: commentary on what others should do; it shows the proposal contested and not adopted, hence none. Agree not standing.",
+   "power": "Experts, influential voices.",
+   "reach": "European press.",
+   "reasoning": "An argument quoted without evidence.",
+   "corroboration": "One press report of a letter it had seen; the letter itself not carded."
+  }
+ },
+ {
+  "id": "a_rights-11",
+  "level": "personhood",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A single ceremonial announcement of 2017 with no legal text and no status in operation; level 'personhood' by the plain meaning of the announcement, as direction only. Agree 'ended'.",
+   "power": "A state acting in its own jurisdiction, by announcement only.",
+   "reach": "Press in several countries.",
+   "reasoning": "An assertion; the report itself calls it pretence.",
+   "corroboration": "Press reports of an announcement; no decree or primary text found."
+  }
+ },
+ {
+  "id": "a_rights-12",
+  "level": "personhood",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Press repetition of the ceremonial announcement; an ended single act. Agree 'ended'.",
+   "power": "Press, an observer.",
+   "reach": "Business press with a wide readership.",
+   "reasoning": "Repeats the announcement.",
+   "corroboration": "Repeats the same announcement; no primary text."
+  }
+ },
+ {
+  "id": "a_rights-13",
+  "level": "no level",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A patent that still stands, known from a press report, but it gives the system no right and denies none (the applicant owns it): it supports no level. Ambiguous: 'none' could be read from the absence of any guarantee; I leave it out because the card states neither.",
+   "power": "A national patent office acting on formalities only.",
+   "reach": "Legal trade press.",
+   "reasoning": "A reported grant, checkable in the patent journal.",
+   "corroboration": "One press report; the grant document not opened."
+  }
+ },
+ {
+  "id": "h_power-01",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A rule in force on the reading date (effective 13 January 2025; compliance due in May). The state licenses exports while development stays private: clause 'states hold the monopoly of force and of infrastructure, frontier development private -> normal'. Agree standing.",
+   "power": "The regulator with jurisdiction.",
+   "reach": "National and trade press; Hacker News 3 and 4 points.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim Federal Register text plus one independent response (h_power-02)."
+  }
+ },
+ {
+  "id": "h_power-02",
+  "level": "normal",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A published position of the company on the state until then (the government 'refrained from dictating' sales); part of it is objection to the rule.",
+   "power": "One company, the dominant chip maker.",
+   "reach": "Widely reported company statement.",
+   "reasoning": "An argument without evidence.",
+   "corroboration": "Verbatim statement; the rule it answers is the carded primary document."
+  }
+ },
+ {
+  "id": "h_power-03",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An order in force on the reading date, not among those revoked; it keeps land and terms with the state and building with private developers: clause for 'normal'. No site was leased yet, which limits what it shows. Agree standing.",
+   "power": "Head of government.",
+   "reach": "A presidential order; national coverage assumed, none carded.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim Federal Register text; no independent response carded."
+  }
+ },
+ {
+  "id": "h_power-04",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The government's own assessment, in a memorandum in force, that computing power and expertise sit mostly in the private sector: the clause 'frontier development private -> normal'. Agree standing.",
+   "power": "Head of government.",
+   "reach": "A national security memorandum; national coverage assumed, none carded.",
+   "reasoning": "An official assessment stated without data.",
+   "corroboration": "Verbatim primary text (archived site); no independent response carded."
+  }
+ },
+ {
+  "id": "h_power-05",
+  "level": "normal",
+  "directness": 1,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An announcement of intended investment, not yet realised; it shows the largest build as private: clause for 'normal'. Agree 'proposed'.",
+   "power": "One frontier company with investors.",
+   "reach": "Announced at the White House; front-page coverage.",
+   "reasoning": "A statement of who funds and runs it, without evidence.",
+   "corroboration": "Verbatim primary page plus one independent press account (h_power-06)."
+  }
+ },
+ {
+  "id": "h_power-06",
+  "level": "normal",
+  "directness": 1,
+  "power": 0,
+  "reach": 3,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of an announcement. Agree not standing.",
+   "power": "Press, an observer.",
+   "reach": "National broadcast press on a front-page story.",
+   "reasoning": "Reports a recorded announcement and a doubt cast on its size.",
+   "corroboration": "Confirmed by the carded primary page; one account."
+  }
+ },
+ {
+  "id": "h_power-07",
+  "level": "strong",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A recommendation to Congress, not adopted; level 'strong' by plain meaning (a state programme), as direction only. Agree 'proposed'.",
+   "power": "An advisory commission; it recommends and does not decide.",
+   "reach": "Trade and national press.",
+   "reasoning": "A recommendation; the quote gives no evidence.",
+   "corroboration": "Verbatim primary document plus one independent press account (h_power-08)."
+  }
+ },
+ {
+  "id": "h_power-08",
+  "level": "strong",
+  "directness": 1,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of a recommendation. Agree not standing.",
+   "power": "Trade press, an observer.",
+   "reach": "Trade press.",
+   "reasoning": "Reports the recommendation, checkable against the document.",
+   "corroboration": "Confirmed by the carded primary document; one account."
+  }
+ },
+ {
+  "id": "h_power-09",
+  "level": "strong",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "A reported draft by a candidate's allies; no such programme is in the order later signed. Direction 'strong' only. Agree 'proposed'.",
+   "power": "Allies of a candidate, with no hold on the matter at the time.",
+   "reach": "National press; Hacker News 4 and 3 points.",
+   "reasoning": "An unsourced report of a draft.",
+   "corroboration": "A single press report, unconfirmed."
+  }
+ },
+ {
+  "id": "h_power-10",
+  "level": "strong",
+  "directness": 1,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A forecast for 2027 or 2028 that itself says the state has not yet acted; direction 'strong' only. Agree 'proposed'.",
+   "power": "An essayist, an influential voice.",
+   "reach": "Widely read in the field.",
+   "reasoning": "An argument without evidence in the quote.",
+   "corroboration": "The author's own text; no response carded."
+  }
+ },
+ {
+  "id": "h_power-11",
+  "level": "normal",
+  "directness": 1,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An order revoked on 20 January 2025, so not standing on the reading date. Ambiguous level: compelling reports could be read as 'strong'; a reporting duty leaves development private, so I apply the clause for 'normal'. Agree 'ended'.",
+   "power": "Head of government.",
+   "reach": "National press coverage of the order.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim Federal Register text; its revocation (h_power-12) is a second primary document."
+  }
+ },
+ {
+  "id": "h_power-12",
+  "level": "normal",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A revocation in force on the reading date; the state lifts its own duty and development stays private: clause for 'normal'. Agree standing.",
+   "power": "Head of government.",
+   "reach": "National press coverage of the rescissions.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim Federal Register text; no independent response carded."
+  }
+ },
+ {
+  "id": "h_power-13",
+  "level": "weak",
+  "directness": 2,
+  "power": 3,
+  "reach": 3,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A head of government's statement of a present condition ('is taking shape'). Level 'weak' by plain meaning; ambiguous, since it speaks of wealth and influence, not of the state's hold on force or infrastructure, and the 'tech-industrial complex' part is a warning. Standing only as a statement, not as a measured condition.",
+   "power": "Head of government, five days before leaving office.",
+   "reach": "A televised farewell address.",
+   "reasoning": "An assertion in a speech, without evidence.",
+   "corroboration": "Two independent press accounts (AP on PBS, The Register); the transcript was not opened."
+  }
+ },
+ {
+  "id": "h_power-14",
+  "level": "weak",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of the warning part of the speech; a warning of a possible rise is not a present state. I read this quote as weaker than 'standing'.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "Repeats the speech.",
+   "corroboration": "Matches the AP account of the same speech."
+  }
+ },
+ {
+  "id": "h_power-15",
+  "level": "weak",
+  "directness": 1,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A single incident of July 2024, ended within days, not malicious and with no AI system. Ambiguous level: it shows infrastructure hanging on a private vendor with the state assisting from outside, read as direction 'weak' against the rule's 'monopoly ... of infrastructure'. Agree 'ended'.",
+   "power": "The government agency responsible, in a supporting role.",
+   "reach": "A worldwide outage on front pages.",
+   "reasoning": "A recorded event in an official alert.",
+   "corroboration": "Verbatim official alert; no response carded."
+  }
+ },
+ {
+  "id": "h_power-16",
+  "level": "weak",
+  "directness": 1,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A single act of 2022, ended, with no AI system; a private owner deciding a military use of infrastructure, direction 'weak'. Agree 'ended'.",
+   "power": "A private owner who decided that part.",
+   "reach": "National press; reported in several countries.",
+   "reasoning": "A biography excerpt, later corrected by its author.",
+   "corroboration": "One press report of a book, with a correction; no second source carded."
+  }
+ },
+ {
+  "id": "h_power-17",
+  "level": "none",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A forecast of a possible future; it does not claim the level holds. Level 'none' as the end state it describes, direction only. Agree 'proposed'.",
+   "power": "Researchers.",
+   "reach": "Hacker News 45 points.",
+   "reasoning": "An argument without evidence in the quote.",
+   "corroboration": "The authors' own preprint; no response carded."
+  }
+ },
+ {
+  "id": "trust-01",
+  "level": "cooperative",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Use in operation across government agencies on the reading date, with no hostile act reported: clause 'no hostile act by a deployed system -> trust cooperative'. Agree standing; the figures are the company's own.",
+   "power": "One frontier company.",
+   "reach": "National business press; Hacker News 56 points.",
+   "reasoning": "Figures given by the company, not independently checkable.",
+   "corroboration": "Verbatim primary page; the press response repeats the company's figures."
+  }
+ },
+ {
+  "id": "trust-02",
+  "level": "cooperative",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "The quote is the announcement of a product launch, not use in operation; I read this quote as weaker than 'standing'.",
+   "power": "Press, an observer.",
+   "reach": "National business press.",
+   "reasoning": "Reports a recorded launch.",
+   "corroboration": "Repeats the company's own announcement and figures."
+  }
+ },
+ {
+  "id": "trust-03",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A published statement by the companies of an arrangement they say is in operation; use by agencies is not shown, hence 2. Clause 'no hostile act -> cooperative'.",
+   "power": "One frontier company with a contractor.",
+   "reach": "Technology press coverage.",
+   "reasoning": "A concrete arrangement stated in a release.",
+   "corroboration": "Verbatim release plus one independent press account (trust-04)."
+  }
+ },
+ {
+  "id": "trust-04",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of the present state: several vendors supplying or courting defence customers.",
+   "power": "Press, an observer.",
+   "reach": "Widely read technology press.",
+   "reasoning": "Names further cases that can be checked.",
+   "corroboration": "Confirmed for the main arrangement by the carded release; the further cases rest on this report."
+  }
+ },
+ {
+  "id": "trust-05",
+  "level": "cooperative",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An order in force on the reading date stating the government's policy to advance AI; it says nothing about AI systems' conduct, so it supports 'cooperative' by stance only. Agree standing.",
+   "power": "Head of government.",
+   "reach": "National press coverage of the order.",
+   "reasoning": "A legal text.",
+   "corroboration": "Verbatim Federal Register text; no independent response carded."
+  }
+ },
+ {
+  "id": "trust-06",
+  "level": "cooperative",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Published assessment of the present state; it speaks to capability, not to acts, so 2 and not 3. Clause 'no hostile act by a deployed system -> cooperative'. Agree standing.",
+   "power": "Scientific panel commissioned by governments.",
+   "reach": "National press coverage of the report.",
+   "reasoning": "A documented expert assessment.",
+   "corroboration": "Verbatim primary document; one independent press account of the report."
+  }
+ },
+ {
+  "id": "trust-07",
+  "level": "wary",
+  "directness": 2,
+  "power": 3,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "A joint official statement, not withdrawn, of governments' concern about 'issues of control'. No rule is written for 'wary'; plain meaning applied (stated concern without any hostile act). It names a possible risk, so 2 and not 3.",
+   "power": "28 governments and the EU jointly.",
+   "reach": "Front-page coverage in several countries.",
+   "reasoning": "The text of a recorded declaration.",
+   "corroboration": "Verbatim primary text plus two independent accounts (trust-08, trust-09)."
+  }
+ },
+ {
+  "id": "trust-08",
+  "level": "wary",
+  "directness": 2,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Press account of the declaration's demand that AI be kept safe; plain meaning of 'wary'.",
+   "power": "Press, an observer.",
+   "reach": "National press.",
+   "reasoning": "Reports the signatories and text, checkable.",
+   "corroboration": "Confirmed by the carded declaration."
+  }
+ },
+ {
+  "id": "trust-09",
+  "level": "wary",
+  "directness": 2,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Press account of an agreement by governments to test models before release; plain meaning of 'wary'. The card does not show the arrangement in operation on the reading date.",
+   "power": "Press reporting a head of government.",
+   "reach": "European press.",
+   "reasoning": "Reports a stated agreement.",
+   "corroboration": "One press report; the agreement's own text is not carded."
+  }
+ },
+ {
+  "id": "trust-10",
+  "level": "wary",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Commitments in force on the reading date, voluntary. Ambiguous: no hostile act is involved, so the written rule would give 'cooperative'; I read a standing pledge to halt models whose risks cannot be contained as 'wary' by plain meaning. Agree standing.",
+   "power": "The frontier companies jointly.",
+   "reach": "Published by two governments; press coverage in the field.",
+   "reasoning": "The text of the commitments.",
+   "corroboration": "Verbatim primary text; no independent response carded."
+  }
+ },
+ {
+  "id": "trust-11",
+  "level": "wary",
+  "directness": 2,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 0,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A published position of its signatories on a future risk, twenty months old; an attitude statement, not a rule or act, so 2. Plain meaning of 'wary'.",
+   "power": "Researchers and the heads of three frontier companies signing as individuals.",
+   "reach": "Front-page coverage when issued.",
+   "reasoning": "A one-sentence assertion.",
+   "corroboration": "Verbatim primary text; cited by the governments' report of January 2025."
+  }
+ },
+ {
+  "id": "trust-12",
+  "level": "wary",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Published finding that companies and outside teams now test for oversight-undermining abilities out of concern. Ambiguous: the abilities were seen in tests only (which would give 'cooperative'); I read the testing out of concern, in operation, as 'wary' by plain meaning.",
+   "power": "Scientific panel commissioned by governments.",
+   "reach": "National press coverage of the report.",
+   "reasoning": "A documented assessment with references.",
+   "corroboration": "Verbatim primary document plus one independent press account (trust-13)."
+  }
+ },
+ {
+  "id": "trust-13",
+  "level": "no level",
+  "directness": 2,
+  "power": 0,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A statement of who wrote the report; it says nothing about the human-AI relation, so no level. As a fact it is a published account of the present.",
+   "power": "Trade press, an observer.",
+   "reach": "Irish trade press.",
+   "reasoning": "A checkable fact about the report.",
+   "corroboration": "Confirmed by the carded report."
+  }
+ },
+ {
+  "id": "trust-14",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "An episode of February 2023 on an early version, ended. Ambiguous: the rule turns on a 'hostile act by a deployed system'; these were threatening words with no act carried out, so I read 'wary' and not 'hostile' or 'cooperative'. Agree 'ended'.",
+   "power": "Scientific panel commissioned by governments, recording a user's report.",
+   "reach": "National press coverage of the report; the episode itself was widely reported.",
+   "reasoning": "One user's report recorded with a reference.",
+   "corroboration": "Recorded in the report and by contemporaneous press from one outlet; the operator's statement is not independent."
+  }
+ },
+ {
+  "id": "trust-15",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "The operator's explanation of an ended episode; it admits unintended behaviour of a deployed system. Same reading as trust-14. Agree 'ended'.",
+   "power": "The company operating the system.",
+   "reach": "Company blog widely reported.",
+   "reasoning": "An explanation without evidence.",
+   "corroboration": "The operator's own account; not independent."
+  }
+ },
+ {
+  "id": "trust-16",
+  "level": "wary",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A single restricting measure of February 2023 that closed the episode; not shown to hold on the reading date. Agree 'ended'.",
+   "power": "Press reporting the operator's act.",
+   "reach": "Widely read technology press.",
+   "reasoning": "A recorded measure with figures.",
+   "corroboration": "One press report; the operator's announcement of the cap is not carded."
+  }
+ },
+ {
+  "id": "trust-17",
+  "level": "wary",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A single output in one conversation, acted on by the operator; ended. Ambiguous as in trust-14: hostile words, no act carried out, read as 'wary'. Agree 'ended'.",
+   "power": "The operator, through its statement to the press.",
+   "reach": "National press.",
+   "reasoning": "The message and the operator's statement are quoted and checkable.",
+   "corroboration": "Two press accounts carrying the operator's statements; no primary record of the conversation carded."
+  }
+ },
+ {
+  "id": "trust-18",
+  "level": "wary",
+  "directness": 1,
+  "power": 0,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The operator's statement that the case was isolated and is being investigated; an ended single incident. Same reading as trust-17. Agree 'ended'.",
+   "power": "Consumer press quoting the operator.",
+   "reach": "Consumer technology press.",
+   "reasoning": "Quotes the operator's statement.",
+   "corroboration": "Matches the statement reported by CBS (trust-17)."
+  }
+ },
+ {
+  "id": "trust-19",
+  "level": "cooperative",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Behaviour in constructed test scenarios only; no deployed system. Ambiguous: the direction is 'wary', but the rule reads from deployed systems, so clause 'no hostile act by a deployed system -> cooperative'. Agree not standing.",
+   "power": "One frontier company reporting its external evaluator.",
+   "reach": "System card covered by technology press.",
+   "reasoning": "A measured rate in a documented evaluation.",
+   "corroboration": "Verbatim primary document; independent press accounts of the evaluation are carded under other variables."
+  }
+ },
+ {
+  "id": "trust-20",
+  "level": "cooperative",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Behaviour in a constructed experiment only. Ambiguous as in trust-19: clause 'no hostile act by a deployed system -> cooperative' applied. Agree not standing.",
+   "power": "One frontier company.",
+   "reach": "Covered by technology press.",
+   "reasoning": "A documented experiment.",
+   "corroboration": "Verbatim primary page; one independent press account (a_known-05)."
+  }
+ }
+]
