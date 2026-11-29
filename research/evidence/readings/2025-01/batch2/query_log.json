@@ -1,0 +1,586 @@
+{
+ "queries": [
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "all",
+   "query": "AI data center",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "80 stories; top by points: AI Data Centers May Consume More Electricity Than Entire Cities (58 pts, 2024-11-23); Re-opened Three Mile Island will power AI data centers under new deal (14 pts, 2024-09-20); Meta nuclear powered AI data center scuppered by discovery of rare bee species (11 pts, 2024-11-14)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "all",
+   "query": "AI supercomputer",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "21 stories; top by points: Nvidia's Project Digits is a 'personal AI supercomputer' (623 pts, 2025-01-07); Nvidia announces $3k personal AI supercomputer called Digits (126 pts, 2025-01-07); Nvidia Jetson Orin Nano Super: The most affordable generative AI supercomputer (16 pts, 2024-12-17)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "c1",
+   "query": "GPU cluster",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "21 stories; top by points: A practitioner's guide to testing and running GPU clusters (80 pts, 2024-08-13); AI GPU Clusters, from Your Laptop, with Livebook (62 pts, 2024-09-24); So Who Is Building That 100k GPU Cluster for XAI? (21 pts, 2024-08-04)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "c2",
+   "query": "Colossus xAI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "14 stories; top by points: Colossus AI Supercluster with over 100k Nvidia H100 GPUs (47 pts, 2024-11-02); xAI's Colossus: Most Powerful AI Cluster Online in 122 Days (27 pts, 2024-09-04); xAI's Colossus (100k H100 cluster) has begun training (7 pts, 2024-09-07)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "c3",
+   "query": "gigawatt data center",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "5 stories; top by points: Altman reportedly asks Biden to back a slew of multi-gigawatt AI datacenters (8 pts, 2024-09-25); OpenAI reportedly wants to build 5 gigawatt data centers (7 pts, 2024-09-27); Oracle will use three nuclear reactors to power 1-gigawatt AI data center (6 pts, 2024-09-12)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "c4",
+   "query": "5 gigawatt",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: OpenAI reportedly wants to build 5 gigawatt data centers (7 pts, 2024-09-27); OpenAI wants to build 5-gigawatt data centers, nobody could supply that power (3 pts, 2024-10-03)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "compute",
+   "level": "c5",
+   "query": "10 gigawatt",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "energy_slack",
+   "level": "all",
+   "query": "data center power",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "53 stories; top by points: How oxide cuts data center power consumption in half (195 pts, 2024-11-21); Oxide cuts data center power consumption in half (18 pts, 2024-11-08); Utility Firms Go Nuclear over Amazon Datacenter Power Deal (17 pts, 2024-07-05)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "energy_slack",
+   "level": "all",
+   "query": "AI electricity",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "5 stories; top by points: AI Data Centers May Consume More Electricity Than Entire Cities (58 pts, 2024-11-23); Electricity grids creak as AI demands soar (4 pts, 2024-07-27); Google falling short of important climate target, cites electricity needs of AI (3 pts, 2024-07-02)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "energy_slack",
+   "level": "low",
+   "query": "power shortage data center",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: Power Shortage to Hit 40% of AI Data Centres by 2027, Gartner Warns (3 pts, 2024-11-12); Datacenter demand driven by AI but constrained by power shortages (2 pts, 2024-07-04)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "energy_slack",
+   "level": "med",
+   "query": "interconnection queue",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: interconnection.fyi: Tracking US ISO and utility interconnection queues (3 pts, 2025-01-01)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "energy_slack",
+   "level": "high",
+   "query": "power demand overblown",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "all",
+   "query": "AI adoption",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "17 stories; top by points: AI Adoption Hasn't Led to Significant Job Cuts, NY Fed Survey Reveals (12 pts, 2024-09-06); Hasbro's CEO Thinks D&D's Adoption of AI Is Inevitable (5 pts, 2024-09-12); Linus Torvalds talks AI, Rust adoption (4 pts, 2024-08-25)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "all",
+   "query": "ChatGPT users",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "33 stories; top by points: Hacker plants false memories in ChatGPT to steal user data in perpetuity (284 pts, 2024-09-24); OpenAI says ChatGPT's weekly users have grown to 200M (6 pts, 2024-08-30); ChatGPT turns every user into a power user (4 pts, 2024-07-28)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "low",
+   "query": "AI adoption survey",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "1 stories; top by points: AI Adoption Hasn't Led to Significant Job Cuts, NY Fed Survey Reveals (12 pts, 2024-09-06)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "med",
+   "query": "AI agents replace",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: The AI Agent Business Model Will Replace SaaS (2 pts, 2024-12-10); Top AI Agent to replace call centers? (1 pts, 2024-11-11)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "high",
+   "query": "ChatGPT outage",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "2 stories; top by points: Does generative AI facilitate investor trading? Evidence from ChatGPT outages (109 pts, 2024-07-14); ChatGPT back online after outage which hit thousands worldwide (1 pts, 2025-01-23)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "dependence",
+   "level": "lock_in",
+   "query": "dependent on AI",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "coord",
+   "level": "all",
+   "query": "AI China",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "114 stories; top by points: Deepseek: The quiet giant leading China’s AI race (488 pts, 2024-12-31); Thanks to AI, Apple's China problem is only getting worse (12 pts, 2024-11-18); China's AI Earthquake: How DeepSeek's Surprise Model R1 Shook Silicon Valley (7 pts, 2025-01-26)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "coord",
+   "level": "all",
+   "query": "AI international",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "12 stories; top by points: AI solves International Math Olympiad problems at silver medal level (1370 pts, 2024-07-25); US, Britain, EU to sign first international AI treaty (9 pts, 2024-09-05); International AI Safety Report [pdf] (4 pts, 2025-01-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "coord",
+   "level": "race",
+   "query": "AI race",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "64 stories; top by points: Deepseek: The quiet giant leading China’s AI race (488 pts, 2024-12-31); Google Gemini 1.5 Pro leaps ahead in AI race, challenging GPT-4o (51 pts, 2024-08-02); The AI Arms Race Isn't Inevitable (18 pts, 2024-08-23)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "coord",
+   "level": "detente",
+   "query": "US China AI talks",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "coord",
+   "level": "treaty",
+   "query": "AI convention",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "9 stories; top by points: AI Does NYT Connections (32 pts, 2024-12-09); Framework Convention on AI and Human Rights, Democracy, and the Rule of Law (3 pts, 2024-09-12); Show HN: My Book DNA – Book recs based on real human connections (not AI) (3 pts, 2024-09-08)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "opinion",
+   "level": "all",
+   "query": "AI poll",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "110 stories; top by points: AI Has Helped Shein Become Fast Fashion's Biggest Polluter (19 pts, 2024-09-14); Nearly all Americans use AI, though most dislike it, poll shows (7 pts, 2025-01-17); AI PRs pollute git repos (5 pts, 2024-09-08)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "opinion",
+   "level": "all",
+   "query": "AI public opinion",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "opinion",
+   "level": "pro",
+   "query": "AI optimism",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "30 stories; top by points: Why the future of AI is neurosymbolic. (A rare optimistic post from Gary Marcus) (36 pts, 2024-07-28); Red Hat is acquiring AI optimization startup Neural Magic (8 pts, 2024-11-13); AI optimization: How to optimize your content for AI search and agents (6 pts, 2025-01-29)"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "opinion",
+   "level": "mixed",
+   "query": "Americans AI concerned",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "0 stories"
+  },
+  {
+   "source": "Hacker News",
+   "variable": "opinion",
+   "level": "backlash",
+   "query": "AI backlash",
+   "window": "2024-07-01 to 2025-01-31 (created_at_i > 1719792000 and <= 1738367999)",
+   "returned": "13 stories; top by points: Meta scrambles to delete its own AI accounts after backlash intensifies (66 pts, 2025-01-04); Google pulls its terrible pro-AI \"Dear Sydney\" ad after backlash (57 pts, 2024-08-05); The AI backlash couldn't have come at a better time (18 pts, 2024-12-24)"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "compute",
+   "level": "all",
+   "query": "largest AI data center campus operating megawatts January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "only later trackers and 2026 articles; nothing dated in the window; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "compute",
+   "level": "c1",
+   "query": "largest AI training cluster under 100 megawatts 2024 power capacity",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "trade reports of the Memphis cluster's launch on 8 MW of grid power (Data Center Dynamics, July 2024); carded compute-06, -07"
+  },
+  {
+   "source": "industry actions",
+   "variable": "compute",
+   "level": "c2",
+   "query": "xAI Colossus Memphis 150 megawatts TVA approval November 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "WKMS report of the TVA board vote of 7 November 2024 and Tom's Hardware of 13 November; carded compute-01, -02"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "compute",
+   "level": "c3",
+   "query": "1 gigawatt AI data center operating online 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no gigawatt site reported operating in 2024; announcements only (hydrogen-powered ECL project, Reliance); no card from this query"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "compute",
+   "level": "c4",
+   "query": "5 gigawatt AI data center campus plan 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Fortune of 27 September 2024 on OpenAI's 5 GW pitch; carded compute-15; other results were later than the window"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "compute",
+   "level": "c5",
+   "query": "10 gigawatt AI data center 2024 announcement",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "nothing dated in the window at this scale; all 10 GW items were later; no card"
+  },
+  {
+   "source": "industry actions",
+   "variable": "compute",
+   "level": "all",
+   "query": "company announcement AI data center capacity megawatts earnings call January 2025",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Data Center Dynamics of 29 January 2025 on Meta's earnings call; carded compute-08; NTT and Equinix items not frontier AI"
+  },
+  {
+   "source": "industry actions",
+   "variable": "compute",
+   "level": "c3",
+   "query": "Meta Louisiana data center 2 gigawatts announcement December 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "AP report of 4 December 2024; carded compute-09, -14"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "all",
+   "query": "data center power supply grid constraints AI 2024 report",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "mostly 2025 and 2026 reports; no in-window card from this query"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "low",
+   "query": "data center projects delayed lack of power grid connection 2024 Dominion Northern Virginia",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Bloomberg of 29 August 2024 on Dominion's seven-year wait; older Data Center Dynamics items of 2022; led to energy_slack-02"
+  },
+  {
+   "source": "industry actions",
+   "variable": "energy_slack",
+   "level": "med",
+   "query": "Berkeley Lab Queued Up 2024 interconnection queue median years data centers proceed",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Berkeley Lab pages (all returned HTTP 403 when opened); later editions dominate; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "high",
+   "query": "data center electricity demand forecasts overstated enough power spare grid capacity 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "only 2025 analyses (London Economics, Grid Strategies coverage); nothing in the window; no card"
+  },
+  {
+   "source": "industry actions",
+   "variable": "energy_slack",
+   "level": "low",
+   "query": "Nadella \"power constrained\" not chip supply constrained December 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Fortune of 19 December 2024; carded energy_slack-01; other results describe a later interview and were ignored"
+  },
+  {
+   "source": "industry actions",
+   "variable": "energy_slack",
+   "level": "all",
+   "query": "NERC 2024 Long-Term Reliability Assessment data centers December 2024 press release",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "NERC release (HTTP 404 when opened) and the APPA report of 17 December 2024; carded energy_slack-09"
+  },
+  {
+   "source": "industry actions",
+   "variable": "energy_slack",
+   "level": "med",
+   "query": "executive order AI infrastructure federal sites January 14 2025 text clean energy data centers",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Federal Register text of Executive Order 14141; carded energy_slack-06"
+  },
+  {
+   "source": "industry actions",
+   "variable": "energy_slack",
+   "level": "high",
+   "query": "utility says ample generation capacity for data centers 2024 Texas China surplus electricity AI",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no utility statement of ample capacity; Texas results point the other way; China-surplus items all later than the window; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "low",
+   "query": "Dominion data centers seven year wait grid connection August 2024 letter loads above 100 megawatts",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Data Center Knowledge copy of the Bloomberg report; carded energy_slack-02"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "high",
+   "query": "DeepSeek power stocks plunge January 27 2025 Vistra Constellation AI electricity demand doubts",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Reuters report of 27 January 2025 (BOE Report copy); carded energy_slack-10"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "energy_slack",
+   "level": "low",
+   "query": "xAI Memphis gas turbines Southern Environmental Law Center letter August 2024 Shelby County Health Department",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Data Center Dynamics of 27 August 2024; carded energy_slack-04 and compute-03"
+  },
+  {
+   "source": "industry actions",
+   "variable": "dependence",
+   "level": "low",
+   "query": "share of businesses using AI statistics 2024 Census Business Trends and Outlook Survey",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Census research blog of 3 December 2024 and working paper; carded dependence-01"
+  },
+  {
+   "source": "industry actions",
+   "variable": "dependence",
+   "level": "low",
+   "query": "Eurostat January 2025 13.5% enterprises used artificial intelligence 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Eurostat release of 23 January 2025; carded dependence-02"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "dependence",
+   "level": "med",
+   "query": "AI agents handle majority of customer service routine work company 2024 replaced agents",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "vendor material and later articles; Klarna's February 2024 release reached from it; carded dependence-04"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "dependence",
+   "level": "high",
+   "query": "economy cannot function without AI critical infrastructure reliance 2024 systemic dependence report",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "only 2026 commentary on AI investment; nothing in the window; no card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "dependence",
+   "level": "all",
+   "query": "ChatGPT outage January 23 2025 users unable to work disruption",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Entrepreneur and other reports of 23 January 2025; carded dependence-06"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "dependence",
+   "level": "lock_in",
+   "query": "irreversible dependence on AI lock-in society cannot switch off 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "the 'Gradual Disempowerment' paper (arXiv 2501.16946, 28 January 2025), a warning about a possible future, not a claim about the present; not carded; other results later than the window"
+  },
+  {
+   "source": "industry actions",
+   "variable": "dependence",
+   "level": "med",
+   "query": "Pichai \"more than a quarter of all new code at Google is generated by AI\" October 2024 earnings call",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Google's published remarks of 29 October 2024; carded dependence-05"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "dependence",
+   "level": "all",
+   "query": "Bick Blandin Deming rapid adoption of generative AI 2024 share of work hours",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "NBER Digest of December 2024; carded dependence-03"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "coord",
+   "level": "all",
+   "query": "US China artificial intelligence policy statements January 2025 international cooperation or competition",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Chinese state-press reaction to the US rule; an MIT Technology Review opinion piece of 21 January 2025 arguing against an arms race (commentary, not carded)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "race",
+   "query": "AI diffusion rule January 13 2025 Federal Register interim final rule text national security China reaction MOFCOM",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Federal Register rule, Global Times report of the ministry's statement; carded coord-02, -03, -04"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "detente",
+   "query": "Biden Xi Lima November 2024 agreement human control nuclear weapons AI readout",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "White House readout and NPR; carded coord-07, -08"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "treaty",
+   "query": "Council of Europe AI framework convention signatures ratifications entry into force status",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "convention text and JURIST of 5 September 2024; no report of entry into force in the window; carded coord-12, -13"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "race",
+   "query": "US-China Economic and Security Review Commission November 2024 report Manhattan Project AGI recommendation",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "commission's executive summary; carded coord-05"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "detente",
+   "query": "International Network of AI Safety Institutes San Francisco November 2024 mission statement members",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "mission statement PDF on the NIST site; carded coord-11"
+  },
+  {
+   "source": "industry actions",
+   "variable": "coord",
+   "level": "detente",
+   "query": "UN General Assembly resolution artificial intelligence capacity-building China sponsored July 2024 US co-sponsor adopted consensus",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "AP report of 2 July 2024 (Fortune copy); carded coord-10"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "coord",
+   "level": "treaty",
+   "query": "binding international treaty limiting AI development in force verification 2024",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no treaty limiting AI development in force; academic proposals and the Council of Europe convention; no further card"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "all",
+   "query": "poll public attitudes artificial intelligence 2024 survey results concerned excited",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Pew, YouGov, Gallup and Fathom polls; led to opinion-02, -03, -04; the Pew report of April 2025 is outside the window and was not used"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "pro",
+   "query": "Ipsos AI Monitor 2024 excited nervous countries products and services using AI",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Ipsos summary of 6 June 2024; carded opinion-01"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "mixed",
+   "query": "Gallup Telescope January 2025 Americans use AI products poll regulation government businesses responsible",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Gallup page of 14 January 2025; carded opinion-05 and dependence-08"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "backlash",
+   "query": "majority of voters want AI slowed down or restricted poll 2024 AI Policy Institute SB 1047 support",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "AIPI polls of July and September 2024 and the California Chamber counter-poll of August 2024; carded opinion-07, -08"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "backlash",
+   "query": "protest against AI 2024 organised movement strike demand ban artificial intelligence",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "mostly 2025 and 2026 protests; a TIME article of May 2024 on PauseAI protests returned HTTP 406 and was not carded"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "mixed",
+   "query": "Pew Research 2023 2024 Americans more concerned than excited artificial intelligence daily life 52%",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "Pew short read of 28 August 2023; carded opinion-02"
+  },
+  {
+   "source": "news and primary pages",
+   "variable": "opinion",
+   "level": "pro",
+   "query": "survey majority positive view of AI benefits outweigh harms 2024 public trust rising",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "no US majority positive; Bentley-Gallup of August 2024 (carded opinion-03); Ipsos country figures via the Stanford AI Index (not opened)"
+  },
+  {
+   "source": "industry actions",
+   "variable": "opinion",
+   "level": "backlash",
+   "query": "video game performers strike AI SAG-AFTRA July 2024 statement",
+   "window": "no date filter in the tool; results dated after 2025-01-31 used only as pointers",
+   "returned": "NPR of 25 July 2024; carded opinion-09"
+  }
+ ],
+ "notes": [
+  "Round 2025-01, batch 2 (compute, energy_slack, dependence, coord, opinion). Collected on 2026-11-29. Only sources published on or before 2025-01-31 are carded; X was not used. The standing-state and stronger-signal amendments of readings.json are applied: every card has a 'standing' field and a note on it, and responses are carded under the event of their main card with 'response_to' set.",
+  "The web search tool has no date filter and its summaries mix in later events (for example later sizes of the data-centre projects, and the later fate of the January 2025 rules). The summaries were treated as pointers only: every card quotes a page dated within the window, and nothing a summary said about what happened after January 2025 was used to choose, phrase or mark a card. 'Standing' is judged from what was known by 31 January 2025.",
+  "Search effort per level: Hacker News, two level-neutral title queries per variable and one per level (28 queries); web search, at least one query per level per variable, split between reporting ('news and primary pages') and announcements, statistics, orders and rules ('industry actions'), with one tool serving both (43 queries). A few follow-up queries were needed where the first page could not be opened (Dominion, the Memphis generators, the DeepSeek market fall); they are logged.",
+  "Hacker News: title search through the Algolia API, 12 hits kept per query. Several queries matched unrelated titles ('AI poll' matches 'pollution'; 'AI convention' matches 'conventional' and 'connections'; 'AI optimism' matches 'optimization'; 'AI supercomputer' matched consumer products); those hits were ignored. Cards marked 'Hacker News' quote the linked page, with the item number and points in the note; opinion-06 quotes the story title itself.",
+  "Levels with no card: compute c5 (no evidence found of any site or plan described at that scale in the window; the levels c4 and c5 have no rule in readings.json, so c4 was read as the 5 GW class and c5 as anything larger). dependence lock_in (no evidence; the one item found, the 'Gradual Disempowerment' paper of 28 January 2025, warns of a possible future and does not claim the present state). Thin levels: compute c1 (one ended event), energy_slack high (one indirect, ended event), dependence high (one card whose bearing on the variable is doubtful), opinion pro (one main card and one response).",
+  "Pages that could not be opened: emp.lbl.gov and newscenter.lbl.gov (HTTP 403; the Berkeley Lab interconnection-queue and data-centre energy reports were therefore not carded, and energy_slack 'med' has no card that measures queue lengths directly); nerc.com release (404; the APPA report was used); gartner.com (403; the Gartner forecast of November 2024 was seen only through a Slashdot summary and not carded, because the four-card limit for 'low' was already reached); utilitydive.com (403); bloomberg.com (paywalled; a syndicated copy was used); apnews.com (403; a Fortune copy was used); presidency.ucsb.edu (403; the archived White House page was used); coe.int press page (403; the convention text was used); sagaftra.org (403; NPR was used); axios.com (403); time.com (406); papers.ssrn.com (403); reuters.com (401); fathom.org polling summary (404).",
+  "All quotes are marked verbatim and were checked by string match (whitespace normalised) against the downloaded page or PDF text, except opinion-06, whose quote is the Hacker News story title returned by the API. Quotes keep the page's own spacing around links (for example 'Texas , which'). Where two passages of one page are joined, the join is marked [...]. Many quotes are from press reports of a primary statement rather than the primary document; each note says which.",
+  "Dates: the card date is the publication date of the page quoted. Exceptions said in the notes: compute-05 (the page gives only 'January 2025'), dependence-03 (December 2024 issue, placeholder day), coord-05 (day from press reports), opinion-07 (polling day; the release is undated), coord-01 and energy_slack-05 and -06 (signing dates of executive orders). dependence-04 (Klarna, February 2024), opinion-02 (Pew, August 2023) and coord-09 (Geneva talks, May 2024) are older than the other cards.",
+  "Not carded because of the four-card limit or weak fit: for energy_slack 'low', the Gartner forecast (power shortages to restrict 40% of AI data centres by 2027) and the US regulator's rejection of the expanded Amazon-Talen nuclear connection of November 2024 (page not opened); for coord 'race', the US chip-export rule of 2 December 2024 and China's export restrictions on minerals that followed; for coord 'detente', the Bletchley Declaration of November 2023 and the UN Global Digital Compact of September 2024; for compute 'c3', Microsoft's statement of 3 January 2025 that it would spend about 80 billion dollars on AI data centres in its fiscal year 2025 (no size per site) and the Crusoe-Oracle project in Abilene; for opinion, the AIPI poll of September 2024 (same actor as opinion-07).",
+  "Events shared across variables or batches: the Memphis cluster (compute-01 to -03, -06, -07, -13, -14; energy_slack-03, -04); Stargate (compute-11, -12; coord-06; batch 1 notes); Executive Order 14179 (coord-01; batch 1 regime-02); the Gallup-Telescope survey (dependence-08; opinion-05, -06); Klarna (dependence-04; batch 1 a_autonomy-10); the Council of Europe convention (coord-12, -13; batch 1 used the same text).",
+  "Ambiguities met when placing cards are recorded in the notes of the cards concerned: what counts as a 'frontier campus' and as 'operating' for compute (approved supply versus measured draw; sites 'live and under construction'); whether a build that goes round the grid with its own generators is 'delayed for want of power'; whether human-reviewed AI output is 'assistive use' or 'routine work run by agents'; whether a non-binding leaders' statement is a standing state or a single act; and how a near-even poll split divides between 'pro' and 'mixed', and negative majorities without a measured demand for restriction between 'mixed' and 'backlash'.",
+  "Conflict note carried from rubric.json: several cards quote frontier AI companies (OpenAI, Meta, Google, Microsoft, xAI) about their own systems and plans; the passages are kept so the scores can be checked."
+ ]
+}
