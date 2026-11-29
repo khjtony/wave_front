@@ -65,12 +65,20 @@
     "c5"
    ],
    "rules": [
-    "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
+    "read against demand, as the owner defined it: capacity is the binding limit on training even the next frontier model, and the companies cannot serve their present users -> c1",
+    "capacity is in great demand: the companies ration it between training and serving, say they are short of it, and wide deployment of agents is held back by it -> c2",
+    "capacity meets training and present service, and is no longer the stated limit on either; deployment of agents at the scale of the economy is still held back -> c3",
+    "capacity is abundant: agents are deployed across the economy without capacity being the limit -> c4",
+    "virtually unlimited computing power -> c5"
    ],
    "s0_of_record": "c2",
    "rules_before_amendment": [
     "largest operating frontier campus between 100 MW and 1 GW -> c2; a campus operating at 1 GW or more -> c3"
-   ]
+   ],
+   "rules_by_count_withdrawn": [
+    "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
+   ],
+   "rules_note": "c2 and c5 are the owner's words; c1, c3 and c4 are proposed in between and are the owner's to correct"
   },
   {
    "variable": "energy_slack",
@@ -329,6 +337,12 @@
     ]
    },
    "computing power measured by capacity": "computing power is read from the computing capacity available to the frontier AI companies, counted in high-end accelerators (H100-equivalents; a Blackwell-class card or rack is converted and the conversion stated), company by company, in operation on the reading date; not from the electrical power of a campus. The level is that of the company with the most. Steps of about ten, as in the ontology: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. A gigawatt is roughly 0.5 to 1 million H100-equivalents, so the boundary between c2 and c3 stays near the old rule's. Computing power is collected and scored again for both rounds under this rule (batch2c); the readings by electrical power are kept for the record"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "the owner's rulings, after batch 1 was scored again and computing power was read by capacity",
+   "in force whoever signed it": "an order, memorandum or commitment counts as standing while it is in force on the reading date, whoever issued it; it stops counting only when it is revoked, has expired or is withdrawn. The January 2025 batch 1 scorers had been told that the acts of an administration that has left office are not standing; that instruction went further than the owner's rule, and the batch is scored again without it (those scores kept as scores_departed_rule_*.json)",
+   "computing power is read against demand": "the owner's definition: the level of computing power says how far computing capacity meets what the frontier AI companies need it for, not how many chips exist. c5 is virtually unlimited computing power. The owner reads today's level as c2: capacity is still in great demand for training new models and for serving users, AGI is still on the way, and agent deployment is far from abundant. The ladder by H100-equivalents registered earlier today is withdrawn; the cards collected under it (batch2c) are kept as context"
   }
  ]
 }

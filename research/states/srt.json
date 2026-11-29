@@ -5,14 +5,14 @@
  "note": "Our current reading of the real world. It starts as a copy of S0 and moves only by a dated, sourced change that the owner approves.",
  "levels": {
   "cap": "sub_agi",
-  "compute": "c3",
+  "compute": "c2",
   "energy_slack": "med",
   "regime": "voluntary",
   "coord": "race",
   "opinion": "mixed",
   "dependence": "med",
   "oversight": "weak",
-  "a_autonomy": "unsupervised",
+  "a_autonomy": "supervised",
   "a_control": "none",
   "a_known": "unknown",
   "a_rights": "none",
@@ -25,10 +25,6 @@
   "hosting_restricted": "False"
  },
  "uncertain": {
-  "compute": [
-   "c3",
-   "c2"
-  ],
   "energy_slack": [
    "med",
    "low"
@@ -46,8 +42,8 @@
    "none"
   ],
   "a_autonomy": [
-   "unsupervised",
-   "supervised"
+   "supervised",
+   "unsupervised"
   ],
   "cap": [
    "sub_agi",
@@ -144,6 +140,29 @@
     "research/evidence/readings/2026-11/batch2/result.json"
    ],
    "approved": "the owner, 2026-11-29 (in session), on the reading round of November 2026, batch 2"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "a_autonomy",
+   "from": "unsupervised",
+   "to": "supervised",
+   "change": "Reverted. Under the standing-evidence rule adopted after the first scoring, AI autonomy in November 2026 reads supervised (31.0 against 26.0 for unsupervised, 54% of the top two): the incidents that had carried 'unsupervised' were single acts and count as direction only. Uncertain, with unsupervised the runner-up.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch1/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session)"
+  },
+  {
+   "date": "2026-11-29",
+   "variable": "compute",
+   "from": "c3",
+   "to": "c2",
+   "change": "The owner's ruling: computing power stands at c2. The level is read against demand, not as a count: computing power is still in great demand (training new models needs it, the companies need more to serve their users, AGI is still on the way, and agent deployment is far from abundant), and c5 means virtually unlimited computing power. The evidence readings by electrical power and by accelerator count (both c3 for November 2026) measured the wrong thing and are kept for the record.",
+   "sources": [
+    "research/evidence/readings/2026-11/batch2c/result.json",
+    "research/evidence/readings/2026-11/batch2/result.json"
+   ],
+   "approved": "the owner, 2026-11-29 (in session); the owner's reading, not an evidence result"
   }
  ],
  "reviewed": "2026-11-29"
