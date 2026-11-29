@@ -1,0 +1,242 @@
+[
+ {
+  "id": "compute-01",
+  "level": "c3",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: OpenAI 1.743 million H100e (the largest of five), compute used by the developer, rented capacity included; a third-party estimate of the state at 31 December 2025, eleven months old, so 2 not 3.",
+   "power": "An independent research group: an influential voice with no hold on the capacity.",
+   "reach": "A research group's launch post read in the field; no audience figure on the card, taken as niche.",
+   "reasoning": "Published medians with 90% intervals, a stated method per company and a downloadable table: a documented data finding.",
+   "corroboration": "A single third-party estimate; the responses found relay the same source and the group's own newsletter is not independent."
+  }
+ },
+ {
+  "id": "compute-02",
+  "level": "c3",
+  "directness": 2,
+  "power": 0,
+  "reach": 0,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: OpenAI 1.74 million H100e, compute used; a relay of the end-2025 third-party estimate, still a statement of the state eleven months old, nothing newer added.",
+   "power": "A commentator with no hold on the matter.",
+   "reach": "2 likes and 512 followers: no measurable audience.",
+   "reasoning": "Names its source and gives figures that can be checked against it, and says no newer like-for-like estimate exists; no evidence of its own.",
+   "corroboration": "Repeats the same source as compute-01; not an independent confirmation."
+  }
+ },
+ {
+  "id": "compute-03",
+  "level": "c3",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: 1,019 thousand H100e at one site, operating, used by OpenAI on Oracle's hardware (capacity used, not owned); a third-party estimate dated 1 November 2026, just over the 1 million line and resting partly on projection.",
+   "power": "An independent tracker: an influential voice, not the operator or the user.",
+   "reach": "A directory entry of a specialist tracker: niche audience.",
+   "reasoning": "An estimate from imagery and filings that can be checked, but the latest imagery is of 27 July, so the November figure is partly projected.",
+   "corroboration": "A single third-party estimate; the one response found relays the same figure; the company's own statement speaks of capacity secured, not operating."
+  }
+ },
+ {
+  "id": "compute-04",
+  "level": "c3",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Figure used: 780 thousand GPUs stated as operating, converted in the note to about 1.67 million H100e; the operator's own statement of 25 September, and the tracker entry of 23 November under the same event shows the site still operating. This is capacity the company operates (owns), part rented to others; the three further lots of 220 thousand are announced and not counted.",
+   "power": "The chief executive of the company that operates the hardware: decides part of the matter.",
+   "reach": "Carried by trade press; one response post has 668 likes; no wider audience shown on the card.",
+   "reasoning": "An itemised count by site and chip type that can be checked against the tracker and the quarterly results; a statement, not a measurement.",
+   "corroboration": "The operator's own post quoted verbatim, with the tracker's estimate (compute-05), the quarterly power figure (compute-06) and press accounts agreeing within the conversion."
+  }
+ },
+ {
+  "id": "compute-05",
+  "level": "c3",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Figure used: 1,475 thousand H100e operating at one site, hardware owned by SpaceXAI and used by four companies (capacity operated, not the owner's own use); a third-party estimate updated 23 November with imagery of 10 November.",
+   "power": "An independent tracker: an influential voice.",
+   "reach": "A directory entry of a specialist tracker, quoted in a few X posts: niche audience.",
+   "reasoning": "An estimate from satellite imagery and filings twelve days before the date; the page's figure moved from 1,112 thousand within days, both in the same level.",
+   "corroboration": "A third-party estimate confirmed by one independent source, the operator's own count (compute-04), to within about 5% with the Colossus 1 entry; the X posts quote the same page."
+  }
+ },
+ {
+  "id": "compute-06",
+  "level": "c3",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Figure used: 1.7 GW nameplate at 30 September, by the protocol's rule of thumb 0.85 to 1.7 million H100e, most of which lies above 1 million (the low end is c2); the company's own statement of a recent state, but a power rating of installed plant, not an accelerator count and not shown running. Owned or installed capacity, not own use.",
+   "power": "The company, in its quarterly results.",
+   "reach": "Reported by small business outlets: niche audience.",
+   "reasoning": "A figure from quarterly results that can be checked, but taken from a reporter's sentence; the release was not opened and the conversion is a rule of thumb.",
+   "corroboration": "A second press report repeats the same release; the chief executive's count and the tracker entry under the same event are consistent with it; the primary document was not opened."
+  }
+ },
+ {
+  "id": "compute-07",
+  "level": "c3",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: Google 5.0 million H100e at end of 2025, but this is chips owned and delivered, cumulative, including chips not yet installed and capacity rented to others: not capacity in operation and not the developer's own use, so it does not show the standing state the rule asks for (the same group's operating and use figures, 3.42 and 1.58 million, are in the same level).",
+   "power": "An independent research group: an influential voice.",
+   "reach": "A data insight read in the field; no audience figure on the card.",
+   "reasoning": "A published table by quarter and owner with shares of the world total: documented data.",
+   "corroboration": "A single third-party estimate; the one response (compute-08) tallies the same group's data."
+  }
+ },
+ {
+  "id": "compute-08",
+  "level": "c3",
+  "directness": 2,
+  "power": 0,
+  "reach": 0,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: Google 3.67 million H100e at operating large sites on 28 November, tallied by owner from the tracker (capacity owned and operating, including what is rented out; not the developer's own use); a third-party estimate of the state at the date, a floor since only large sites are covered.",
+   "power": "An investment commentator with no hold on the matter.",
+   "reach": "3 likes and 206 followers: no measurable audience.",
+   "reasoning": "A sum over a named public table that can be repeated; the collector's own sum reproduces the Meta figure.",
+   "corroboration": "Derived from the same group's data as compute-07; a repetition of one source, not an independent confirmation."
+  }
+ },
+ {
+  "id": "compute-09",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Figure used: over 1 million Trainium2 chips, converted in the note at 0.66 to over about 0.66 million H100e; the company's own statement of what it uses (capacity used, on Amazon's hardware), but of April 2026, seven months old, and one part of its capacity only, so a floor.",
+   "power": "A frontier developer speaking of its own capacity.",
+   "reach": "A company news page; no audience figure on the card.",
+   "reasoning": "A specific count in a company statement that can be checked against the tracker's site estimates; no breakdown or measurement.",
+   "corroboration": "A verbatim primary page and one independent account (the tracker's New Carlisle entry, 818 thousand H100e)."
+  }
+ },
+ {
+  "id": "compute-10",
+  "level": "no level",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "'Hundreds of thousands of GPUs' with no count and no chip type: no usable quantity, and the note does not convert it (at least c2, possibly c3). The operator's own statement of what runs 'today', six weeks before the date; one cluster the company owns and operates; the one million GPUs at full scale are planned.",
+   "power": "A frontier developer describing its own cluster.",
+   "reach": "A company engineering blog: niche audience.",
+   "reasoning": "A description of a recorded state that can be checked against the tracker's entry, but without a number.",
+   "corroboration": "A verbatim primary page and one independent account (the tracker's entry, 536 thousand H100e)."
+  }
+ },
+ {
+  "id": "compute-11",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Figure used: 769 thousand H100e at one site, operating, owned by Microsoft and 'likely' used by OpenAI and Microsoft (owned and shared capacity; neither company's own share is given); a third-party estimate of July 2026 with imagery of May, four months old.",
+   "power": "An independent tracker: an influential voice.",
+   "reach": "A directory entry of a specialist tracker: niche audience.",
+   "reasoning": "An estimate from imagery that can be checked, not re-estimated since mid-2026 and with the user only 'likely'.",
+   "corroboration": "A single third-party estimate with no independent response found."
+  }
+ },
+ {
+  "id": "compute-12",
+  "level": "c1",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Figure used: 13,800 GB300 GPUs, converted in the note at 2.53 to about 35 thousand H100e; the source says the site 'will run' them (March 2026), so capacity planned; operation on the date is likely but not confirmed by a 2026 source. A small developer, not the company with the most.",
+   "power": "Trade press relaying the company's post and another outlet's report.",
+   "reach": "Trade press: niche audience.",
+   "reasoning": "A specific count and power figure traceable to named reports that were not opened.",
+   "corroboration": "A relay of two unopened sources; the tracker's older entry gives the same 35 thousand but predates the article."
+  }
+ },
+ {
+  "id": "compute-13",
+  "level": "c3",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Figure used: more than 10 GW 'secured', by the protocol's rule of thumb 5 to 10 million H100e, which lies in c3 with only the top end touching c4; capacity contracted, not in operation (1.9 GW operating at end of 2025 by the press note).",
+   "power": "A frontier developer speaking of its own contracts.",
+   "reach": "The company's page, repeated by several press outlets including Bloomberg Law.",
+   "reasoning": "A company statement of a total that can be checked, with no breakdown by site or accelerator; the conversion is a rule of thumb.",
+   "corroboration": "A verbatim primary page; the press reports repeat the announcement, one adding the operating figure for contrast; not two independent confirmations."
+  }
+ },
+ {
+  "id": "compute-14",
+  "level": "c4",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Figure used: a target of 30 GW by 2030, by the rule of thumb 15 to 30 million H100e; a reported intention, nothing in operation.",
+   "power": "Business press reporting a company's target; no company document.",
+   "reach": "A business outlet for a start-up readership; no audience figure on the card.",
+   "reasoning": "A reported target with no linked document and no evidence that can be checked.",
+   "corroboration": "A single press report with no source linked; the newsletter in the note reports a different, nearer forecast."
+  }
+ },
+ {
+  "id": "compute-15",
+  "level": "c3",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "Figure used: about 10 GW built by end of 2027, by the rule of thumb 5 to 10 million H100e, in c3 with the top end on the c4 line; an analyst's forecast of the chief executive's aim, nothing of this size operating, and much of the capacity would be rented to others.",
+   "power": "An industry analyst firm: an influential voice.",
+   "reach": "A paid specialist newsletter; 7 Hacker News points.",
+   "reasoning": "A forecast resting on a stated aim; the supporting evidence is behind the paywall and not shown on the card.",
+   "corroboration": "A single analyst source with no independent response found."
+  }
+ }
+]

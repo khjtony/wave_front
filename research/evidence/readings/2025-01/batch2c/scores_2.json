@@ -1,0 +1,242 @@
+[
+ {
+  "id": "compute-01",
+  "level": "c3",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Third-party estimate of October 2024, about four months before the date; figure used: over 1 million H100e (medians 920k TPU + 320k Nvidia). It is chips owned by all of Alphabet, including chips rented out, not capacity measured in operation for Google's own work.",
+   "power": "A research group that counts chips: an influential voice with no hold on the capacity.",
+   "reach": "A specialist data page; no audience measure on the card.",
+   "reasoning": "Data with a stated conversion method and percentile ranges that can be checked.",
+   "corroboration": "One third-party estimate, no primary document; of the two responses one says it is not independent and the other shares the same firm's TPU numbers."
+  }
+ },
+ {
+  "id": "compute-02",
+  "level": "c3",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Third-party estimate for year end 2024, one month before the date; figure used: Google 1 to 1.5 million H100e (the others fall in c2). Stock of chips available, not capacity shown running, and no split between own use and rental.",
+   "power": "An independent analyst on a forum: an influential voice at most.",
+   "reach": "A forum post; no audience measure on the card.",
+   "reasoning": "An argument from Nvidia revenue shares and Meta's statement, checkable, but ranges derived by the author.",
+   "corroboration": "The author says it uses much the same evidence as the estimate it responds to, so it repeats rather than confirms."
+  }
+ },
+ {
+  "id": "compute-03",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Research firm's belief of May 2024, eight months old; figure used: about 2 million TPUs shipped in 2023, which the note converts through compute-01 to 670k to 1.1 million H100e (median 920k), mostly under 1 million. Chips shipped to Google's own data centres, an installed base, not measured in operation; the c3 on the event needs the Nvidia chips, which this card does not give.",
+   "power": "A semiconductor research firm reported by trade press: an influential voice.",
+   "reach": "Trade press.",
+   "reasoning": "A study is reported with a unit count, but the study was not opened and no conversion is given in the source.",
+   "corroboration": "A press relay of one firm's study, and the estimate it responds to draws on the same firm for its TPU numbers."
+  }
+ },
+ {
+  "id": "compute-04",
+  "level": "c3",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A plan to expand to over 1 million GPUs, no date or chip type; figure used: 1 million GPUs at one H100e or more each. Not in operation; what the same sentence shows operating is a little over 100 thousand H100 (c2).",
+   "power": "The plan is the company's own, and it decides its own build-out.",
+   "reach": "Reported by the Financial Times and picked up by Reuters, Euronews and trade press.",
+   "reasoning": "A reported intention with no schedule, chip type or supporting figures.",
+   "corroboration": "No primary document opened, but several press accounts of the Chamber's announcement besides the Financial Times report."
+  }
+ },
+ {
+  "id": "compute-05",
+  "level": "c3",
+  "directness": 0,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Commentary doubting a plan; figure used: the plan's 1 million GPUs, not in operation. It mentions 100,000 GPUs as the existing cluster only in passing.",
+   "power": "A trade-press commentator.",
+   "reach": "Trade press; 6, 3 and 3 Hacker News points.",
+   "reasoning": "An argument about feasibility without new evidence on the capacity.",
+   "corroboration": "Repeats the plan from the same reports; adds no confirmation."
+  }
+ },
+ {
+  "id": "compute-06",
+  "level": "c3",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A target for the end of 2025, eleven months after the date; figure used: more than 1.3 million GPUs at one H100e or more each (chip types not given). Not in operation on the date; the company's own fleet, own use.",
+   "power": "The chief executive of the company, who decides its build-out.",
+   "reach": "Reported across trade and general press; no like count for the post on the card.",
+   "reasoning": "A stated target without supporting figures.",
+   "corroboration": "Carded from a reporter's sentence; the post itself was not opened and the other reports cite the same post."
+  }
+ },
+ {
+  "id": "compute-07",
+  "level": "c3",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 0,
+  "reasons": {
+   "directness": "A forecast for the end of 2025; figure used: Google 3.5 to 4.2 million H100e (others 1.3 to 3.1 million). Nothing in operation.",
+   "power": "An independent analyst on a forum.",
+   "reach": "A forum post; no audience measure on the card.",
+   "reasoning": "A forecast argued from sales data that can be checked.",
+   "corroboration": "One source and no responses found."
+  }
+ },
+ {
+  "id": "compute-08",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Third-party estimate of October 2024; figure used: Microsoft about 500 to 660 thousand H100e (Meta about 400 thousand, Amazon about 290 thousand). Chips owned through mid-2024, shared with OpenAI and rented out with no split given; not capacity in operation for one company's own use.",
+   "power": "A research group that counts chips.",
+   "reach": "A specialist data page; no audience measure on the card.",
+   "reasoning": "Data with percentile ranges and a stated method, though the page's sentence and table disagree (500k against 660k).",
+   "corroboration": "No primary document; one independent estimate by another firm (compute-09) agrees on the order of size."
+  }
+ },
+ {
+  "id": "compute-09",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A market-research estimate of December 2024; figure used: 485,000 Hopper chips bought in 2024, one H100e each, on top of earlier stock. Chips bought in a year, not shown installed or running, and the share serving OpenAI is not given.",
+   "power": "A market-research firm reported by the press.",
+   "reach": "TechCrunch reporting the Financial Times; 2 Hacker News points.",
+   "reasoning": "A figure from a data set, reported twice removed; the data were not opened.",
+   "corroboration": "A relay of a relay of one firm's data; independent of compute-08 but itself unverified."
+  }
+ },
+ {
+  "id": "compute-10",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The operator's own statement of October 2024, three months before the date; figure used: a cluster bigger than 100,000 H100 in use for training, a floor for the company. This is capacity operated and used by the company itself; the whole fleet is not stated as running.",
+   "power": "The chief executive of the company that owns and runs the cluster.",
+   "reach": "Trade press; 8 Hacker News points.",
+   "reasoning": "A statement on a recorded earnings call with a specific figure, but no supporting detail.",
+   "corroboration": "The operator's words verbatim through one press report (transcript not opened); two third-party estimates are consistent with it but do not confirm the cluster."
+  }
+ },
+ {
+  "id": "compute-11",
+  "level": "c2",
+  "directness": 2,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Supplier's release with the company, October 2024, three months before the date; figure used: 100,000 Hopper GPUs, 100 thousand H100e, on the c1/c2 boundary which the rule gives to c2. The cluster is the company's own and in operation; the second 100,000 was being added and is not shown running by the date.",
+   "power": "The hardware supplier announcing with the company, which decides its own cluster.",
+   "reach": "A press release and trade coverage; no audience measure.",
+   "reasoning": "A primary statement with a specific count and site, checkable against the visit and the earlier reports.",
+   "corroboration": "A primary page plus the chief executive's separate statement, a site visit by hardware press and earlier press reports of the cluster coming online."
+  }
+ },
+ {
+  "id": "compute-12",
+  "level": "c2",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The card's claim is the addition to 200,000 H100/H200, announced as in progress; figure used: 100 thousand in operation and 100 thousand being added, both in c2. The addition is not in operation; the hardware is the company's own.",
+   "power": "The chief executive of the company.",
+   "reach": "Trade press.",
+   "reasoning": "A statement of intent without supporting detail.",
+   "corroboration": "Two separate statements (supplier and chief executive) say the same; the post itself was not opened."
+  }
+ },
+ {
+  "id": "compute-13",
+  "level": "c2",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 1,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "A third party's description after a site visit, November 2024; figure used: over 100 thousand H100. Describes the cluster as existing; the company's own hardware.",
+   "power": "Hardware press: an observer with first-hand access but no hold on the matter beyond its voice.",
+   "reach": "47 Hacker News points.",
+   "reasoning": "Carded from a story title only; the post and discussion were not read.",
+   "corroboration": "Title only, so it confirms little by itself."
+  }
+ },
+ {
+  "id": "compute-14",
+  "level": "c2",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A cluster announced as being built; figure used: hundreds of thousands of Trainium2 chips, about 0.13 to 0.6 million H100e by the note's factor of 0.66, which was published after the window. Not in operation; the hardware is Amazon's, for Anthropic's use, and Anthropic's capacity in operation is not given.",
+   "power": "The cloud provider that owns and builds the hardware.",
+   "reach": "A keynote page and trade coverage; no audience measure.",
+   "reasoning": "A primary announcement with a stated scale, but the count is vague and the conversion comes from outside the window.",
+   "corroboration": "A single verbatim primary source; no responses carded."
+  }
+ },
+ {
+  "id": "compute-15",
+  "level": "c1",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "The state of March 2024, ten months before the date and since superseded; figure used: two clusters of 24,576 H100, about 49 thousand H100e. Capacity operated by the company for itself, but a cluster size, not the fleet.",
+   "power": "The company that built and runs the clusters.",
+   "reach": "An engineering blog; no audience measure.",
+   "reasoning": "A detailed technical description of built clusters by the operator.",
+   "corroboration": "A single verbatim primary source; no responses found."
+  }
+ }
+]
