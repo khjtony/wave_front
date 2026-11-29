@@ -373,6 +373,22 @@ async function evidence() {
         cards.filter(c => e.cards.includes(c.id)).map(cardRow)))); };
   show(h("h1", null, "Evidence"),
     h("p", { class: "lede" }, "Readings of the real world by two-sided evidence. Each question has two sides, searched the same way and scored on cards by two scorers who do not see each other. A rule proposes a change to Srt; you approve it and audit a sample of cards."),
+    (() => { const G = E2.readings; if (!G.protocol) return null; const dates = Object.keys(G.rounds).sort(), vars = G.protocol.variables;
+      const cell = (d, v) => { const r = (G.rounds[d] || { readings: {} }).readings[v.variable]; if (!r) return h("td", { class: "muted" }, "·");
+        return h("td", null, h("b", null, r.reading || "no evidence"), r.share_of_top_two != null ? h("span", { class: "muted small" }, ` ${Math.round(100 * r.share_of_top_two)}%`) : null, r.uncertain ? h("span", { class: "pill warn", style: "margin-left:6px" }, "uncertain: " + r.runner_up) : null); };
+      const detail = (d, v) => { const r = (G.rounds[d] || { readings: {} }).readings[v.variable]; if (!r) return null;
+        return h("details", { id: `rd-${d}-${v.variable}` }, h("summary", { class: "small" }, `${v.name}, ${d}: ` + Object.entries(r.levels).map(([k, x]) => `${k} ${x.total.toFixed(1)}`).join(" · ")),
+          Object.entries(r.levels).filter(([, x]) => x.events.length).map(([k, x]) => h("div", { class: "gap" }, h("b", { class: "small" }, `${k} (${x.total.toFixed(1)})`),
+            x.events.map(e => h("div", { class: "small", style: "margin-left:12px" }, h("span", null, `${e.score.toFixed(1)} · ${e.event}`), e.cards.map(c => h("div", { class: "muted", style: "margin-left:12px" }, `${c.score.toFixed(1)} · ${c.actor} · ${c.date}: ${c.claim} `, h("a", { href: c.url, target: "_blank" }, "source →"), c.flags.length ? h("span", { class: "pill warn", style: "margin-left:6px", title: c.flags.join("; ") }, "flagged") : null)))))),
+          r.left_out.length ? h("div", { class: "gap small" }, h("b", null, `Left out (${r.left_out.length}): `), r.left_out.map(c => h("div", { class: "muted", style: "margin-left:12px", title: c.flags.join("; ") }, `${c.actor}: ${c.claim}`))) : null,
+          h("p", { class: "small muted" }, "Level rules: " + r.rules.join(" · "))); };
+      return [h("h2", { class: "gap", style: "margin-top:26px" }, "Reading rounds: every state variable at two dates"),
+        h("div", { class: "panel" }, h("p", { class: "small muted" }, "Each variable is read at the end of January 2025 (the basis of a new start state) and in November 2026 (the re-read Srt), by the same method. A percentage is the reading's share of the top two levels; under 60% it is marked uncertain. A dot means not read yet."),
+          h("div", { class: "scroll" }, h("table", null, h("tr", null, h("th", null, "Variable"), dates.map(d => h("th", null, d)), h("th", null, "S0 of record"), h("th", null, "Srt now")),
+            vars.map(v => h("tr", null, h("td", null, v.name), dates.map(d => cell(d, v)), h("td", { class: "muted" }, v.s0_of_record), h("td", null, String(G.srt[v.variable])))))),
+          dates.map(d => G.rounds[d].collected_not_scored.length ? h("p", { class: "small muted" }, `${d}: ${G.rounds[d].collected_not_scored.join(", ")} collected, being scored.`) : null),
+          h("div", { class: "gap" }, vars.map(v => dates.map(d => detail(d, v)))),
+          (G.protocol.amendments || []).map(a => h("p", { class: "small" }, h("b", null, `Amended ${a.date}: `), a["standing state"], " ", a["stronger signal"])))]; })(),
     !R ? h("div", { class: "panel" }, h("p", { class: "muted" }, rv ? `The review of ${rv.review} has ${rv.cards} cards collected and is being scored.` : "No review yet.")) : h("div", null, [
       h("p", { class: "small muted" }, `Review of ${R.review}: ${R.cards.length} cards, ${R.flagged.length} flagged. The collector and the scorers are AI models made by one of the frontier companies under assessment; every score keeps its quoted passage and reasons so that it can be checked.`),
       R.questions.map(q => [h("h2", { class: "gap", style: "margin-top:26px" }, q.question),

@@ -945,10 +945,38 @@ def evidence() -> dict:
             | {"log": read(folder / "query_log.json")}
             | {"owner": read(folder / "owner.json") or {"decisions": {}, "audits": {}}}
         )
+    # the reading rounds: every state variable read at a date, batch by batch
+    protocol = read(root / "readings.json")
+    rounds: dict[str, dict] = {}
+    for folder in sorted((root / "readings").glob("*/batch*")) if protocol else []:
+        got = read(folder / "result.json")
+        waiting = len(read(folder / "cards.json") or [])
+        row = rounds.setdefault(folder.parent.name, {"readings": {}, "collected_not_scored": []})
+        if got is None:
+            if waiting:
+                row["collected_not_scored"].append(folder.name)
+            continue
+        cards = {c["id"]: c for c in got["cards"]}
+        for r in got["readings"]:
+            for level in r["levels"].values():
+                for e in level["events"]:
+                    e["cards"] = [
+                        {k: cards[i][k] for k in ("id", "actor", "date", "url", "claim", "score")}
+                        | {"flags": cards[i]["flags"]}
+                        for i in e["cards"]
+                    ]
+            left = [c for c in got["cards"] if c["variable"] == r["variable"] and not c["level"]]
+            r["left_out"] = [
+                {k: c[k] for k in ("id", "actor", "date", "url", "claim", "score", "flags")}
+                for c in left
+            ]
+            row["readings"][r["variable"]] = r | {"batch": folder.name}
     return {
         "rubric": read(root / "rubric.json"),
         "questions": read(root / "questions.json"),
-        "reviews": reviews,
+        "reviews": [r for r in reviews if r["review"] != "readings"],
+        "readings": {"protocol": protocol, "rounds": rounds}
+        | {"srt": states()["srt"]["levels"] if protocol else {}},
     }
 
 
