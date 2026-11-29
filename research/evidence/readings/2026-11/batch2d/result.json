@@ -1,0 +1,1463 @@
+{
+ "round": "2026-11",
+ "batch": "batch2d",
+ "readings": [
+  {
+   "variable": "compute",
+   "name": "Computing power",
+   "levels": {
+    "c1": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "c2": {
+     "total": 63.0,
+     "direction": 16.5,
+     "events": [
+      {
+       "event": "cloud providers' third-quarter calls, 28-29 october 2026",
+       "score": 12.5,
+       "actor": "Alphabet (third-quarter 2026 earnings call)",
+       "cards": [
+        "compute-07",
+        "compute-08",
+        "compute-09"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "usage limits on agent products tightened, november 2026",
+       "score": 11.5,
+       "actor": "OpenAI (help-centre article)",
+       "cards": [
+        "compute-10",
+        "compute-12",
+        "compute-11"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "price of rented accelerators, autumn 2026",
+       "score": 11.0,
+       "actor": "CoreWeave (third-quarter 2026 results), reported by The Next Platform",
+       "cards": [
+        "compute-13",
+        "compute-14"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "usage limits raised as new capacity arrived, 2026",
+       "score": 11.0,
+       "actor": "Anthropic (company post)",
+       "cards": [
+        "compute-21",
+        "compute-22"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "anthropic s-1 disclosures on computing capacity",
+       "score": 9.5,
+       "actor": "Anthropic (S-1 registration statement), as reported by Fortune",
+       "cards": [
+        "compute-04",
+        "compute-06"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "flagship models rationed at launch, july 2026",
+       "score": 8.5,
+       "actor": "Anthropic and Moonshot AI, reported by Digit",
+       "cards": [
+        "compute-02",
+        "compute-03"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "github pauses copilot sign-ups, april 2026",
+       "score": 8.0,
+       "actor": "GitHub (Microsoft), reported by The Register",
+       "cards": [
+        "compute-01"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "report that nvidia financed customers to absorb surplus chips",
+       "score": 7.5,
+       "actor": "Nvidia (third-quarter fiscal 2027 results), reported by HotHardware",
+       "cards": [
+        "compute-19"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    },
+    "c3": {
+     "total": 0,
+     "direction": 7.5,
+     "events": [
+      {
+       "event": "epoch estimate of how many agents the chips could run",
+       "score": 7.5,
+       "actor": "Epoch AI (report by Jason Li)",
+       "cards": [
+        "compute-16"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      }
+     ]
+    },
+    "c4": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    },
+    "c5": {
+     "total": 0,
+     "direction": 0,
+     "events": []
+    }
+   },
+   "reading": "c2",
+   "share_of_top_two": 1.0,
+   "uncertain": false,
+   "runner_up": "c1",
+   "s0_of_record": "c2",
+   "rules": [
+    "capacity limits even training the next frontier model, and the companies cannot serve their present users -> c1 (proposed)",
+    "capacity is in great demand: the companies ration it between training and serving and say they are short, and wide deployment of agents is held back by it -> c2 (the owner; the level of November 2026)",
+    "computing power enough for the whole economy to run on agents -> c3 (the owner)",
+    "computing power to spare for an AGI to pursue its own goal, for example running a million embodied robots on projects of its own at the scale of the planet -> c4 (the owner)",
+    "virtually unlimited computing power -> c5 (the owner)"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "compute-01",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "GitHub (Microsoft), reported by The Register",
+   "role": "coding-assistant provider owned by a cloud company; trade press",
+   "audience": "the AI industry",
+   "date": "2026-04-21",
+   "url": "https://www.theregister.com/2026/04/20/microsofts_github_grounds_copilot_account/",
+   "claim": "GitHub stopped accepting new individual Copilot subscriptions so that it could keep serving existing customers.",
+   "quote": "The code locker has paused signups for GitHub Copilot Pro, Pro+, and Student plans, wrote Joe Binder, VP of product, in a blog post on Monday, in order to help the company serve existing customers more effectively.",
+   "quote_verbatim": true,
+   "event": "github pauses copilot sign-ups, april 2026",
+   "standing": "ended",
+   "response_to": null,
+   "note": "Verbatim from The Register (headline: 'Microsoft's GitHub grounds Copilot account sign-ups amid capacity crunch'). The Register quotes the GitHub post: 'more customers are hitting usage limits designed to maintain service reliability. Without further action, service quality degrades for everyone.' It also writes 'Microsoft didn't say why it needs to implement this pause'. GitHub's own post was not opened. Whether sign-ups had reopened by 29 November was not checked; marked 'ended' because it was not shown to be standing. GitHub is a reseller of frontier models, not a frontier lab. Responses found: 0 carded (a Hacker News item of 15 April, 'GitHub Copilot rate limits Pro Users', 13 points, precedes it).",
+   "collector_level": "c1",
+   "score": 8.0,
+   "flags": [
+    "both scorers choose c2, the collector c1"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Partial-failure clause: a paused sign-up made in order to keep serving existing customers is rationing (c2), not a general failure to serve (c1); April act, not shown to be in force on 29 November.",
+     "power": "GitHub, one provider (a reseller of frontier models), decides part of it.",
+     "reach": "Trade press; no audience measure beyond a 13-point earlier thread.",
+     "reasoning": "A recorded company action, with the company's post quoted by name.",
+     "corroboration": "One press account quoting the company's post; the post itself not opened and no responses carded."
+    },
+    {
+     "directness": "Rationing clause (c2): a paused sign-up to keep serving existing customers is a partial failure, not a general inability to serve present users; an April act not shown to be in force on 29 November",
+     "power": "One company deciding its own product's access; a reseller of frontier models, not a frontier lab",
+     "reach": "Trade press (The Register); related Hacker News item 13 points",
+     "reasoning": "A recorded event with the company's stated reason quoted",
+     "corroboration": "One press account quoting the company post; the post itself not opened, no independent account carded"
+    }
+   ]
+  },
+  {
+   "id": "compute-02",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Anthropic and Moonshot AI, reported by Digit",
+   "role": "frontier lab and a Chinese lab; consumer technology press",
+   "audience": "the general public",
+   "date": "2026-07-20",
+   "url": "https://www.digit.in/features/general/ais-compute-crunch-why-kimi-k3-and-fable-5-are-both-rationing-access.html",
+   "claim": "In July 2026 Anthropic halved access to its new flagship model on two paid plans, citing demand, and Moonshot stopped taking new subscribers within 48 hours of a launch.",
+   "quote": "For this week on, access to Fable 5 on both Max and Team plans will be limited to 50 percent of the maximum usage limit, with the company citing unanticipated demand.",
+   "quote_verbatim": true,
+   "event": "flagship models rationed at launch, july 2026",
+   "standing": "ended",
+   "response_to": null,
+   "note": "Verbatim from Digit. Same article on Moonshot: 'after just less than 48 hours the creators decided to halt new subscription intake' and 'Current paying users are unaffected'. A press account; neither company's own notice was opened. Whether the 50 per cent limit still held on 29 November was not found, so it is marked 'ended'. It bears on 'cannot serve present users' only in part: paying users were served, at a reduced allowance. Responses found: 1 (compute-03, a separate July report of rationing between companies).",
+   "collector_level": "c1",
+   "score": 8.5,
+   "flags": [
+    "both scorers choose c2, the collector c1"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Partial-failure clause: paying users were served at a halved allowance and another lab closed new intake, which is rationing (c2), not c1; July act not shown to be still in force.",
+     "power": "Two labs, each deciding its own part.",
+     "reach": "Consumer technology press, no audience measure.",
+     "reasoning": "Recorded events with specifics (50 per cent limit, intake halted within 48 hours).",
+     "corroboration": "A press account only; neither company's notice opened; the one response is a separate third-hand report."
+    },
+    {
+     "directness": "Rationing clause (c2): paying users were still served at a reduced allowance, so not 'cannot serve present users'; a July limit not shown to be still in force",
+     "power": "Two labs each deciding their own allocation",
+     "reach": "Consumer technology press with a general readership",
+     "reasoning": "Recorded events: a stated 50 per cent limit and a halted subscription intake",
+     "corroboration": "A press account; neither company's notice opened; the one response is a second-hand report of a different act"
+    }
+   ]
+  },
+  {
+   "id": "compute-03",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Google, as reported by MarketScale citing B2B Tech News",
+   "role": "frontier lab and cloud; trade press at second hand",
+   "audience": "the AI industry",
+   "date": "2026-07-24",
+   "url": "https://www.marketscale.com/industries/software-and-technology/googles-gemini-35-pro-slips-behind-schedule-as-compute-constraints-ripple-across-ai-industry",
+   "claim": "A trade report says Google capped another large company's access to Gemini capacity in July because it could not meet the volume of requests.",
+   "quote": "According to B2B Tech News, Google capped Meta's access to its Gemini compute nodes in July, citing an inability to meet the volume of API requests.",
+   "quote_verbatim": true,
+   "event": "flagship models rationed at launch, july 2026",
+   "standing": "ended",
+   "response_to": "compute-02",
+   "note": "Verbatim from MarketScale (published 24 July, updated 1 September 2026), which relays B2B Tech News; the original report was not opened and neither company is quoted. The same page reports that Google's next flagship model was 'months behind its internal targets', but attributes that to benchmark shortfalls and internal process (citing CNBC), not to lack of computing power: no source found in 2026 says that a frontier company could not train its next model for want of capacity.",
+   "collector_level": "c1",
+   "score": 5.0,
+   "flags": [
+    "both scorers choose c2, the collector c1"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Constraint clause: a cap on a customer's access for inability to meet request volume is rationing (c2); a July act at third hand, not shown to be in force.",
+     "power": "Google, a frontier lab and cloud, decides part of it.",
+     "reach": "Trade press.",
+     "reasoning": "A relayed assertion; neither company quoted and the original report not opened.",
+     "corroboration": "Single unverified chain (MarketScale relaying B2B Tech News)."
+    },
+    {
+     "directness": "Rationing clause (c2): a provider capping a customer because it cannot meet request volume; a July act not shown to be in force, and reported at second hand",
+     "power": "Google decides the allocation of its own capacity",
+     "reach": "Trade press relaying another trade outlet",
+     "reasoning": "An assertion relayed without a document or a quoted party",
+     "corroboration": "A single second-hand report; original not opened; neither company quoted"
+    }
+   ]
+  },
+  {
+   "id": "compute-04",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Anthropic (S-1 registration statement), as reported by Fortune",
+   "role": "frontier AI company, in a securities filing; national business press",
+   "audience": "the AI industry",
+   "date": "2026-10-26",
+   "url": "https://fortune.com/2026/10/26/anthropics-s-1-makes-clear-its-on-the-hook-for-billions-in-compute-its-customers-can-walk-at-any-time-2/",
+   "claim": "Anthropic told investors in its prospectus that it has underestimated its need for computing power, has been capacity constrained, and that this affected product development.",
+   "quote": "Anthropic also disclosed that it has significantly underestimated its compute requirements in the past, leaving it capacity constrained and impacting product development.",
+   "quote_verbatim": true,
+   "event": "anthropic s-1 disclosures on computing capacity",
+   "standing": "standing",
+   "response_to": null,
+   "note": "The sentence is verbatim from Fortune and is Fortune's paraphrase of the filing; the only words Fortune quotes from the S-1 here are that the timing of new capacity may bring 'periods of excess or underutilized compute and committed cash outflows that do not produce immediate revenue'. The S-1 (filed 26 October 2026; amendment no. 3 filed 17 November, EDGAR accession 0001628280-26-074338) could not be opened: sec.gov refused the automated request and the page exceeded the fetch tool's size limit. 'In the past' leaves open whether the constraint is stated as current; a search summary of other press on the filing says demand for compute 'has historically outstripped supply' and that the company asked its cloud partners for more than they would provide (those pages not opened). Marked standing because the risk factor is in a filing in force on the reading date. Responses found: 2 (compute-05, compute-06).",
+   "collector_level": "c2",
+   "score": 9.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'say they are short': the company's filing says it has been capacity constrained with effect on product development; not c1, since inability to train or serve is not stated. Official statement in a filing in force, but worded 'in the past' and read through a paraphrase.",
+     "power": "One frontier company, deciding part of it.",
+     "reach": "National business press (Fortune).",
+     "reasoning": "Rests on a securities filing, but only Fortune's paraphrase was read, not the text.",
+     "corroboration": "A press paraphrase of the filing (filing not opened), supported by other independent press accounts of the same filing under this event."
+    },
+    {
+     "directness": "'Say they are short' clause (c2): the company's own filing statement of being capacity constrained; official but worded 'in the past' and read through a press paraphrase, so indirect",
+     "power": "One frontier company speaking for its own capacity",
+     "reach": "National business press (Fortune)",
+     "reasoning": "Rests on a securities filing that can be checked, but the card holds a paraphrase, not the text",
+     "corroboration": "A press paraphrase of the filing; the filing not opened; the responses draw on the same filing"
+    }
+   ]
+  },
+  {
+   "id": "compute-05",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "NeoTeo, relaying an estimate by Tom's Hardware from the S-1",
+   "role": "technology press",
+   "audience": "the AI industry",
+   "date": "2026-10-31",
+   "url": "https://www.neoteo.com/en/what-anthropics-s-1-says-about-compute-spending",
+   "claim": "An outside estimate from the filing: at most about a quarter of Anthropic's computing spend in the first half of 2026 served customers; the rest went to training, research and internal use.",
+   "quote": "Tom’s Hardware estimated that customer-serving costs represented at most 27% of first-half 2026 compute. It also estimated that at least $5.93 billion went to training, research and internal use, based on its calculation of the reported totals and an estimate for free Claude access. These are outside estimates, not workload percentages or amounts reported by Anthropic.",
+   "quote_verbatim": true,
+   "event": "anthropic s-1 disclosures on computing capacity",
+   "standing": "standing",
+   "response_to": "compute-04",
+   "note": "Verbatim from NeoTeo. Figures NeoTeo takes from the S-1: compute and infrastructure expense $8.945 billion and cost of revenue $2.380 billion for the six months to 30 June 2026. The Tom's Hardware article itself was not read for this figure. This is the only evidence found for 2026 on how a frontier company splits capacity between training and serving, and the company does not report the split itself.",
+   "collector_level": "c2",
+   "score": 7.0,
+   "flags": [
+    "the scorers choose different levels (None, c2)"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: a split of spending between serving and training shows allocation, not a shortage nor economy-wide sufficiency. A published outside estimate of the first half of 2026, indirect.",
+     "power": "Technology press relaying an outside estimate; an influential voice at most.",
+     "reach": "Technology press, no audience measure.",
+     "reasoning": "An estimate built on checkable figures from the filing ($8.945bn and $2.380bn), marked as an outside estimate.",
+     "corroboration": "Relays Tom's Hardware, which was not read; figures cited from the filing, not opened."
+    },
+    {
+     "directness": "'Ration it between training and serving' clause (c2): a published outside estimate of the split for the first half of 2026; some months old and indirect, and it shows the split, not a stated shortage",
+     "power": "Technology press and an outside analyst, no hold on the matter beyond influence",
+     "reach": "Technology trade press",
+     "reasoning": "An estimate argued from filing figures that can be checked; explicitly not company-reported",
+     "corroboration": "A relay of another outlet's estimate from the same filing; the estimate's source not read"
+    }
+   ]
+  },
+  {
+   "id": "compute-06",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "X",
+   "actor": "@MoodixMarket",
+   "role": "market-news account, 4,677 followers",
+   "audience": "the general public",
+   "date": "2026-11-25",
+   "url": "https://x.com/MoodixMarket/status/2125494671182868522",
+   "claim": "A post argues from the Anthropic filing that the shortage is a matter of how the labs allocate capacity between research and paying customers, not of a physical lack.",
+   "quote": "AI'S \"COMPUTE SHORTAGE\" IS A CHOICE, NOT A PHYSICAL LIMIT, ANTHROPIC FILING SUGGESTS When AI labs talk about a shortage of compute, the bottleneck may have less to do with a lack of chips or electricity than with how labs choose to allocate the capacity they already have, an analysis based on Anthropic's IPO filing argues. According to the S-1, only about 26% of Anthropic's compute spending in the first nine months of 2026 went to serving paying customers through inference.",
+   "quote_verbatim": true,
+   "event": "anthropic s-1 disclosures on computing capacity",
+   "standing": "standing",
+   "response_to": "compute-04",
+   "note": "Verbatim, the opening of a longer post (the search returned the first 500 characters). 7 likes. It relays an unnamed analysis; the 26 per cent figure for nine months was not confirmed against the filing (NeoTeo says the S-1 gives no split by workload). It cuts both ways: it supports rationing between training and serving, and it disputes that the shortage is physical. A second post in the same search, @nisalrenuja on 23 November (1,550 followers, 2 likes): 'Anthropic's IPO filing has a warning for every Claude builder: demand still outruns compute and rate limits can change.'",
+   "collector_level": "c2",
+   "score": 2.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    },
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'ration it between training and serving': the post reads the shortage as an allocation choice; it is commentary on a filing.",
+     "power": "A market-news account with no hold on the matter.",
+     "reach": "7 likes.",
+     "reasoning": "An argument resting on a 26 per cent figure not confirmed against the filing.",
+     "corroboration": "A single post relaying an unnamed analysis."
+    },
+    {
+     "directness": "Commentary; applied the 'ration it between training and serving' clause (c2), though the post disputes that the shortage is physical",
+     "power": "A market-news account with no hold on the matter",
+     "reach": "7 likes",
+     "reasoning": "An argument relaying an unnamed analysis with a figure not confirmed against the filing",
+     "corroboration": "An unconfirmed post; the figure not verified"
+    }
+   ]
+  },
+  {
+   "id": "compute-07",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Alphabet (third-quarter 2026 earnings call)",
+   "role": "frontier AI company and cloud provider; chief executive, chief financial officer and head of cloud",
+   "audience": "the AI industry",
+   "date": "2026-10-28",
+   "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+   "claim": "Alphabet said it is in a supply-constrained environment, has begun renting third-party computing capacity, launched its newest model under capacity constraints, and could serve more demand if it had more capacity.",
+   "quote": "With respect to Cloud margins, given the supply-constraint environment, we started utilizing third-party compute capacity at the end of Q3 and will ramp usage in Q4. We expect margin headwinds in the near-term as we utilize this capacity.",
+   "quote_verbatim": true,
+   "event": "cloud providers' third-quarter calls, 28-29 october 2026",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from Alphabet's own transcript (PDF; non-breaking hyphens normalised), Anat Ashkenazi. Also verbatim from the same call: Sundar Pichai, 'usage in the first week ramped up three and a half times faster than Gemini 3, even with capacity constraints' and 'We are working hard to bring more capacity online to meet this long-term demand'; Thomas Kurian, 'at any point in time, we could obviously serve a lot more demand with capacity, but we are managing all of these parameters and growth carefully'. Asked what holds back agent products for all users ('Is it model efficiency? Is it capacity?'), Pichai named distilled models 'so that we can deploy it across a billion-user scale efficiently, both from a compute, from a latency standpoint, and from a quality standpoint', a harness, a secure runtime, and a roll-out 'to Enterprise first', with consumers 'later this year': computing cost is one reason among several. On allocation he said 'compute allocation is an area where we are spending a lot of time on'. Independent statements found on the same two days: 2 (compute-08, compute-09); they are separate companies' own statements, not replies to Alphabet.",
+   "collector_level": "c2",
+   "score": 12.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "c2"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'say they are short' and rationing: the company states a supply-constrained environment, rents third-party capacity ramping in the fourth quarter and manages allocation; stated as current in the latest quarterly call. Not c1: it serves its users and launched its model.",
+     "power": "One frontier company and cloud provider, deciding part of it.",
+     "reach": "An earnings transcript; no audience measure given.",
+     "reasoning": "A recorded statement in the company's own transcript, with a concrete action (third-party capacity).",
+     "corroboration": "The company's own transcript, verbatim, plus two independent companies stating the same condition on the same two days."
+    },
+    {
+     "directness": "'Say they are short' and rationing clauses (c2): the company states a supply-constrained environment as current and is renting third-party capacity through Q4, which covers the reading date",
+     "power": "One frontier company and cloud provider deciding its own allocation",
+     "reach": "A quarterly earnings call covered by national press",
+     "reasoning": "A recorded statement in the company's own transcript",
+     "corroboration": "Verbatim primary transcript plus two independent companies' statements of the same condition under the same event"
+    }
+   ]
+  },
+  {
+   "id": "compute-08",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Microsoft (fiscal 2027 first-quarter earnings call)",
+   "role": "cloud provider and host of frontier models; chief financial officer",
+   "audience": "the AI industry",
+   "date": "2026-10-28",
+   "url": "https://www.webull.com/news/15828153888932864",
+   "claim": "Microsoft said customer demand still exceeds the supply it has, and that some third-party GPU capacity it had contracted was delivered late.",
+   "quote": "Customer demand continues to exceed available supply, and looking beyond Q2, year-over-year growth will continue to reflect the timing and scale of engineering efficiencies delivered in the quarter and new capacity adds, as well as a strong prior-year comparable that included accelerating growth in the second half.",
+   "quote_verbatim": true,
+   "event": "cloud providers' third-quarter calls, 28-29 october 2026",
+   "standing": "standing",
+   "response_to": "compute-07",
+   "note": "Verbatim from a transcript republished by Webull, which carries a disclaimer that it is an automated transcription (it prints capital expenditure as '$5.2 billion' where press reports say $45.2 billion); Microsoft's own transcript was not opened. Same transcript: 'continued efficiency gains across our CPU and GPU fleet helping to offset some 3P GPU-as-a-Service contracts that have been delayed to H2' and, from the chief executive, 'a fungible fleet that allows us to dynamically allocate capacity to the highest-value opportunities'. Not a reply to Alphabet: an independent statement of the same condition on the same day.",
+   "collector_level": "c2",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'say they are short': 'customer demand continues to exceed available supply', stated as current with outlook past the next quarter; allocation to highest-value uses is rationing.",
+     "power": "One cloud provider hosting frontier models, deciding part of it.",
+     "reach": "A republished transcript; no audience measure.",
+     "reasoning": "An official statement, read in an automated transcription with a known numerical error.",
+     "corroboration": "An automated transcript, not the company's own; the condition is confirmed by two independent companies under the same event."
+    },
+    {
+     "directness": "'Say they are short' clause (c2): demand 'continues to exceed available supply', stated as current and carried forward beyond the next quarter",
+     "power": "One cloud provider and host of frontier models deciding its own allocation",
+     "reach": "A quarterly earnings call covered by national press",
+     "reasoning": "A recorded statement at an earnings call",
+     "corroboration": "An automated transcript with a known error, not the company's own; confirmed by two independent companies' statements"
+    }
+   ]
+  },
+  {
+   "id": "compute-09",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Amazon (third-quarter 2026 earnings call, excerpt published by Amazon)",
+   "role": "cloud provider and supplier of capacity to frontier labs; chief executive",
+   "audience": "the AI industry",
+   "date": "2026-10-29",
+   "url": "https://www.aboutamazon.com/md/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+   "claim": "Amazon said its customers take up AI capacity almost as fast as it can install it, and spoke of supply scarcity.",
+   "quote": "We're installing an AI accelerator about every 14 seconds, and almost as fast as we install capacity, customers are gobbling it up.",
+   "quote_verbatim": true,
+   "event": "cloud providers' third-quarter calls, 28-29 october 2026",
+   "standing": "standing",
+   "response_to": "compute-07",
+   "note": "Verbatim from Amazon's own news page quoting Andy Jassy. The same excerpt ends: 'it also yields very attractive long-term economics for us, regardless of supply scarcity'. The page does not contain a statement that Amazon lacks capacity to meet demand; a statement to that effect quoted by The Register belongs to an earlier quarter of 2026 according to the search summary and was not opened. Not a reply to Alphabet.",
+   "collector_level": "c2",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'in great demand': capacity is taken up almost as fast as it is installed and 'supply scarcity' is named; indirect, since the page does not say the company cannot meet demand.",
+     "power": "One cloud provider supplying frontier labs, deciding part of it.",
+     "reach": "A company news page; no audience measure.",
+     "reasoning": "An official statement with one checkable figure (an accelerator every 14 seconds).",
+     "corroboration": "The company's own page, verbatim, and two independent companies' statements under the same event."
+    },
+    {
+     "directness": "'Capacity is in great demand' clause (c2): official and current, but indirect: capacity is taken up as fast as installed and 'supply scarcity' is mentioned, with no statement that the company is short",
+     "power": "One cloud provider supplying capacity to frontier labs",
+     "reach": "A quarterly earnings call covered by national press",
+     "reasoning": "A recorded statement with a stated installation rate",
+     "corroboration": "Verbatim from the company's own page plus two independent companies' statements under the same event"
+    }
+   ]
+  },
+  {
+   "id": "compute-10",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "OpenAI (help-centre article)",
+   "role": "frontier AI company",
+   "audience": "the general public",
+   "date": "2026-11-26",
+   "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+   "claim": "OpenAI meters its chat and agent products against one token allowance per plan from December, with waiting, upgrading or buying credits as the remedies on reaching the limit.",
+   "quote": "Starting in December, Plus, Pro, and Business plans’ usage allowance will be shared across ChatGPT and Codex as we bring the agentic capabilities of Work into the main ChatGPT experience. Your usage for ChatGPT and Codex will be measured in tokens, the units of information a model processes and generates.",
+   "quote_verbatim": true,
+   "event": "usage limits on agent products tightened, november 2026",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from OpenAI's page, which read 'Updated: 3 days ago' when opened on 29 November (so about 26 November); first seen on Hacker News on 31 October ('ChatGPT and Codex usage limits merging', 236 points, item 50320588). Same page: 'If you reach your limit, you can wait for it to reset, upgrade your plan, or buy credits to continue using eligible features' and 'We expect most users won't need to wait for their usage to reset more often than they do now'. The page does not give lack of capacity as the reason. A limit in force on the reading date; it shows rationing of agent use by allowance, not its cause. Responses found: 2 (compute-11, compute-12).",
+   "collector_level": "c2",
+   "score": 11.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Rationing clause of c2: a metered allowance on chat and agent use is in force on the reading date, with waiting or paying as the remedy; the page does not name capacity as the cause. Not c1: users are served within limits.",
+     "power": "One frontier company, deciding part of it.",
+     "reach": "236 points on Hacker News.",
+     "reasoning": "The company's own rule text.",
+     "corroboration": "The primary page verbatim and a Hacker News thread on the same change; the two carded responses are a user's suspicion and another company's separate act, so not two independent accounts."
+    },
+    {
+     "directness": "Rationing clause (c2): a reduced or metered allowance is rationing, not a failure to serve users in general; limits are in force now but the change carded starts in December and no shortage is given as the reason, so indirect",
+     "power": "One frontier company deciding its own products' allowances",
+     "reach": "Hacker News 236 points",
+     "reasoning": "A published rule of the service",
+     "corroboration": "A verbatim primary page alone; the responses concern a different change and a different company"
+    }
+   ]
+  },
+  {
+   "id": "compute-11",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "X",
+   "actor": "@TJeparskis",
+   "role": "user of the product, 535 followers",
+   "audience": "the general public",
+   "date": "2026-11-26",
+   "url": "https://x.com/TJeparskis/status/2125824516676792446",
+   "claim": "A user reports that OpenAI changed its accounting so that limits on its two newest models are reached 25 to 40 per cent sooner, and suspects a shortage of capacity.",
+   "quote": "Great news! Your already painfully low usage limits are about to run out even faster! 40% faster on GPT-6.2 Astra and 25% faster on GPT-6.2 Sol Did anyone actually notice those supposedly generous limits? I was hitting my Astra limit after just 1–2 serious requests. Apparently, one might be enough now! I’m starting to suspect that OpenAI is struggling with compute capacity and that this “billing mistake” is just a convenient excuse to reduce usage!",
+   "quote_verbatim": true,
+   "event": "usage limits on agent products tightened, november 2026",
+   "standing": "standing",
+   "response_to": "compute-10",
+   "note": "Verbatim (first 500 characters of the post). 25 likes. The company's explanation, as relayed in the same search by @serpynfounder on 27 November (644 followers, 4 likes), is the correction of a billing error with one extra usage reset as compensation; OpenAI's own statement of it was not found on the web. The attribution to lack of capacity is the user's suspicion. Other posts in the same seven days say Google's limits on its USD 20 plan frustrate users (@jpshrodinger, 26 November, 612 likes, 3,183 followers) and that Google 'is handing out bigger portions' (@SulkaMike, 26 November).",
+   "collector_level": "c2",
+   "score": 4.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Partial-failure clause: a reduced allowance is rationing (c2), not c1; a user's report of a change, with the link to capacity only suspected.",
+     "power": "A user with no hold on the matter.",
+     "reach": "25 likes.",
+     "reasoning": "Figures for the change (25 and 40 per cent) but the cause is a suspicion without evidence.",
+     "corroboration": "Another post relays the company's explanation; the company's own statement was not found."
+    },
+    {
+     "directness": "Rationing clause (c2): a user's report of limits reached sooner; the link to lack of capacity is the user's suspicion, and the company's own account is a billing correction",
+     "power": "A user with no hold on the matter",
+     "reach": "25 likes",
+     "reasoning": "An argument from personal experience without evidence for the capacity claim",
+     "corroboration": "An unconfirmed post; a second post relays the change with the company's different explanation"
+    }
+   ]
+  },
+  {
+   "id": "compute-12",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Elon Musk / SpaceX, reported by TechRepublic",
+   "role": "frontier AI developer and owner of data centres; trade press",
+   "audience": "the general public",
+   "date": "2026-11-03",
+   "url": "https://www.techrepublic.com/de/article/news-spacex-grok-bot-usage-limits-ai-costs/",
+   "claim": "SpaceX tightened the usage limits of its agent product, with its chief executive saying the cost of serving it was too high for the revenue.",
+   "quote": "SpaceX is tightening Grok Bot usage limits after Musk acknowledged that operating costs were “unsustainably high relative to revenue.”",
+   "quote_verbatim": true,
+   "event": "usage limits on agent products tightened, november 2026",
+   "standing": "standing",
+   "response_to": "compute-10",
+   "note": "Verbatim from TechRepublic. A different company from the main card, grouped because it is the same kind of act in the same month; not a reply to OpenAI. The reason given is cost against revenue, not an absolute lack of capacity; a search summary of other reports says an analyst (Dylan Patel) attributes it to the company preferring to rent the same GPUs to others, including Anthropic, and that the company has not said so. Musk's own post was not opened (it is on X and older than the seven-day window).",
+   "collector_level": "c2",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c2 clause 'deployment of agents is held back': limits on an agent product tightened in November because serving cost was unsustainable; the reason given is cost, not an absolute lack of capacity. An action early in the month, known through press.",
+     "power": "One frontier developer and data-centre owner, deciding part of it.",
+     "reach": "Trade press.",
+     "reasoning": "A recorded act with the chief executive's quoted reason.",
+     "corroboration": "One press account; the chief executive's post not opened; other reports known only from a search summary."
+    },
+    {
+     "directness": "'Wide deployment of agents is held back' clause (c2): an agent product's limits tightened in November; the stated reason is cost against revenue, not lack of capacity, so indirect",
+     "power": "One frontier developer and data-centre owner deciding its own product's limits",
+     "reach": "Trade press (TechRepublic)",
+     "reasoning": "A recorded act with the chief executive's words quoted",
+     "corroboration": "A press account; the chief executive's own post not opened; other reports known only from a search summary"
+    }
+   ]
+  },
+  {
+   "id": "compute-13",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "CoreWeave (third-quarter 2026 results), reported by The Next Platform",
+   "role": "largest specialist GPU cloud; chief executive",
+   "audience": "the AI industry",
+   "date": "2026-11-12",
+   "url": "https://www.nextplatform.com/cloud/2026/11/12/coreweave-is-accelerating-to-escape-velocity-thanks-to-gpu-shortages/5309222",
+   "claim": "The largest specialist GPU cloud raised its prices by about a quarter and then a tenth within one quarter and says prices are still rising; rents for four-year-old H100s rose by half in a quarter.",
+   "quote": "In July, we increased pricing across SKUs by approximately 25 percent, followed by another 10 percent increase later in the quarter,” Intrator explained. “Pricing has continued to move higher in Q4, more than offsetting cost increases. We are also allocating more capacity to short-term opportunities where the pricing justifies it, selling capacity at more than $40 million per megawatt annually, while pricing for new infrastructure on four- and five-year contracts is moving to $20 million to $25 million per megawatt.",
+   "quote_verbatim": true,
+   "event": "price of rented accelerators, autumn 2026",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from The Next Platform quoting Michael Intrator (the first quotation mark is the article's). Same article, not in quotation marks: 'rental prices for Nvidia \"Ampere\" A100 GPUs in the CoreWeave fleet rose by 30 percent sequentially in the third quarter, and rental prices for \"Hopper\" H100 and H200 GPUs rose by 50 percent sequentially'. CoreWeave's own call transcript was not opened. A measured price on the date, from a seller. Responses found: 2 carded (compute-14, compute-15), and one X post: @KampnerSam, 24 November (9,628 followers, 154 likes), 'H100 rental prices have increased 50% YoY'.",
+   "collector_level": "c2",
+   "score": 11.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Constraint clause, c2: rental prices raised 25 then 10 per cent in a quarter and still rising in the fourth quarter show capacity short of demand; a measured price holding on the date.",
+     "power": "The largest specialist GPU cloud, deciding part of it.",
+     "reach": "Trade press; a related X post has 154 likes.",
+     "reasoning": "Price data stated by the seller's chief executive.",
+     "corroboration": "A press account quoting the call (transcript not opened), confirmed by an independent research index; the spot-price report qualifies rather than confirms."
+    },
+    {
+     "directness": "'Capacity is in great demand' clause (c2): measured prices from the seller, raised twice in the quarter and stated as still rising in Q4",
+     "power": "The largest specialist GPU cloud sets its own prices and allocation",
+     "reach": "Trade press (The Next Platform); one related post of 154 likes",
+     "reasoning": "Price data stated at a results call",
+     "corroboration": "Quoted through a press article, the call transcript not opened; confirmed by an independent price index"
+    }
+   ]
+  },
+  {
+   "id": "compute-14",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "investingLive, summarising The Wall Street Journal and SemiAnalysis",
+   "role": "market news; research firm at second hand",
+   "audience": "the AI industry",
+   "date": "2026-10-13",
+   "url": "https://investinglive.com/stocks/ai-compute-crunch-deepens-as-chip-rental-costs-jump-60-and-rivals-scramble-for-power/",
+   "claim": "A research firm's index puts the one-year rental price of an H100 up 60 per cent in a year, and cloud providers now ask for multi-year contracts with large payments in advance.",
+   "quote": "The hourly cost of renting computing power from Nvidia’s H100 chips on a one-year contract has jumped 60% in the past year, according to research firm SemiAnalysis.",
+   "quote_verbatim": true,
+   "event": "price of rented accelerators, autumn 2026",
+   "standing": "standing",
+   "response_to": "compute-13",
+   "note": "Verbatim from investingLive, a summary of a Wall Street Journal report that is behind a paywall and was not opened. Same page: 'Cloud providers now demand multiyear contracts with upfront payments often as high as 30%' and 'Compute, the industry's shorthand for computing power, has become the AI boom's most coveted resource, and there is not enough of it.' The SemiAnalysis index was opened only in its April 2026 issue: 'H100 1-year GPU rental contract pricing has shot up almost 40% from a low of $1.70/hr/GPU in October 2025 to $2.35/hr/GPU by March 2026. On-Demand GPU rental capacity is sold out across all GPU types' (verbatim; Hacker News item 47728864, 3 points).",
+   "collector_level": "c2",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Constraint clause, c2: one-year H100 rents up 60 per cent in a year, prepayment demanded, 'there is not enough of it'; a published finding of October at second hand.",
+     "power": "Market news relaying a research firm; an influential voice.",
+     "reach": "Market-news page; the underlying national report was not opened.",
+     "reasoning": "An index figure that can be checked against the research firm's series.",
+     "corroboration": "A summary of a paywalled report; the index's April issue was opened and the seller's own prices (compute-13) agree independently."
+    },
+    {
+     "directness": "'Capacity is in great demand' clause (c2): a published price index about the present state, about six weeks old and read at second hand",
+     "power": "A research firm and the press",
+     "reach": "A Wall Street Journal report, relayed by a market-news site",
+     "reasoning": "A price index with figures; an earlier issue opened and quoted verbatim",
+     "corroboration": "A summary of a paywalled report; consistent with the independent seller's figures in compute-13"
+    }
+   ]
+  },
+  {
+   "id": "compute-15",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Otium (monthly report of spot prices)",
+   "role": "vendor of batch AI computing; publishes price observations",
+   "audience": "the AI industry",
+   "date": "2026-11-16",
+   "url": "https://getotium.ai/market/2026-10",
+   "claim": "On the two large clouds' spot markets in October 2026 most GPU prices moved little; the H100 rose 13 per cent to USD 3.00 an hour and remained available.",
+   "quote": "Prices held steady overall: all but three of the 13 GPUs we track moved less than 5% on spot since September. The two biggest moves went in opposite directions, both on AWS. The H100 rose 13% to $3.00 per GPU-hour and the A100 80 GB fell 12% to $2.82, so September's headline, an H100 that cost less than an A100, no longer held.",
+   "quote_verbatim": true,
+   "event": "price of rented accelerators, autumn 2026",
+   "standing": "standing",
+   "response_to": "compute-13",
+   "note": "Verbatim from the report for October 2026 ('From 1.35 million spot price observations on AWS and Google Cloud, across 55 regions and 64 GPU machine types'); date is that of the Hacker News submission (item 50521294, 3 points). On-demand H100 on AWS: $8.60. This qualifies the main card rather than confirming it: spot capacity of older accelerators was on offer in October at prices that mostly held steady, while the H100 rose. It measures hyperscaler spot instances, not the large contracts that frontier companies sign. A vendor's report.",
+   "collector_level": "c2",
+   "score": 8.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: spot prices mostly steady, the H100 up 13 per cent and still available; this shows neither a binding constraint nor economy-wide sufficiency. Measured prices for October, on hyperscaler spot markets rather than the frontier companies' capacity.",
+     "power": "A vendor publishing observations; no hold on the matter beyond voice.",
+     "reach": "3 points on Hacker News.",
+     "reasoning": "Data: 1.35 million price observations.",
+     "corroboration": "A primary report verbatim, alone."
+    },
+    {
+     "directness": "Neither clause: spot prices mostly steady with capacity on offer shows no constraint and no economy-wide sufficiency; a measurement for October of hyperscaler spot instances, indirect to the frontier companies",
+     "power": "A vendor publishing price observations",
+     "reach": "Hacker News 3 points",
+     "reasoning": "Data: 1.35 million price observations",
+     "corroboration": "A single vendor's report; not independently confirmed"
+    }
+   ]
+  },
+  {
+   "id": "compute-16",
+   "variable": "compute",
+   "level": "c3",
+   "source_type": "news and primary pages",
+   "actor": "Epoch AI (report by Jason Li)",
+   "role": "independent research institute",
+   "audience": "the AI industry",
+   "date": "2026-10-02",
+   "url": "https://epoch.ai/publications/estimating-the-agent-population",
+   "claim": "An estimate that the AI chips shipped through 2027, once deployed and if given wholly to this use, could run tens to hundreds of millions of frontier-model agents at once, and billions of cheaper ones.",
+   "quote": "AI chips shipped through 2027 could run tens to hundreds of millions of concurrent frontier-model agents. Running nonstop, these agents would supply as many weekly working hours as about 140–720 million full-time employees.",
+   "quote_verbatim": true,
+   "event": "epoch estimate of how many agents the chips could run",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim from the report's overview. A projection under stated assumptions, not a condition on the reading date: 'assuming full deployment and allocation to these workloads'; 'HBM shipped during 2025-26 could support 16-56 million concurrent agents once deployed'; 'Even modest use of this capacity would require a massive increase in global demand for AI.' For comparison the report gives 'an estimated 100 million knowledge workers' in the United States. It is the only source found that sets capacity against the scale of an economy run on agents, and it is about potential supply, not about whether the frontier companies have enough. Responses found: 0 carded (press summaries by Crypto Briefing and FourWeekMBA appeared in search and were not opened).",
+   "collector_level": "c3",
+   "score": 7.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c3"
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c3"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "c3 clause 'enough for the whole economy to run on agents' is the only rung the estimate speaks to (140 to 720 million full-time equivalents from chips shipped through 2027), but it is a projection under full deployment and allocation, not a condition on the reading date.",
+     "power": "An independent research institute; an influential voice.",
+     "reach": "A research report; no audience measure.",
+     "reasoning": "A study with stated assumptions and figures.",
+     "corroboration": "The primary report verbatim, alone; press summaries not opened."
+    },
+    {
+     "directness": "c3 clause, as direction only: a projection of what chips shipped through 2027 could run if wholly deployed to agents, set against the scale of a workforce; a forecast, not a condition on the reading date",
+     "power": "An independent research institute",
+     "reach": "Research report with press summaries; no audience figure given",
+     "reasoning": "A study with data and stated assumptions",
+     "corroboration": "The report's own text; no independent confirmation carded"
+    }
+   ]
+  },
+  {
+   "id": "compute-17",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "TechSpot, relaying a Wall Street Journal profile of Nvidia's interim chief executive",
+   "role": "technology press; national press at second hand",
+   "audience": "the general public",
+   "date": "2026-11-14",
+   "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
+   "claim": "A press report says Nvidia had more chips on order than buyers for them in mid-2026 and financed its customers to absorb the surplus, which implies the supply of accelerators was not the limit it appeared to be.",
+   "quote": "According to the report, the company pushed for more deals in mid-to-late 2026 to absorb an oversupply of TSMC wafers and keep GPU prices high.",
+   "quote_verbatim": true,
+   "event": "report that nvidia financed customers to absorb surplus chips",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from TechSpot (Hacker News item 50501631, 453 points). The Wall Street Journal article is behind a paywall and was not opened. Same page: 'by summer 2026, the company was wondering whether it had pushed too far amid an \"avalanche\" of semiconductors it had ordered from TSMC' and 'Nvidia began to slow down, downsize, and pause some of its financing deals, including one with OpenAI'. It concerns the supply of chips to all buyers, not the capacity in service at the frontier companies; a surplus of wafers at the chip maker is compatible with the companies still being short of capacity in operation. Whether it supports any level of this ladder is for the scorers. Responses found: 2 (compute-18, compute-19).",
+   "collector_level": "c3",
+   "score": 7.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Surplus clause: a chip maker's surplus of wafers does not by itself show c3, and the card shows no constraint either; a report of a mid-2026 condition at second hand.",
+     "power": "Technology press relaying a national paper; the report is not the chip maker's own statement.",
+     "reach": "453 points on Hacker News.",
+     "reasoning": "A relayed account of a paywalled report, without evidence that can be checked.",
+     "corroboration": "Repeated by a second outlet citing the same report; the chip maker's own results point the other way."
+    },
+    {
+     "directness": "Neither clause: a chip maker's surplus of wafers shows neither a constraint at the companies nor economy-wide sufficiency; a second-hand report of a mid-2026 condition not shown to hold on the reading date",
+     "power": "The maker of most accelerators decides part of supply",
+     "reach": "Hacker News 453 points; a Wall Street Journal report",
+     "reasoning": "A press report with specifics, the original behind a paywall",
+     "corroboration": "Repeated by outlets that cite the same paywalled report"
+    }
+   ]
+  },
+  {
+   "id": "compute-18",
+   "variable": "compute",
+   "level": null,
+   "source_type": "Hacker News",
+   "actor": "Hacker News thread on the Wccftech account of the same report",
+   "role": "practitioners",
+   "audience": "the AI industry",
+   "date": "2026-11-15",
+   "url": "https://news.ycombinator.com/item?id=50505905",
+   "claim": "A second outlet and a discussion thread take up the report; commenters are divided on whether a shortage can be manufactured this way.",
+   "quote": "NVIDIA faced an “avalanche” of excess TSMC silicon and memory, and the only way to curb the oversupply was to fund AI startups",
+   "quote_verbatim": true,
+   "event": "report that nvidia financed customers to absorb surplus chips",
+   "standing": "standing",
+   "response_to": "compute-17",
+   "note": "The quote is verbatim from the linked Wccftech article of 13 November ('Instead Of Lowering GPU Prices, Former NVIDIA CEO Jensen Huang Reportedly Financed AI Startups To Absorb Excess Silicon, Shattering The Shortage Perception'), which Wccftech files as a rumour. Thread: 'Jensen Huang allegedly manufactured the GPU shortage', 66 points. Comments, verbatim: 'You can't manufacture GPU shortage like this. Do people have zero business sense?' (aurareturn) and 'Now the shortage is in the supply chain, which has gone opec / trickling the future supply' (naveen99).",
+   "collector_level": "c3",
+   "score": 3.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: divided commentary on whether a shortage was manufactured; supports no rung.",
+     "power": "Practitioners commenting.",
+     "reach": "66 points.",
+     "reasoning": "Short arguments on both sides without evidence.",
+     "corroboration": "Repeats the same report through a second outlet that files it as a rumour."
+    },
+    {
+     "directness": "Commentary on the same report; neither clause applies",
+     "power": "Practitioners commenting, no hold on the matter",
+     "reach": "Hacker News 66 points",
+     "reasoning": "Arguments without evidence, on an article filed as rumour",
+     "corroboration": "Repeats the same single report"
+    }
+   ]
+  },
+  {
+   "id": "compute-19",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Nvidia (third-quarter fiscal 2027 results), reported by HotHardware",
+   "role": "maker of most AI accelerators; interim chief executive",
+   "audience": "the AI industry",
+   "date": "2026-11-17",
+   "url": "https://hothardware.com/news/nvidia-rallies-monster-1158b-revenue-board-slams-door-jensen",
+   "claim": "At its results three days after the report, Nvidia spoke of gaps between supply and demand that it is working with suppliers to narrow.",
+   "quote": "That said, Kress says NVIDIA has been working closely with its suppliers to \"narrow the supply and demand gaps,\" and has secured both memory and advanced packaging.",
+   "quote_verbatim": true,
+   "event": "report that nvidia financed customers to absorb surplus chips",
+   "standing": "standing",
+   "response_to": "compute-17",
+   "note": "Verbatim from HotHardware; the words inside the inner quotation marks are attributed to Colette Kress. The earnings-call transcript (Nasdaq) timed out and was not opened, so the wording and its context are from one press account. This points the other way from the main card: the company describes demand ahead of supply. It is not an explicit answer to the Wall Street Journal report.",
+   "collector_level": "c3",
+   "score": 7.5,
+   "flags": [
+    "both scorers choose c2, the collector c3"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Constraint clause, c2: the accelerator maker speaks of supply and demand gaps it is working to narrow; an official statement of 17 November, upstream of the companies and read through one press account.",
+     "power": "The maker of most AI accelerators, deciding part of it.",
+     "reach": "Technology press.",
+     "reasoning": "A quoted phrase without figures or context.",
+     "corroboration": "One press account; the call transcript was not opened."
+    },
+    {
+     "directness": "'Say they are short' clause (c2), indirectly: the chip maker speaks of supply and demand gaps it is working to narrow, stated in November; about the supply chain, not the companies' capacity in service",
+     "power": "The maker of most accelerators decides part of supply",
+     "reach": "Technology trade press",
+     "reasoning": "A recorded statement at a results call, a fragment without figures",
+     "corroboration": "One press account; the transcript not opened"
+    }
+   ]
+  },
+  {
+   "id": "compute-20",
+   "variable": "compute",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Microsoft (fiscal 2027 first-quarter earnings call)",
+   "role": "owner of the largest code-hosting platform; chief executive",
+   "audience": "the AI industry",
+   "date": "2026-10-28",
+   "url": "https://www.webull.com/news/15828153888932864",
+   "claim": "Microsoft reports that software agents now open more than a third of all pull requests on GitHub, a sixfold rise in six months: agents are deployed widely in one sector.",
+   "quote": "Agent-generated PRs have increased 6x over the past six months, and agents now open more than a third of all PRs on the platform.",
+   "quote_verbatim": true,
+   "event": "agents open a third of pull requests on github",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the Webull republication of the call (automated transcription; Microsoft's own transcript not opened), Satya Nadella. Same passage: 'Credit consumption from agentic features on GitHub has more than doubled' and 'We are very hard at work on reliability as agentic activity on GitHub. At Universe this morning, we shared how we are expanding capacity and rebuilding the core Git architecture.' It shows wide use of agents in software development, one sector, and says nothing about the rest of the economy; in the same call the company says demand exceeds supply (compute-08). Set against it, from the web search: DigitalOcean's survey of February 2026 (opened): 'only 10% are scaling agents or see agents as core to their business strategy', '49% of respondents identified the high cost of inference as a top challenge', and 'According to 41% of respondents, the #1 barrier for scaling the use of agents is reliability concerns'. Responses found: 0.",
+   "collector_level": "c3",
+   "score": 9.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "One-sector clause: agents opening a third of pull requests shows wide use in software only, not the whole economy (so not c3), and the quoted passage shows no capacity constraint; a condition stated as current.",
+     "power": "The owner of the largest code-hosting platform, deciding part of it.",
+     "reach": "A republished transcript; no audience measure.",
+     "reasoning": "A platform figure, read in an automated transcription.",
+     "corroboration": "An automated transcript alone; no responses."
+    },
+    {
+     "directness": "Neither clause: wide agent use in one sector does not show c3, and the card's own quote shows no capacity constraint; an official figure about the present, indirect to computing power",
+     "power": "One company reporting on its own platform",
+     "reach": "A quarterly earnings call covered by national press",
+     "reasoning": "A measured figure stated at an earnings call",
+     "corroboration": "An automated transcript; no independent account"
+    }
+   ]
+  },
+  {
+   "id": "compute-21",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "industry actions",
+   "actor": "Anthropic (company post)",
+   "role": "frontier AI company",
+   "audience": "the general public",
+   "date": "2026-05-06",
+   "url": "https://www.anthropic.com/news/higher-limits-spacex",
+   "claim": "Anthropic doubled the rate limits of its coding agent and removed its peak-hours reduction when a large new block of capacity arrived.",
+   "quote": "First, we’re doubling Claude Code’s five-hour rate limits for Pro, Max, Team, and seat-based Enterprise plans. Second, we’re removing the peak hours limit reduction on Claude Code for Pro and Max accounts. Third, we’re raising our API rate limits considerably for Claude Opus models",
+   "quote_verbatim": true,
+   "event": "usage limits raised as new capacity arrived, 2026",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from Anthropic's post (Hacker News item 48037986, 512 points). Same post: 'We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month.' It is evidence that rationing was relaxed, not that it ended: limits remain, and the July, October and November cards show later tightening. It is carded at c3 as the nearest level for evidence of easing; the ladder has no rung for 'less short than before', and the scorers may read it as c2 or 'none'. Whether these limits were still in force unchanged on 29 November was not checked. Responses found: 2 (compute-22, compute-23).",
+   "collector_level": "c3",
+   "score": 11.0,
+   "flags": [
+    "both scorers choose c2, the collector c3"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 3,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Easing clause: limits were raised only when a new block of capacity arrived and limits remain, so capacity is still the constraint (c2), not c3; a May act not shown to be in force unchanged on 29 November.",
+     "power": "One frontier company, deciding part of it.",
+     "reach": "512 points on Hacker News.",
+     "reasoning": "The company's own post recording the act and the capacity agreement (300 megawatts, 220,000 GPUs).",
+     "corroboration": "The primary post verbatim; the carded responses are the same company's later act and another company's act, not independent accounts of this one."
+    },
+    {
+     "directness": "Rationing clause (c2): limits were raised when capacity arrived but limits remain, so capacity is still the constraint; easing is not c3; a May act not shown to be in force unchanged, with later tightening in July",
+     "power": "One frontier company deciding its own limits",
+     "reach": "Hacker News 512 points",
+     "reasoning": "A recorded act with stated figures for limits and capacity",
+     "corroboration": "A verbatim primary post alone; the responses are the same company again and a different company's act"
+    }
+   ]
+  },
+  {
+   "id": "compute-22",
+   "variable": "compute",
+   "level": "c2",
+   "source_type": "news and primary pages",
+   "actor": "Anthropic, reported by Digital Trends",
+   "role": "frontier AI company; consumer technology press",
+   "audience": "the general public",
+   "date": "2026-08-30",
+   "url": "https://www.digitaltrends.com/computing/stung-by-openai-pulling-gpt-models-from-cursor-anthropic-offers-a-timely-lifeline-with-higher-claude-limits/",
+   "claim": "Anthropic raised weekly limits on its coding agent by a quarter, permanently, from mid-September, and promised a partner more computing power.",
+   "quote": "ClaudeDevs says standard weekly limits for Pro, Max, Team and seat-based Enterprise plans will be permanently increased by 25% from September 14.",
+   "quote_verbatim": true,
+   "event": "usage limits raised as new capacity arrived, 2026",
+   "standing": "standing",
+   "response_to": "compute-21",
+   "note": "Verbatim from Digital Trends. Same article quotes Tom Brown of Anthropic on 29 August: 'We'll continue to increase compute to support Claude models in Cursor'. The same company again, three months after the main card, so it is a further act, not an independent response.",
+   "collector_level": "c3",
+   "score": 9.0,
+   "flags": [
+    "both scorers choose c2, the collector c3"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "c2"
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Easing clause: a permanent 25 per cent rise in weekly limits, tied to a promise of more compute; limits remain, so rationing (c2), not c3. In force since mid-September by its terms, known through press.",
+     "power": "One frontier company, deciding part of it.",
+     "reach": "Consumer technology press.",
+     "reasoning": "A recorded act with date and amount, at second hand.",
+     "corroboration": "A press paraphrase of the company's post; same actor as the main card."
+    },
+    {
+     "directness": "Rationing clause (c2): a weekly limit raised but still in place; a change stated as permanent from 14 September, some months old and read through the press",
+     "power": "One frontier company deciding its own limits",
+     "reach": "Consumer technology press",
+     "reasoning": "A recorded act with a figure and a date",
+     "corroboration": "A press paraphrase of the company's post; the post not opened"
+    }
+   ]
+  },
+  {
+   "id": "compute-23",
+   "variable": "compute",
+   "level": null,
+   "source_type": "Hacker News",
+   "actor": "OpenAI staff member, relayed on Hacker News",
+   "role": "frontier AI company; practitioners",
+   "audience": "the AI industry",
+   "date": "2026-10-29",
+   "url": "https://news.ycombinator.com/item?id=50292524",
+   "claim": "OpenAI doubled the usage limits of its three highest subscription tiers at the end of October.",
+   "quote": "OpenAI: We are doubling all usage limits for all Pro 100/200/500 tiers",
+   "quote_verbatim": true,
+   "event": "usage limits raised as new capacity arrived, 2026",
+   "standing": "standing",
+   "response_to": "compute-21",
+   "note": "The quote is the title of the Hacker News submission (17 points), which links to a post on X by an OpenAI employee dated 29 October; the X post itself is outside the seven-day search window and was not opened. One comment calls it a reversal ('They finally, right at the end, flip-flopped on 100/200/500 plan usage'). A different company from the main card. Four weeks later the same company's limits on its newest models were reported to be reached 25 to 40 per cent sooner (compute-11).",
+   "collector_level": "c3",
+   "score": 4.5,
+   "flags": [
+    "the scorers choose different levels (None, c2)"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 0,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 0,
+     "level": "c2"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Easing clause: a raised limit known only from a thread title shows neither capacity as a constraint nor economy-wide sufficiency; not shown to be in force, and tightening was reported four weeks later.",
+     "power": "A staff member of one frontier company, which decides part of it.",
+     "reach": "17 points.",
+     "reasoning": "A bare announcement in a title.",
+     "corroboration": "A title-only source; the original post was not opened."
+    },
+    {
+     "directness": "Rationing clause (c2): limits doubled but tiers of limits remain; a raised limit is not c3; an October act not shown to hold, with tightening reported four weeks later",
+     "power": "One frontier company deciding its own limits",
+     "reach": "Hacker News 17 points",
+     "reasoning": "A bare report of an act, from a title",
+     "corroboration": "A title-only source; the underlying post not opened"
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "compute-01",
+  "compute-02",
+  "compute-03",
+  "compute-05",
+  "compute-15",
+  "compute-17",
+  "compute-18",
+  "compute-19",
+  "compute-20",
+  "compute-21",
+  "compute-22",
+  "compute-23"
+ ]
+}
