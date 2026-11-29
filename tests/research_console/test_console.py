@@ -83,9 +83,13 @@ def test_a_state_can_be_stepped(version):
         sim.view(catalog.compiled(version, None, {"a_objective": "aligned"})[1], [0, 1])
 
 
-def test_srt_starts_as_a_copy_of_s0_and_overrides_reach_older_models():
+def test_srt_differs_from_s0_only_by_dated_changes_and_overrides_reach_older_models():
     s = catalog.states()
-    assert s["srt"]["levels"] == s["s0"]["levels"] and sim.origin_levels("srt") == {}
+    moved = {k: v for k, v in s["srt"]["levels"].items() if s["s0"]["levels"][k] != v}
+    dated = {h["variable"]: h["to"] for h in s["srt"]["history"] if h.get("variable")}
+    assert moved == dated and sim.origin_levels("srt") == moved
+    begun = sim.begin({"version": "v0.5", "goal": "aligned", "origin": "srt"})
+    assert all(begun["levels"][k] == v for k, v in moved.items())
     q = {"version": "v0.1", "goal": "aligned", "overrides": {"cap": "agi", "o_cap": "agi"}}
     assert sim.begin(q)["levels"]["cap"] == "agi"  # o_cap does not exist in v0.1 and is skipped
     with pytest.raises(ValueError):
