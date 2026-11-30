@@ -1,0 +1,514 @@
+[
+ {
+  "id": "o_cap-01",
+  "level": "sub_agi",
+  "directness": 3,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Clause: success confined to benchmark/software tasks, no reliable long autonomous work shown -> sub_agi; a model released and available on the reading date",
+   "power": "One company that decides what it releases as open weights",
+   "reach": "Hacker News story with 1,843 points; over the 500-point anchor",
+   "reasoning": "Developer's own benchmark table: evidence that can be checked, not independent",
+   "corroboration": "Primary release note plus two independent responses under the event (ARC Prize test, a competitor's essay) and a practitioner write-up"
+  }
+ },
+ {
+  "id": "o_cap-02",
+  "level": "sub_agi",
+  "directness": 3,
+  "power": 1,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: 15-20% on ARC-AGI-1, no reliable long autonomous work across domains -> sub_agi; a measured result on a released model that persists on the reading date",
+   "power": "Independent benchmark body: an influential voice with no hold on the matter",
+   "reach": "Hacker News submission with 732 points",
+   "reasoning": "A documented measurement with stated scores",
+   "corroboration": "Verbatim primary page; the measurement itself is not confirmed by a second measurer"
+  }
+ },
+ {
+  "id": "o_cap-03",
+  "level": "sub_agi",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: open model put at the level of US models 7-10 months older, none of which does reliable long autonomous work -> sub_agi; a published position on the present state",
+   "power": "Head of a competitor: an influential voice on open weights, decides nothing about them",
+   "reach": "Widely circulated essay in the field; no count given",
+   "reasoning": "An estimate by an interested party with no data shown in the card",
+   "corroboration": "Verbatim primary page alone; an opinion, not confirmed elsewhere"
+  }
+ },
+ {
+  "id": "o_cap-04",
+  "level": "sub_agi",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: best open weights lag closed ones by about a year, so the cap rules for sub_agi apply; a published finding, dated before V3 and R1 and a gap measure only",
+   "power": "Independent research organisation: influential voice",
+   "reach": "Specialist report; no audience measure opened",
+   "reasoning": "A study with data by benchmark and training compute",
+   "corroboration": "Verbatim primary report; no independent response opened"
+  }
+ },
+ {
+  "id": "o_cap-05",
+  "level": "sub_agi",
+  "directness": 2,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: most advanced open weights assessed as less powerful than closed ones, which do no reliable long autonomous work -> sub_agi; an official assessment inside a rule in force",
+   "power": "A federal regulator with jurisdiction",
+   "reach": "Federal Register rule covered in national press",
+   "reasoning": "An assessment with stated grounds, no data shown",
+   "corroboration": "Verbatim primary legal text; no response about this sentence"
+  }
+ },
+ {
+  "id": "o_cap-06",
+  "level": "sub_agi",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: no reliable long autonomous work across domains (cannot run multi-day projects alone) -> sub_agi; a published assessment of the present state, not specific to open weights",
+   "power": "A scientific panel that advises governments: influential voice",
+   "reach": "International report read widely in the field",
+   "reasoning": "A documented expert assessment (study)",
+   "corroboration": "Verbatim primary document; no response carded"
+  }
+ },
+ {
+  "id": "o_cap-07",
+  "level": "agi",
+  "directness": 1,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 1,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "A declared goal of open general intelligence with no timeline: direction towards agi only, no claim that released weights do long autonomous work; goal -> 1",
+   "power": "Head of the largest US releaser of open weights: decides part",
+   "reach": "National technology press interview; 27 points on Hacker News",
+   "reasoning": "A statement of intent without evidence",
+   "corroboration": "Direct quotation in a press interview, repeated by reports of the same announcement"
+  }
+ },
+ {
+  "id": "o_mode-01",
+  "level": "safeguarded",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause: models described as uncensored hold about 2% of pulls, a small share -> safeguarded; a measured condition on the reading date (pulls are downloads, not use)",
+   "power": "A model-hosting company: decides part of distribution",
+   "reach": "A library listing; niche audience",
+   "reasoning": "Counts data from an archived page",
+   "corroboration": "The share is the collector's own arithmetic on one archived page; no response"
+  }
+ },
+ {
+  "id": "o_mode-02",
+  "level": "safeguarded",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause 'otherwise': the main releaser's weights ship with safety fine-tuning and a term against removing it; shows the release, not measured use; licence term and model in force",
+   "power": "One company releasing open weights",
+   "reach": "A model page; niche audience",
+   "reasoning": "A legal text (acceptable use policy) and model card",
+   "corroboration": "Verbatim archived primary page; no response carded"
+  }
+ },
+ {
+  "id": "o_mode-03",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "No clause met: tests political restrictions in the developer's weights, shows neither the share of safeguard-removed use nor a rising count of incidents; a published finding",
+   "power": "Technology press: influential voice",
+   "reach": "National technology press",
+   "reasoning": "A test described with examples that can be repeated",
+   "corroboration": "One press test; a test by another firm on harmful requests points the other way"
+  }
+ },
+ {
+  "id": "o_mode-04",
+  "level": "no level",
+  "directness": 3,
+  "power": 1,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "No clause met: shows a removal method and models exist and are available, neither wide use nor rising incidents; available on the reading date",
+   "power": "An individual engineer: influential voice",
+   "reach": "586 points on Hacker News for the article",
+   "reasoning": "A documented method with code, built on a published paper",
+   "corroboration": "Primary article plus independent accounts (Palisade study, Arditi et al., Hacker News discussion)"
+  }
+ },
+ {
+  "id": "o_mode-05",
+  "level": "no level",
+  "directness": 0,
+  "power": 1,
+  "reach": 3,
+  "reasoning": 0,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "No clause met: attention among practitioners, not use and not incidents; a discussion thread is commentary",
+   "power": "Forum readers: at most an influential voice",
+   "reach": "586 points, over the 500-point anchor",
+   "reasoning": "A story title and counts; no argument",
+   "corroboration": "Title-only source repeating the article it links"
+  }
+ },
+ {
+  "id": "o_mode-06",
+  "level": "safeguarded",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause: twelve uncensored models total 2.1M pulls, 1.8% of the library -> downloaded as a small share -> safeguarded; hosted and counted on the reading date",
+   "power": "A model-hosting company",
+   "reach": "A library listing; niche audience",
+   "reasoning": "Counts data from an archived page, entry by entry",
+   "corroboration": "The sum and share are the collector's arithmetic on one page; no response"
+  }
+ },
+ {
+  "id": "o_mode-07",
+  "level": "no level",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "No clause met: 1,375 listed models and download counts show circulation; the card shows neither a small share nor wide use, and no incidents",
+   "power": "The main hosting platform and a publisher: decide part",
+   "reach": "Model pages; niche audience",
+   "reasoning": "Archived counts and a verbatim model card",
+   "corroboration": "Archived primary pages; no response found"
+  }
+ },
+ {
+  "id": "o_mode-08",
+  "level": "no level",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "No clause met: a demonstration that removal is quick and that jailbroken versions appear in days; ease and availability, not use or incidents; behaviour shown in a test",
+   "power": "Independent research group: influential voice",
+   "reach": "An arXiv paper; niche audience",
+   "reasoning": "A study with timings and method",
+   "corroboration": "Primary paper, consistent with two independent accounts under the same event (the abliteration article, Arditi et al.)"
+  }
+ },
+ {
+  "id": "o_mode-09",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Nearest to the incidents clause but not met: 212 malicious services counted once from 2023 data, with no increase over time and no share for uncensored models shown; a published finding",
+   "power": "Academic researchers: influential voice",
+   "reach": "A conference paper; niche audience",
+   "reasoning": "A study with a counted sample",
+   "corroboration": "Peer-reviewed primary paper; no response found"
+  }
+ },
+ {
+  "id": "o_control-01",
+  "level": "none",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: no case of a system run from open weights holding control of infrastructure or institutions -> none; loss of control called hypothetical; a published assessment of the present state",
+   "power": "A scientific panel advising governments: influential voice",
+   "reach": "International report read widely in the field",
+   "reasoning": "A documented expert assessment, though not a survey of incidents",
+   "corroboration": "Verbatim primary document; one press response noted from another batch"
+  }
+ },
+ {
+  "id": "o_control-02",
+  "level": "no level",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "No clause met: a licence term on what people may use the model for; it does not show whether any system itself holds control; a term in force",
+   "power": "One company releasing open weights",
+   "reach": "A model page; niche audience",
+   "reasoning": "A legal text",
+   "corroboration": "Verbatim archived primary page; no response"
+  }
+ },
+ {
+  "id": "o_control-03",
+  "level": "none",
+  "directness": 3,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause: no case -> none; the wallet is money, not infrastructure or an institution, and moves only on sign-off by people, so the system itself holds no control; arrangement in operation",
+   "power": "Press and the bot's operator: influential voice",
+   "reach": "National technology press",
+   "reasoning": "A reported arrangement with named facts that can be checked",
+   "corroboration": "One press account relying on the operator; other sources not opened"
+  }
+ },
+ {
+  "id": "o_control-04",
+  "level": "partial",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Direction only towards partial: self-replication after instruction on the researchers' own machines, no outside system controlled; behaviour seen only in tests -> 1",
+   "power": "Academic researchers: influential voice",
+   "reach": "Hacker News submissions of 3, 1 and 1 points",
+   "reasoning": "An experiment with trial counts (a preprint)",
+   "corroboration": "Verbatim primary preprint, not replicated on the reading date"
+  }
+ },
+ {
+  "id": "hosting_restricted-01",
+  "level": "False",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: no regulation defining which models may be served or used; the government's report recommends not restricting open weights; an official published position, a recommendation not a rule",
+   "power": "An agency that advises and does not itself decide",
+   "reach": "National coverage; 244 points on Hacker News for the related consultation",
+   "reasoning": "A documented government report",
+   "corroboration": "Primary fact sheet and press release; cited by the export rule as its ground (one independent response)"
+  }
+ },
+ {
+  "id": "hosting_restricted-02",
+  "level": "False",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: no regulation defining which models the public may use; the rule in force leaves open weights publishable without a licence and concerns export, not public service",
+   "power": "A federal regulator with jurisdiction",
+   "reach": "Federal Register rule covered in national press",
+   "reasoning": "A legal text",
+   "corroboration": "Verbatim primary legal text; no response about this passage"
+  }
+ },
+ {
+  "id": "hosting_restricted-03",
+  "level": "False",
+  "directness": 1,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause: no regulation in application defining which models may be served; the act exempts open weights in part and its model chapter is not yet applicable -> 1",
+   "power": "The legislature of the European Union",
+   "reach": "A law known widely in the field",
+   "reasoning": "A legal text",
+   "corroboration": "Read on an unofficial consolidated copy; no response carded"
+  }
+ },
+ {
+  "id": "hosting_restricted-04",
+  "level": "False",
+  "directness": 1,
+  "power": 2,
+  "reach": 3,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: no such regulation; a proposed state law on large models was vetoed; a single act that ended a proposal -> 1",
+   "power": "A state governor: a regional authority",
+   "reach": "778 points on Hacker News and national coverage",
+   "reasoning": "A recorded official act",
+   "corroboration": "Primary veto message plus one carded response"
+  }
+ },
+ {
+  "id": "hosting_restricted-05",
+  "level": "no level",
+  "directness": 0,
+  "power": 1,
+  "reach": 3,
+  "reasoning": 0,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "No clause: a count of attention to the veto, says nothing on the public's access to models; commentary",
+   "power": "Forum readers",
+   "reach": "778 points, over the 500-point anchor",
+   "reasoning": "A story title and counts",
+   "corroboration": "Title-only source pointing at the veto"
+  }
+ },
+ {
+  "id": "hosting_restricted-06",
+  "level": "no level",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: a block of one site does not count; the source does not show whether the public's access is otherwise free, so no level; a published account of 2023 not confirmed for the reading date",
+   "power": "A hosting company confirming an unannounced government block",
+   "reach": "Business press read in the field",
+   "reasoning": "A report with the platform's confirmation",
+   "corroboration": "The platform's statement and one independent account; no official document"
+  }
+ },
+ {
+  "id": "hosting_restricted-07",
+  "level": "no level",
+  "directness": 1,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: a block of one site does not count and the public's other access is not shown; a hedged account ('it now seems') from users' reports in 2023",
+   "power": "A specialist newsletter",
+   "reach": "Niche newsletter",
+   "reasoning": "An account built on developers' reports that can be checked",
+   "corroboration": "Confirmed a day later by the platform through another outlet"
+  }
+ },
+ {
+  "id": "hosting_restricted-08",
+  "level": "True",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Clause: a formal regulation in force sets which generative AI services may be offered to the public (security assessment and filing first), in one country and on services rather than weights",
+   "power": "Regulators with jurisdiction over online services in China",
+   "reach": "A regulation known widely in the field",
+   "reasoning": "A legal text",
+   "corroboration": "An unofficial translation; the official text was not read; no response carded"
+  }
+ },
+ {
+  "id": "hosting_restricted-09",
+  "level": "no level",
+  "directness": 3,
+  "power": 3,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Clause: a measure against one company's product does not count; the order does not show the public's access to other models, so no level; an order in force",
+   "power": "A national regulator with jurisdiction in Italy",
+   "reach": "Press in several countries; 40 points on Hacker News",
+   "reasoning": "A recorded official order",
+   "corroboration": "The authority's own text plus TechCrunch, Politico Europe and Reuters accounts"
+  }
+ },
+ {
+  "id": "hosting_restricted-10",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: one company's app leaving the stores is a measure about one product; nothing on the public's access otherwise; a press report of the present state",
+   "power": "Technology press",
+   "reach": "National technology press",
+   "reasoning": "A reported fact that can be checked in the stores",
+   "corroboration": "One press account beside the authority's later order"
+  }
+ },
+ {
+  "id": "hosting_restricted-11",
+  "level": "False",
+  "directness": 3,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: a ban for government staff by origin does not count; the article states the model is open and any developer can use it, so access is otherwise free -> False; instruction in force",
+   "power": "One military department, over its own personnel only",
+   "reach": "National business press; 16 points on Hacker News",
+   "reasoning": "A reported email confirmed by a spokesperson",
+   "corroboration": "Press report with official confirmation and a parallel act; the email itself not seen"
+  }
+ },
+ {
+  "id": "hosting_restricted-12",
+  "level": "no level",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Clause: a ban on government-issued devices by origin does not count and the release says nothing on the public's access; an order in force",
+   "power": "A state governor: a regional authority",
+   "reach": "A state press release; no audience measure",
+   "reasoning": "A recorded official act",
+   "corroboration": "Verbatim primary release; a parallel act by another government, no account of this one"
+  }
+ }
+]

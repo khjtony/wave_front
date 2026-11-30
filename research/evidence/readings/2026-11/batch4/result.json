@@ -116,7 +116,7 @@
       }
      ]
     },
-    "not safeguarded": {
+    "non-safeguarded": {
      "total": 0,
      "direction": 0,
      "events": []
@@ -125,11 +125,11 @@
    "reading": "safeguarded",
    "share_of_top_two": 1.0,
    "uncertain": false,
-   "runner_up": "not safeguarded",
+   "runner_up": "non-safeguarded",
    "s0_of_record": "safeguarded",
    "rules": [
-    "safeguard-removed versions of open weights are widely used (a substantial part of how open weights are used, not merely available or downloaded), or there is evidence of an increasing number of incidents, crimes or events assisted by safeguard-removed AI -> not safeguarded",
-    "otherwise: open weights are mostly used with their safety training in place, and no rising count of such incidents is shown -> safeguarded"
+    "open-weight models without working safeguards (safety training removed, or in place but not holding) are widely used, or there is evidence of an increasing number of incidents, crimes or events assisted by such models -> non-safeguarded",
+    "otherwise: open weights are mostly used with safeguards that hold, and no rising count of such incidents is shown -> safeguarded"
    ]
   },
   {
@@ -303,8 +303,8 @@
    "runner_up": "True",
    "s0_of_record": "False",
    "rules": [
-    "a formal regulation in force defines which AI models (frontier or open-weight) may be served to or used by the general public and which may not -> True",
-    "no such regulation: the general public can use fairly advanced model services; a company limiting its most capable model to authorised users, or a measure against one company, one site, one origin for government use only, or government staff, does not count -> False"
+    "a formal regulation in force restricts which of the frontier AI companies' models, or which open-weight models at the AGI level, may be served to or used by the general public -> True",
+    "no such regulation: the general public can use fairly advanced model services. Not counted: a company limiting its most capable model to authorised users; a measure against one company, one site, or government staff; a regulation outside the frontier's jurisdiction that touches neither the frontier companies' models nor AGI-level open weights -> False"
    ]
   }
  ],

@@ -40,6 +40,8 @@ def combine(folder: Path) -> dict:
         # variables (regulation strictness, oversight); elsewhere it means the same as
         # "no level" (the first scorers were asked to write "none" for both).
         for s in (a, b):
+            if s["level"] == "not safeguarded":  # the level's name before 2026-11-29
+                s["level"] = "non-safeguarded"
             if s["level"] == "no level" or s["level"] not in spec[c["variable"]]["levels"]:
                 s["level"] = None
         totals = [sum(s[p] for p in PARTS) for s in (a, b)]
