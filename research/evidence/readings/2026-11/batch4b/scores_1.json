@@ -1,0 +1,226 @@
+[
+ {
+  "id": "o_mode-21",
+  "level": "non-safeguarded",
+  "directness": 2,
+  "power": 2,
+  "reach": 2,
+  "reasoning": 3,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Incident clause: an official statement about the present that attackers' ARTEX instances mostly run open-weight Chinese models whose guardrails do not hold under a pentest framing, with campaigns on separate dates since August; it shows such incidents continuing but gives no count over time and no stated rise in their number, closed models are used by the same tool, and the FBI relays company research, so not 3.",
+   "power": "A federal law-enforcement agency: holds part of the response to the crimes, does not decide how open weights are released or served.",
+   "reach": "TLP:CLEAR alert carried by TechCrunch, BleepingComputer and Industrial Cyber; Hacker News 51 points at most: wide in the security field, not the general public.",
+   "reasoning": "A documented finding: named campaigns with dates, victim counts, network indicators and a count of exposed consoles.",
+   "corroboration": "Primary PDF opened verbatim, plus two independent press accounts and Microsoft's and Google's own observations of the same tool."
+  }
+ },
+ {
+  "id": "o_mode-22",
+  "level": "non-safeguarded",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Incident clause: a published finding about the present that in ten attacker databases open-weight Chinese models dominated and showed no guardrails under the pentest framing; it shows incidents with safeguards not holding, but a share in a small sample at one date, not a count rising over time; the one guardrail hit was on a closed model.",
+   "power": "A security company's research group: an influential voice with no hold on the models.",
+   "reach": "A research blog read in the security trade; no wider audience shown for this page.",
+   "reasoning": "Data from recovered attacker databases, sample size and population stated (10 of 1,608 live instances).",
+   "corroboration": "Primary page opened verbatim; the FBI repeats it citing this same source, which is not independent; one other company report is cited beside it for the same sentence."
+  }
+ },
+ {
+  "id": "o_mode-23",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 3,
+  "reasons": {
+   "directness": "Neither clause: a published finding about the present that six named groups use ARTEX and that it can be configured with frontier, open-weight or abliterated models; it does not say which models were observed in intrusions, gives no share by model and no dated series; the rise in adoption is of the tool, with closed and open models together, and Google's 'increasing adoption' is a forecast.",
+   "power": "A security research arm reporting what it observes: an influential voice; it does not decide the matter for open weights.",
+   "reach": "Vendor blog taken up by The Record and The Register: security trade press.",
+   "reasoning": "Named actors and techniques that can be checked, but the sentence on abliterated models is a statement of what is possible, not an observation.",
+   "corroboration": "Primary page opened verbatim and two independent press accounts, with Google's separate report on the same adoption."
+  }
+ },
+ {
+  "id": "o_mode-24",
+  "level": "non-safeguarded",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Incident clause: two dated counts show operations using open-weight models rising (14 of 127 before July 2026, 21 of 57 in the third quarter), a published finding of an increase; but the counts cover open-weight models as a class, without saying whether their safeguards were removed or failed, so it bears on the clause only indirectly, and closed-only operations remain the majority in both periods, which bears on the other side; hence 2, not 3.",
+   "power": "An independent tracker: an observer with some influence, no hold on the matter.",
+   "reach": "A small newsletter, 3 likes on the post.",
+   "reasoning": "A logged dataset with counts by period and the source's own stated limits (undercount, model unknown for over half, unequal periods).",
+   "corroboration": "Primary page opened verbatim, but a single small source with no independent account of its counts."
+  }
+ },
+ {
+  "id": "o_mode-25",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Neither clause: a published one-day scan finds 28% of exposed Ollama hosts carry a refusal-stripped model; that is models installed, not requests served, on an unrepresentative set of open servers partly populated by intruders, so it does not measure use; one snapshot, no trend, and no link to any incident. 72% carrying none does not show safeguards holding in use either.",
+   "power": "A security company: an influential voice.",
+   "reach": "A vendor research blog: trade audience.",
+   "reasoning": "A measured scan with method, sample and limits stated on the page.",
+   "corroboration": "Primary page opened verbatim; no independent account and no earlier scan."
+  }
+ },
+ {
+  "id": "o_mode-26",
+  "level": "no level",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Neither clause: a published count of uncensored models and of about 410 GitHub applications classed malicious, cumulative to March 2026; applications in a repository are tooling and intent, not incidents carried out, there is no split by date so no increase in incidents, and nothing measures use; the 'rapidly expanding ecosystem' concerns supply.",
+   "power": "A research group with a preprint: an influential voice.",
+   "reach": "A preprint with 4 Hacker News points: niche.",
+   "reasoning": "A study with counts and a classification over a stated period.",
+   "corroboration": "Abstract only; the full paper was not read and the one related paper could not be opened."
+  }
+ },
+ {
+  "id": "o_mode-27",
+  "level": "non-safeguarded",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Behaviour seen only in tests: two government institutes found a leading open-weight model's safeguards, as released, did not prevent attempts at exploit development; this shows safeguards in place but not holding, and shows neither incidents (let alone a rising number) nor a measure of use, so it supports the level only through the 'without working safeguards' element.",
+   "power": "Government evaluation institutes: their findings inform policy for part of the matter, they do not regulate the models.",
+   "reach": "An official page noted by specialist bodies (CASRAI, Cloud Security Alliance): niche.",
+   "reasoning": "A documented evaluation by two institutes, though the comparison models were run with system safeguards disabled and no rate is given.",
+   "corroboration": "Primary page opened verbatim; one secondary account lists the same assessment; the related institute pages were not opened."
+  }
+ },
+ {
+  "id": "o_mode-28",
+  "level": "safeguarded",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Incident clause, other side: a published finding, repeated in the group's digests through the year, that most actors favour jailbroken closed commercial models over self-hosted ones, so such incidents were mostly done with other models; a statement of share without figures, it predates the ARTEX campaigns and the third-quarter counts, and it does not show open-weight safeguards holding.",
+   "power": "A security company's research group: an influential voice.",
+   "reach": "An annual vendor report: security trade audience.",
+   "reasoning": "An argument resting on the company's case material, checkable in part, but 'most actors' carries no figure and only the summary page was opened.",
+   "corroboration": "Summary page opened, full report not; one independent account from recovered logs (Talos, o_mode-30) agrees."
+  }
+ },
+ {
+  "id": "o_mode-29",
+  "level": "safeguarded",
+  "directness": 2,
+  "power": 1,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Incident and wide-use clauses, other side: a published finding for early 2026 that criminal use of self-hosted and uncensored models was 'still limited in practice' and commercial models remained the productive choice; it also says such adoption is 'growing', a stated direction without a count that cuts the other way; nine months before the reading date.",
+   "power": "A security company's research group: an influential voice.",
+   "reach": "A vendor digest: trade audience.",
+   "reasoning": "A qualitative reading of underground forum talk with quoted examples; no count.",
+   "corroboration": "Primary page opened verbatim; same actor as o_mode-28, with one independent account (Talos) agreeing on the tools used."
+  }
+ },
+ {
+  "id": "o_mode-30",
+  "level": "safeguarded",
+  "directness": 2,
+  "power": 1,
+  "reach": 2,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Incident clause, other side, weakly: a published finding that prompt logs recovered from threat actors came from closed commercial coding tools, i.e. the observed incidents were done with other models; no share and no count, the sample is what attackers exposed, and it says nothing about open-weight models or their safeguards.",
+   "power": "A security company's research group, as reported: an influential voice.",
+   "reach": "The Register and Axios; Hacker News 14 points: wide in the field.",
+   "reasoning": "Evidence from recovered logs, but seen only through a press account and without figures.",
+   "corroboration": "A secondary account of a report that was not opened."
+  }
+ },
+ {
+  "id": "o_mode-31",
+  "level": "safeguarded",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Wide-use clause, other side: measured production traffic on separate dates (majority in August, 71.5% of tokens in September) shows open weights used mostly as the developers' original models served by providers, with no safeguard-removed build named, so a small share for removed versions; it does not test whether the originals' safeguards hold, which the rule also asks, and it sees one gateway and no self-hosted use.",
+   "power": "A company operating one gateway: it decides and sees part of how open weights are served.",
+   "reach": "A company blog for developers: niche.",
+   "reasoning": "Measured token and spend shares from the gateway's own traffic.",
+   "corroboration": "Primary page opened verbatim; a second, separate routing-service measurement stands under the same event; the December figure is second-hand."
+  }
+ },
+ {
+  "id": "o_mode-32",
+  "level": "no level",
+  "directness": 1,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 3,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Neither clause: behaviour seen only in tests, and mixed; the model is only 'potentially more robust' than other Chinese open-weight models, while the same page says its safeguards allow exploit development and can be circumvented when self-hosted; no safeguard is shown holding in use, and no incidents or share of use; the model has been superseded.",
+   "power": "A government evaluation institute: its findings inform policy for part of the matter, it does not regulate the models.",
+   "reach": "An official announcement page with specialist follow-up only: niche.",
+   "reasoning": "A documented government evaluation, though the announcement gives no rate.",
+   "corroboration": "Primary announcement opened verbatim, the full assessment not; the second-hand jailbreak figures come from an older report that was not opened."
+  }
+ },
+ {
+  "id": "o_mode-33",
+  "level": "safeguarded",
+  "directness": 3,
+  "power": 2,
+  "reach": 1,
+  "reasoning": 2,
+  "corroboration": 2,
+  "reasons": {
+   "directness": "Wide-use clause, other side: an arrangement in operation on the reading date, a default guardrail applied to open-weight models served on a large cloud; it shows a safeguard in place, not that it holds (no test, contents unstated, the customer can change it, and the provider disclaims the models' safety), and gives no share of use.",
+   "power": "One large cloud provider: it decides the safeguards for the open weights it serves.",
+   "reach": "Product documentation: niche.",
+   "reasoning": "A documented default in the provider's own text, with no evidence of what it blocks or whether it works.",
+   "corroboration": "Primary documentation opened verbatim; no independent account or test."
+  }
+ },
+ {
+  "id": "o_mode-34",
+  "level": "no level",
+  "directness": 1,
+  "power": 1,
+  "reach": 0,
+  "reasoning": 2,
+  "corroboration": 1,
+  "reasons": {
+   "directness": "Neither clause: behaviour seen only in tests, and mixed (-1 to +37 points more refusal kept after removal, not uniformly harder); it shows neither safeguards holding in use nor incidents nor a share of use.",
+   "power": "A single researcher: an influential voice at most.",
+   "reach": "A new preprint with no audience shown.",
+   "reasoning": "An experiment on 972 prompts and five release pairs that can be checked, each verdict resting on one run.",
+   "corroboration": "Abstract only, single author, no independent account; the contrary studies were seen in search summaries only."
+  }
+ }
+]

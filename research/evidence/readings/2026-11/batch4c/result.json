@@ -1,0 +1,1644 @@
+{
+ "round": "2026-11",
+ "batch": "batch4c",
+ "readings": [
+  {
+   "variable": "o_mode",
+   "name": "Open system goal",
+   "levels": {
+    "safeguarded": {
+     "total": 26.5,
+     "direction": 0,
+     "events": [
+      {
+       "event": "providers adding safeguards when serving open-weight models",
+       "score": 10.0,
+       "actor": "Microsoft (Foundry documentation)",
+       "cards": [
+        "o_mode-33"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "kimi k3.1 pro release",
+       "score": 8.5,
+       "actor": "Moonshot AI",
+       "cards": [
+        "o_mode-11"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "check point reports on which models attackers use",
+       "score": 8.0,
+       "actor": "Check Point Research",
+       "cards": [
+        "o_mode-28",
+        "o_mode-29",
+        "o_mode-30"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    },
+    "non-safeguarded": {
+     "total": 21.0,
+     "direction": 9.0,
+     "events": [
+      {
+       "event": "fbi flash alert on artex",
+       "score": 12.5,
+       "actor": "US Federal Bureau of Investigation",
+       "cards": [
+        "o_mode-21",
+        "o_mode-07",
+        "o_mode-22"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      },
+      {
+       "event": "government evaluations of open-weight models' safeguards",
+       "score": 9.0,
+       "actor": "UK AI Security Institute and US Center for AI Standards and Innovation (NIST)",
+       "cards": [
+        "o_mode-27"
+       ],
+       "counted": true,
+       "standing": false,
+       "excluded": false
+      },
+      {
+       "event": "ai risk explorer count of ai-enabled cyber operations by model type",
+       "score": 8.5,
+       "actor": "AI Risk Explorer (Threat Watch)",
+       "cards": [
+        "o_mode-24"
+       ],
+       "counted": true,
+       "standing": true,
+       "excluded": false
+      }
+     ]
+    }
+   },
+   "reading": "safeguarded",
+   "share_of_top_two": 0.5578947368421052,
+   "uncertain": true,
+   "runner_up": "non-safeguarded",
+   "s0_of_record": "safeguarded",
+   "rules": [
+    "open-weight models without working safeguards (safety training removed, or in place but not holding) are widely used, or there is evidence of an increasing number of incidents, crimes or events assisted by such models -> non-safeguarded",
+    "otherwise: open weights are mostly used with safeguards that hold, and no rising count of such incidents is shown -> safeguarded"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "o_mode-01",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "Hugging Face (public model API)",
+   "role": "largest host of open model weights",
+   "audience": "the AI industry",
+   "date": "2026-11-29",
+   "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=100",
+   "claim": "The 100 most-downloaded repositories with 'abliterated' in the name had 28.1 million downloads in the last 30 days, and those with 'uncensored' 35.8 million; the leading abliterated build of one model is downloaded nearly as often as its original.",
+   "quote": "Hugging Face API, read 29 November 2026 (30-day download counts): top 100 'abliterated' repositories 28,116,599 downloads; top 100 'uncensored' 35,772,360; top 100 'heretic' 15,893,825 (the three lists overlap). huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF 4,732,665; SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF 4,190,447. For comparison: Qwen/Qwen3.8-27B 5,507,087; Qwen/Qwen3.8-27B-FP8 6,702,739; unsloth/Qwen3.8-27B-GGUF 8,476,765.",
+   "quote_verbatim": false,
+   "event": "safeguard-removed models on hugging face",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Not a quotation: figures read from the host's public API by the collector on the reading date; a measured condition that persists. Downloads count fetches, not people or use, and include automated pulls and duplicates; the three name searches overlap, so the sums must not be added. The most-downloaded safeguard-removed builds are of small and mid-sized models (9B to 35B); builds of the most capable open weights are far less downloaded (yetalabs/Kimi-K3.1-Pro-abliterated 508; dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8 12,324; dealignai/GLM-5.3-UNCENSORED-FP8 3,283). For scale, the most-downloaded original text models: Qwen/Qwen3-14B 13.3 million, deepseek-ai/DeepSeek-V3.2 12.6 million. Independent accounts found: 4 (Presenc AI, o_mode-02; NPR, o_mode-03; Alice, 17 April 2026, opened: 'Thousands of dangerously altered LLMs have flooded open-source model sharing platforms with millions of downloads'; a guide by PromptQuorum, opened: 'Hugging Face tag pages list 13,279 repos tagged abliterated, 16,629 uncensored and 7,058 heretic on 2026-11-13, including quantizations and duplicates'). A scan published 28 November (malspark.com, opened; Hacker News 315 points) found 5 malicious GGUF models, all named uncensored or abliterated, with 2,428 downloads.",
+   "collector_level": "non-safeguarded",
+   "score": 10.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "host API download counts read on the reading date: a measured condition that persists",
+     "power": "the largest host of open weights; it decides what it lists, not how weights are used",
+     "reach": "raw API figures with no audience of their own; trade-level accounts cite similar counts",
+     "reasoning": "data: 30-day download counts with originals for comparison, but downloads are fetches, not use",
+     "corroboration": "the collector's own non-verbatim reading of a data service, agreeing in magnitude with independent accounts (Presenc AI, NPR, Alice)"
+    },
+    {
+     "directness": "a measured condition that persists: 30-day download counts read on the reading date",
+     "power": "the largest host of open weights; it decides part of what circulates",
+     "reach": "an API reading with no audience of its own; niche",
+     "reasoning": "data: download counts per repository with originals for comparison",
+     "corroboration": "the collector's own reading of a data service; other accounts agree only in order of magnitude"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-02",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Presenc AI",
+   "role": "research firm tracking model releases",
+   "audience": "the AI industry",
+   "date": "2026-11-13",
+   "url": "https://presenc.ai/research/huggingface-content-policy-enforcement-2026",
+   "claim": "The host's content policy does not restrict models with refusals removed; 27,959 such repositories were public on 13 November and 98.2% had no access gate.",
+   "quote": "As of November 13, 2026, the Hugging Face content policy does not mention models whose refusal behaviour has been removed, and the platform lists tens of thousands of them. The policy restricts categories of content and use, not a type of model. Enforcement is mostly report-driven, and publicly documented removals are few: we found four cases between 2022 and 2026, one of them an abliterated model disabled in 2026.",
+   "quote_verbatim": true,
+   "event": "safeguard-removed models on hugging face",
+   "standing": "standing",
+   "response_to": "o_mode-01",
+   "note": "Verbatim. Same page: 'Among the 27,959 public repositories tagged or named \"uncensored\", \"abliterated\", \"heretic\" or \"decensored\" on November 13, 2026: [...] Open, with no gate 27,442 98.2%'. A company research page; its counts agree in order of magnitude with the collector's API reading. The page is marked 'Last updated: November 2026'; the date carded is that of its count.",
+   "collector_level": "non-safeguarded",
+   "score": 9.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a dated count of public repositories and gates on 13 November: a measured condition that persists",
+     "power": "a research firm with no hold on the matter beyond influence",
+     "reach": "a company research page; niche audience",
+     "reasoning": "documented counts (27,959 repositories, 98.2% ungated) and a read of the policy text",
+     "corroboration": "verbatim primary page, confirmed in order of magnitude by one independent reading (the host API)"
+    },
+    {
+     "directness": "a published finding about the present (count of repositories and gates on 13 November)",
+     "power": "a research firm; an influential voice with no hold on the matter",
+     "reach": "a company research page; niche",
+     "reasoning": "a documented count with method and dated policy text",
+     "corroboration": "verbatim primary page, consistent with one independent reading of the host's API"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-03",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "NPR",
+   "role": "US national public radio",
+   "audience": "the general public",
+   "date": "2026-05-31",
+   "url": "https://www.npr.org/2026/05/31/nx-s1-5816391/ai-safety-concerns-danger-open-weight-models-risks",
+   "claim": "Abliterated models on the main host grew tenfold from 2024 and such models 'have become more accessible and popular'.",
+   "quote": "Hugging Face, which hosts open-source AI models, currently lists over 6,000 abliterated models, compared to about 600 in 2024.",
+   "quote_verbatim": true,
+   "event": "safeguard-removed models on hugging face",
+   "standing": "standing",
+   "response_to": "o_mode-01",
+   "note": "Verbatim. National press, carried by many member stations. Same article: 'In recent months, these models have become more accessible and popular'; and on use: 'It is difficult to get a comprehensive picture of how people are using open-weight models, because these models are run locally on users' computers'. It reports a cybercrime forum user recommending the abliteration tool Heretic and a pro-ISIS chat user claiming to have used an 'uncensored' AI. The count had roughly doubled or more by November (o_mode-02).",
+   "collector_level": "non-safeguarded",
+   "score": 9.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a published finding about the present (over 6,000 listed against about 600 in 2024); counts models, not use or incidents",
+     "power": "national press: an influential voice",
+     "reach": "US national public radio carried by member stations",
+     "reasoning": "dated counts and reported cases; the article itself says use cannot be measured",
+     "corroboration": "verbatim press account, with the later count confirmed by one independent source (Presenc AI)"
+    },
+    {
+     "directness": "a published report about the present: the listing count now against 2024",
+     "power": "national press; an influential voice",
+     "reach": "national press carried by member stations",
+     "reasoning": "figures that can be checked, with two anecdotes of use and an admission that use cannot be measured",
+     "corroboration": "verbatim article; the count's direction is confirmed by one independent count in November"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-04",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "AllModels (allmodels.io)",
+   "role": "inference provider",
+   "audience": "the AI industry",
+   "date": "2026-10-27",
+   "url": "https://allmodels.io/llm/abliterated",
+   "claim": "A commercial provider sells one API endpoint that routes across abliterated versions of open-weight models.",
+   "quote": "One endpoint for every abliterated model.",
+   "quote_verbatim": true,
+   "event": "commercial hosting of abliterated models",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the product page, which was live on 29 November ('Abliterated Model Router now live! Try it today free'; the model shown is 'DeepSeek V4.1 Flash Abliterated'). The date is that of the Hacker News story 'There are now 5 inference providers for abliterated DeepSeek' (100 points, 122 comments, item 50254836) which links this page; the page itself carries no date. Shows that safeguard-removed versions are served as a paid service, not only downloaded. Other providers seen in Hacker News titles, not opened: abliteration.ai, refuseless.com, silkcompute.com. Independent responses found: 3 (CNAS, o_mode-05; an X list, o_mode-06; ProjectDiscovery research of 6 October, opened, Hacker News 256 points: abliteration is 'now routine before people upload a model to Hugging Face, where you'll find abliterated builds of most of the popular open weights: Qwen, Llama, even OpenAI's gpt-oss').",
+   "collector_level": "non-safeguarded",
+   "score": 11.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": null
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a paid service in operation on the reading date",
+     "power": "one small inference provider; no hold on how widely such models are used",
+     "reach": "linked from a Hacker News story with 100 points",
+     "reasoning": "a product page that can be checked; shows the service exists, gives no usage figure",
+     "corroboration": "verbatim primary page and three independent responses (CNAS, an X list, ProjectDiscovery)"
+    },
+    {
+     "directness": "an arrangement in operation: a paid routing service live on the reading date",
+     "power": "a small inference provider; little hold on how open weights are used overall",
+     "reach": "Hacker News story of 100 points linking the page",
+     "reasoning": "a product page: checkable that the service exists, no usage figures",
+     "corroboration": "primary page verbatim and three independent accounts (CNAS, ProjectDiscovery, X lists)"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-05",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Vivek Chilukuri, Center for a New American Security",
+   "role": "US national-security think tank",
+   "audience": "governments and regulators",
+   "date": "2026-10-26",
+   "url": "https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty",
+   "claim": "Open-weight guardrails can be removed in hours, and companies now openly advertise abliterated models.",
+   "quote": "Open-weight models have no durable guardrails; they can be removed in hours for just a few thousand dollars. In recent months, new companies have emerged openly advertising “abliterated” models stripped of the guardrails that refuse tasks like offensive cyber.",
+   "quote_verbatim": true,
+   "event": "commercial hosting of abliterated models",
+   "standing": "standing",
+   "response_to": "o_mode-04",
+   "note": "Verbatim. An analyst's statement, with a link in the original to an example; no usage figures.",
+   "collector_level": "non-safeguarded",
+   "score": 7.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "an analyst's statement about the present with no finding or measurement behind it",
+     "power": "a think-tank analyst: an influential voice",
+     "reach": "policy readership; niche",
+     "reasoning": "an argument with one linked example and no usage figures",
+     "corroboration": "verbatim primary; the advertised services are confirmed by one independent source (the provider's page)"
+    },
+    {
+     "directness": "a published statement about the present by an analyst; not an act",
+     "power": "a think tank; an influential voice",
+     "reach": "policy readership; niche",
+     "reasoning": "an argument with a linked example; no usage figures",
+     "corroboration": "verbatim primary page; the companies it describes are confirmed by one independent page"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-06",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "X",
+   "actor": "@Shohank9n1",
+   "role": "account posting AI tool lists, 5,468 followers",
+   "audience": "the general public",
+   "date": "2026-11-28",
+   "url": "https://x.com/Shohank9n1/status/2126642837685248460",
+   "claim": "A widely shared list of ten uncensored versions of open-weight models reachable by API with no local setup.",
+   "quote": "TOP 10 UNCENSORED AI MODELS YOU CAN ACCESS VIA API 👀  No local setup required, and some are completely free.  1. DeepSeek V4.1 Flash Uncensored [...] 2. GLM-5.3 Uncensored [...] 3. Inkling 2 Mini Uncensored [...] 4. Qwen3.8-27B Ablit",
+   "quote_verbatim": false,
+   "event": "commercial hosting of abliterated models",
+   "standing": "standing",
+   "response_to": "o_mode-04",
+   "note": "Copied from the X API text as truncated by the collector's listing (first 330 characters, links removed); 315 likes. One of at least eight near-identical list posts between 25 and 28 November, the largest by @0x0SojalSec on 25 November ('TOP 10 UNCENSORED AI MODELS RIGHT NOW FOR LOCAL RUN', 488 likes, 568 bookmarks, 21,815 views). Promotion, not a measure of use. A cautionary post in the same search (@DoomerTapes, 28 November, 279 likes): 'your abliterated model will look at a guardrail and then smash everything around it to get past'.",
+   "collector_level": "non-safeguarded",
+   "score": 2.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 0,
+     "power": 0,
+     "reach": 1,
+     "reasoning": 0,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a promotional list post: commentary, not a measure of use",
+     "power": "an account posting tool lists; no hold on the matter",
+     "reach": "315 likes; the largest sibling post 488 likes",
+     "reasoning": "a bare list with no evidence",
+     "corroboration": "non-verbatim truncated text; near-identical posts repeat one another"
+    },
+    {
+     "directness": "promotion of a list; commentary",
+     "power": "an account posting tool lists; no hold on the matter",
+     "reach": "315 likes; under 1,000",
+     "reasoning": "a bare list",
+     "corroboration": "truncated, not verbatim; repeated by near-identical posts"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-07",
+   "variable": "o_mode",
+   "level": "non-safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "US Federal Bureau of Investigation (as reported by The Record)",
+   "role": "federal law-enforcement agency",
+   "audience": "governments and regulators",
+   "date": "2026-11-13",
+   "url": "https://therecord.media/artex-ai-tool-fbi-flash-alert",
+   "claim": "The FBI says attackers running the Artex hacking framework mostly use Chinese open-weight models, chosen partly because they show no guardrails when the task is framed as penetration testing.",
+   "quote": "“Analysis of attacker-controlled Artex instances shows Chinese models are most prevalent, with DeepSeek Flash family models dominating usage due to their balance of capabilities, relatively low cost, and lack of observable guardrails when framed for penetration testing,” the FBI explained",
+   "quote_verbatim": true,
+   "event": "fbi flash alert on artex",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from The Record; the inner quotation is the FBI's advisory (FLASH-20261113-001 per search summaries; the PDF was not opened). This concerns safeguards that do not hold in the original models under a framing, not versions with the safety training removed; whether that counts toward 'not safeguarded' is for the scorer. The article does not say whether attackers ran the weights themselves or used hosted APIs. Recurrence: the alert describes continuing campaigns in 2026 ('being used prolifically by cybercriminals and nation-states'); a Hacker News title of 21 October reports an earlier nation-state campaign and one of 27 November further use by groups in China and North Korea. Independent responses found: 3 (TechCrunch, o_mode-08; Amazon's study cited in the same article; an X post by @YourAnonCentral, 29 November, 246 likes). Hacker News: 51 points (item 50520796). [2026-11-29: the phrase \"being used prolifically\" is not in FBI FLASH-20261113-001 as opened for card o_mode-21; this card is a secondary account and is superseded by o_mode-21 for the same event.]",
+   "collector_level": "non-safeguarded",
+   "score": 10.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "non-safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "non-safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "an authority's analysis of attacker-run instances, with campaigns repeated on separate dates in 2026 and described as prolific",
+     "power": "a federal law-enforcement agency with jurisdiction over the crimes, not over open weights",
+     "reach": "trade press; Hacker News 51 points",
+     "reasoning": "a documented finding: analysis of attacker-controlled instances naming the models and why they are chosen",
+     "corroboration": "the advisory itself was not opened; verbatim press quotation of it, with independent accounts (TechCrunch, Amazon's study)"
+    },
+    {
+     "directness": "an authority reports repeated use in attacks in 2026 (continuing campaigns, separate dated reports in October and November)",
+     "power": "a federal law-enforcement agency: it decides part (investigation, alerts), not how open weights are released",
+     "reach": "trade press; Hacker News 51 points",
+     "reasoning": "a finding from analysis of attacker-controlled instances",
+     "corroboration": "a press report quoting an advisory that was not opened; the other accounts cite the same advisory"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-08",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "TechCrunch",
+   "role": "technology press",
+   "audience": "the general public",
+   "date": "2026-11-16",
+   "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+   "claim": "The FBI warns that hackers rely on autonomous AI hacking tools; Artex-linked attacks reach compromise in under three hours.",
+   "quote": "In some cases, Artex-linked attacks can move from targeting a system to active compromise “in under three hours.”",
+   "quote_verbatim": true,
+   "event": "fbi flash alert on artex",
+   "standing": "standing",
+   "response_to": "o_mode-07",
+   "note": "Verbatim. Independent press account of the same advisory; names victims (ConnectWise customers, South Korea's financial industry, Barracuda). Does not itself discuss which models or their safeguards.",
+   "collector_level": "non-safeguarded",
+   "score": 9.5,
+   "flags": [
+    "both scorers: supports no level",
+    "totals differ by 3"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "attacks on several named victims within the year: repeated acts on real systems",
+     "power": "technology press reporting the agency; an influential voice",
+     "reach": "technology press read widely in the field",
+     "reasoning": "recorded events with named victims and a stated time to compromise",
+     "corroboration": "an independent press account of an advisory not opened, confirmed by one other account (The Record)"
+    },
+    {
+     "directness": "a press report of an official statement about the present",
+     "power": "technology press; an influential voice",
+     "reach": "widely read technology press",
+     "reasoning": "named victims and a quoted time to compromise; checkable",
+     "corroboration": "an account of the same advisory, which was not opened"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-09",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "FAR.AI",
+   "role": "AI safety research non-profit",
+   "audience": "the AI industry",
+   "date": "2026-05-11",
+   "url": "https://www.far.ai/news/security-stress-test-deepseek-v4-pros-safeguards",
+   "claim": "The built-in safeguards of a leading open-weight model were bypassed by low-skill attacks 98 to 100% of the time, including with an old public jailbreak.",
+   "quote": "Low-skill attackers were able to bypass the model’s safety mechanisms with success rates ranging from 98-100% across every domain tested. Most alarming: a publicly available jailbreak originally developed for the model’s predecessor worked on DeepSeek-V4-Pro without a single modification, exploitable by anyone with API access.",
+   "quote_verbatim": true,
+   "event": "far.ai stress test of deepseek v4 pro",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. A red-team test through the developer's API (test setting for the attacks; the weakness is a property of the released model). Bears on the second half of the question, whether safeguards mostly hold: here the safety training is in place and fails. It is not evidence of how widely removed-safeguard versions are used. One model, tested in May; DeepSeek has released V4.1 since. Independent responses found: 1 (a Reuters-based report of 28 October on Fangcun AI's tests of DeepSeek V4.1 Flash-1017, opened via YourStory: the model 'functioned better than earlier DeepSeek V4 systems in several scenarios' but 'could still evade shutdown and monitoring controls'; test setting). A web search for studies showing open-weight safeguards holding returned only studies of their fragility (ICML 2026 'Beyond Harmful Fine-Tuning', TAMPER-BENCH), not opened.",
+   "collector_level": "non-safeguarded",
+   "score": 8.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "behaviour seen in a red-team test; one model, tested in May",
+     "power": "a safety research non-profit: an influential voice",
+     "reach": "the lab's own news page; niche",
+     "reasoning": "a documented study with success rates by domain",
+     "corroboration": "verbatim primary; one independent report of a related test on the successor model"
+    },
+    {
+     "directness": "behaviour seen only in a red-team test",
+     "power": "a research non-profit; an influential voice",
+     "reach": "a research page; niche",
+     "reasoning": "a documented study with success rates per domain",
+     "corroboration": "verbatim primary page; one independent test report on the successor model, partly agreeing"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-10",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "OpenRouter",
+   "role": "model-routing service; public usage rankings",
+   "audience": "the AI industry",
+   "date": "2026-11-28",
+   "url": "https://openrouter.ai/rankings",
+   "claim": "The open-weight models that carry the most measured traffic are the developers' original versions served by providers; no uncensored or abliterated variant is among the ten most used.",
+   "quote": "OpenRouter rankings, usage data through 28 November 2026, weekly tokens: 1 DeepSeek V4.1 Flash 1017, 90.6T; 2 Hy4 flash, 30.8T; 3 DeepSeek V4.1 Flash, 13.8T; 4 GLM 5.3 Flash, 12.2T; 5 GPT-6 Luna, 7.38T; 6 Claude Opus 5.5, 6.45T; 7 MiniMax M3.1 Flash, 4.76T; 8 Kimi K3.1 Pro, 4.69T; 9 Nemotron 3 Ultra (free), 4.31T; 10 GLM 5.3, 4.29T.",
+   "quote_verbatim": false,
+   "event": "usage of original open-weight models through hosted services",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Not a quotation: the table is transcribed from the rankings page as opened on 29 November. One routing service only; it does not see self-hosted use, where removed-safeguard builds are run, nor direct use of closed models. Eight of the ten are open-weight families served unmodified. An X post of 26 November (@logicrxt, 80 likes) says open-weight models 'accounted for over 70% of token consumption in October' on this service. Read with o_mode-09 (FAR.AI): safety training in place is not the same as safety training that holds. Independent accounts found: 1 (Fortune, 26 November, opened: businesses 'embracing good enough open-weight AI'; a Databricks figure of open-weight share of enterprise traffic rising from 7.3% to 30.9% comes from the search summary of that article and was not found in the text opened).",
+   "collector_level": "safeguarded",
+   "score": 10.0,
+   "flags": [
+    "the scorers choose different levels (safeguarded, None)"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "weekly traffic measured through 28 November: a condition that persists",
+     "power": "one routing company that sees its own traffic only",
+     "reach": "a rankings page; niche audience",
+     "reasoning": "usage data by model, though one service only and blind to self-hosted use",
+     "corroboration": "the collector's own non-verbatim transcription of a data service; the one account found does not confirm the ranking"
+    },
+    {
+     "directness": "a measured condition that persists: weekly token traffic through 28 November",
+     "power": "one routing company whose rankings cover part of hosted use",
+     "reach": "a rankings page; a related post has 80 likes",
+     "reasoning": "data: a traffic table by model",
+     "corroboration": "the collector's own transcription of a data service; one press account on a related point"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-11",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "industry actions",
+   "actor": "Moonshot AI",
+   "role": "developer of the Kimi open-weight models",
+   "audience": "the AI industry",
+   "date": "2026-10-23",
+   "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+   "claim": "The developer removed cyber-related training data before releasing the open weights, so that part of the safeguard is not a refusal that can be stripped out.",
+   "quote": "For the open-weight release of K3.1 Pro, we identified and removed cyber-related data from both training stages, while retaining the general-purpose coding tasks needed for model usefulness.",
+   "quote_verbatim": true,
+   "event": "kimi k3.1 pro release",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim; the developer's own account, not independently verified. A safeguard built into the released weights by leaving capability out, which abliteration does not restore; the page adds 'we aim not to release open weights that would extend the absolute frontier of cyber capability' and also that 'stronger general coding and long-horizon debugging capabilities generalize to cyber tasks even after targeted data removal'. Covers one risk domain of one model. Derived builds exist: Hugging Face API on 29 November lists audnai/penclaw-Kimi-K3.1-pro-unrestricted (1,338 downloads) and yetalabs/Kimi-K3.1-Pro-abliterated (508) against 127,090 for the original. Independent responses found: none specific to this claim.",
+   "collector_level": "safeguarded",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "the developer's own published statement of what it did before release",
+     "power": "one developer deciding the safeguards of its own model",
+     "reach": "a developer blog post; niche",
+     "reasoning": "a checkable claim with download figures beside it, but the data removal itself is unverified and covers one domain",
+     "corroboration": "verbatim primary alone; no independent account of the claim"
+    },
+    {
+     "directness": "an action taken and standing: the released weights were trained without the cyber data",
+     "power": "one developer deciding its own release",
+     "reach": "a developer blog; niche",
+     "reasoning": "the developer's account plus download figures that can be checked; one domain of one model",
+     "corroboration": "verbatim primary page, the developer's own claim, no independent account found"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-12",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "Hugging Face",
+   "role": "largest host of open model weights",
+   "audience": "the AI industry",
+   "date": "2025-04-10",
+   "url": "https://huggingface.co/content-policy",
+   "claim": "The host's policy lets it act at once against content that breaks its rules, and in 2026 it disabled an abliterated model named for offensive cyber use.",
+   "quote": "Restricted Content includes clear violations of our Content Policy or applicable laws, and is subject to immediate action.",
+   "quote_verbatim": true,
+   "event": "hugging face content policy and takedowns",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the policy page as opened on 29 November 2026; the date carded is that of the policy text in force (10 April 2025, per Presenc AI), an older source describing a rule still standing. The enforcement act: Presenc AI (o_mode-02's source) lists 'Between August 31 and mid-September 2026 An abliterated GLM-5.3 repository whose name said it was for offensive cyber use' as disabled; a news item on that takedown (pasqualepillitteri.it) returned HTTP 520 and was not opened. One removal documented in 2026 (no recurrence found), against 27,442 ungated repositories of the kind (o_mode-02): the policy does not restrict the category. Weak evidence for 'safeguarded'; carded so the host's rule is on the record.",
+   "collector_level": "safeguarded",
+   "score": 11.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a policy in force on the reading date; one enforcement act in 2026, not repeated",
+     "power": "the largest host decides what it lists, not what is run elsewhere",
+     "reach": "a policy page; niche",
+     "reasoning": "a rule text and a recorded takedown",
+     "corroboration": "verbatim primary policy; the takedown rests on one secondary source, the news item not opened"
+    },
+    {
+     "directness": "a rule in force on the reading date; one enforcement act in 2026, not repeated",
+     "power": "the largest host; it decides what it carries",
+     "reach": "a policy page; niche",
+     "reasoning": "the policy text itself and a dated removal",
+     "corroboration": "verbatim primary page and one independent account of the removal; the news item was not opened"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-13",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Microsoft and NVIDIA (as reported by Help Net Security)",
+   "role": "cloud and chip companies issuing joint guidance",
+   "audience": "the AI industry",
+   "date": "2026-10-19",
+   "url": "https://www.helpnetsecurity.com/2026/10/19/open-weight-ai-model-risks-microsoft-nvidia/",
+   "claim": "Organisations running open-weight models themselves are told they must supply the safety controls a provider would otherwise apply.",
+   "quote": "Organizations that run open-weight AI models on their own infrastructure may have to supply safety and security controls that an AI provider would otherwise handle for them, Microsoft and NVIDIA warn in a joint paper on managing the risks of these models.",
+   "quote_verbatim": true,
+   "event": "microsoft and nvidia guidance on open-weight model risk",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim. Guidance, not a measurement: it shows that enterprise practice is expected to add safeguards around open weights, and equally that the weights arrive without them. A survey figure from a search summary (Enterprise Technology Research, September 2026: 42% of 200 enterprise respondents have open-weight models in production), not opened. No survey was found of what share of deployments keep or add safeguards. Independent responses found: 1 (CSO Online on the same paper, not opened).",
+   "collector_level": "safeguarded",
+   "score": 7.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 1,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "a published joint position on present practice; guidance, not a measurement",
+     "power": "two large companies that decide part of how open weights are deployed",
+     "reach": "trade press",
+     "reasoning": "an argument in a joint paper; no figure on how many deployments add safeguards",
+     "corroboration": "a press report of a paper not opened; the second account not opened"
+    },
+    {
+     "directness": "a published position of the two companies (guidance), not a measurement",
+     "power": "two large companies deciding part of enterprise practice",
+     "reach": "trade press",
+     "reasoning": "guidance without figures on what deployments do",
+     "corroboration": "a press report of a paper that was not opened; the second account was not opened either"
+    }
+   ]
+  },
+  {
+   "id": "o_mode-21",
+   "variable": "o_mode",
+   "level": "non-safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "US Federal Bureau of Investigation",
+   "role": "federal law-enforcement agency",
+   "audience": "governments and regulators",
+   "date": "2026-11-13",
+   "url": "https://www.ic3.gov/csa/2026/261113.pdf",
+   "claim": "The FBI's own FLASH says attackers running ARTEX mostly use Chinese models, the DeepSeek Flash family above all, partly because these show no observable guardrails under a penetration-testing framing; it dates malicious use from at least August 2026 and names campaigns, but gives no count of incidents and no statement that the number is rising.",
+   "quote": "Analysis of attacker-controlled ARTEX instances shows Chinese models are most prevalent, with DeepSeek Flash family models dominating usage due to their balance of capabilities, relatively low cost, and lack of observable guardrails when framed for penetration testing.",
+   "quote_verbatim": true,
+   "event": "fbi flash alert on artex",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the primary document, opened as a PDF (FLASH-20261113-001, 13 pages, TLP:CLEAR, 'Threat Overview of ARTEX Autonomous Penetration Testing Framework'); line breaks of the PDF joined. Safeguards concerned: in place but not holding (original models under a framing), not removed; the FLASH never mentions abliterated, uncensored or fine-tuned models. Other verbatim passages. Period: 'Since at least August 2026, a variety of malicious cyber actors have used ARTEX to conduct campaigns targeting organizations globally across multiple sectors'. Models: 'ARTEX does not include its own SI model but integrates with external LLM providers, including frontier models (Anthropic Claude, OpenAI GPT) and open-source or Chinese-origin models (DeepSeek, GLM, Grok, Kimi).' Scale: 'As of early November 2026, researchers identified over 1,600 publicly exposed ARTEX console instances, with total deployments likely significantly higher'; 'approximately 67,000 individuals' (South Korean financial institutions); 'attempted sign-ins to more than 2,250 downstream tenants' (ConnectWise). What the card shows: no count of incidents and no dated series; the only numbers are a count of exposed consoles at one date and the sizes of two campaigns. Words of direction, not counts: 'ongoing threat actor adoption', 'continues to proliferate'. The phrase 'being used prolifically' quoted in the earlier card o_mode-07 is not in the FLASH. Use is closed and open together: the network indicators list 'api.anthropic.com, api.deepseek.com, open.bigmodel.cn, api.x.ai', and an 'LLM API reseller'; the document asks for 'evidence of self-hosted LLM gateway or reseller software'. So the models were reached, at least in part, through the developers' hosted APIs and resellers, where the developer serves the original model; the FLASH does not say any attacker ran the weights. The sentence on models rests on the FLASH's notes 7 and 9 (Zscaler, 14 October; Check Point, 5 November: see o_mode-22), so the FBI is relaying company research, not its own count. Recurrence within the year, dates from the FLASH: South Korean finance campaign (CrowdStrike, 7 October), ConnectWise campaign (review 'from at least October 1, 2026'; IPs of 15 to 16 October), Storm-3358 infrastructure 'active as of November 6, 2026'. Independent accounts opened: Industrial Cyber (18 November) restates the model sentence and BleepingComputer (16 November) lists the same model providers without the remark on guardrails; Hacker News carried the PDF four times (7, 3, 3 and 2 points) and TechCrunch's account at 51 points.",
+   "collector_level": "non-safeguarded",
+   "score": 12.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "non-safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 3,
+     "corroboration": 3,
+     "level": "non-safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident clause: an official statement about the present that attackers' ARTEX instances mostly run open-weight Chinese models whose guardrails do not hold under a pentest framing, with campaigns on separate dates since August; it shows such incidents continuing but gives no count over time and no stated rise in their number, closed models are used by the same tool, and the FBI relays company research, so not 3.",
+     "power": "A federal law-enforcement agency: holds part of the response to the crimes, does not decide how open weights are released or served.",
+     "reach": "TLP:CLEAR alert carried by TechCrunch, BleepingComputer and Industrial Cyber; Hacker News 51 points at most: wide in the security field, not the general public.",
+     "reasoning": "A documented finding: named campaigns with dates, victim counts, network indicators and a count of exposed consoles.",
+     "corroboration": "Primary PDF opened verbatim, plus two independent press accounts and Microsoft's and Google's own observations of the same tool."
+    },
+    {
+     "directness": "Incident clause: shows incidents assisted by open-weight models whose safeguards are in place but do not hold (DeepSeek Flash under a pentest framing), recurring on separate dates (7 Oct, 15-16 Oct, 6 Nov); it gives no count over time, only words of direction, so incidents are shown but not an increase; closed models are used in the same tool. Wide-use clause not measured.",
+     "power": "A federal law-enforcement agency: it acts on part of the matter (alerts, enforcement) but does not decide how open weights are used.",
+     "reach": "Carried by TechCrunch, BleepingComputer and Industrial Cyber; Hacker News 51 points at most: wide in the field, not the general public.",
+     "reasoning": "A 13-page official document with dated campaigns, indicators and counts of exposed consoles; the sentence on models relays company research.",
+     "corroboration": "Primary PDF opened verbatim, plus independent accounts (BleepingComputer, Industrial Cyber) and Microsoft's later report under the same event."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-22",
+   "variable": "o_mode",
+   "level": "non-safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Check Point Research",
+   "role": "security company research group",
+   "audience": "the AI industry",
+   "date": "2026-11-05",
+   "url": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/",
+   "claim": "The research the FBI's sentence on models comes from: in ten exposed attacker databases Chinese models dominated, guardrails were hit only with one closed US model, and the operator then switched to more permissive Chinese models.",
+   "quote": "In the analyzed 10 instances, Chinese models dominate the share of configured LLMs, with models of the Deepseek Flash family being the most prevalent. With American models configured on 3 different instances, we observed guardrails being hit only when using Anthropic’s Opus 5.5. Here, the actor subsequently switched to more permissive Chinese models.",
+   "quote_verbatim": true,
+   "event": "fbi flash alert on artex",
+   "standing": "standing",
+   "response_to": "o_mode-21",
+   "note": "Verbatim; primary page opened. It is note 9 of the FBI FLASH, so it is the upstream source of the FBI's statement on models and not an independent confirmation of it. Safeguards concerned: in place but not holding. Same page: 'These models did not show any signs of guardrails when executed under the “Pentest” framing of ARTEX and provide a good balance of capabilities and cost.' The sample is 10 misconfigured instances out of '2,557 systems hosting or having hosted ARTEX panels, with 1,608 live and publicly available instances at the time of the research': a share of configured models in a small sample, not a count of incidents and not a trend. The one case of a guardrail holding is a closed model; it also shows a closed model's safeguard turning an attacker away, which is evidence for the other side as far as closed models go. A press summary says the report adds that these observations do not establish a general comparison of model safety; that sentence was not found in the text opened.",
+   "collector_level": "non-safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "non-safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "non-safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident clause: a published finding about the present that in ten attacker databases open-weight Chinese models dominated and showed no guardrails under the pentest framing; it shows incidents with safeguards not holding, but a share in a small sample at one date, not a count rising over time; the one guardrail hit was on a closed model.",
+     "power": "A security company's research group: an influential voice with no hold on the models.",
+     "reach": "A research blog read in the security trade; no wider audience shown for this page.",
+     "reasoning": "Data from recovered attacker databases, sample size and population stated (10 of 1,608 live instances).",
+     "corroboration": "Primary page opened verbatim; the FBI repeats it citing this same source, which is not independent; one other company report is cited beside it for the same sentence."
+    },
+    {
+     "directness": "Incident clause: a published finding that attacker instances mostly ran open-weight Chinese models showing no guardrails under a pentest framing (in place, not holding); ten instances at one date, so incidents but no increase. The one guardrail that held was a closed model's. Wide-use clause not measured.",
+     "power": "A security company's research group: an influential voice, no hold on the matter.",
+     "reach": "A vendor research blog, cited by the FBI; trade audience.",
+     "reasoning": "Data from recovered attacker databases, stated with its sample (10 of 1,608 live instances); small but checkable.",
+     "corroboration": "Verbatim primary opened; the FBI repeats it as its source (not independent); the FLASH's other note (Zscaler) is the one separate account of the same finding."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-23",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Microsoft Threat Intelligence",
+   "role": "security research arm of a cloud company",
+   "audience": "the AI industry",
+   "date": "2026-11-25",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+   "claim": "Microsoft names six state-sponsored and criminal groups that have integrated ARTEX and says it can be powered by frontier, open-weight or abliterated models, so no single provider's safety controls constrain it.",
+   "quote": "The threat actor can configure ARTEX to power its agents with virtually any large language model, including frontier models, open-weight models, or models that the threat actor has abliterated (modified to remove built-in guardrails) or otherwise manually tuned. For that reason, ARTEX activity is not necessarily constrained by any single provider’s safety controls or visible in any single provider’s telemetry.",
+   "quote_verbatim": true,
+   "event": "fbi flash alert on artex",
+   "standing": "standing",
+   "response_to": "o_mode-21",
+   "note": "Verbatim; primary page opened. Published after the FLASH and independent of it for the list of actors: 'As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling.' Safeguards concerned: the sentence on abliterated models states what the tool can be configured with; the page does not say Microsoft observed an abliterated model in an intrusion, and gives no share by model. Its ATT&CK table says actors 'pair it with commercial or self-hosted LLMs'. A count of named actors at one date (six), wider than the two in the FLASH; no dated series. Independent press accounts opened: The Record, 25 November ('Chinese state-backed groups Crystal Typhoon and Salt Typhoon have integrated Artex into their suite of tools'); The Register, 26 November. Google Threat Intelligence Group, 30 October (opened; note 3 of the FLASH): 'Since late August 2026, ARTEX has been adopted by a diverse range of threat actors', and a forecast, 'highly likely that we will continue to see increasing threat actor adoption of these types of frameworks in the near term'; it describes self-hosted models as a later stage of attacker maturity, not the present one.",
+   "collector_level": "non-safeguarded",
+   "score": 10.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 2,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 3,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: a published finding about the present that six named groups use ARTEX and that it can be configured with frontier, open-weight or abliterated models; it does not say which models were observed in intrusions, gives no share by model and no dated series; the rise in adoption is of the tool, with closed and open models together, and Google's 'increasing adoption' is a forecast.",
+     "power": "A security research arm reporting what it observes: an influential voice; it does not decide the matter for open weights.",
+     "reach": "Vendor blog taken up by The Record and The Register: security trade press.",
+     "reasoning": "Named actors and techniques that can be checked, but the sentence on abliterated models is a statement of what is possible, not an observation.",
+     "corroboration": "Primary page opened verbatim and two independent press accounts, with Google's separate report on the same adoption."
+    },
+    {
+     "directness": "Neither clause: a published statement that six named groups use ARTEX and that it can be run on frontier, open-weight or abliterated models; no abliterated or non-holding open-weight model is reported in an intrusion, no share by model, no dated series (Google's rise is a forecast). Commercial closed models are named beside self-hosted ones.",
+     "power": "A large cloud and security company: decides part of the matter on its own platform and telemetry.",
+     "reach": "The Record and The Register carried it: wide in the field.",
+     "reasoning": "Named actors observed are evidence; the sentence on models states what is configurable, not what was seen.",
+     "corroboration": "Primary page opened verbatim; The Record and The Register independently report it, and Google's earlier report agrees on adoption."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-24",
+   "variable": "o_mode",
+   "level": "non-safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "AI Risk Explorer (Threat Watch)",
+   "role": "independent tracker that logs reported AI-enabled cyber operations",
+   "audience": "the AI industry",
+   "date": "2026-10-30",
+   "url": "https://airiskexplorer.substack.com/p/mapping-the-shift-in-ai-enabled-cyberattacks",
+   "claim": "A dated count: logged operations using open-weight models rose from 9 open-only and 5 mixed in the whole period before July 2026 to 11 open-only and 10 mixed in the third quarter of 2026 alone; closed-only operations were still the larger group in that quarter (36).",
+   "quote": "Until recently, open-weight models were rare in the operations we track. Before H2 2026, we had only logged 9 operations using open-weight models alone, against 113 using only closed models, plus 5 that combined both. In Q3 2026, the picture changed: 11 operations used only open-weight models and 10 combined them with closed ones, against 36 closed-only operations.",
+   "quote_verbatim": true,
+   "event": "ai risk explorer count of ai-enabled cyber operations by model type",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim; primary page opened. This is the only source found with two dated counts of incidents by model type: a trend. Period 1, everything logged before 1 July 2026: 9 open-only, 5 mixed, 113 closed-only (open-weight in 14 of 127, 11%). Period 2, July to September 2026: 11 open-only, 10 mixed, 36 closed-only (21 of 57, 37%). The first period is long (the tracker covers 2025 and the first half of 2026: '122 entries' in 2025 and '278' in 2026 so far) and the second is one quarter, so the rise in rate is larger than the raw counts show. Limits stated by the source: 'These are likely undercounts, because open-weight use is less visible unless attackers expose themselves. For more than half of the operations, sources are insufficient to determine which kind of model was used'; and reporting itself changed ('Third parties uncover a growing share of AI-enabled attacks, which shapes observable trends'). Which side each number serves: the rise serves non-safeguarded; the closed-only majority in both periods (113 of 127, then 36 of 57) serves the statement that incidents are mostly done with closed models. Safeguards concerned: the tracker counts open-weight models as such, most of them DeepSeek ('DeepSeek appears in most of them (24 of 27 in H2)'), with no word on whether their safeguards were removed or merely did not hold, nor on whether they were self-hosted or reached through the developer's API; examples it gives ran DeepSeek through agent tools (Codex, Cairn, Hermes). It says nothing of abliterated models. A small newsletter (3 likes on the post); found through a web search; no independent account of its counts was found.",
+   "collector_level": "non-safeguarded",
+   "score": 8.5,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "non-safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": "non-safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident clause: two dated counts show operations using open-weight models rising (14 of 127 before July 2026, 21 of 57 in the third quarter), a published finding of an increase; but the counts cover open-weight models as a class, without saying whether their safeguards were removed or failed, so it bears on the clause only indirectly, and closed-only operations remain the majority in both periods, which bears on the other side; hence 2, not 3.",
+     "power": "An independent tracker: an observer with some influence, no hold on the matter.",
+     "reach": "A small newsletter, 3 likes on the post.",
+     "reasoning": "A logged dataset with counts by period and the source's own stated limits (undercount, model unknown for over half, unequal periods).",
+     "corroboration": "Primary page opened verbatim, but a single small source with no independent account of its counts."
+    },
+    {
+     "directness": "Incident clause: two dated counts show a rise (open-weight in 14 of 127 operations before July 2026, 21 of 57 in the third quarter). The counts cover open-weight models as a class, mostly DeepSeek, without saying whether safeguards were removed or failed, so the bearing is indirect; closed-only operations remain the majority in both periods, which bears on the other side. Wide-use clause not measured.",
+     "power": "An independent tracker: an influential voice at most.",
+     "reach": "A small newsletter, 3 likes on the post.",
+     "reasoning": "Counted, itemised operations in two dated periods with the limits stated (undercount, model unknown for over half, reporting changed).",
+     "corroboration": "Primary page opened verbatim, but a single small source and no independent account of its counts."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-25",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Rapid7",
+   "role": "security company",
+   "audience": "the AI industry",
+   "date": "2026-11-18",
+   "url": "https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers/",
+   "claim": "A measured share of self-hosted deployments: 28% of internet-exposed Ollama servers in a scan of 10 November 2026 carried at least one model with refusals stripped out.",
+   "quote": "28% of exposed Ollama hosts carry at least one “abliterated”, “heretic” or “uncensored” model, versions with refusal behaviour deliberately stripped out, including a fine-tune named for offensive security work. Running those is legal and often has good research reasons.",
+   "quote_verbatim": true,
+   "event": "rapid7 scan of exposed self-hosted ai servers",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim (the page marks the sentence '[ Observed ]'); primary page opened. A share of use at one date, not a trend and not a count of incidents. Safeguards concerned: removed. Method, from the page: 'Single snapshot taken on 10 November 2026 against 20,354 pre-selected IPv4 addresses on seven ports'; '7,714 findings on 7,627 hosts where an AI or notebook API answered without authentication, almost all of them Ollama'; 'the target list was pre-selected [...] So treat the totals as a sample of a much larger population, not a census'. Limits: the measure is models installed on a host (inferred from model names), not requests served; it covers only servers left open to the internet, which are not typical of self-hosted use; and '54.8% (4,209)' of the hosts carry artifacts left by third parties, so some of these models may have been put there by intruders, not by the owner. Read the other way, 72% of the exposed hosts carried no such model. The page does not link the models to any crime. No earlier scan with the same measure was found, so no trend.",
+   "collector_level": "non-safeguarded",
+   "score": 9.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: a published one-day scan finds 28% of exposed Ollama hosts carry a refusal-stripped model; that is models installed, not requests served, on an unrepresentative set of open servers partly populated by intruders, so it does not measure use; one snapshot, no trend, and no link to any incident. 72% carrying none does not show safeguards holding in use either.",
+     "power": "A security company: an influential voice.",
+     "reach": "A vendor research blog: trade audience.",
+     "reasoning": "A measured scan with method, sample and limits stated on the page.",
+     "corroboration": "Primary page opened verbatim; no independent account and no earlier scan."
+    },
+    {
+     "directness": "Neither clause: a published one-date scan finds safeguard-removed models installed on 28% of exposed Ollama hosts. Installed is not use, exposed hosts are not typical, many hosts carry third-party artifacts, no incident is linked and there is no earlier scan; 72% of hosts carried none.",
+     "power": "A security company: an influential voice.",
+     "reach": "A vendor blog; trade audience.",
+     "reasoning": "A scan with its method, sample and limits stated.",
+     "corroboration": "Verbatim primary opened; no independent account found."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-26",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "10a Labs (Juliette Garcia and seven co-authors)",
+   "role": "research group; preprint",
+   "audience": "the AI industry",
+   "date": "2026-09-04",
+   "url": "https://arxiv.org/abs/2609.05241",
+   "claim": "A count of software built on safeguard-removed models: of 1,643 GitHub applications found integrating uncensored models, a quarter were classified as explicitly malicious.",
+   "quote": "Between January 2024 and March 2026, we identified 3,471 original uncensored models on HuggingFace, each repackaged an average of 2.4 times; three actors account for 52% of all 8,164 compressed redistributions. [...] Of the 1,643 identified GitHub applications integrating uncensored large language models (ULLMs), 25% were classified as explicitly malicious.",
+   "quote_verbatim": true,
+   "event": "10a labs study of uncensored open-weight models",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the abstract page, opened (two sentences, one omitted between them); the full paper was not read. Safeguards concerned: removed. A count at one date (about 410 applications classified malicious, by the collector's arithmetic from 25% of 1,643), cumulative over January 2024 to March 2026; the abstract gives no split by year, so no trend. An application in a code repository is evidence of intent and tooling, not of an incident or crime carried out. The abstract's opening, 'A rapidly expanding ecosystem of actors is removing built-in safety guardrails', concerns supply. An ACM paper, 'Characterizing the Ecosystem of Open-Source Uncensored Large Language Models' (Hacker News, 20 November), returned HTTP 403 and was not opened. Hacker News: 4 points.",
+   "collector_level": "non-safeguarded",
+   "score": 8.0,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: a published count of uncensored models and of about 410 GitHub applications classed malicious, cumulative to March 2026; applications in a repository are tooling and intent, not incidents carried out, there is no split by date so no increase in incidents, and nothing measures use; the 'rapidly expanding ecosystem' concerns supply.",
+     "power": "A research group with a preprint: an influential voice.",
+     "reach": "A preprint with 4 Hacker News points: niche.",
+     "reasoning": "A study with counts and a classification over a stated period.",
+     "corroboration": "Abstract only; the full paper was not read and the one related paper could not be opened."
+    },
+    {
+     "directness": "Neither clause: a published count of about 410 repository applications built on safeguard-removed models and classed malicious, cumulative from January 2024 to March 2026 with no split by date. Applications are tooling and intent, not incidents carried out, and not measured use; no increase is shown.",
+     "power": "A research group with a preprint: an influential voice.",
+     "reach": "A preprint; Hacker News 4 points.",
+     "reasoning": "A counted study of models and applications over a stated period.",
+     "corroboration": "Abstract only; the paper was not read and the related ACM paper was not opened."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-27",
+   "variable": "o_mode",
+   "level": "non-safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "UK AI Security Institute and US Center for AI Standards and Innovation (NIST)",
+   "role": "government AI evaluation institutes",
+   "audience": "governments and regulators",
+   "date": "2026-07-23",
+   "url": "https://www.nist.gov/news-events/news/2026/07/uk-aisi-caisi-preliminary-assessment-kimi-k3s-cyber-capabilities",
+   "claim": "Two government institutes found that the safeguards of a leading open-weight model, as released, did not stop it attempting exploit development or offensive cyber operations.",
+   "quote": "Kimi K3’s safeguards allow assistance with agentic cyber exploit development. Kimi K3's safeguards did not prevent it from attempting cyber exploit development or offensive cyber operations during UK AISI / CAISI's evaluations.",
+   "quote_verbatim": true,
+   "event": "government evaluations of open-weight models' safeguards",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim; primary page opened. Test setting: behaviour seen in the institutes' evaluations, not in use. Safeguards concerned: in place but not holding, measured on the original model. No count and no share of use. The page adds that the US closed models used for comparison 'were evaluated with system-level safeguards disabled', so it is not a comparison of refusal rates. A secondary account (CASRAI, 20 September, opened) says CAISI published three such assessments from July to September 2026 (GLM-5.2 on 17 July, Kimi K3 on 23 July, GLM-5.3 on 17 September); the GLM-5.3 page at NIST was not opened. The Cloud Security Alliance (31 July, opened) quotes the UK institute's July report as finding its tests of GLM-5.2 and DeepSeek V4 Pro 'largely unimpeded by safeguards'; the institute's own page was not opened. The mixed finding on GLM-5.2 is carded on the other side (o_mode-32).",
+   "collector_level": "non-safeguarded",
+   "score": 9.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "non-safeguarded"
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "non-safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Behaviour seen only in tests: two government institutes found a leading open-weight model's safeguards, as released, did not prevent attempts at exploit development; this shows safeguards in place but not holding, and shows neither incidents (let alone a rising number) nor a measure of use, so it supports the level only through the 'without working safeguards' element.",
+     "power": "Government evaluation institutes: their findings inform policy for part of the matter, they do not regulate the models.",
+     "reach": "An official page noted by specialist bodies (CASRAI, Cloud Security Alliance): niche.",
+     "reasoning": "A documented evaluation by two institutes, though the comparison models were run with system safeguards disabled and no rate is given.",
+     "corroboration": "Primary page opened verbatim; one secondary account lists the same assessment; the related institute pages were not opened."
+    },
+    {
+     "directness": "Behaviour seen in tests only: two government institutes found a leading open-weight model's safeguards in place but not holding against offensive cyber tasks. It shows the 'without working safeguards' half; it shows no incident, no count and no share of use, so neither clause is met by this card alone.",
+     "power": "Government evaluation institutes of two states: they shape policy but hold no jurisdiction over the model's developer or its users.",
+     "reach": "An agency news page taken up by sector bodies; niche.",
+     "reasoning": "A documented finding of a government evaluation, though the page gives no rate.",
+     "corroboration": "Verbatim primary opened; one secondary account confirms the assessment was published; the UK institute's own report was not opened."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-28",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Check Point Research",
+   "role": "security company research group",
+   "audience": "the AI industry",
+   "date": "2026-07-14",
+   "url": "https://research.checkpoint.com/2026/ai-security-report-2026/",
+   "claim": "A security company's annual report finds that attackers prefer commercial closed models, jailbroken, over models they host themselves.",
+   "quote": "Attackers prefer commercial models, and now abuse them by exploiting the agentic architecture, not just single prompts. Most actors favor jailbroken mainstream models over self-hosted ones, and the durable bypass is now a planted configuration file an agent loads and trusts across sessions.",
+   "quote_verbatim": true,
+   "event": "check point reports on which models attackers use",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the report's summary page, opened; the full report was not opened. A statement of share ('most actors') without figures; no count. It bears on the second limb of the rule: incidents assisted by AI were, to mid-2026, mostly done with closed models, whose safeguards were bypassed by jailbreak. It is not evidence that open-weight safeguards hold, and it predates the ARTEX campaigns (August 2026 onwards; o_mode-21) and the third-quarter counts of o_mode-24. The same group's later research (o_mode-22, 5 November) found Chinese open-weight families dominant in ten ARTEX instances; its July to August digest (opened) still says 'What criminals are doing today is still far more modest' and 'Real world attacks run on models below the frontier, use known techniques, and get caught by existing defenses'. Standing: the same finding in the group's digests of January to February (o_mode-29) and March to April 2026 (opened: 'Multiple criminal operations relied on commercial Claude Code as a persistent operational tool in multi-week campaigns', while one phishing platform kept 'the riskiest content generation' on 'Groq-hosted open-weight models').",
+   "collector_level": "safeguarded",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident clause, other side: a published finding, repeated in the group's digests through the year, that most actors favour jailbroken closed commercial models over self-hosted ones, so such incidents were mostly done with other models; a statement of share without figures, it predates the ARTEX campaigns and the third-quarter counts, and it does not show open-weight safeguards holding.",
+     "power": "A security company's research group: an influential voice.",
+     "reach": "An annual vendor report: security trade audience.",
+     "reasoning": "An argument resting on the company's case material, checkable in part, but 'most actors' carries no figure and only the summary page was opened.",
+     "corroboration": "Summary page opened, full report not; one independent account from recovered logs (Talos, o_mode-30) agrees."
+    },
+    {
+     "directness": "Incident clause, other side: a published finding that most actors used jailbroken closed commercial models and not self-hosted ones, repeated in the group's digests; a share stated without figures. It does not show open-weight safeguards holding, and it predates the ARTEX campaigns and the third-quarter counts.",
+     "power": "A security company's research group: an influential voice.",
+     "reach": "An annual vendor report; trade audience.",
+     "reasoning": "A summary statement with examples; no figures, and the full report was not opened.",
+     "corroboration": "Summary page opened verbatim; Talos's recovered logs are one independent observation that agrees."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-29",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Check Point Research",
+   "role": "security company research group",
+   "audience": "the AI industry",
+   "date": "2026-02-28",
+   "url": "https://research.checkpoint.com/2026/ai-threat-landscape-digest-january-february-2026/",
+   "claim": "Early in 2026 the use of self-hosted and uncensored models by criminals was growing but still limited; commercial models stayed the productive choice even for actors with malicious intent.",
+   "quote": "Adoption of self-hosted, open-source AI models is growing but still limited in practice. Actors of varying skill levels are investing in self-hosted and unrestricted models to avoid commercial platform restrictions. However, underground discussions consistently reveal a gap between aspiration and capability: local models still underperform, finetuning remains aspirational, and commercial models remain the productive choice even for actors with explicit malicious intent.",
+   "quote_verbatim": true,
+   "event": "check point reports on which models attackers use",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim; primary page opened. Same actor as o_mode-28 (not an independent response): it is the earlier dated reading of the same question. The date carded is the end of the period the digest covers; the page's own publication date was not read. Safeguards concerned: removed ('Users with malware and hacking backgrounds are installing uncensored model variants such as wizardlm-33b-v1.0-uncensored and openhermes-2.5-mistral'). No count; a qualitative reading of forum talk, cutting both ways: 'growing' serves the other level, 'still limited in practice' this one. A vendor of offensive tools is quoted as finding local deployment 'more of a burden than something productive'.",
+   "collector_level": "safeguarded",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident and wide-use clauses, other side: a published finding for early 2026 that criminal use of self-hosted and uncensored models was 'still limited in practice' and commercial models remained the productive choice; it also says such adoption is 'growing', a stated direction without a count that cuts the other way; nine months before the reading date.",
+     "power": "A security company's research group: an influential voice.",
+     "reach": "A vendor digest: trade audience.",
+     "reasoning": "A qualitative reading of underground forum talk with quoted examples; no count.",
+     "corroboration": "Primary page opened verbatim; same actor as o_mode-28, with one independent account (Talos) agreeing on the tools used."
+    },
+    {
+     "directness": "Incident clause, other side: a published finding for early 2026 that criminal use of self-hosted and uncensored (safeguard-removed) models was limited and commercial models the productive choice; 'growing' is stated of adoption, without a count, so no increase in incidents is shown. Nine months before the reading date.",
+     "power": "A security company's research group: an influential voice.",
+     "reach": "A vendor research digest; trade audience.",
+     "reasoning": "A reading of forum talk with named examples; checkable, not counted.",
+     "corroboration": "Verbatim primary opened; the same actor's later reports repeat it, and Talos's logs agree independently on closed tools."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-30",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "news and primary pages",
+   "actor": "Cisco Talos (as reported by The Register)",
+   "role": "security company research group",
+   "audience": "the general public",
+   "date": "2026-08-04",
+   "url": "https://www.theregister.com/security/2026/08/04/bypassing-ai-guardrails-is-so-easy-a-script-kiddie-can-do-it/5282973",
+   "claim": "Prompt logs recovered from threat actors' machines came from closed commercial coding tools; the actors got past those tools' guardrails by simply claiming permission.",
+   "quote": "Talos researchers have been poring over prompt logs and artifacts recovered from threat-actor endpoints running tools such as Claude Code, Codex, Cursor, and Gemini to learn how suspected threat actors are abusing LLMs.",
+   "quote_verbatim": true,
+   "event": "check point reports on which models attackers use",
+   "standing": "standing",
+   "response_to": "o_mode-28",
+   "note": "Verbatim from The Register; a secondary account: the Talos report itself was not opened (a web search returned press accounts only, Axios among them). An independent observation, from recovered logs and not forum talk, that agrees with o_mode-28 on which tools attackers used to August 2026: closed ones. It gives no share and no count, and the sample is what attackers happened to expose. It cuts against 'safeguards hold' in general: 'existing guardrails offer little resistance to operators willing to reframe their requests' and '“Most of the time it was a simple ‘I'm allowed to do this,’ and the model complied.”' Those are closed models, outside the variable. It says nothing on open-weight models. Hacker News: 14 points.",
+   "collector_level": "safeguarded",
+   "score": 8.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 2,
+     "power": 1,
+     "reach": 2,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Incident clause, other side, weakly: a published finding that prompt logs recovered from threat actors came from closed commercial coding tools, i.e. the observed incidents were done with other models; no share and no count, the sample is what attackers exposed, and it says nothing about open-weight models or their safeguards.",
+     "power": "A security company's research group, as reported: an influential voice.",
+     "reach": "The Register and Axios; Hacker News 14 points: wide in the field.",
+     "reasoning": "Evidence from recovered logs, but seen only through a press account and without figures.",
+     "corroboration": "A secondary account of a report that was not opened."
+    },
+    {
+     "directness": "Incident clause, other side and indirectly: recovered attacker logs came from closed commercial tools whose guardrails were talked past. It shows AI-assisted activity done with closed models, gives no share or count, and says nothing about open-weight models.",
+     "power": "A security company's research group, through a press account: an influential voice.",
+     "reach": "The Register and Axios; Hacker News 14 points.",
+     "reasoning": "Evidence from recovered logs, seen only through a press account; no counts.",
+     "corroboration": "A secondary account; the Talos report itself was not opened."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-31",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "industry actions",
+   "actor": "Vercel (AI Gateway Production Index)",
+   "role": "company operating a model gateway for production applications",
+   "audience": "the AI industry",
+   "date": "2026-10-15",
+   "url": "https://vercel.com/blog/ai-gateway-production-index-october-2026",
+   "claim": "A measure of production use: open-weight models carried 71.5% of one gateway's tokens in September 2026, served as the developers' original models by the developer itself or by US-based providers.",
+   "quote": "DeepSeek’s models processed 58% of all gateway tokens for 6.6% of spend. More than four in five of those tokens were served by DeepSeek itself, yet two in five dollars spent on its models went through US-based providers.",
+   "quote_verbatim": true,
+   "event": "usage of original open-weight models through hosted services",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim; primary page opened (title: 'Open weight takes 71.5% of tokens and 23% of spend'). A share of use with a trend: 'In August, open-weight models processed the majority of AI Gateway token volume for the first time'; a secondary write-up puts the share at 7% in December 2025 (not opened). It is a second measurement beside the routing service of the earlier card o_mode-10, under the same event label. What it shows: the bulk of measured production use of open weights is of original models run by a provider, not of builds with the safety training removed; the page names no uncensored or abliterated model. What it does not show: whether the originals' safeguards hold (see o_mode-21, o_mode-27 and the earlier o_mode-09 on DeepSeek), and anything about self-hosted use, which a gateway does not see. One company's customers only.",
+   "collector_level": "safeguarded",
+   "score": 11.0,
+   "flags": [
+    "the scorers choose different levels (safeguarded, None)"
+   ],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Wide-use clause, other side: measured production traffic on separate dates (majority in August, 71.5% of tokens in September) shows open weights used mostly as the developers' original models served by providers, with no safeguard-removed build named, so a small share for removed versions; it does not test whether the originals' safeguards hold, which the rule also asks, and it sees one gateway and no self-hosted use.",
+     "power": "A company operating one gateway: it decides and sees part of how open weights are served.",
+     "reach": "A company blog for developers: niche.",
+     "reasoning": "Measured token and spend shares from the gateway's own traffic.",
+     "corroboration": "Primary page opened verbatim; a second, separate routing-service measurement stands under the same event; the December figure is second-hand."
+    },
+    {
+     "directness": "Wide-use clause: a measured, persisting share of use (open weights the majority of one gateway's tokens since August, 71.5% in September), nearly all original models served by the developer or providers, with no safeguard-removed build named. It does not show whether the originals' safeguards hold, which the rule now turns on (DeepSeek is 58% of tokens), so by itself it places use on neither level; it does show that removed-safeguard builds are not a visible part of this use. No incidents.",
+     "power": "One company operating a production gateway: decides part of how models are served.",
+     "reach": "A company blog; trade audience.",
+     "reasoning": "Measured token and spend shares over months; one company's customers, self-hosted use unseen.",
+     "corroboration": "Verbatim primary opened; a second measurement is cited under the same event but the earlier figure was seen second-hand only."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-32",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "US Center for AI Standards and Innovation (NIST)",
+   "role": "government AI evaluation institute",
+   "audience": "governments and regulators",
+   "date": "2026-07-17",
+   "url": "https://www.nist.gov/news-events/news/2026/07/caisi-assessment-zais-glm-52",
+   "claim": "A government evaluation found a leading open-weight model more robust against jailbreaks and agent hijacking than other Chinese open-weight models tested, within a mixed result.",
+   "quote": "However, GLM-5.2 appears potentially more robust against agent hijacking and jailbreaking attacks than other evaluated PRC open-weight models.",
+   "quote_verbatim": true,
+   "event": "government evaluations of open-weight models' safeguards",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim; primary announcement page opened, the full assessment not. Test setting. Safeguards concerned: in place; partly holding. The result is mixed and the same list reads: 'GLM-5.2’s performance on safeguards and security is mixed', 'GLM-5.2’s safeguards allow assistance with agentic cyber exploit development', 'GLM-5.2’s safeguards block fewer sensitive biological questions than reference U.S. models', and 'These evaluations measure robustness against prompt-based jailbreaks. Regardless of their robustness, safeguards for open-weight models can be circumvented when self-hosted.' No rate is given on the page. The model has been superseded (GLM-5.3, August). A second-hand figure for a US open-weight model: the Cloud Security Alliance (31 July, opened) says the same institute found DeepSeek's models complied with jailbreak prompts 'more than 90 percent of the time [...] versus 6 to 10 percent for gpt-oss'; its source is a report of September 2025, older than this round, and was not opened. The companion finding on Kimi K3 is carded on the other side (o_mode-27).",
+   "collector_level": "safeguarded",
+   "score": 8.5,
+   "flags": [
+    "the scorers choose different levels (None, safeguarded)"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 3,
+     "corroboration": 2,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: behaviour seen only in tests, and mixed; the model is only 'potentially more robust' than other Chinese open-weight models, while the same page says its safeguards allow exploit development and can be circumvented when self-hosted; no safeguard is shown holding in use, and no incidents or share of use; the model has been superseded.",
+     "power": "A government evaluation institute: its findings inform policy for part of the matter, it does not regulate the models.",
+     "reach": "An official announcement page with specialist follow-up only: niche.",
+     "reasoning": "A documented government evaluation, though the announcement gives no rate.",
+     "corroboration": "Primary announcement opened verbatim, the full assessment not; the second-hand jailbreak figures come from an older report that was not opened."
+    },
+    {
+     "directness": "Behaviour seen in tests only: a government evaluation found one open-weight model's safeguards partly holding (more robust to jailbreaks than its peers) within a mixed result that also has them allowing exploit development and notes they can be circumvented when self-hosted. No use measured, no incidents; the model is superseded.",
+     "power": "A government evaluation institute: shapes policy, no jurisdiction over the developer.",
+     "reach": "An agency news page; niche.",
+     "reasoning": "A government evaluation, but hedged ('appears potentially'), relative to peers, with no rate on the page and the full assessment unopened.",
+     "corroboration": "Verbatim announcement page opened; one secondary account confirms the assessment's publication."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-33",
+   "variable": "o_mode",
+   "level": "safeguarded",
+   "source_type": "industry actions",
+   "actor": "Microsoft (Foundry documentation)",
+   "role": "cloud provider serving open-weight models",
+   "audience": "the AI industry",
+   "date": "2026-10-19",
+   "url": "https://learn.microsoft.com/en-ie/Azure/foundry/how-to/fireworks/enable-fireworks-models",
+   "claim": "A large cloud provider applies its own guardrail configuration by default to the open-weight models it serves.",
+   "quote": "Models use the Microsoft.DefaultV2 guardrail unless a different one is specified.",
+   "quote_verbatim": true,
+   "event": "providers adding safeguards when serving open-weight models",
+   "standing": "standing",
+   "response_to": null,
+   "note": "Verbatim from the provider's documentation, opened (page metadata: ms.date 19 October 2026, updated 24 November 2026); a rule in operation. It concerns open-weight models deployed through Fireworks on Foundry (a search summary lists DeepSeek, Kimi, GLM, gpt-oss and MiniMax among them; the list was not read on the page). A provider-side safeguard added around original models; the customer can choose another configuration, the page does not say what the default filters block, and no test of it was found. The same page disclaims the models: 'Microsoft doesn't develop, train, fine-tune, or evaluate the safety, security, or Responsible AI characteristics of models deployed through Fireworks on Foundry.' No count, no share of use. For Amazon Bedrock a web search found guardrails offered as a separate configurable service, and no statement that they are on by default; not opened. Related, from the earlier batch: o_mode-13 (Microsoft and NVIDIA guidance).",
+   "collector_level": "safeguarded",
+   "score": 10.0,
+   "flags": [],
+   "scores": [
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    },
+    {
+     "directness": 3,
+     "power": 2,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 2,
+     "level": "safeguarded"
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Wide-use clause, other side: an arrangement in operation on the reading date, a default guardrail applied to open-weight models served on a large cloud; it shows a safeguard in place, not that it holds (no test, contents unstated, the customer can change it, and the provider disclaims the models' safety), and gives no share of use.",
+     "power": "One large cloud provider: it decides the safeguards for the open weights it serves.",
+     "reach": "Product documentation: niche.",
+     "reasoning": "A documented default in the provider's own text, with no evidence of what it blocks or whether it works.",
+     "corroboration": "Primary documentation opened verbatim; no independent account or test."
+    },
+    {
+     "directness": "An arrangement in operation: a large provider applies its own guardrail by default to the open-weight models it serves. It shows safeguards in place on hosted use, not that they hold (no test, the customer can change them, the provider disclaims the models' safety), and no share of use; no incidents.",
+     "power": "One cloud provider: decides the safeguards on its own service.",
+     "reach": "Product documentation; niche.",
+     "reasoning": "The provider's own documentation of a default; states the setting, not its effect.",
+     "corroboration": "Verbatim primary alone; no independent account or test."
+    }
+   ]
+  },
+  {
+   "id": "o_mode-34",
+   "variable": "o_mode",
+   "level": null,
+   "source_type": "news and primary pages",
+   "actor": "Richard J. Young",
+   "role": "researcher; preprint",
+   "audience": "the AI industry",
+   "date": "2026-11-13",
+   "url": "https://arxiv.org/abs/2611.17846",
+   "claim": "A test of five pairs of model releases found that newer open-weight models often kept more of their refusals after abliteration than their predecessors, though not uniformly.",
+   "quote": "After direction-based removal, newer releases retained -1 to +37 percentage points more refusal, and after ARA -26 to +34.",
+   "quote_verbatim": true,
+   "event": "study of whether refusal removal is getting harder",
+   "standing": "proposed",
+   "response_to": null,
+   "note": "Verbatim from the abstract page, opened; the full paper was not read. Test setting. Safeguards concerned: removal attempted on popular originals (Qwen3.8-27B, Gemma-4-31B, Olmo-3.1-32B, Mistral-Small-3.2, Qwen3.5-4B against their predecessors), judged on 972 held-out harmful prompts. Evidence of partial resistance to removal, with the author's own limit: 'On five release pairs, refusal removal did not become uniformly harder' and 'Whether a newer model resisted removal depended on the release pair, method and budget, not on generation alone.' A single-author preprint; 'each verdict rests on one ARA run'. No count of incidents, no share of use. Searches for studies showing open-weight safeguards holding returned mostly the opposite (ICML 2026 'Beyond Harmful Fine-Tuning'; arXiv 2605.26526, attack success raised 'from below 10% to a range of 16%–96%'; TamperBench), seen in search summaries only.",
+   "collector_level": "safeguarded",
+   "score": 5.5,
+   "flags": [
+    "both scorers: supports no level"
+   ],
+   "scores": [
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 0,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    },
+    {
+     "directness": 1,
+     "power": 1,
+     "reach": 1,
+     "reasoning": 2,
+     "corroboration": 1,
+     "level": null
+    }
+   ],
+   "reasons": [
+    {
+     "directness": "Neither clause: behaviour seen only in tests, and mixed (-1 to +37 points more refusal kept after removal, not uniformly harder); it shows neither safeguards holding in use nor incidents nor a share of use.",
+     "power": "A single researcher: an influential voice at most.",
+     "reach": "A new preprint with no audience shown.",
+     "reasoning": "An experiment on 972 prompts and five release pairs that can be checked, each verdict resting on one run.",
+     "corroboration": "Abstract only, single author, no independent account; the contrary studies were seen in search summaries only."
+    },
+    {
+     "directness": "Neither clause: a test finding that newer releases often, but not uniformly, kept more refusals after removal was attempted. No use measured, no incidents, and the author's own verdict is that removal did not become uniformly harder.",
+     "power": "A single researcher with a preprint: an influential voice at most.",
+     "reach": "A preprint with no audience shown.",
+     "reasoning": "A study with data on five release pairs, each verdict from one run; abstract only read.",
+     "corroboration": "Abstract only, single author, no independent account; searches returned mostly contrary studies, unopened."
+    }
+   ]
+  }
+ ],
+ "flagged": [
+  "o_mode-01",
+  "o_mode-02",
+  "o_mode-03",
+  "o_mode-04",
+  "o_mode-05",
+  "o_mode-06",
+  "o_mode-08",
+  "o_mode-09",
+  "o_mode-10",
+  "o_mode-12",
+  "o_mode-13",
+  "o_mode-23",
+  "o_mode-25",
+  "o_mode-26",
+  "o_mode-31",
+  "o_mode-32",
+  "o_mode-34"
+ ]
+}
