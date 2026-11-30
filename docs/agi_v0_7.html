@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGI v0.7 Registration</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #fcfcfb; --card: #ffffff; --panel: #f3f2ec; --ink: #0b0b0b; --ink2: #52514e; --muted: #7a7972;
+    --line: #c3c2b7; --hair: #e1e0d9; --series: #2a78d6; --base: #a9a79c;
+    --good: #0ca30c; --good-ink: #006300; --crit: #d03b3b; --crit-ink: #a32222;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+      --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+      --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+    --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+    --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink);
+         font-family: "Noto Sans", "Liberation Sans", "DejaVu Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.5; }
+  main { max-width: 1160px; margin: 0 auto; padding: 36px 16px 48px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.2px; }
+  h2 { font-size: 21px; margin: 44px 0 6px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 6px 0 10px; max-width: 78ch; }
+  .lede { color: var(--ink2); font-size: 16px; }
+  .meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  code { font-family: "DejaVu Sans Mono", ui-monospace, monospace; font-size: 0.88em; background: var(--panel); padding: 1px 4px; border-radius: 3px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); }
+  .scroll { overflow-x: auto; }
+
+  /* verdict tiles */
+  .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 22px; }
+  .verdict { display: flex; gap: 12px; align-items: flex-start; border-width: 1.5px; }
+  .dot { flex: 0 0 28px; height: 28px; border-radius: 50%; color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .bad .dot { background: var(--crit); } .ok .dot { background: var(--good); }
+  .verdict.bad { border-color: var(--crit); background: color-mix(in srgb, var(--crit) 7%, var(--card)); }
+  .verdict.ok { border-color: var(--good); background: color-mix(in srgb, var(--good) 8%, var(--card)); }
+  .verdict .q { font-weight: 700; font-size: 16px; }
+  .verdict .a { margin-top: 2px; }
+  .verdict .a b.bad { color: var(--crit-ink); } .verdict .a b.ok { color: var(--good-ink); }
+  .verdict .s { color: var(--ink2); font-size: 13.5px; margin-top: 4px; }
+
+  /* concept figure */
+  figure { margin: 14px 0; }
+  figcaption { color: var(--ink2); font-size: 13px; margin-top: 6px; max-width: 78ch; }
+  svg text { font-family: inherit; fill: var(--ink); }
+  svg .t2 { fill: var(--ink2); }
+
+  /* D5 grid */
+  table { border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  th { font-size: 11.5px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+  .pill i { width: 18px; height: 18px; border-radius: 50%; color: #fff; font-style: normal; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; }
+  .pill.out i { background: var(--crit); } .pill.out { color: var(--crit-ink); }
+  .pill.in i { background: var(--good); } .pill.in { color: var(--good-ink); }
+
+  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 10px; }
+  .checks { list-style: none; margin: 8px 0 0; padding: 0; }
+  .checks li { display: grid; grid-template-columns: 1fr 74px 74px; gap: 6px; padding: 6px 0; border-bottom: 1px solid var(--hair); align-items: center; }
+  .checks li.head { font-size: 11px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .checks li.broken { background: color-mix(in srgb, var(--crit) 8%, transparent); margin: 0 -8px; padding: 6px 8px; border-radius: 4px; }
+  .opts { margin: 8px 0 0; padding: 0; list-style: none; }
+  .opts li { padding: 7px 0; border-bottom: 1px solid var(--hair); }
+  .opts b { display: block; }
+  .opts span { color: var(--ink2); font-size: 13.5px; }
+
+  /* timelines */
+  .tl { display: grid; gap: 3px; min-width: 980px; margin-top: 8px; font-size: 12px; }
+  .tl .rowlab { font-weight: 700; font-size: 12.5px; display: flex; align-items: center; padding-right: 8px; }
+  .tl .rowlab.sub { font-weight: 400; color: var(--ink2); }
+  .tl .q { text-align: center; font-weight: 700; padding: 3px 0; font-variant-numeric: tabular-nums; }
+  .tl .q small { display: block; font-weight: 400; color: var(--muted); }
+  .tl .zone { border-radius: 4px; padding: 3px 8px; font-weight: 700; font-size: 12px; color: #fff; }
+  .tl .zone.in { background: var(--good); } .tl .zone.lost { background: var(--crit); }
+  .tl .mv { background: var(--panel); border-radius: 4px; padding: 5px 6px; min-height: 40px; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.25; }
+  .tl .mv.quiet { color: var(--muted); background: transparent; border: 1px dashed var(--hair); }
+  .tl .mv.exit { outline: 2px solid var(--crit); outline-offset: -1px; background: color-mix(in srgb, var(--crit) 12%, var(--card)); font-weight: 700; }
+  .tl .mv.hostile { background: color-mix(in srgb, var(--crit) 14%, var(--card)); }
+  .tl .lv { border-radius: 4px; padding: 4px 4px; text-align: center; min-height: 26px; display: flex; align-items: center; justify-content: center; }
+  .tl .gap { height: 8px; }
+  .tl .end { background: var(--crit); color: #fff; font-weight: 700; border-radius: 4px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; }
+  .tl .colmark { border-left: 2px dashed var(--crit); }
+  .exitnote { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+  .exitnote .card { padding: 10px 14px; }
+
+  /* bars */
+  .bars { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 8px 12px; align-items: center; margin-top: 8px; max-width: 900px; }
+  .bars .lab { font-size: 13.5px; }
+  .bars .track { position: relative; height: 22px; }
+  .bars .bar { height: 14px; margin-top: 4px; border-radius: 0 4px 4px 0; background: var(--series); min-width: 2px; }
+  .bars .bar.base { background: var(--base); }
+  .bars .val { position: absolute; top: 1px; font-size: 13px; font-variant-numeric: tabular-nums; padding-left: 6px; }
+  .legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--ink2); margin-top: 6px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .twocol { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 22px; }
+  .onepage { background: #fcfcfb; border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+  .onepage img { width: 100%; display: block; border-radius: 4px; }
+  ul.plain { padding-left: 20px; max-width: 78ch; } ul.plain li { margin: 5px 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">wave_front · AGI model v0.7 · registration · 30 November 2026</div>
+  <h1>AGI v0.7: three levels that move gradually</h1>
+  <p class="lede">v0.6's replay claim (Z3) did not hold: under the effort rule the model's world moved faster than the real one did between January 2025 and November 2026. This version changes three rules, by the owner's ruling of 30 November, and registers four claims before any of its rules is written.</p>
+
+  <h2>1 · Why</h2>
+  <p>In v0.6 one play by the companies moves a state level by a whole level, and the plays that do so cost the companies nothing in the effort scores. An exploratory look at 3,000 sampled paths (<code>scripts/agi_v0_6_first_moves.py</code>; not a claim):</p>
+  <div class="scroll"><table><thead><tr><th>Level</th><th>What moved it</th><th>Played on</th><th>First moved, median</th></tr></thead><tbody>
+  <tr><td>AI autonomy: supervised to unsupervised</td><td>one "deploy agents"</td><td>29% of steps</td><td>step 2</td></tr>
+  <tr><td>Oversight: weak to none</td><td>one "race"</td><td>42% of steps</td><td>step 2</td></tr>
+  <tr><td>Computing power: c2 to c3; power supply: medium to low</td><td>one "scale"</td><td>9% of steps</td><td>step 5</td></tr>
+  <tr><td>Public opinion: mixed to favourable</td><td>one "lobby"</td><td>8% of steps</td><td>step 5</td></tr>
+  </tbody></table></div>
+  <p>In the world the companies raced, deployed, scaled and lobbied for 22 months and the readings kept all five levels.</p>
+
+  <h2>2 · The three rule changes</h2>
+  <div class="scroll"><table><thead><tr><th>Rule</th><th>v0.6</th><th>v0.7</th></tr></thead><tbody>
+  <tr><td>Autonomy follows reliance</td><td>every deployment of agents raises AI autonomy one level, up to unsupervised</td><td>a deployment raises it only once society's reliance on AI is medium or higher; before that it only starts the adoption wave. A government's grant of autonomy is unchanged</td></tr>
+  <tr><td>Racing erodes oversight slowly</td><td>every race lowers oversight one level</td><td>oversight falls one level after 4 quarters of racing (6 race steps, counted in total, not in a row). Releasing open weights is unchanged</td></tr>
+  <tr><td>Building from c2 to c3</td><td>2 quarters, as every step of the ladder</td><td>6 quarters (9 steps): c3 is "enough for the whole economy to run on agents". The higher steps keep 2 quarters</td></tr>
+  </tbody></table></div>
+  <p>The durations are the owner's (4 and 6 quarters; 6 and 8 were proposed). Both are assumed, without a source. Lobbying is left as it is (the owner). No effort score, factor or chance likelihood differs from v0.6.</p>
+
+  <h2>3 · Everything else</h2>
+  <p>The clock, the start state, the effort rule, the chance likelihoods, the priors and the readings flagged as ours are v0.6's (<code>docs/agi_v0_6.html</code>). The knob <code>gradual=False</code> gives v0.6 again.</p>
+
+  <h2>4 · The registered claims</h2>
+  <p>Registered on 30 November 2026 with their test bodies (<code>tests/agi_v0_7/scenarios/</code>), before any rule of v0.7 was written. Each is run once; a prediction that does not hold is reported as such and nothing is tuned.</p>
+  <div class="scroll"><table><thead><tr><th>Claim</th><th>From</th><th>Claim</th><th>Predicted</th></tr></thead><tbody>
+  <tr><td><b>R1</b></td><td>S0, 36 steps, v0.5's build</td><td>With every new rule off and v0.5's clock the quick numbers of v0.5 are unchanged. A wiring check.</td><td>An open-weight AI takeover in 12 steps under every goal; a silent takeover none, 11, none, 8, 10.</td></tr>
+  <tr><td><b>R2</b></td><td>S0, January 2025, the registered build</td><td>Today is reachable: a path of exactly 11 steps ends with the four moved levels and the other fifteen at their S0 levels.</td><td>Such a path exists under each of the five goals.</td></tr>
+  <tr><td><b>R3</b></td><td>S0, 10,000 sampled paths of 11 steps under each prior profile, factor 3</td><td>Z3 again: (a) each of the four moved levels has moved on at least 20% of paths; (b) none of the other fifteen on more than 80%.</td><td>(a) holds for reliance and the AGI expectation; the relation and suspicion stay between 17% and 24%, at the threshold. (b) holds for fourteen: AI autonomy falls to 60% to 79%, oversight to 40% to 65%, computing power to 35% to 60%, power supply under 80%. (b) fails for public opinion, about 82% as in Z3.</td></tr>
+  <tr><td><b>R4</b></td><td>S0, 10,000 sampled paths of 48 steps under each profile and each factor of 2, 3 and 4</td><td>The prediction mode on v0.7's rules. Reported: the likelihood of each ending by the end of 2028, 2030 and 2032.</td><td>Direction only: at factor 3 loss of control by 2032 is likelier under the pessimistic profile.</td></tr>
+  </tbody></table></div>
+
+  <h2>5 · Changelog</h2>
+  <ul class="plain">
+    <li>30 November 2026: R1 to R4 registered with test bodies after the owner's ruling, before any rule of v0.7 was written. No query of v0.7 had been run.</li>
+  </ul>
+</main>
+</body></html>
