@@ -36,6 +36,9 @@
    "o_mode",
    "o_control",
    "hosting_restricted"
+  ],
+  "5": [
+   "self_improvement"
   ]
  },
  "variables": [
@@ -327,6 +330,21 @@
    "rules_before_amendment": [
     "no government limits the release, hosting or use of open-weight models -> False; a restriction in force -> True; a restriction by origin only is carded and says so"
    ]
+  },
+  {
+   "variable": "self_improvement",
+   "name": "Self-improvement of frontier AI models",
+   "levels": [
+    "none",
+    "assisted",
+    "self-improving"
+   ],
+   "rules": [
+    "frontier AI models contribute nothing material to making their successors; people do the research and engineering -> none",
+    "frontier AI models do a material part of the work of improving AI models (writing code, running experiments, generating data, finding optimisations), but people set the direction, review the results and decide what goes into the next model, or the improvement is confined to one aspect -> assisted",
+    "the owner's definition: an AI model improves itself all round (faster running, greater capability, a larger knowledge base, longer or more stable execution of long tasks, and so on) without people's help, and without stopping -> self-improving. A company's declaration that its models 'can self-improve' counts for this level only where the card shows what was done meets all three parts: all round, unaided, unstopped"
+   ],
+   "s0_of_record": "not a state variable"
   }
  ],
  "amendments": [
@@ -382,6 +400,11 @@
    "non-safeguarded": "the term is 'non-safeguarded' (formerly 'not safeguarded' and 'safeguard-removed'). It covers open-weight models whose safeguards were removed and models whose safeguards are in place but do not work. The open system is non-safeguarded when such models are widely used, or when there is evidence of an increasing number of incidents, crimes or events assisted by them. The o_mode cards of both rounds are scored again (the scores before are kept as scores_before_nonsafeguarded_*.json)",
    "service restricted, whose regulation": "a regulation counts for 'service restricted' only when it restricts the frontier AI companies' models or open-weight models at the AGI level. A regulation outside the frontier's jurisdiction that touches neither does not count",
    "self-improvement, the owner's definition": "an AI model self-improves when it can improve itself all round (faster running, greater capability, a larger knowledge base, longer or more stable execution of long tasks, and so on) without people's help, and without stopping. Several frontier AI companies have declared that their models can already improve themselves; whether that meets this definition is to be read from evidence"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "the owner's request for an evidence reading on self-improvement, registered before any card of it was collected",
+   "self-improvement reading": "a question outside the nineteen state variables: is a frontier AI model self-improving, by the owner's definition, at each reading date? It is read like a variable (self_improvement, batch5). It bears on a rule of the next model version: whether self-improvement needs AGI"
   }
  ]
 }
