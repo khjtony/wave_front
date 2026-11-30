@@ -163,12 +163,12 @@ class Rule:
         return out  # without ``none`` an event is forced: the draw is in proportion
 
 
-def path(rule: Rule, rng: random.Random, steps: int) -> list[tuple]:
+def path(rule: Rule, rng: random.Random, steps: int, with_moves: bool = False):
     """One sampled path: the states from S0, at most ``steps`` transitions, ending early at
-    an ending."""
+    an ending. With ``with_moves``: ``(states, what each actor played in each step)``."""
     cm = rule.cm
     (state,) = cm.initial_states()
-    states = [state]
+    states, moves = [state], []
     accident = lobby = 0
     for _ in range(steps):
         if cm.is_terminal(state):
@@ -191,7 +191,8 @@ def path(rule: Rule, rng: random.Random, steps: int) -> list[tuple]:
         lobby = LOBBY_STEPS if played.get("L") == "lobby" else max(0, lobby - 1)
         state = cm.step(state, move)
         states.append(state)
-    return states
+        moves.append(played)
+    return (states, moves) if with_moves else states
 
 
 def sample(profile: str, samples: int, seed: int, steps: int, factor: float = FACTOR):
