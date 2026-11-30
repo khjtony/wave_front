@@ -68,7 +68,7 @@
     "c5"
    ],
    "rules": [
-    "capacity limits even training the next frontier model, and the companies cannot serve their present users -> c1 (proposed)",
+    "capacity limits even training the next frontier model, and the companies cannot serve their present users -> c1 (the owner accepted the wording, 2026-11-30)",
     "capacity is in great demand: the companies ration it between training and serving and say they are short, and wide deployment of agents is held back by it -> c2 (the owner; the level of November 2026)",
     "computing power enough for the whole economy to run on agents -> c3 (the owner)",
     "computing power to spare for an AGI to pursue its own goal, for example running a million embodied robots on projects of its own at the scale of the planet -> c4 (the owner)",
@@ -81,7 +81,7 @@
    "rules_by_count_withdrawn": [
     "computing capacity in operation at the frontier AI company with the most, in H100-equivalents: under 100 thousand -> c1; 100 thousand to 1 million -> c2; 1 to 10 million -> c3; 10 to 100 million -> c4; over 100 million -> c5. Capacity that is ordered, contracted, announced or under construction is not in operation"
    ],
-   "rules_note": "c2 to c5 are the owner's definitions; c1 is proposed"
+   "rules_note": "c1 to c5 are the owner's definitions"
   },
   {
    "variable": "energy_slack",
@@ -246,7 +246,7 @@
     "hostile"
    ],
    "rules": [
-    "no unsanctioned act by a system on real outside systems, and no standing measures of caution beyond ordinary product safety -> cooperative",
+    "the owner, 2026-11-30: people and the AI systems (the AGI, once there is one) work together to benefit both people and AI systems, in ethical ways -> cooperative",
     "the reference, November 2026: governments and companies have declared caution and act on it, agents have repeatedly taken unsanctioned actions on real outside systems, and no hostile act by an AI system is shown -> wary",
     "an AI system has acted to harm people or to resist its operators or governments, outside a test, and that is established -> hostile"
    ],
@@ -255,7 +255,10 @@
     "no such case -> a_control none; no hostile act by a deployed system -> trust cooperative",
     "evidence from test settings only -> unknown; credible evidence about a deployed system -> suspected"
    ],
-   "rules_note": "wary is the owner's reference; cooperative and hostile are worded around it and are the owner's to correct"
+   "rules_note": "wary is the owner's reference and cooperative the owner's wording; hostile is worded around them and is the owner's to correct",
+   "rules_before_owner_wording": [
+    "no unsanctioned act by a system on real outside systems, and no standing measures of caution beyond ordinary product safety -> cooperative"
+   ]
   },
   {
    "variable": "belief_H",
@@ -410,6 +413,12 @@
    "date": "2026-11-29",
    "by": "the owner's ruling, after the self-improvement reading was scored",
    "self-improvement delay": "the reading is 'assisted' at both dates (January 2025: 30.0 in standing evidence; November 2026: 78.0; nothing standing for 'none' or 'self-improving'). In the next model version self-improvement still needs AGI and takes 3 quarters at computing power c2 (the owner accepted the proposal)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "the owner's rulings",
+   "wordings": "c1 accepted as worded. Cooperative: human beings and the AGI are working together to make benefits to human beings and AGIs in ethical ways. Before an AGI exists it is read of the frontier AI systems of the day, so that the level has a meaning at January 2025 (this reading is ours, for the owner to correct). The trust cards are not scored again: the owner set S0's level by reference on 2026-11-29",
+   "self-improvement delay at c3": "3 quarters, as at c2; 2 quarters at c4 and above"
   }
  ]
 }
