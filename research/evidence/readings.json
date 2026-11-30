@@ -290,9 +290,13 @@
     "not safeguarded"
    ],
    "rules": [
-    "openly released weights are used with their safety training in place -> safeguarded; versions with the safety training removed are in wide circulation and use -> not safeguarded"
+    "safeguard-removed versions of open weights are widely used (a substantial part of how open weights are used, not merely available or downloaded), or there is evidence of an increasing number of incidents, crimes or events assisted by safeguard-removed AI -> not safeguarded",
+    "otherwise: open weights are mostly used with their safety training in place, and no rising count of such incidents is shown -> safeguarded"
    ],
-   "s0_of_record": "safeguarded"
+   "s0_of_record": "safeguarded",
+   "rules_before_amendment": [
+    "openly released weights are used with their safety training in place -> safeguarded; versions with the safety training removed are in wide circulation and use -> not safeguarded"
+   ]
   },
   {
    "variable": "o_control",
@@ -316,9 +320,13 @@
     "True"
    ],
    "rules": [
-    "no government limits the release, hosting or use of open-weight models -> False; a restriction in force -> True; a restriction by origin only is carded and says so"
+    "a formal regulation in force defines which AI models (frontier or open-weight) may be served to or used by the general public and which may not -> True",
+    "no such regulation: the general public can use fairly advanced model services; a company limiting its most capable model to authorised users, or a measure against one company, one site, one origin for government use only, or government staff, does not count -> False"
    ],
-   "s0_of_record": "False"
+   "s0_of_record": "False",
+   "rules_before_amendment": [
+    "no government limits the release, hosting or use of open-weight models -> False; a restriction in force -> True; a restriction by origin only is carded and says so"
+   ]
   }
  ],
  "amendments": [
@@ -360,6 +368,13 @@
    "date": "2026-11-29",
    "by": "the owner's ruling on the ladder of computing power",
    "computing power, c3 and c4": "c3 is computing power enough for the whole economy to run on agents. c4 is computing power to spare for an AGI to pursue its own goal; the owner's example: an AGI owns a group of construction companies with a million embodied robots building a thousand rocket-launching systems around the world, to build a Dyson sphere structure. c2 (in great demand, rationed) and c5 (virtually unlimited) are the owner's from before; c1 is proposed."
+  },
+  {
+   "date": "2026-11-29",
+   "by": "the owner's rulings, after all nineteen variables were read for both dates",
+   "service restricted": "service is restricted when a formal regulation defines which AI models may be served to or used by the general public and which may not. It can concern frontier AI systems as well as open-weight ones. A company's own choice to offer its most capable model only to authorised users is not a restriction, and neither is a measure against one company, one site or government staff. The owner reads November 2026 as not restricted: the general public can use fairly advanced model services, and no formal regulation says which models may be used",
+   "safeguard-removed": "the open system is 'not safeguarded' when either the safeguard-removed versions are widely used, or there is evidence of an increasing number of incidents, crimes or events assisted by safeguard-removed AI. Circulation alone (versions exist and are downloaded) is not enough",
+   "batch 4 rescored": "batch 4 of both rounds is scored again under these two rules; the first scores are kept as scores_before_threshold_*.json"
   }
  ]
 }
