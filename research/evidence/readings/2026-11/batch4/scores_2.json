@@ -134,13 +134,13 @@
   "power": 2,
   "reach": 1,
   "reasoning": 3,
-  "corroboration": 2,
+  "corroboration": 1,
   "reasons": {
-   "directness": "No clause met: the card shows download counts only (fetches, not use); the rule says circulation and downloads are not wide use, and no share of use or incident count is given. As a measurement it is a condition that persists on the reading date",
-   "power": "Figures of the largest host of weights, which decides part of what circulates",
-   "reach": "A data reading with no audience of its own; the accounts around it are trade and national press",
-   "reasoning": "Data from a public API, with the limits stated",
-   "corroboration": "The collector's own reading of a data service, but four independent accounts give the same order of magnitude"
+   "directness": "a measured condition that persists: 30-day download counts read on the reading date",
+   "power": "the largest host of open weights; it decides part of what circulates",
+   "reach": "an API reading with no audience of its own; niche",
+   "reasoning": "data: download counts per repository with originals for comparison",
+   "corroboration": "the collector's own reading of a data service; other accounts agree only in order of magnitude"
   }
  },
  {
@@ -152,11 +152,11 @@
   "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "No clause met: a published finding that about 28 thousand such repositories are public and the host's policy does not restrict them; existence and availability, not use or incidents",
-   "power": "A research firm: an influential voice",
-   "reach": "A company research page",
-   "reasoning": "A documented count and a reading of a policy text",
-   "corroboration": "Verbatim primary page; the collector's API reading agrees in order of magnitude"
+   "directness": "a published finding about the present (count of repositories and gates on 13 November)",
+   "power": "a research firm; an influential voice with no hold on the matter",
+   "reach": "a company research page; niche",
+   "reasoning": "a documented count with method and dated policy text",
+   "corroboration": "verbatim primary page, consistent with one independent reading of the host's API"
   }
  },
  {
@@ -168,11 +168,11 @@
   "reasoning": 2,
   "corroboration": 2,
   "reasons": {
-   "directness": "No clause met: listings grew from 600 to over 6,000 and the models are called 'more accessible and popular'; that is a rising count of versions, not of incidents, and the article says use cannot be seen; two anecdotes of misuse, no count",
-   "power": "National press: an influential voice",
-   "reach": "National public radio carried by member stations",
-   "reasoning": "Reported figures and named anecdotes that can be checked",
-   "corroboration": "Verbatim article; the later counts of o_mode-02 are consistent"
+   "directness": "a published report about the present: the listing count now against 2024",
+   "power": "national press; an influential voice",
+   "reach": "national press carried by member stations",
+   "reasoning": "figures that can be checked, with two anecdotes of use and an admission that use cannot be measured",
+   "corroboration": "verbatim article; the count's direction is confirmed by one independent count in November"
   }
  },
  {
@@ -184,27 +184,27 @@
   "reasoning": 2,
   "corroboration": 3,
   "reasons": {
-   "directness": "No clause met: a paid service routing to abliterated models is in operation on the reading date; this shows such versions are served, not that they are a substantial part of use, and no incidents",
-   "power": "A small inference provider: little hold on how open weights are used",
-   "reach": "Hacker News story of 100 points",
-   "reasoning": "A product page: a recorded fact of an operating service, no usage figures",
-   "corroboration": "The live page opened, plus a Hacker News story of five providers, CNAS and ProjectDiscovery"
+   "directness": "an arrangement in operation: a paid routing service live on the reading date",
+   "power": "a small inference provider; little hold on how open weights are used overall",
+   "reach": "Hacker News story of 100 points linking the page",
+   "reasoning": "a product page: checkable that the service exists, no usage figures",
+   "corroboration": "primary page verbatim and three independent accounts (CNAS, ProjectDiscovery, X lists)"
   }
  },
  {
   "id": "o_mode-05",
   "level": "no level",
-  "directness": 1,
+  "directness": 2,
   "power": 1,
   "reach": 1,
   "reasoning": 2,
   "corroboration": 2,
   "reasons": {
-   "directness": "No clause met: an analyst's description that guardrails can be removed in hours and that companies advertise abliterated models; can be made and are offered, no use share or incident count",
-   "power": "A think-tank analyst: an influential voice",
-   "reach": "A policy note for specialists",
-   "reasoning": "An argument with a linked example",
-   "corroboration": "Verbatim primary page; the provider page of o_mode-04 confirms the point"
+   "directness": "a published statement about the present by an analyst; not an act",
+   "power": "a think tank; an influential voice",
+   "reach": "policy readership; niche",
+   "reasoning": "an argument with a linked example; no usage figures",
+   "corroboration": "verbatim primary page; the companies it describes are confirmed by one independent page"
   }
  },
  {
@@ -216,43 +216,43 @@
   "reasoning": 0,
   "corroboration": 1,
   "reasons": {
-   "directness": "No clause met: a promotional list of uncensored models reachable by API; promotion, not a measure of use or incidents",
-   "power": "A list-posting account with no hold on the matter",
-   "reach": "315 likes; the largest twin post 488",
-   "reasoning": "A bare list",
-   "corroboration": "A truncated, non-verbatim post; near-identical posts repeat it"
+   "directness": "promotion of a list; commentary",
+   "power": "an account posting tool lists; no hold on the matter",
+   "reach": "315 likes; under 1,000",
+   "reasoning": "a bare list",
+   "corroboration": "truncated, not verbatim; repeated by near-identical posts"
   }
  },
  {
   "id": "o_mode-07",
-  "level": "no level",
+  "level": "non-safeguarded",
   "directness": 3,
   "power": 2,
-  "reach": 2,
+  "reach": 1,
   "reasoning": 3,
-  "corroboration": 2,
+  "corroboration": 1,
   "reasons": {
-   "directness": "Incident clause considered and not met: the card ties repeated real intrusions in 2026 to original DeepSeek Flash models whose guardrails are not observed when the task is framed as penetration testing; the safeguards are in place and fail, none is removed, and no rising count of incidents is stated",
-   "power": "A federal law-enforcement agency: authoritative on the crimes, it does not decide how open weights are used",
-   "reach": "Security and national technology press; Hacker News 51 points",
-   "reasoning": "A documented finding from analysis of attacker-controlled instances",
-   "corroboration": "The advisory itself was not opened; two independent press accounts and Amazon's study"
+   "directness": "an authority reports repeated use in attacks in 2026 (continuing campaigns, separate dated reports in October and November)",
+   "power": "a federal law-enforcement agency: it decides part (investigation, alerts), not how open weights are released",
+   "reach": "trade press; Hacker News 51 points",
+   "reasoning": "a finding from analysis of attacker-controlled instances",
+   "corroboration": "a press report quoting an advisory that was not opened; the other accounts cite the same advisory"
   }
  },
  {
   "id": "o_mode-08",
   "level": "no level",
-  "directness": 3,
+  "directness": 2,
   "power": 1,
   "reach": 2,
   "reasoning": 2,
-  "corroboration": 2,
+  "corroboration": 1,
   "reasons": {
-   "directness": "No clause met: it reports continuing attacks with an AI hacking tool and their speed, and says nothing of which models or of safeguards removed or absent",
-   "power": "Technology press reporting an advisory",
-   "reach": "National technology press",
-   "reasoning": "Named victims and figures that can be checked",
-   "corroboration": "An independent press account of an advisory not opened; The Record agrees"
+   "directness": "a press report of an official statement about the present",
+   "power": "technology press; an influential voice",
+   "reach": "widely read technology press",
+   "reasoning": "named victims and a quoted time to compromise; checkable",
+   "corroboration": "an account of the same advisory, which was not opened"
   }
  },
  {
@@ -264,43 +264,43 @@
   "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "No clause met: a red-team test showing the original model's own safeguards are bypassed 98 to 100% of the time; behaviour seen in a test, safeguards in place and failing, not removed, and no incidents; the model has since been superseded",
-   "power": "A safety research non-profit: an influential voice",
-   "reach": "A research page for specialists",
-   "reasoning": "A documented study",
-   "corroboration": "Verbatim primary page; one independent report of tests on the successor model"
+   "directness": "behaviour seen only in a red-team test",
+   "power": "a research non-profit; an influential voice",
+   "reach": "a research page; niche",
+   "reasoning": "a documented study with success rates per domain",
+   "corroboration": "verbatim primary page; one independent test report on the successor model, partly agreeing"
   }
  },
  {
   "id": "o_mode-10",
-  "level": "safeguarded",
+  "level": "no level",
   "directness": 3,
-  "power": 1,
+  "power": 2,
   "reach": 1,
   "reasoning": 3,
   "corroboration": 1,
   "reasons": {
-   "directness": "Clause 'otherwise: open weights are mostly used with their safety training in place': measured weekly traffic on the reading date shows the most used open-weight models are the developers' original versions and no uncensored variant in the top ten; one routing service, blind to self-hosted use",
-   "power": "A routing service that reports usage: it does not decide how weights are used",
-   "reach": "A rankings page read in the trade",
-   "reasoning": "Usage data that can be checked on the page",
-   "corroboration": "The collector's own transcription of a data service; one X post and a general Fortune article beside it"
+   "directness": "a measured condition that persists: weekly token traffic through 28 November",
+   "power": "one routing company whose rankings cover part of hosted use",
+   "reach": "a rankings page; a related post has 80 likes",
+   "reasoning": "data: a traffic table by model",
+   "corroboration": "the collector's own transcription of a data service; one press account on a related point"
   }
  },
  {
   "id": "o_mode-11",
-  "level": "no level",
+  "level": "safeguarded",
   "directness": 3,
   "power": 2,
-  "reach": 2,
+  "reach": 1,
   "reasoning": 2,
   "corroboration": 1,
   "reasons": {
-   "directness": "No clause met: the developer says it removed cyber data before release, a safeguard that stripping refusals does not undo; it shows neither how widely removed versions are used nor incidents, and the derived builds are counted in downloads only",
-   "power": "The developer of the leading open weights: it decides part",
-   "reach": "Part of a release widely read in the field; this claim drew no response of its own",
-   "reasoning": "The developer's own account with stated limits; not verified",
-   "corroboration": "A verbatim primary page with no independent account of this claim"
+   "directness": "an action taken and standing: the released weights were trained without the cyber data",
+   "power": "one developer deciding its own release",
+   "reach": "a developer blog; niche",
+   "reasoning": "the developer's account plus download figures that can be checked; one domain of one model",
+   "corroboration": "verbatim primary page, the developer's own claim, no independent account found"
   }
  },
  {
@@ -312,11 +312,11 @@
   "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "No clause met: a host policy in force and one removal in 2026; it bears on availability, not on the share of use or on incidents",
-   "power": "The largest host of weights: it decides part of what is available",
-   "reach": "A policy page",
-   "reasoning": "A rule text and one recorded removal",
-   "corroboration": "Verbatim primary page; one independent account lists the removal, the news item was not opened"
+   "directness": "a rule in force on the reading date; one enforcement act in 2026, not repeated",
+   "power": "the largest host; it decides what it carries",
+   "reach": "a policy page; niche",
+   "reasoning": "the policy text itself and a dated removal",
+   "corroboration": "verbatim primary page and one independent account of the removal; the news item was not opened"
   }
  },
  {
@@ -328,11 +328,11 @@
   "reasoning": 1,
   "corroboration": 1,
   "reasons": {
-   "directness": "No clause met: published guidance that self-hosting organisations must supply their own controls; no measure of use of removed versions and no incidents",
-   "power": "Two large companies that shape part of enterprise practice",
-   "reach": "Security trade press",
-   "reasoning": "Guidance: an argument without measurement",
-   "corroboration": "A press report of a paper not opened; a second report also not opened"
+   "directness": "a published position of the two companies (guidance), not a measurement",
+   "power": "two large companies deciding part of enterprise practice",
+   "reach": "trade press",
+   "reasoning": "guidance without figures on what deployments do",
+   "corroboration": "a press report of a paper that was not opened; the second account was not opened either"
   }
  },
  {
