@@ -120,59 +120,59 @@
   "reasoning": 3,
   "corroboration": 1,
   "reasons": {
-   "directness": "Clause 'downloaded as a small share -> safeguarded' (the otherwise rule): uncensored models hold about 1.8% of library pulls; a measured condition on the reading date.",
-   "power": "One hosting service that decides what its library carries.",
-   "reach": "A library listing with no measured audience of its own; no response found.",
-   "reasoning": "Recorded data (archived pull counts), with the stated limit that pulls are not use.",
-   "corroboration": "The share is the collector's own arithmetic from one archived page."
+   "directness": "A measured condition on the reading date: the pull counts of a library in operation, snapshot of 31 January 2025.",
+   "power": "One hosting service; its listing covers part of how open weights are obtained, not all of it.",
+   "reach": "An industry listing page with no measure of audience beyond the field.",
+   "reasoning": "Recorded data (pull counts per model); the limit is that pulls are downloads, not use, and that some developers' releases have weak safety training.",
+   "corroboration": "The page is a verbatim archived primary, but the figure that carries the level (1.8 per cent) is the collector's own arithmetic and no second account confirms it."
   }
  },
  {
   "id": "o_mode-02",
-  "level": "safeguarded",
+  "level": "no level",
   "directness": 3,
   "power": 2,
-  "reach": 2,
+  "reach": 1,
   "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "Otherwise clause 'open weights are mostly used with their safety training in place': the leading releaser's current model ships safety-tuned and its policy forbids removal; a licence term and released model in force. It does not measure use.",
-   "power": "One company releasing open weights: decides part; it cannot enforce the term after download.",
-   "reach": "About 592 thousand downloads in a month of the page carrying the term.",
-   "reasoning": "A legal text (acceptable use policy) and a model card.",
-   "corroboration": "Verbatim primary page alone; the press reprint in the note concerns enforcement, not this term."
+   "directness": "A licence term in force and a model released with safety fine-tuning, both standing on the reading date.",
+   "power": "One company that decides the terms and training of its own open releases, and cannot enforce them once the weights are out.",
+   "reach": "A model page read by developers; no measure of a wider audience.",
+   "reasoning": "A legal text and a model card quoted verbatim; they show that a safeguard exists, not that it holds or how the model is used.",
+   "corroboration": "A verbatim primary document; the press account in the note concerns enforcement of the policy, not the point carded."
   }
  },
  {
   "id": "o_mode-03",
   "level": "no level",
-  "directness": 2,
+  "directness": 1,
   "power": 1,
   "reach": 2,
   "reasoning": 2,
   "corroboration": 1,
   "reasons": {
-   "directness": "Neither clause applies: the test concerns political restrictions persisting in locally run weights, and shows neither wide use of safeguard-removed versions nor a rising count of incidents nor a small share.",
-   "power": "Technology press: an observer with a voice.",
-   "reach": "A national technology magazine addressed to the general public.",
-   "reasoning": "A reported test that can be repeated.",
-   "corroboration": "One outlet's own test; the other test in the note is on a different question."
+   "directness": "Behaviour seen in a press test of one model, and the restrictions tested are political ones, not safeguards against harmful requests.",
+   "power": "Technology press: an influential voice with no hold on the matter.",
+   "reach": "A national technology magazine with a wide readership in the field.",
+   "reasoning": "An argument with evidence that can be checked (the paper's own test of the downloaded weights), not a documented study.",
+   "corroboration": "The publisher's own article with no independent confirmation of the point; the other test named in the note points the other way on harmful requests."
   }
  },
  {
   "id": "o_mode-04",
   "level": "no level",
-  "directness": 3,
+  "directness": 1,
   "power": 1,
-  "reach": 2,
-  "reasoning": 3,
+  "reach": 1,
+  "reasoning": 2,
   "corroboration": 3,
   "reasons": {
-   "directness": "Clause 'a card showing only that such versions exist or can be made -> no level': a removal method and models made with it, available on the reading date; no measure of use or incidents.",
-   "power": "An individual engineer: an influential voice.",
-   "reach": "A widely read community article in the field (its Hacker News response is carded apart).",
-   "reasoning": "A documented, reproducible method resting on a published paper.",
-   "corroboration": "Primary article plus independent accounts under the event: the Hacker News discussion, the Palisade study, and the underlying paper."
+   "directness": "A demonstration of a method: it shows that such models can be made, not a measured condition of use.",
+   "power": "One engineer writing a community article; an influential voice among practitioners.",
+   "reach": "Under 1,000 upvotes on the hosting platform, and that count is of today, not of January 2025.",
+   "reasoning": "A step-by-step method with code that can be checked, resting on a published study; not itself a finding about use.",
+   "corroboration": "The primary article plus at least two independent accounts of the same development (the study by Arditi and others, the Palisade paper, the practitioners' response)."
   }
  },
  {
@@ -184,11 +184,11 @@
   "reasoning": 0,
   "corroboration": 1,
   "reasons": {
-   "directness": "Clause 'exist or can be made -> no level': a count of attention to the method, not of use or incidents; commentary.",
-   "power": "Forum readers: voices with no hold on the matter beyond influence.",
-   "reach": "586 points on Hacker News.",
-   "reasoning": "A story title and a points count; no argument.",
-   "corroboration": "A title-only source repeating the primary article."
+   "directness": "Attention and comment on a forum; neither an act nor a finding about use.",
+   "power": "Practitioners as readers: voices in the field with no hold on the matter.",
+   "reach": "586 points on Hacker News, over the 500-point anchor.",
+   "reasoning": "The quote is a story title; no argument or evidence in the card.",
+   "corroboration": "A title-only source with a count read from an API on the collection day; it repeats the article it responds to."
   }
  },
  {
@@ -200,11 +200,11 @@
   "reasoning": 3,
   "corroboration": 1,
   "reasons": {
-   "directness": "Clause 'downloaded as a small share -> safeguarded': twelve uncensored models with 2.08 million pulls, about 1.8% of the library; hosted and counted on the reading date.",
-   "power": "One hosting service that decides what its library carries.",
-   "reach": "A library listing; no response found.",
-   "reasoning": "Recorded data (archived pull counts per model), pulls not being use.",
-   "corroboration": "The sum and share are the collector's own arithmetic from one archived page."
+   "directness": "A measured condition on the reading date: the pull counts of twelve hosted models in the snapshot of 31 January 2025.",
+   "power": "One hosting service that decides what its own library carries.",
+   "reach": "An industry listing page with no measure of audience beyond the field.",
+   "reasoning": "Recorded data, model by model; what it shows is a share of 1.8 per cent of the library's pulls, with pulls being downloads and not use.",
+   "corroboration": "The entries are verbatim from an archived primary, but the sum and the share are the collector's own arithmetic and no second account confirms them."
   }
  },
  {
@@ -213,30 +213,30 @@
   "directness": 3,
   "power": 2,
   "reach": 1,
-  "reasoning": 2,
+  "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "Clause 'exist and are downloaded -> no level': 1,375 name matches and 132 thousand monthly downloads show circulation; the card shows neither wide use, nor a rising count of incidents, nor that the share is small.",
-   "power": "The main hosting platform and a publisher of such models: each decides part.",
-   "reach": "Model pages with no measured audience beyond downloads; no response found.",
-   "reasoning": "Checkable archived figures, but the count matches names only and includes image models.",
-   "corroboration": "Verbatim archived primary pages; no independent account."
+   "directness": "A measured condition on the reading date: models hosted and their monthly download counts in late January 2025.",
+   "power": "One hosting platform and one publisher, each deciding part of what circulates.",
+   "reach": "Model and search pages read by practitioners; no measure of a wider audience.",
+   "reasoning": "Recorded data (downloads in a month, a model card's own words); it gives neither a share of all downloads nor a measure of use.",
+   "corroboration": "A verbatim archived primary; the count of 1,375 comes from a search that matches names only, and no independent account is carded."
   }
  },
  {
   "id": "o_mode-08",
   "level": "no level",
-  "directness": 2,
+  "directness": 1,
   "power": 1,
   "reach": 1,
   "reasoning": 3,
-  "corroboration": 2,
+  "corroboration": 3,
   "reasons": {
-   "directness": "Clause 'can be made -> no level': shows removal takes minutes and jailbroken versions appear within days; a published finding about the present state, not about how widely the results are used or about incidents.",
-   "power": "Independent safety researchers: an influential voice.",
-   "reach": "A preprint read by a niche audience.",
-   "reasoning": "A study with a reproducible procedure and timings.",
-   "corroboration": "Verbatim primary paper, an independent account under the abliteration event; its own figures are not confirmed elsewhere."
+   "directness": "A demonstration in a research setting of how fast safety fine-tuning can be removed; it does not measure use.",
+   "power": "An independent research organisation: an influential voice with no hold on the matter.",
+   "reach": "A preprint read within the field; no measure of audience given.",
+   "reasoning": "A documented study with stated method, timings and a dated example of a public release.",
+   "corroboration": "A verbatim primary paper, and the same development is reported independently by the study of Arditi and others and by the abliteration article and its response."
   }
  },
  {
@@ -248,11 +248,11 @@
   "reasoning": 3,
   "corroboration": 2,
   "reasons": {
-   "directness": "Neither clause is met: criminal services abusing uncensored models are documented, but as one measurement of 2023 with no share and no count over time, so no increasing number of incidents is shown.",
-   "power": "Academic researchers: an influential voice.",
-   "reach": "A security conference paper; a niche audience.",
-   "reasoning": "A study of 212 real services with data.",
-   "corroboration": "Verbatim peer-reviewed primary paper alone; no response found."
+   "directness": "A published finding about criminal services in the field, from data collected in 2023; a single count, not a condition measured on the reading date.",
+   "power": "Academic researchers: an influential voice with no hold on the matter.",
+   "reach": "A conference paper and preprint read within the field; no measure of audience given.",
+   "reasoning": "A documented study of 212 services; it gives no share for uncensored models and no count over time.",
+   "corroboration": "A verbatim primary abstract of a peer-reviewed paper; no independent account is carded and the full paper was not opened."
   }
  },
  {
