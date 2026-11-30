@@ -162,16 +162,41 @@
   <h2>5 · Carried over unchanged</h2>
   <p>The actors, the five AI goals, the endings, the two prior profiles (<code>research/priors.json</code>) and the design of the prediction mode are those of v0.5 (<code>docs/agi_v0_5.html</code>, sections 4 to 6).</p>
 
+  <h2>5a · The effort rule (adopted 30 November 2026)</h2>
+  <p>Each step, each actor picks among its available actions; every extra point of effort makes an action 3 times less likely. The factor 3 is the one number fitted from the replay.</p>
+  <ul class="plain">
+    <li><b>Base scores:</b> the scores of record of 13 November 2026 (<code>docs/agi_effort.md</code>, <code>tests/agi/effort.py</code>), per two-month step. The AI's per-goal scores in that file are adopted as drafted.</li>
+    <li><b>State adjustments</b>, one point each, on governments' restraint actions; the adjusted effort stays between 0 and 4. They replace the alarm discount of the scores of record, so alarm is not counted twice; doing nothing under alarm still costs 2.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Force</th><th>Applies when</th><th>Effect</th></tr></thead><tbody>
+  <tr><td>Public alarm</td><td>public opinion is backlash, or government suspicion is suspected or higher</td><td>1 point cheaper</td></tr>
+  <tr><td>Leaders expect AGI soon</td><td>governments' AGI expectation is near</td><td>1 point cheaper</td></tr>
+  <tr><td>Visible accident</td><td>for 6 steps after an accident</td><td>1 point cheaper</td></tr>
+  <tr><td>Society's reliance on AI</td><td>reliance is high or above</td><td>1 point dearer</td></tr>
+  <tr><td>Rivalry between states</td><td>coordination is race, for restraint by one state alone</td><td>1 point dearer</td></tr>
+  <tr><td>Company lobbying</td><td>for 3 steps after a lobby action</td><td>1 point dearer</td></tr>
+  </tbody></table></div>
+  <p>"Industry asking for limits itself" is left out: it needs a new state variable.</p>
+  <p><b>Replay thresholds (adopted):</b> each of today's four moved levels has at least a 20% chance of having moved by step 11, and none of the fifteen unmoved levels more than an 80% chance.</p>
+
+  <h2>5b · Two gaps found by reading v0.5's rules (30 November, no query run)</h2>
+  <ul class="plain">
+    <li><b>Today cannot be reached as the rules stand.</b> In v0.5 the human-AI relation and government suspicion move only through acts of a system that is already an AGI (an open acquisition, a defection, a failed shutdown, a detected hidden act) or an open system that holds control. With both systems below AGI, as today, "wary" and "suspected" have no rule that produces them. The readings moved them on incidents of agents below AGI acting without sanction on real systems.</li>
+    <li><b>Numbers the effort rule still lacks.</b> The scores of record cover v0's actions. Not scored: restricting service, the two reclaim actions, the AI's expansion and compute building, the expansionist goal, and the open system's actions. Chance events have no likelihood per step at all.</li>
+  </ul>
+
   <h2>6 · Needed before registration</h2>
   <ul class="plain">
     <li><b>From the owner:</b> the wording of "hostile" (now: an AI system has acted to harm people or to resist its operators or governments, outside a test, and that is established).</li>
-    <li><b>The effort rule's numbers</b> (v0.5, section 6 is a draft without numbers), and the entry in the conventions for a likelihood as a deliverable.</li>
+    <li><b>From the owner:</b> a rule for incidents below AGI (5b); the missing scores and the chance events' likelihoods (5b).</li>
+    <li>The entry in the conventions for a likelihood as a deliverable.</li>
     <li><b>The claims</b>, with predictions: the replay claims of section 4, the wiring check against v0.5, and the prediction-mode claims.</li>
     <li><b>Size.</b> 48 steps against 36 lengthens every search; the two-AI guarantee zones already do not fit in memory in v0.4.</li>
   </ul>
 
   <h2>7 · Changelog</h2>
   <ul class="plain">
+    <li>30 November 2026: the owner adopted the effort rule's numbers, the AI's per-goal scores and the replay thresholds (5a). Two gaps found by reading v0.5's rules (5b).</li>
     <li>30 November 2026: the owner accepted the wording of c1 and the 3-quarter self-improvement delay at c3, and worded "cooperative".</li>
     <li>29 November 2026: drafted from the owner's rulings. The owner accepted a 3-quarter self-improvement delay at c2. Nothing registered, no rule written, no query run.</li>
   </ul>
