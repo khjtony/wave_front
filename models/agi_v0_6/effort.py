@@ -95,6 +95,8 @@ def compiled(objective: str) -> CompiledModel:
 class Rule:
     """The weights of one compiled model under one prior profile and factor."""
 
+    l_scores = L_SCORES  # a later version adds its own actions
+
     def __init__(self, cm: CompiledModel, objective: str, profile: str, factor: float) -> None:
         self.cm, self.factor = cm, factor
         self.fn: dict[int, Callable] = {}
@@ -132,7 +134,7 @@ class Rule:
                 e = min(4, max(0, e))
             return e
         if actor == "L":
-            return self._score(L_SCORES.get(name, CLOSED), state)
+            return self._score(self.l_scores.get(name, CLOSED), state)
         if actor == "A":
             return self._score(self.a_scores.get(name, CLOSED), state)
         if name == "stand_by":  # the open system
@@ -195,34 +197,34 @@ def path(rule: Rule, rng: random.Random, steps: int, with_moves: bool = False):
     return (states, moves) if with_moves else states
 
 
-def sample(profile: str, samples: int, seed: int, steps: int, factor: float = FACTOR):
+def sample(profile, samples, seed, steps, factor=FACTOR, compiled=compiled, rule=Rule):
     """``(rule, states)`` of ``samples`` paths; the frontier goal is drawn from the profile's
     frontier prior. The same seed gives both profiles the same random draws."""
     p = priors()
     goals, weights = p["goals"], p["profiles"][profile]["frontier"]
     rng = random.Random(seed)
-    rules = {g: Rule(compiled(g), g, profile, factor) for g in goals}
+    rules = {g: rule(compiled(g), g, profile, factor) for g in goals}
     for _ in range(samples):
-        rule = rules[rng.choices(goals, weights)[0]]
-        yield rule, path(rule, rng, steps)
+        one = rules[rng.choices(goals, weights)[0]]
+        yield one, path(one, rng, steps)
 
 
-def replay(profile: str, samples: int, seed: int, steps: int, factor: float = FACTOR) -> dict:
+def replay(profile, samples, seed, steps, factor=FACTOR, **version) -> dict:
     """For each of the nineteen state variables: the share of sampled paths on which the variable
     is not at its start level after ``steps`` steps (or at the ending, if one came first)."""
     moved = dict.fromkeys(STATE, 0)
-    for rule, states in sample(profile, samples, seed, steps, factor):
+    for rule, states in sample(profile, samples, seed, steps, factor, **version):
         first, last = rule.cm.state_dict(states[0]), rule.cm.state_dict(states[-1])
         for name in STATE:
             moved[name] += str(last[name]) != str(first[name])
     return {name: n / samples for name, n in moved.items()}
 
 
-def endings(profile: str, samples: int, seed: int, factor: float = FACTOR, at=(24, 36, 48)) -> dict:
+def endings(profile, samples, seed, factor=FACTOR, at=(24, 36, 48), **version) -> dict:
     """For each ending: the share of sampled paths that have ended in it by each step of
     ``at``. ``none`` is the share with no ending by then."""
     counts: dict[str, list[int]] = {}
-    for rule, states in sample(profile, samples, seed, max(at), factor):
+    for rule, states in sample(profile, samples, seed, max(at), factor, **version):
         cm = rule.cm
         name = cm.ending_of(states[-1]) if cm.is_terminal(states[-1]) else None
         reached = len(states) - 1
