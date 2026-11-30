@@ -9,7 +9,7 @@ What v0.6 adds, each behind a knob so that v0.5 can be built again (claim Z1):
   available from c2 at both steps, in 3 quarters at c2 and c3 (``A.self_improve_slow``)
   and 2 quarters from c4 (``A.self_improve``). The owner, 29 and 30 November 2026.
 - ``incident``: the chance event ``agent_incident``, agents below AGI acting without
-  sanction on real systems: from ``dependence >= med`` it moves ``trust`` from cooperative
+  sanction on real systems: below AGI and from ``dependence >= med`` it moves ``trust`` from cooperative
   to wary and ``a_known`` from unknown to suspected, never further.
 
 The effort rule and the chance likelihoods are in ``models/agi_v0_6/effort.py``. With the
@@ -1090,6 +1090,10 @@ def build(
             "agent_incident",
             {
                 "exposure": ge("dependence", "med"),
+                # Below AGI only (30 November 2026, after the first run of Z3 and Z4 stopped
+                # on a conflict): from AGI on the system's own acts set ``trust`` and
+                # ``a_known``, and two actors may not set one variable in a step.
+                "below": eq("cap", "sub_agi"),
                 "room": eq("trust", "cooperative") | eq("a_known", "unknown"),
             },
             [

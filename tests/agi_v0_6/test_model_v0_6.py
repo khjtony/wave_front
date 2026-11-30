@@ -56,6 +56,7 @@ def test_a_breakthrough_is_available_at_c2_and_an_incident_from_medium_reliance(
     after = cm.state_dict(cm.step(reliant, move))
     assert str(after["trust"]) == "wary" and str(after["a_known"]) == "suspected"
     assert "breakthrough" not in offered(fixed("aligned", V05), s0, "Nature")
+    assert "agent_incident" not in offered(cm, at(cm, dependence="med", cap="agi"), "Nature")
 
 
 def test_self_improvement_is_slow_below_c4_and_one_runs_at_a_time():
