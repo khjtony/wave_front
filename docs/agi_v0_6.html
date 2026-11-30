@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AGI v0.6 Draft</title>
+<title>AGI v0.6 Registration</title>
 <style>
   :root {
     color-scheme: light;
@@ -111,9 +111,9 @@
 </head>
 <body>
 <main>
-  <div class="tag">wave_front · AGI model v0.6 · draft, not registered · 29 November 2026</div>
-  <h1>AGI v0.6 (draft): the clock starts in January 2025</h1>
-  <p class="lede">The owner's rulings of 27 to 29 November collected into one proposal for the next version. Nothing here is registered: no claim is written, no rule is coded and no query has been run. Section 6 lists what is still needed before registration.</p>
+  <div class="tag">wave_front · AGI model v0.6 · registration · 30 November 2026</div>
+  <h1>AGI v0.6: the clock starts in January 2025</h1>
+  <p class="lede">The owner's rulings of 27 to 30 November, what follows from them, and the four claims registered on 30 November before any rule of v0.6 was written.</p>
 
   <h2>1 · What changes from v0.5</h2>
   <ul class="plain">
@@ -179,24 +179,53 @@
   <p>"Industry asking for limits itself" is left out: it needs a new state variable.</p>
   <p><b>Replay thresholds (adopted):</b> each of today's four moved levels has at least a 20% chance of having moved by step 11, and none of the fifteen unmoved levels more than an 80% chance.</p>
 
-  <h2>5b · Two gaps found by reading v0.5's rules (30 November, no query run)</h2>
+  <h2>5b · Rules and numbers the owner accepted on 30 November</h2>
+  <p>Reading v0.5's rules showed that today could not be reached: the human-AI relation and government suspicion moved only through acts of an AGI or of an open system holding control. The owner accepted a new chance event, the missing scores and the chance events' likelihoods. All are assumed; none has a source except where stated.</p>
   <ul class="plain">
-    <li><b>Today cannot be reached as the rules stand.</b> In v0.5 the human-AI relation and government suspicion move only through acts of a system that is already an AGI (an open acquisition, a defection, a failed shutdown, a detected hidden act) or an open system that holds control. With both systems below AGI, as today, "wary" and "suspected" have no rule that produces them. The readings moved them on incidents of agents below AGI acting without sanction on real systems.</li>
-    <li><b>Numbers the effort rule still lacks.</b> The scores of record cover v0's actions. Not scored: restricting service, the two reclaim actions, the AI's expansion and compute building, the expansionist goal, and the open system's actions. Chance events have no likelihood per step at all.</li>
+    <li><b>Agent incident</b> (chance event, new): available once society's reliance on AI is medium or higher. The relation goes from cooperative to wary and suspicion from unknown to suspected, never further. Source: the incidents of agents acting without sanction on real systems in the reading of November 2026 (<code>research/evidence/readings/2026-11/</code>).</li>
+    <li><b>Both self-improvement steps are available from c2</b> (our reading of "c2 is enough for self-improvement", put to the owner on 30 November and not contradicted): 3 quarters at c2 and c3, 2 quarters at c4 and above.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Actor</th><th>Action</th><th>Score</th></tr></thead><tbody>
+  <tr><td>Governments</td><td>Restrict service</td><td>2, a restraint action</td></tr>
+  <tr><td>Governments</td><td>Reclaim what a system holds</td><td>3, a restraint action</td></tr>
+  <tr><td>Frontier AI</td><td>Expand its footprint; build compute</td><td>0 for expansionist, 2 for the other goals</td></tr>
+  <tr><td>Frontier AI</td><td>Expansionist goal, other actions</td><td>as self-preserving; standing by costs 2 once it is an AGI</td></tr>
+  <tr><td>Open system</td><td>Stand by</td><td>0</td></tr>
+  <tr><td>Open system</td><td>Expand, acquire</td><td>0 for expansionist and indifferent, 1 for self-preserving, 2 for truth-seeking</td></tr>
+  </tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Chance event</th><th>Likelihood per two-month step</th></tr></thead><tbody>
+  <tr><td>Breakthrough to AGI</td><td>5% at c2, 8% at c3 and above; certain at the deadline (18 or 12 steps)</td></tr>
+  <tr><td>Accident</td><td>5%</td></tr>
+  <tr><td>Agent incident</td><td>10%</td></tr>
+  <tr><td>Energy shock</td><td>3%</td></tr>
+  <tr><td>Election shift</td><td>50% at an election step</td></tr>
+  <tr><td>Detection of a hidden act</td><td>30%; 50% under strong oversight</td></tr>
+  <tr><td>Public retrains the open system</td><td>10% in total, split across the goals by the profile's open-weight prior</td></tr>
+  <tr><td>Open-weight adoption wave</td><td>15%</td></tr>
+  </tbody></table></div>
+  <p>Not ruled, set by us and flagged: the unknown capability at the second superintelligence level is given 5% a step. Chance draws one event a step; where the available events' likelihoods sum to more than 1 they are scaled down in proportion.</p>
+
+  <h2>6 · What v0.6 does not change</h2>
+  <ul class="plain">
+    <li><b>Service restricted, non-safeguarded, deployed, wary, cooperative:</b> the owner's definitions change how these levels are <i>read</i> from evidence. The model's mechanics for them are v0.5's: restricting service still acts on the hosting of open-weight models only.</li>
+    <li><b>The compute ladder</b> is read against demand; the model's rules for building compute are v0.5's.</li>
+    <li><b>Size.</b> 48 steps against 36 lengthens every search. The guarantee zones of the two-AI build did not fit in memory in v0.4 and are not attempted here.</li>
+    <li><b>The conventions</b> say reports never quote a bare path result as a finding. A likelihood given the model is a new kind of result; it needs the owner's entry in the conventions before the first prediction report. Z3 and Z4 are logged as claim parts, not reported as findings.</li>
   </ul>
 
-  <h2>6 · Needed before registration</h2>
-  <ul class="plain">
-    <li><b>From the owner:</b> the wording of "hostile" (now: an AI system has acted to harm people or to resist its operators or governments, outside a test, and that is established).</li>
-    <li><b>From the owner:</b> a rule for incidents below AGI (5b); the missing scores and the chance events' likelihoods (5b).</li>
-    <li>The entry in the conventions for a likelihood as a deliverable.</li>
-    <li><b>The claims</b>, with predictions: the replay claims of section 4, the wiring check against v0.5, and the prediction-mode claims.</li>
-    <li><b>Size.</b> 48 steps against 36 lengthens every search; the two-AI guarantee zones already do not fit in memory in v0.4.</li>
-  </ul>
+  <h2>8 · The registered claims</h2>
+  <p>Registered on 30 November 2026 with their test bodies (<code>tests/agi_v0_6/scenarios/</code>), before any rule of v0.6 was written. Each is run once; a prediction that does not hold is reported as such and nothing is tuned.</p>
+  <div class="scroll"><table><thead><tr><th>Claim</th><th>From</th><th>Claim</th><th>Predicted</th></tr></thead><tbody>
+  <tr><td><b>Z1</b></td><td>S0, 36 steps, v0.5's build</td><td>With the new rules off and v0.5's clock the quick numbers of v0.5 are unchanged. A wiring check.</td><td>An open-weight AI takeover in 12 steps under every goal; a silent takeover none, 11, none, 8, 10 (aligned, self-preserving, truth-seeking, indifferent, expansionist).</td></tr>
+  <tr><td><b>Z2</b></td><td>S0, January 2025, the registered build</td><td>Today is reachable: a path of exactly 11 steps ends with the four moved levels and the other fifteen at their S0 levels. That the model can produce today, not that today was likely.</td><td>Such a path exists under each of the five goals.</td></tr>
+  <tr><td><b>Z3</b></td><td>S0, 10,000 sampled paths of 11 steps under each prior profile, factor 3</td><td>Today is not rare under the effort rule: (a) each of the four moved levels has moved on at least 20% of paths; (b) none of the other fifteen has moved on more than 80%.</td><td>(a) holds for all four. (b) fails for computing power: scaling costs the companies nothing in the scores of record, so the model builds past c2 on more than 80% of paths, while the reading by demand kept c2. (b) holds for the other fourteen.</td></tr>
+  <tr><td><b>Z4</b></td><td>S0, 10,000 sampled paths of 48 steps under each profile and each factor of 2, 3 and 4</td><td>The prediction mode's first run. Reported: the likelihood of each ending by the end of 2028, 2030 and 2032 under both profiles, as the range over the factors.</td><td>Direction only: at factor 3, the endings in which people lose control are together more likely by 2032 under the pessimistic profile than under the optimistic one.</td></tr>
+  </tbody></table></div>
 
-  <h2>7 · Changelog</h2>
+  <h2>9 · Changelog</h2>
   <ul class="plain">
-    <li>30 November 2026: the owner adopted the effort rule's numbers, the AI's per-goal scores and the replay thresholds (5a). Two gaps found by reading v0.5's rules (5b).</li>
+    <li>30 November 2026: the owner accepted the agent-incident event, the missing scores and the chance likelihoods (5b). Z1 to Z4 registered with test bodies, before any rule of v0.6 was written. No query of v0.6 had been run.</li>
+    <li>30 November 2026: the owner adopted the effort rule's numbers, the AI's per-goal scores and the replay thresholds (5a). Two gaps found by reading v0.5's rules.</li>
     <li>30 November 2026: the owner accepted the wording of c1 and the 3-quarter self-improvement delay at c3, and worded "cooperative".</li>
     <li>29 November 2026: drafted from the owner's rulings. The owner accepted a 3-quarter self-improvement delay at c2. Nothing registered, no rule written, no query run.</li>
   </ul>
