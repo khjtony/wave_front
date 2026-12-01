@@ -96,6 +96,7 @@ class Rule:
     """The weights of one compiled model under one prior profile and factor."""
 
     l_scores = L_SCORES  # a later version adds its own actions
+    chance_table = CHANCE  # and its own chance events
 
     def __init__(self, cm: CompiledModel, objective: str, profile: str, factor: float) -> None:
         self.cm, self.factor = cm, factor
@@ -155,7 +156,7 @@ class Rule:
             elif name.startswith("retrain_"):
                 p = RETRAIN * self.open_prior[name.removeprefix("retrain_")] / 100
             else:
-                p = CHANCE[name]
+                p = self.chance_table[name]
             out.append(p)
         total = sum(out)
         if "none" in names:
