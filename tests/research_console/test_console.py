@@ -229,3 +229,14 @@ def test_srt_sits_at_step_11_of_a_version_that_starts_in_january_2025():
     assert catalog.plain("Nature.agent_incident") == "Agent incident"
     ids = [c["id"] for c in catalog.claims("v0.7")]
     assert ids[:4] == ["R1", "R2", "R3", "R4"] and "T5" in ids
+
+
+def test_the_runs_page_lists_every_version_after_v0_4_with_its_claims():
+    got = {v["id"]: v for v in catalog.version_runs()}
+    assert list(got) == [
+        v["id"] for v in reversed(catalog.VERSIONS) if v["id"] not in catalog.OWN_RUNS
+    ]
+    assert {"v0.5", "v0.6", "v0.7", "v0.8"} <= set(got)
+    v07 = {c["id"]: c for c in got["v0.7"]["claims"]}
+    assert v07["R3"]["status"] in ("did not hold", "running") and v07["T5"]["parts"]
+    assert sum(got["v0.6"]["counts"].values()) == len(got["v0.6"]["claims"]) == 4

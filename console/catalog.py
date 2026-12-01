@@ -187,6 +187,26 @@ VERSIONS: list[dict] = [
         "start": [2025, 0],
         "today_step": 11,
     },
+    {
+        "id": "v0.8",
+        "title": "AGI v0.8",
+        "module": "models.agi_v0_8.v0_8",
+        "date": "2026-12-01",
+        "family": "U",
+        "summary": "v0.7 with government suspicion that fades: while it is at suspected, each"
+        " two-month step has a 15% chance of returning it to unknown.",
+        "scenarios": "tests/agi_v0_8/scenarios",
+        "parts": ["reports/agi_v0_8_parts.jsonl"],
+        "doc": "docs/agi_v0_8.html",
+        "reports": [],
+        "knobs": ["open_system", "pressure", "hosting", "open_adoption", "treaty_delay"]
+        + ["expansion", "reclaim", "ceiling", "counter"],
+        "goals": [*GOALS, "expansionist"],
+        "step_months": 2,
+        "search_length": 48,
+        "start": [2025, 0],
+        "today_step": 11,
+    },
 ]
 BY_ID = {v["id"]: v for v in VERSIONS}
 
@@ -391,7 +411,7 @@ def stages() -> list[dict]:
     seen: dict[str, tuple[set, set]] = {}
     # v0.2 and v0.3 both start from v0.1; v0.4 starts from v0.3.
     parents = {"v0": None, "v0.1": "v0", "v0.2": "v0.1", "v0.3": "v0.1", "v0.4": "v0.3"}
-    parents |= {"v0.5": "v0.4", "v0.6": "v0.5", "v0.7": "v0.6"}
+    parents |= {"v0.5": "v0.4", "v0.6": "v0.5", "v0.7": "v0.6", "v0.8": "v0.7"}
     for v in VERSIONS:
         d = describe(v["id"])
         acts = {f"{a['name']}.{x['name']}" for a in d["actors"] for x in a["actions"]}
@@ -1065,8 +1085,58 @@ def evidence_owner(change: dict) -> dict:
     return got
 
 
+# The versions whose heavy claims have a page section of their own (the v0.3 queue, the v0.4
+# chain). Every other version, and so every new one, is listed by :func:`version_runs`.
+OWN_RUNS = ("v0", "v0.1", "v0.2", "v0.3", "v0.4")
+
+
+def version_runs() -> list[dict]:
+    """The run status of every claim of the versions after v0.4, newest first: running (a
+    process of that version's claim files is alive and the claim has logged no part yet, or
+    names the claim), held, did not hold, incomplete or not run. A version added to VERSIONS
+    appears here without further work."""
+    got = subprocess.run(
+        ["ps", "-eo", "etimes,args"], capture_output=True, text=True, check=False
+    ).stdout.splitlines()[1:]
+    out = []
+    for v in reversed(VERSIONS):
+        if v["id"] in OWN_RUNS:
+            continue
+        folder = Path(v["scenarios"]).parent.name  # tests/agi_v0_7/scenarios -> agi_v0_7
+        alive: dict[str, int] = {}
+        for line in got:
+            seconds, args = line.split(None, 1)
+            hit = re.search(rf"tests/{folder}/scenarios(?:/test_(\w+)\.py)?", args)
+            hit = hit or re.search(rf"scripts/{folder}_(\w+)\.py", args)
+            if hit and "pytest" in args or hit and "scripts/" in args:
+                name = hit.group(1) or "*"
+                alive[name] = max(alive.get(name, 0), int(seconds))
+        rows = []
+        for c in claims(v["id"]):
+            tally: dict[str, int] = {}
+            for part in c["parts"]:
+                kind = _status([part["outcome"]])
+                tally[kind] = tally.get(kind, 0) + 1
+            status, seconds = c["status"], None
+            if c["id"] in alive or ("*" in alive and not c["parts"]):
+                status, seconds = "running", alive.get(c["id"], alive.get("*"))
+            rows.append(
+                {"id": c["id"], "status": status, "seconds": seconds, "parts": tally}
+                | {"claim": c["claim"], "predicted": c["predicted"]}
+            )
+        counts: dict[str, int] = {}
+        for r in rows:
+            counts[r["status"]] = counts.get(r["status"], 0) + 1
+        other = [{"what": k, "seconds": s} for k, s in alive.items() if k != "*"]
+        other = [o for o in other if o["what"] not in {r["id"] for r in rows}]
+        out.append({"id": v["id"], "title": v["title"], "date": v["date"], "claims": rows})
+        out[-1] |= {"counts": counts, "other": other}
+    return out
+
+
 def runs() -> dict:
     return {
+        "versions": version_runs(),
         "live": live(),
         "requests": request_runs(),
         "queue": queue(),
