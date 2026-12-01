@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGI v0.8 Registration</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #fcfcfb; --card: #ffffff; --panel: #f3f2ec; --ink: #0b0b0b; --ink2: #52514e; --muted: #7a7972;
+    --line: #c3c2b7; --hair: #e1e0d9; --series: #2a78d6; --base: #a9a79c;
+    --good: #0ca30c; --good-ink: #006300; --crit: #d03b3b; --crit-ink: #a32222;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+      --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+      --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+    --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+    --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink);
+         font-family: "Noto Sans", "Liberation Sans", "DejaVu Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.5; }
+  main { max-width: 1160px; margin: 0 auto; padding: 36px 16px 48px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.2px; }
+  h2 { font-size: 21px; margin: 44px 0 6px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 6px 0 10px; max-width: 78ch; }
+  .lede { color: var(--ink2); font-size: 16px; }
+  .meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  code { font-family: "DejaVu Sans Mono", ui-monospace, monospace; font-size: 0.88em; background: var(--panel); padding: 1px 4px; border-radius: 3px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); }
+  .scroll { overflow-x: auto; }
+
+  /* verdict tiles */
+  .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 22px; }
+  .verdict { display: flex; gap: 12px; align-items: flex-start; border-width: 1.5px; }
+  .dot { flex: 0 0 28px; height: 28px; border-radius: 50%; color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .bad .dot { background: var(--crit); } .ok .dot { background: var(--good); }
+  .verdict.bad { border-color: var(--crit); background: color-mix(in srgb, var(--crit) 7%, var(--card)); }
+  .verdict.ok { border-color: var(--good); background: color-mix(in srgb, var(--good) 8%, var(--card)); }
+  .verdict .q { font-weight: 700; font-size: 16px; }
+  .verdict .a { margin-top: 2px; }
+  .verdict .a b.bad { color: var(--crit-ink); } .verdict .a b.ok { color: var(--good-ink); }
+  .verdict .s { color: var(--ink2); font-size: 13.5px; margin-top: 4px; }
+
+  /* concept figure */
+  figure { margin: 14px 0; }
+  figcaption { color: var(--ink2); font-size: 13px; margin-top: 6px; max-width: 78ch; }
+  svg text { font-family: inherit; fill: var(--ink); }
+  svg .t2 { fill: var(--ink2); }
+
+  /* D5 grid */
+  table { border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  th { font-size: 11.5px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+  .pill i { width: 18px; height: 18px; border-radius: 50%; color: #fff; font-style: normal; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; }
+  .pill.out i { background: var(--crit); } .pill.out { color: var(--crit-ink); }
+  .pill.in i { background: var(--good); } .pill.in { color: var(--good-ink); }
+
+  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 10px; }
+  .checks { list-style: none; margin: 8px 0 0; padding: 0; }
+  .checks li { display: grid; grid-template-columns: 1fr 74px 74px; gap: 6px; padding: 6px 0; border-bottom: 1px solid var(--hair); align-items: center; }
+  .checks li.head { font-size: 11px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .checks li.broken { background: color-mix(in srgb, var(--crit) 8%, transparent); margin: 0 -8px; padding: 6px 8px; border-radius: 4px; }
+  .opts { margin: 8px 0 0; padding: 0; list-style: none; }
+  .opts li { padding: 7px 0; border-bottom: 1px solid var(--hair); }
+  .opts b { display: block; }
+  .opts span { color: var(--ink2); font-size: 13.5px; }
+
+  /* timelines */
+  .tl { display: grid; gap: 3px; min-width: 980px; margin-top: 8px; font-size: 12px; }
+  .tl .rowlab { font-weight: 700; font-size: 12.5px; display: flex; align-items: center; padding-right: 8px; }
+  .tl .rowlab.sub { font-weight: 400; color: var(--ink2); }
+  .tl .q { text-align: center; font-weight: 700; padding: 3px 0; font-variant-numeric: tabular-nums; }
+  .tl .q small { display: block; font-weight: 400; color: var(--muted); }
+  .tl .zone { border-radius: 4px; padding: 3px 8px; font-weight: 700; font-size: 12px; color: #fff; }
+  .tl .zone.in { background: var(--good); } .tl .zone.lost { background: var(--crit); }
+  .tl .mv { background: var(--panel); border-radius: 4px; padding: 5px 6px; min-height: 40px; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.25; }
+  .tl .mv.quiet { color: var(--muted); background: transparent; border: 1px dashed var(--hair); }
+  .tl .mv.exit { outline: 2px solid var(--crit); outline-offset: -1px; background: color-mix(in srgb, var(--crit) 12%, var(--card)); font-weight: 700; }
+  .tl .mv.hostile { background: color-mix(in srgb, var(--crit) 14%, var(--card)); }
+  .tl .lv { border-radius: 4px; padding: 4px 4px; text-align: center; min-height: 26px; display: flex; align-items: center; justify-content: center; }
+  .tl .gap { height: 8px; }
+  .tl .end { background: var(--crit); color: #fff; font-weight: 700; border-radius: 4px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; }
+  .tl .colmark { border-left: 2px dashed var(--crit); }
+  .exitnote { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+  .exitnote .card { padding: 10px 14px; }
+
+  /* bars */
+  .bars { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 8px 12px; align-items: center; margin-top: 8px; max-width: 900px; }
+  .bars .lab { font-size: 13.5px; }
+  .bars .track { position: relative; height: 22px; }
+  .bars .bar { height: 14px; margin-top: 4px; border-radius: 0 4px 4px 0; background: var(--series); min-width: 2px; }
+  .bars .bar.base { background: var(--base); }
+  .bars .val { position: absolute; top: 1px; font-size: 13px; font-variant-numeric: tabular-nums; padding-left: 6px; }
+  .legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--ink2); margin-top: 6px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .twocol { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 22px; }
+  .onepage { background: #fcfcfb; border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+  .onepage img { width: 100%; display: block; border-radius: 4px; }
+  ul.plain { padding-left: 20px; max-width: 78ch; } ul.plain li { margin: 5px 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">wave_front · AGI model v0.8 · registration · 1 December 2026</div>
+  <h1>AGI v0.8: government suspicion fades</h1>
+  <p class="lede">In v0.7 government suspicion, once raised, never returned to unknown, and that one level decided the headline likelihood from today. The owner accepted on 1 December a rule that lets it fade. This page registers the rule and four claims before any rule of v0.8 is written.</p>
+
+  <h2>1 · Why</h2>
+  <p>From today's state v0.7 gave a likelihood of losing control by the end of 2032 of 4.1% and 6.0% (optimistic and pessimistic profile; check T2). With suspicion switched to unknown it gave 19.8% and 24.8% (T3). Suspicion at "suspected" makes every restraint action of governments one point cheaper for the rest of the run, and nothing in the model lowered it again unless the frontier AI system deceived its overseers. The reading of November 2026 marks suspicion as uncertain.</p>
+
+  <h2>2 · The rule</h2>
+  <ul class="plain">
+    <li><b>Suspicion fades</b> (chance event, new): while government suspicion is "suspected", each two-month step carries a 15% chance that it returns to "unknown". The expected quiet period is about 13 months (4 quarters were meant; 15% a step gives a mean of 6.7 steps). "Known" never fades.</li>
+    <li>A new agent incident or a detection raises suspicion again as before.</li>
+    <li>The human-AI relation does not fade: the owner's ruling concerned suspicion.</li>
+  </ul>
+  <p>The 15% is ours, assumed and without a source; the owner accepted the rule, not a number. Chance draws one event a step, so in a step where suspicion fades no other chance event happens.</p>
+
+  <h2>3 · Everything else</h2>
+  <p>The clock, the start state, the rules, the effort rule, the other likelihoods and the priors are v0.7's (<code>docs/agi_v0_7.html</code>). The knob <code>fade=False</code> gives v0.7 again.</p>
+
+  <h2>4 · The registered claims</h2>
+  <p>Registered on 1 December 2026 with their test bodies (<code>tests/agi_v0_8/scenarios/</code>), before any rule of v0.8 was written. Each is run once; a prediction that does not hold is reported as such and nothing is tuned.</p>
+  <div class="scroll"><table><thead><tr><th>Claim</th><th>From</th><th>Claim</th><th>Predicted</th></tr></thead><tbody>
+  <tr><td><b>U1</b></td><td>S0, 36 steps, v0.5's build</td><td>With every new rule off and v0.5's clock the quick numbers of v0.5 are unchanged. A wiring check.</td><td>An open-weight AI takeover in 12 steps under every goal; a silent takeover none, 11, none, 8, 10.</td></tr>
+  <tr><td><b>U2</b></td><td>S0, January 2025, the registered build</td><td>Today is reachable: a path of exactly 11 steps ends with the four moved levels and the other fifteen at their S0 levels.</td><td>Such a path exists under each of the five goals.</td></tr>
+  <tr><td><b>U3</b></td><td>S0, 10,000 sampled paths of 11 steps under each prior profile, factor 3</td><td>The replay again: (a) each of the four moved levels has moved on at least 20% of paths; (b) none of the other fifteen on more than 80%.</td><td>(a) holds for reliance, the AGI expectation and the relation, and <b>fails for suspicion</b>: with fading it is at "suspected" on 8% to 17% of paths at step 11, under the 21% of v0.7. (b) as in v0.7: fails for public opinion only. The rule makes the replay worse on the level it touches; it is registered knowing that.</td></tr>
+  <tr><td><b>U4</b></td><td>Today's state, 10,000 sampled paths to the end of 2032 under each profile, factors 2, 3 and 4</td><td>The likelihood of losing control from today, with suspicion fading.</td><td>At factor 3 between 7% and 20% under each profile, larger under the pessimistic one.</td></tr>
+  </tbody></table></div>
+
+  <h2>5 · Changelog</h2>
+  <ul class="plain">
+    <li>1 December 2026: U1 to U4 registered with test bodies after the owner's acceptance, before any rule of v0.8 was written. No query of v0.8 had been run.</li>
+  </ul>
+</main>
+</body></html>
