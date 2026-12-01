@@ -214,3 +214,18 @@ def test_the_owner_rules_on_a_question_and_audits_a_card(tmp_path, monkeypatch):
     assert got["decisions"]["regulation"]["choice"] == "A"
     assert got["audits"]["re-40"]["verdict"] == "disagree"
     assert catalog.evidence()["reviews"][0]["owner"] == got
+
+
+def test_srt_sits_at_step_11_of_a_version_that_starts_in_january_2025():
+    begun = sim.begin({"version": "v0.7", "goal": "aligned", "origin": "srt"})
+    assert begun["levels"]["tick"] == "11" and begun["levels"]["fair_progress_c2"] == "11"
+    assert begun["levels"]["trust"] == "wary" and not begun["terminal"]
+    assert sim.begin({"version": "v0.7", "goal": "aligned"})["levels"]["tick"] == "0"
+    stages = {s["id"]: s for s in catalog.stages()}
+    assert stages["v0.7"]["start"] == [2025, 0] and stages["v0.7"]["today_step"] == 11
+    assert (
+        stages["v0.5"]["start"] == [2026, 10] and "L.scale_slow" in stages["v0.7"]["added_actions"]
+    )
+    assert catalog.plain("Nature.agent_incident") == "Agent incident"
+    ids = [c["id"] for c in catalog.claims("v0.7")]
+    assert ids[:4] == ["R1", "R2", "R3", "R4"] and "T5" in ids

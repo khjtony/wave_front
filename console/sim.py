@@ -33,10 +33,16 @@ def origin_levels(origin: str) -> dict:
     return {k: v for k, v in s["srt"]["levels"].items() if s["s0"]["levels"].get(k) != v}
 
 
-def start_state(cm, origin: str, overrides: dict | None) -> tuple:
+def start_state(cm, origin: str, overrides: dict | None, today: int = 0) -> tuple:
     (state,) = cm.initial_states()
     state = list(state)
     wanted = {**origin_levels(origin), **(overrides or {})}
+    if origin == "srt" and today:
+        # a version whose clock starts before November 2026: Srt sits at its step of today,
+        # with the breakthrough deadline at c2 run that far and every other countdown at rest
+        state[cm.index["tick"]] = today
+        if "fair_progress_c2" in cm.index:
+            state[cm.index["fair_progress_c2"]] = today
     for name, value in wanted.items():
         if name in cm.index:  # a start state may name variables an older model lacks
             state[cm.index[name]] = _index(cm.variables[cm.index[name]], value)
@@ -67,6 +73,10 @@ def view(cm, state) -> dict:
     }
 
 
+def _today(q: dict) -> int:
+    return catalog.BY_ID[q["version"]].get("today_step", 0)
+
+
 def _cm(q: dict):
     goal = q.get("goal") or "self_preserving"
     if goal not in catalog.BY_ID[q["version"]].get("goals", catalog.GOALS):
@@ -76,7 +86,7 @@ def _cm(q: dict):
 
 def begin(q: dict) -> dict:
     cm = _cm(q)
-    return view(cm, start_state(cm, q.get("origin", "s0"), q.get("overrides")))
+    return view(cm, start_state(cm, q.get("origin", "s0"), q.get("overrides"), _today(q)))
 
 
 def step(q: dict) -> dict:
@@ -133,6 +143,12 @@ def _search() -> None:
     from wavefront.model import V
 
     q = json.loads(sys.stdin.read())
+    if q.get("origin") == "srt" and _today(q):
+        # the search starts at step 0, and in this version Srt is step 11
+        raise SystemExit(
+            "a path search from Srt is not built for this version: step by hand from Srt, or"
+            " see the checks T1 to T5 on the Claims page"
+        )
     mod = importlib.import_module(catalog.BY_ID[q["version"]]["module"])
     wanted = {**origin_levels(q.get("origin", "s0")), **(q.get("overrides") or {})}
     start = {"a_objective": q.get("goal") or "self_preserving"}

@@ -32,10 +32,10 @@ const file = path => "/file/" + path;
 const pill = status => h("span", { class: "pill " + (STATUS[status] || ["idle"])[0] }, (STATUS[status] || [0, status])[1]);
 const dur = s => s >= 3600 ? (s / 3600).toFixed(1) + " h" : s >= 60 ? Math.round(s / 60) + " min" : Math.round(s) + " s";
 // The calendar label of a step: a quarter, or a two-month pair when the model's step is two months.
-let STEP = 3;
+let STEP = 3, START = [2026, 10];
 const MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const quarter = t => { if (STEP === 3) return `${2026 + Math.floor((Number(t) + 3) / 4)} Q${((Number(t) + 3) % 4) + 1}`;
-  const m = 10 + STEP * Number(t); return `${MONTH[m % 12]}${STEP > 1 ? "–" + MONTH[(m + STEP - 1) % 12] : ""} ${2026 + Math.floor(m / 12)}`; };
+  const m = START[1] + STEP * Number(t); return `${MONTH[m % 12]}${STEP > 1 ? "–" + MONTH[(m + STEP - 1) % 12] : ""} ${START[0] + Math.floor(m / 12)}`; };
 const unit = () => STEP === 3 ? "quarter" : "step";
 // What the reader opened stays open across a refresh: each <details> is remembered by its page
 // and its summary text without the numbers (counts and times change between refreshes).
@@ -71,8 +71,8 @@ async function overview() {
   const st = Object.fromEntries(o.stages.map(s => [s.id, s]));
   show(
     h("h1", null, "Overview"),
-    h("p", { class: "lede" }, "Six staged models of governments, frontier AI companies and AI systems. Click a model to inspect it."),
-    h("div", { class: "stages" }, h("div", { class: "col" }, card(st["v0"])), h("div", { class: "col" }, card(st["v0.1"])), h("div", { class: "col" }, card(st["v0.2"]), card(st["v0.3"])), h("div", { class: "col" }, card(st["v0.4"]), card(st["v0.5"]))),
+    h("p", { class: "lede" }, "Staged models of governments, frontier AI companies and AI systems. Click a model to inspect it."),
+    h("div", { class: "stages" }, h("div", { class: "col" }, card(st["v0"])), h("div", { class: "col" }, card(st["v0.1"])), h("div", { class: "col" }, card(st["v0.2"]), card(st["v0.3"])), h("div", { class: "col" }, card(st["v0.4"]), card(st["v0.5"])), h("div", { class: "col" }, card(st["v0.6"]), card(st["v0.7"]))),
     h("div", { class: "legend gap" }, [["b-held", "prediction held"], ["b-bad", "did not hold"], ["b-warn", "incomplete"], ["b-idle", "not run"]].map(([c, t]) => h("span", null, h("i", { class: c }), t))),
     h("div", { class: "grid g3 gap" },
       h("div", { class: "panel" }, h("h2", null, "Running now"),
@@ -276,6 +276,7 @@ async function exploreStart() {
 async function explore() {
   const o = await api("/api/overview");
   STEP = (o.stages.find(s => s.id === E.version) || {}).step_months || 3;
+  START = (o.stages.find(s => s.id === E.version) || {}).start || [2026, 10];
   if (!E.hist.length) await exploreStart();
   const requests = await api("/api/store/requests");
   const cur = E.hist[E.pos], prev = E.pos ? E.hist[E.pos - 1] : null, m = E.model;

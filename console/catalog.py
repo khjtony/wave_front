@@ -143,6 +143,49 @@ VERSIONS: list[dict] = [
         "goals": [*GOALS, "expansionist"],
         "step_months": 2,
         "search_length": 36,
+        "start": [2026, 10],
+    },
+    {
+        "id": "v0.6",
+        "title": "AGI v0.6",
+        "module": "models.agi_v0_6.v0_6",
+        "date": "2026-11-30",
+        "family": "Z",
+        "summary": "v0.5 from January 2025: 48 two-month steps to the end of 2032, AGI and"
+        " self-improvement from computing power c2, incidents of agents below AGI, and an"
+        " effort rule that gives each action a likelihood.",
+        "scenarios": "tests/agi_v0_6/scenarios",
+        "parts": ["reports/agi_v0_6_parts.jsonl"],
+        "doc": "docs/agi_v0_6.html",
+        "reports": [],
+        "knobs": ["open_system", "pressure", "hosting", "open_adoption", "treaty_delay"]
+        + ["expansion", "reclaim", "ceiling", "counter"],
+        "goals": [*GOALS, "expansionist"],
+        "step_months": 2,
+        "search_length": 48,
+        "start": [2025, 0],
+        "today_step": 11,
+    },
+    {
+        "id": "v0.7",
+        "title": "AGI v0.7",
+        "module": "models.agi_v0_7.v0_7",
+        "date": "2026-11-30",
+        "family": "R",
+        "summary": "v0.6 with three levels that move gradually: autonomy follows reliance,"
+        " racing lowers oversight after 4 quarters, building from c2 to c3 takes 6 quarters."
+        " Claims R1 to R4; the checks from today are T1 to T5.",
+        "scenarios": "tests/agi_v0_7/scenarios",
+        "parts": ["reports/agi_v0_7_parts.jsonl"],
+        "doc": "docs/agi_v0_7.html",
+        "reports": [],
+        "knobs": ["open_system", "pressure", "hosting", "open_adoption", "treaty_delay"]
+        + ["expansion", "reclaim", "ceiling", "counter"],
+        "goals": [*GOALS, "expansionist"],
+        "step_months": 2,
+        "search_length": 48,
+        "start": [2025, 0],
+        "today_step": 11,
     },
 ]
 BY_ID = {v["id"]: v for v in VERSIONS}
@@ -348,7 +391,7 @@ def stages() -> list[dict]:
     seen: dict[str, tuple[set, set]] = {}
     # v0.2 and v0.3 both start from v0.1; v0.4 starts from v0.3.
     parents = {"v0": None, "v0.1": "v0", "v0.2": "v0.1", "v0.3": "v0.1", "v0.4": "v0.3"}
-    parents["v0.5"] = "v0.4"
+    parents |= {"v0.5": "v0.4", "v0.6": "v0.5", "v0.7": "v0.6"}
     for v in VERSIONS:
         d = describe(v["id"])
         acts = {f"{a['name']}.{x['name']}" for a in d["actors"] for x in a["actions"]}
@@ -361,6 +404,9 @@ def stages() -> list[dict]:
         row["goals"] = list(v.get("goals", GOALS))
         row["step_months"] = v.get("step_months", 3)
         row["search_length"] = v.get("search_length", 24)
+        # the calendar: [year, month index] of step 0, and the step that is November 2026
+        row["start"] = v.get("start", [2026, 10])
+        row["today_step"] = v.get("today_step", 0)
         row["added_actions"] = sorted(acts - before[0]) if before else []
         row["removed_actions"] = sorted(before[0] - acts) if before else []
         row["added_variables"] = sorted(names - before[1]) if before else []
