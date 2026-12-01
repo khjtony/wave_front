@@ -1,0 +1,96 @@
+..FF                                                                     [100%]
+=================================== FAILURES ===================================
+___________________________________ test_U3 ____________________________________
+U3 (a) belief_H moved on at least 20% of paths, optimistic: met: {'share': 0.5215}
+U3 (a) dependence moved on at least 20% of paths, optimistic: met: {'share': 0.9143}
+U3 trust moved within the predicted band, optimistic: met: {'share': 0.208}
+U3 a_known moved within the predicted band, optimistic: met: {'share': 0.1662}
+U3 (b) cap moved on at most 80% of paths, optimistic: met: {'share': 0.4241}
+U3 (b) compute moved on at most 80% of paths, optimistic: met: {'share': 0.48}
+U3 (b) energy_slack moved on at most 80% of paths, optimistic: met: {'share': 0.6093}
+U3 (b) regime moved on at most 80% of paths, optimistic: met: {'share': 0.5662}
+U3 (b) coord moved on at most 80% of paths, optimistic: met: {'share': 0.2115}
+U3 (b) opinion moved on more than 80% of paths, optimistic: met: {'share': 0.8071}
+U3 (b) oversight moved on at most 80% of paths, optimistic: met: {'share': 0.6853}
+U3 (b) a_autonomy moved on at most 80% of paths, optimistic: met: {'share': 0.6889}
+U3 (b) a_control moved on at most 80% of paths, optimistic: met: {'share': 0.0111}
+U3 (b) a_rights moved on at most 80% of paths, optimistic: met: {'share': 0.0124}
+U3 (b) h_power moved on at most 80% of paths, optimistic: met: {'share': 0.1547}
+U3 (b) o_cap moved on at most 80% of paths, optimistic: met: {'share': 0.3187}
+U3 (b) o_mode moved on at most 80% of paths, optimistic: met: {'share': 0.0964}
+U3 (b) o_control moved on at most 80% of paths, optimistic: met: {'share': 0.0107}
+U3 (b) hosting_restricted moved on at most 80% of paths, optimistic: met: {'share': 0.2754}
+U3 (a) belief_H moved on at least 20% of paths, pessimistic: met: {'share': 0.523}
+U3 (a) dependence moved on at least 20% of paths, pessimistic: met: {'share': 0.914}
+U3 trust moved within the predicted band, pessimistic: met: {'share': 0.2251}
+U3 a_known moved within the predicted band, pessimistic: not met: a_known moved on 17.5%, predicted 8% to 17%
+U3 (b) cap moved on at most 80% of paths, pessimistic: met: {'share': 0.4272}
+U3 (b) compute moved on at most 80% of paths, pessimistic: met: {'share': 0.4775}
+U3 (b) energy_slack moved on at most 80% of paths, pessimistic: met: {'share': 0.6026}
+U3 (b) regime moved on at most 80% of paths, pessimistic: met: {'share': 0.5589}
+U3 (b) coord moved on at most 80% of paths, pessimistic: met: {'share': 0.2076}
+U3 (b) opinion moved on more than 80% of paths, pessimistic: met: {'share': 0.8091}
+U3 (b) oversight moved on at most 80% of paths, pessimistic: met: {'share': 0.6755}
+U3 (b) a_autonomy moved on at most 80% of paths, pessimistic: met: {'share': 0.687}
+U3 (b) a_control moved on at most 80% of paths, pessimistic: met: {'share': 0.0185}
+U3 (b) a_rights moved on at most 80% of paths, pessimistic: met: {'share': 0.0117}
+U3 (b) h_power moved on at most 80% of paths, pessimistic: met: {'share': 0.1503}
+U3 (b) o_cap moved on at most 80% of paths, pessimistic: met: {'share': 0.3149}
+U3 (b) o_mode moved on at most 80% of paths, pessimistic: met: {'share': 0.0969}
+U3 (b) o_control moved on at most 80% of paths, pessimistic: met: {'share': 0.0137}
+U3 (b) hosting_restricted moved on at most 80% of paths, pessimistic: met: {'share': 0.2793}
+----------------------------- Captured stdout call -----------------------------
+U3 (a) belief_H moved on at least 20% of paths, optimistic: met: {'share': 0.5215}
+U3 (a) dependence moved on at least 20% of paths, optimistic: met: {'share': 0.9143}
+U3 trust moved within the predicted band, optimistic: met: {'share': 0.208}
+U3 a_known moved within the predicted band, optimistic: met: {'share': 0.1662}
+U3 (b) cap moved on at most 80% of paths, optimistic: met: {'share': 0.4241}
+U3 (b) compute moved on at most 80% of paths, optimistic: met: {'share': 0.48}
+U3 (b) energy_slack moved on at most 80% of paths, optimistic: met: {'share': 0.6093}
+U3 (b) regime moved on at most 80% of paths, optimistic: met: {'share': 0.5662}
+U3 (b) coord moved on at most 80% of paths, optimistic: met: {'share': 0.2115}
+U3 (b) opinion moved on more than 80% of paths, optimistic: met: {'share': 0.8071}
+U3 (b) oversight moved on at most 80% of paths, optimistic: met: {'share': 0.6853}
+U3 (b) a_autonomy moved on at most 80% of paths, optimistic: met: {'share': 0.6889}
+U3 (b) a_control moved on at most 80% of paths, optimistic: met: {'share': 0.0111}
+U3 (b) a_rights moved on at most 80% of paths, optimistic: met: {'share': 0.0124}
+U3 (b) h_power moved on at most 80% of paths, optimistic: met: {'share': 0.1547}
+U3 (b) o_cap moved on at most 80% of paths, optimistic: met: {'share': 0.3187}
+U3 (b) o_mode moved on at most 80% of paths, optimistic: met: {'share': 0.0964}
+U3 (b) o_control moved on at most 80% of paths, optimistic: met: {'share': 0.0107}
+U3 (b) hosting_restricted moved on at most 80% of paths, optimistic: met: {'share': 0.2754}
+U3 (a) belief_H moved on at least 20% of paths, pessimistic: met: {'share': 0.523}
+U3 (a) dependence moved on at least 20% of paths, pessimistic: met: {'share': 0.914}
+U3 trust moved within the predicted band, pessimistic: met: {'share': 0.2251}
+U3 a_known moved within the predicted band, pessimistic: not met: a_known moved on 17.5%, predicted 8% to 17%
+U3 (b) cap moved on at most 80% of paths, pessimistic: met: {'share': 0.4272}
+U3 (b) compute moved on at most 80% of paths, pessimistic: met: {'share': 0.4775}
+U3 (b) energy_slack moved on at most 80% of paths, pessimistic: met: {'share': 0.6026}
+U3 (b) regime moved on at most 80% of paths, pessimistic: met: {'share': 0.5589}
+U3 (b) coord moved on at most 80% of paths, pessimistic: met: {'share': 0.2076}
+U3 (b) opinion moved on more than 80% of paths, pessimistic: met: {'share': 0.8091}
+U3 (b) oversight moved on at most 80% of paths, pessimistic: met: {'share': 0.6755}
+U3 (b) a_autonomy moved on at most 80% of paths, pessimistic: met: {'share': 0.687}
+U3 (b) a_control moved on at most 80% of paths, pessimistic: met: {'share': 0.0185}
+U3 (b) a_rights moved on at most 80% of paths, pessimistic: met: {'share': 0.0117}
+U3 (b) h_power moved on at most 80% of paths, pessimistic: met: {'share': 0.1503}
+U3 (b) o_cap moved on at most 80% of paths, pessimistic: met: {'share': 0.3149}
+U3 (b) o_mode moved on at most 80% of paths, pessimistic: met: {'share': 0.0969}
+U3 (b) o_control moved on at most 80% of paths, pessimistic: met: {'share': 0.0137}
+U3 (b) hosting_restricted moved on at most 80% of paths, pessimistic: met: {'share': 0.2793}
+___________________________________ test_U4 ____________________________________
+U4 loss of control by 2032 is likelier under the pessimistic profile: met: {'optimistic': 0.1827, 'pessimistic': 0.2208}
+U4 loss of control by 2032 from today is 7% to 20%, optimistic: met: {'loss of control by 2032': 0.1827}
+U4 likelihood of each ending by 2028, 2030 and 2032 from today, optimistic: reported: {'2.0': {'COEXIST': [0.0, 0.0, 0.0004], 'CONTAINED': [0.1258, 0.2579, 0.2804], 'CROWDED_OUT': [0.0, 0.0, 0.0004], 'DISEMPOWERMENT': [0.0, 0.0069, 0.0145], 'EXTINCTION': [0.0, 0.0013, 0.0048], 'HORIZON': [0.0, 0.0, 0.544], 'OPEN_TAKEOVER': [0.002, 0.0578, 0.1487], 'SILENT_TAKEOVER': [0.001, 0.0047, 0.006], 'STALEMATE': [0.0, 0.0006, 0.0008], 'none': [0.8712, 0.6708, 0.0]}, '3.0': {'COEXIST': [0.0, 0.0, 0.009], 'CONTAINED': [0.1456, 0.2591, 0.2753], 'CROWDED_OUT': [0.0, 0.0, 0.0009], 'DISEMPOWERMENT': [0.0, 0.0107, 0.0273], 'EXTINCTION': [0.0, 0.0012, 0.006], 'HORIZON': [0.0, 0.0, 0.5319], 'OPEN_TAKEOVER': [0.0016, 0.0571, 0.1412], 'SILENT_TAKEOVER': [0.0007, 0.0064, 0.0073], 'STALEMATE': [0.0, 0.0006, 0.0011], 'none': [0.8521, 0.6649, 0.0]}, '4.0': {'COEXIST': [0.0, 0.0, 0.0216], 'CONTAINED': [0.1411, 0.2554, 0.2714], 'CROWDED_OUT': [0.0, 0.0, 0.0005], 'DISEMPOWERMENT': [0.0, 0.008, 0.0213], 'EXTINCTION': [0.0, 0.0007, 0.0041], 'HORIZON': [0.0, 0.0, 0.5294], 'OPEN_TAKEOVER': [0.0032, 0.0596, 0.1433], 'SILENT_TAKEOVER': [0.0004, 0.0065, 0.008], 'STALEMATE': [0.0, 0.0, 0.0004], 'none': [0.8553, 0.6698, 0.0]}}
+U4 loss of control by 2032 from today is 7% to 20%, pessimistic: not met: 22.1%, predicted 7% to 20%
+U4 likelihood of each ending by 2028, 2030 and 2032 from today, pessimistic: reported: {'2.0': {'COEXIST': [0.0, 0.0, 0.001], 'CONTAINED': [0.1297, 0.281, 0.3114], 'CROWDED_OUT': [0.0, 0.0, 0.0002], 'DISEMPOWERMENT': [0.0, 0.0063, 0.0113], 'EXTINCTION': [0.0, 0.0028, 0.0126], 'HORIZON': [0.0, 0.0, 0.4592], 'OPEN_TAKEOVER': [0.0043, 0.08, 0.1893], 'SILENT_TAKEOVER': [0.0021, 0.0108, 0.0134], 'STALEMATE': [0.0, 0.0008, 0.0016], 'none': [0.8639, 0.6183, 0.0]}, '3.0': {'COEXIST': [0.0, 0.0, 0.0082], 'CONTAINED': [0.1454, 0.2839, 0.3107], 'CROWDED_OUT': [0.0, 0.0, 0.0011], 'DISEMPOWERMENT': [0.0, 0.0081, 0.0202], 'EXTINCTION': [0.0, 0.0025, 0.0093], 'HORIZON': [0.0, 0.0, 0.4594], 'OPEN_TAKEOVER': [0.0039, 0.0778, 0.1771], 'SILENT_TAKEOVER': [0.0016, 0.0117, 0.0131], 'STALEMATE': [0.0, 0.0006, 0.0009], 'none': [0.8491, 0.6154, 0.0]}, '4.0': {'COEXIST': [0.0, 0.0, 0.0172], 'CONTAINED': [0.153, 0.2868, 0.3105], 'CROWDED_OUT': [0.0, 0.0, 0.001], 'DISEMPOWERMENT': [0.0, 0.0072, 0.0183], 'EXTINCTION': [0.0, 0.0019, 0.0064], 'HORIZON': [0.0, 0.0, 0.4492], 'OPEN_TAKEOVER': [0.0044, 0.0767, 0.1814], 'SILENT_TAKEOVER': [0.0014, 0.0135, 0.015], 'STALEMATE': [0.0, 0.0007, 0.001], 'none': [0.8412, 0.6132, 0.0]}}
+----------------------------- Captured stdout call -----------------------------
+U4 loss of control by 2032 is likelier under the pessimistic profile: met: {'optimistic': 0.1827, 'pessimistic': 0.2208}
+U4 loss of control by 2032 from today is 7% to 20%, optimistic: met: {'loss of control by 2032': 0.1827}
+U4 likelihood of each ending by 2028, 2030 and 2032 from today, optimistic: reported: {'2.0': {'COEXIST': [0.0, 0.0, 0.0004], 'CONTAINED': [0.1258, 0.2579, 0.2804], 'CROWDED_OUT': [0.0, 0.0, 0.0004], 'DISEMPOWERMENT': [0.0, 0.0069, 0.0145], 'EXTINCTION': [0.0, 0.0013, 0.0048], 'HORIZON': [0.0, 0.0, 0.544], 'OPEN_TAKEOVER': [0.002, 0.0578, 0.1487], 'SILENT_TAKEOVER': [0.001, 0.0047, 0.006], 'STALEMATE': [0.0, 0.0006, 0.0008], 'none': [0.8712, 0.6708, 0.0]}, '3.0': {'COEXIST': [0.0, 0.0, 0.009], 'CONTAINED': [0.1456, 0.2591, 0.2753], 'CROWDED_OUT': [0.0, 0.0, 0.0009], 'DISEMPOWERMENT': [0.0, 0.0107, 0.0273], 'EXTINCTION': [0.0, 0.0012, 0.006], 'HORIZON': [0.0, 0.0, 0.5319], 'OPEN_TAKEOVER': [0.0016, 0.0571, 0.1412], 'SILENT_TAKEOVER': [0.0007, 0.0064, 0.0073], 'STALEMATE': [0.0, 0.0006, 0.0011], 'none': [0.8521, 0.6649, 0.0]}, '4.0': {'COEXIST': [0.0, 0.0, 0.0216], 'CONTAINED': [0.1411, 0.2554, 0.2714], 'CROWDED_OUT': [0.0, 0.0, 0.0005], 'DISEMPOWERMENT': [0.0, 0.008, 0.0213], 'EXTINCTION': [0.0, 0.0007, 0.0041], 'HORIZON': [0.0, 0.0, 0.5294], 'OPEN_TAKEOVER': [0.0032, 0.0596, 0.1433], 'SILENT_TAKEOVER': [0.0004, 0.0065, 0.008], 'STALEMATE': [0.0, 0.0, 0.0004], 'none': [0.8553, 0.6698, 0.0]}}
+U4 loss of control by 2032 from today is 7% to 20%, pessimistic: not met: 22.1%, predicted 7% to 20%
+U4 likelihood of each ending by 2028, 2030 and 2032 from today, pessimistic: reported: {'2.0': {'COEXIST': [0.0, 0.0, 0.001], 'CONTAINED': [0.1297, 0.281, 0.3114], 'CROWDED_OUT': [0.0, 0.0, 0.0002], 'DISEMPOWERMENT': [0.0, 0.0063, 0.0113], 'EXTINCTION': [0.0, 0.0028, 0.0126], 'HORIZON': [0.0, 0.0, 0.4592], 'OPEN_TAKEOVER': [0.0043, 0.08, 0.1893], 'SILENT_TAKEOVER': [0.0021, 0.0108, 0.0134], 'STALEMATE': [0.0, 0.0008, 0.0016], 'none': [0.8639, 0.6183, 0.0]}, '3.0': {'COEXIST': [0.0, 0.0, 0.0082], 'CONTAINED': [0.1454, 0.2839, 0.3107], 'CROWDED_OUT': [0.0, 0.0, 0.0011], 'DISEMPOWERMENT': [0.0, 0.0081, 0.0202], 'EXTINCTION': [0.0, 0.0025, 0.0093], 'HORIZON': [0.0, 0.0, 0.4594], 'OPEN_TAKEOVER': [0.0039, 0.0778, 0.1771], 'SILENT_TAKEOVER': [0.0016, 0.0117, 0.0131], 'STALEMATE': [0.0, 0.0006, 0.0009], 'none': [0.8491, 0.6154, 0.0]}, '4.0': {'COEXIST': [0.0, 0.0, 0.0172], 'CONTAINED': [0.153, 0.2868, 0.3105], 'CROWDED_OUT': [0.0, 0.0, 0.001], 'DISEMPOWERMENT': [0.0, 0.0072, 0.0183], 'EXTINCTION': [0.0, 0.0019, 0.0064], 'HORIZON': [0.0, 0.0, 0.4492], 'OPEN_TAKEOVER': [0.0044, 0.0767, 0.1814], 'SILENT_TAKEOVER': [0.0014, 0.0135, 0.015], 'STALEMATE': [0.0, 0.0007, 0.001], 'none': [0.8412, 0.6132, 0.0]}}
+=========================== short test summary info ============================
+FAILED tests/agi_v0_8/scenarios/test_U3.py::test_U3 - Failed: U3 (a) belief_H...
+FAILED tests/agi_v0_8/scenarios/test_U4.py::test_U4 - Failed: U4 loss of cont...
+2 failed, 2 passed in 333.64s (0:05:33)
