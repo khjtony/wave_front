@@ -145,8 +145,20 @@
   <tr><td><b>R4</b></td><td>S0, 10,000 sampled paths of 48 steps under each profile and each factor of 2, 3 and 4</td><td>The prediction mode on v0.7's rules. Reported: the likelihood of each ending by the end of 2028, 2030 and 2032.</td><td>Direction only: at factor 3 loss of control by 2032 is likelier under the pessimistic profile.</td></tr>
   </tbody></table></div>
 
+  <h2>6 · Checks from today (registered 30 November 2026)</h2>
+  <p>The owner asked for overnight checks from Srt on this version. Today's state is the reading of November 2026 at step 11 (<code>tests/agi_v0_7/today.py</code>): the nineteen levels of Srt, the clock at step 11, the breakthrough deadline at c2 with 11 of its 18 steps run, and every other countdown and record at rest. The last part is an assumption: the readings say nothing about them. Registered with test bodies (<code>tests/agi_v0_7/scenarios/test_T*.py</code>) before any was run; no rule of v0.7 changes.</p>
+  <div class="scroll"><table><thead><tr><th>Check</th><th>What</th><th>Predicted</th></tr></thead><tbody>
+  <tr><td><b>T1</b></td><td>Paths through today to each takeover, under each goal; the shortest lengths are reported. A path that exists, not a likelihood.</td><td>An open-weight AI takeover under all five goals; a silent takeover under self-preserving, indifferent and expansionist only.</td></tr>
+  <tr><td><b>T2</b></td><td>The likelihood of each ending by the end of 2028, 2030 and 2032 from today, both profiles, factors 2, 3 and 4.</td><td>Direction only: loss of control is likelier under the pessimistic profile.</td></tr>
+  <tr><td><b>T3</b></td><td>The same likelihood with each of nine uncertain readings switched to its runner-up level, one at a time.</td><td>Higher with the frontier AI already an AGI or already holding partial control; lower with regulation already mandatory.</td></tr>
+  <tr><td><b>T4</b></td><td>The leverage of each of thirteen government actions: the likelihood of losing control with the action one point cheaper and one point dearer.</td><td>Restricting service has the largest leverage toward keeping control.</td></tr>
+  <tr><td><b>T5</b></td><td>The guarantee zones from today on the small variant (no open-weight AI system), aligned: can governments alone keep control, and can governments with the companies.</td><td>Outside; inside. Whether the zones can be computed on 48 steps is part of what is learned.</td></tr>
+  </tbody></table></div>
+  <p>T2 to T4 are likelihoods given the model, the scores and the owner's priors, with public opinion uncalibrated (R3). They are logged as parts and are not findings until the conventions carry an entry for a likelihood as a deliverable.</p>
+
   <h2>5 · Changelog</h2>
   <ul class="plain">
+    <li>30 November 2026: T1 to T5 registered with test bodies, before any was run.</li>
     <li>30 November 2026, first run at <code>898207f</code> (once). <b>R1 held:</b> all ten numbers are v0.5's. <b>R2 held:</b> today is reached in 11 steps under each of the five goals.
       <b>R3:</b> (a) held for all four moved levels: reliance 91%, the AGI expectation 52%, the human-AI relation 20.9% and 22.6%, government suspicion 21.1% and 22.3% (optimistic, pessimistic). (b) held for fourteen of the fifteen and failed for public opinion (81%), as predicted. AI autonomy fell from 98% to 69%, computing power from 90% to 48%, oversight from 81% to 68%, power supply from 80% to 61%. One predicted band was missed: oversight moved on 68%, predicted 40% to 65%. Nothing is tuned.
       <b>R4, the direction, held:</b> at factor 3 the endings in which people lose control have a likelihood of 27.3% by the end of 2032 under the optimistic profile and 33.9% under the pessimistic one (41.9% and 46.3% in v0.6). The full table is in <code>reports/agi_v0_7_parts.jsonl</code>. Lasting coexistence is reached on 0.2% of paths or fewer; between 28% and 34% reach the end of 2032 with no named ending. Why has not been looked into.</li>

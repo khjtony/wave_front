@@ -26,5 +26,8 @@ def replay(profile: str, samples: int, seed: int, steps: int, factor: float = FA
     return base.replay(profile, samples, seed, steps, factor, compiled=compiled, rule=Rule)
 
 
-def endings(profile: str, samples: int, seed: int, factor: float = FACTOR, at=(24, 36, 48)):
-    return base.endings(profile, samples, seed, factor, at, compiled=compiled, rule=Rule)
+def endings(profile, samples, seed, factor=FACTOR, at=(24, 36, 48), rule=Rule, start=None):
+    """As v0.6's; ``start(cm)`` gives another start state and ``at`` then counts from it."""
+    return base.endings(
+        profile, samples, seed, factor, at, compiled=compiled, rule=rule, start=start
+    )

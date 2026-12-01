@@ -165,11 +165,12 @@ class Rule:
         return out  # without ``none`` an event is forced: the draw is in proportion
 
 
-def path(rule: Rule, rng: random.Random, steps: int, with_moves: bool = False):
+def path(rule: Rule, rng: random.Random, steps: int, with_moves: bool = False, start=None):
     """One sampled path: the states from S0, at most ``steps`` transitions, ending early at
-    an ending. With ``with_moves``: ``(states, what each actor played in each step)``."""
+    an ending; from ``start(cm)`` when given. With ``with_moves``: ``(states, what each
+    actor played in each step)``."""
     cm = rule.cm
-    (state,) = cm.initial_states()
+    (state,) = cm.initial_states() if start is None else (start(cm),)
     states, moves = [state], []
     accident = lobby = 0
     for _ in range(steps):
@@ -197,7 +198,7 @@ def path(rule: Rule, rng: random.Random, steps: int, with_moves: bool = False):
     return (states, moves) if with_moves else states
 
 
-def sample(profile, samples, seed, steps, factor=FACTOR, compiled=compiled, rule=Rule):
+def sample(profile, samples, seed, steps, factor=FACTOR, compiled=compiled, rule=Rule, start=None):
     """``(rule, states)`` of ``samples`` paths; the frontier goal is drawn from the profile's
     frontier prior. The same seed gives both profiles the same random draws."""
     p = priors()
@@ -206,7 +207,7 @@ def sample(profile, samples, seed, steps, factor=FACTOR, compiled=compiled, rule
     rules = {g: rule(compiled(g), g, profile, factor) for g in goals}
     for _ in range(samples):
         one = rules[rng.choices(goals, weights)[0]]
-        yield one, path(one, rng, steps)
+        yield one, path(one, rng, steps, start=start)
 
 
 def replay(profile, samples, seed, steps, factor=FACTOR, **version) -> dict:
