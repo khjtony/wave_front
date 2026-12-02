@@ -1,0 +1,1580 @@
+{
+ "study": "research/evidence/studies/suspicion/plan.md",
+ "computed_by": "research/evidence/studies/suspicion/estimate.py",
+ "conventions": "episodes.json, section 'conventions' (registered before any estimate)",
+ "fade": {
+  "definition": "faded spells / two-month steps at risk; a spell runs from its first official act to its last act plus the quiet window (faded) or to the end of observation (censored); open proceedings count as continuing acts",
+  "interval": "95%: Clopper-Pearson with each step a trial (real-valued n), and a percentile bootstrap over episodes (2,000 draws); 'low' and 'high' are the wider of the two",
+  "by_window": {
+   "6 months": {
+    "A core, strict": {
+     "spells": 2,
+     "faded": 1,
+     "steps_at_risk": 5.29,
+     "point": 0.189,
+     "cp_low": 0.0048,
+     "cp_high": 0.6932,
+     "rate_based": 0.1722,
+     "low": 0.0048,
+     "high": 0.6932
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 4,
+     "faded": 3,
+     "steps_at_risk": 18.73,
+     "point": 0.1602,
+     "cp_low": 0.0343,
+     "cp_high": 0.4007,
+     "rate_based": 0.148,
+     "low": 0.0343,
+     "high": 0.4007
+    },
+    "A wide, loose": {
+     "spells": 3,
+     "faded": 2,
+     "steps_at_risk": 19.07,
+     "point": 0.1049,
+     "cp_low": 0.013,
+     "cp_high": 0.3303,
+     "rate_based": 0.0996,
+     "low": 0.013,
+     "high": 0.3303
+    },
+    "B": {
+     "spells": 42,
+     "faded": 38,
+     "steps_at_risk": 443.84,
+     "point": 0.0856,
+     "cp_low": 0.0613,
+     "cp_high": 0.1156,
+     "rate_based": 0.0821,
+     "boot_low": 0.0537,
+     "boot_high": 0.1309,
+     "low": 0.0537,
+     "high": 0.1309
+    },
+    "B without B13 (search blocked)": {
+     "spells": 39,
+     "faded": 35,
+     "steps_at_risk": 421.31,
+     "point": 0.0831,
+     "cp_low": 0.0585,
+     "cp_high": 0.1136,
+     "rate_based": 0.0797,
+     "boot_low": 0.0505,
+     "boot_high": 0.1333,
+     "low": 0.0505,
+     "high": 0.1333
+    },
+    "A with B (A core, strict)": {
+     "spells": 44,
+     "faded": 39,
+     "steps_at_risk": 449.13,
+     "point": 0.0868,
+     "cp_low": 0.0625,
+     "cp_high": 0.1168,
+     "rate_based": 0.0832,
+     "boot_low": 0.0551,
+     "boot_high": 0.1306,
+     "low": 0.0551,
+     "high": 0.1306
+    }
+   },
+   "12 months": {
+    "A core, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.06,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.456,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.456
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "A wide, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "B": {
+     "spells": 24,
+     "faded": 18,
+     "steps_at_risk": 522.0,
+     "point": 0.0345,
+     "cp_low": 0.0206,
+     "cp_high": 0.054,
+     "rate_based": 0.0339,
+     "boot_low": 0.0209,
+     "boot_high": 0.0533,
+     "low": 0.0206,
+     "high": 0.054
+    },
+    "B without B13 (search blocked)": {
+     "spells": 22,
+     "faded": 16,
+     "steps_at_risk": 491.0,
+     "point": 0.0326,
+     "cp_low": 0.0187,
+     "cp_high": 0.0524,
+     "rate_based": 0.0321,
+     "boot_low": 0.018,
+     "boot_high": 0.0527,
+     "low": 0.018,
+     "high": 0.0527
+    },
+    "A with B (A core, strict)": {
+     "spells": 25,
+     "faded": 18,
+     "steps_at_risk": 528.05,
+     "point": 0.0341,
+     "cp_low": 0.0203,
+     "cp_high": 0.0533,
+     "rate_based": 0.0335,
+     "boot_low": 0.0201,
+     "boot_high": 0.052,
+     "low": 0.0201,
+     "high": 0.0533
+    }
+   },
+   "18 months": {
+    "A core, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.06,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.456,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.456
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "A wide, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "B": {
+     "spells": 21,
+     "faded": 15,
+     "steps_at_risk": 570.76,
+     "point": 0.0263,
+     "cp_low": 0.0148,
+     "cp_high": 0.043,
+     "rate_based": 0.0259,
+     "boot_low": 0.0162,
+     "boot_high": 0.0394,
+     "low": 0.0148,
+     "high": 0.043
+    },
+    "B without B13 (search blocked)": {
+     "spells": 19,
+     "faded": 13,
+     "steps_at_risk": 533.75,
+     "point": 0.0244,
+     "cp_low": 0.013,
+     "cp_high": 0.0413,
+     "rate_based": 0.0241,
+     "boot_low": 0.0139,
+     "boot_high": 0.0381,
+     "low": 0.013,
+     "high": 0.0413
+    },
+    "A with B (A core, strict)": {
+     "spells": 22,
+     "faded": 15,
+     "steps_at_risk": 576.83,
+     "point": 0.026,
+     "cp_low": 0.0146,
+     "cp_high": 0.0425,
+     "rate_based": 0.0257,
+     "boot_low": 0.0158,
+     "boot_high": 0.0385,
+     "low": 0.0146,
+     "high": 0.0425
+    }
+   }
+  },
+  "sensitivity_dated_acts_only": {
+   "6 months": {
+    "A core, strict": {
+     "spells": 2,
+     "faded": 1,
+     "steps_at_risk": 5.29,
+     "point": 0.189,
+     "cp_low": 0.0048,
+     "cp_high": 0.6932,
+     "rate_based": 0.1722,
+     "low": 0.0048,
+     "high": 0.6932
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 4,
+     "faded": 3,
+     "steps_at_risk": 18.73,
+     "point": 0.1602,
+     "cp_low": 0.0343,
+     "cp_high": 0.4007,
+     "rate_based": 0.148,
+     "low": 0.0343,
+     "high": 0.4007
+    },
+    "A wide, loose": {
+     "spells": 3,
+     "faded": 2,
+     "steps_at_risk": 19.07,
+     "point": 0.1049,
+     "cp_low": 0.013,
+     "cp_high": 0.3303,
+     "rate_based": 0.0996,
+     "low": 0.013,
+     "high": 0.3303
+    },
+    "B": {
+     "spells": 65,
+     "faded": 63,
+     "steps_at_risk": 245.67,
+     "point": 0.2564,
+     "cp_low": 0.203,
+     "cp_high": 0.3158,
+     "rate_based": 0.2262,
+     "boot_low": 0.2173,
+     "boot_high": 0.3049,
+     "low": 0.203,
+     "high": 0.3158
+    },
+    "B without B13 (search blocked)": {
+     "spells": 61,
+     "faded": 59,
+     "steps_at_risk": 233.65,
+     "point": 0.2525,
+     "cp_low": 0.1981,
+     "cp_high": 0.3133,
+     "rate_based": 0.2232,
+     "boot_low": 0.2132,
+     "boot_high": 0.302,
+     "low": 0.1981,
+     "high": 0.3133
+    },
+    "A with B (A core, strict)": {
+     "spells": 67,
+     "faded": 64,
+     "steps_at_risk": 250.96,
+     "point": 0.255,
+     "cp_low": 0.2023,
+     "cp_high": 0.3136,
+     "rate_based": 0.2251,
+     "boot_low": 0.2159,
+     "boot_high": 0.3013,
+     "low": 0.2023,
+     "high": 0.3136
+    }
+   },
+   "12 months": {
+    "A core, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.06,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.456,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.456
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "A wide, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "B": {
+     "spells": 40,
+     "faded": 35,
+     "steps_at_risk": 385.87,
+     "point": 0.0907,
+     "cp_low": 0.064,
+     "cp_high": 0.1239,
+     "rate_based": 0.0867,
+     "boot_low": 0.0721,
+     "boot_high": 0.112,
+     "low": 0.064,
+     "high": 0.1239
+    },
+    "B without B13 (search blocked)": {
+     "spells": 37,
+     "faded": 32,
+     "steps_at_risk": 362.39,
+     "point": 0.0883,
+     "cp_low": 0.0612,
+     "cp_high": 0.1224,
+     "rate_based": 0.0845,
+     "boot_low": 0.069,
+     "boot_high": 0.1098,
+     "low": 0.0612,
+     "high": 0.1224
+    },
+    "A with B (A core, strict)": {
+     "spells": 41,
+     "faded": 35,
+     "steps_at_risk": 391.93,
+     "point": 0.0893,
+     "cp_low": 0.063,
+     "cp_high": 0.122,
+     "rate_based": 0.0854,
+     "boot_low": 0.07,
+     "boot_high": 0.1102,
+     "low": 0.063,
+     "high": 0.122
+    }
+   },
+   "18 months": {
+    "A core, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.06,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.456,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.456
+    },
+    "A core, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 6.28,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.4445,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.4445
+    },
+    "A wide, strict": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "A wide, loose": {
+     "spells": 1,
+     "faded": 0,
+     "steps_at_risk": 20.3,
+     "point": 0.0,
+     "cp_low": 0.0,
+     "cp_high": 0.1661,
+     "rate_based": 0.0,
+     "low": 0.0,
+     "high": 0.1661
+    },
+    "B": {
+     "spells": 33,
+     "faded": 28,
+     "steps_at_risk": 481.6,
+     "point": 0.0581,
+     "cp_low": 0.039,
+     "cp_high": 0.0829,
+     "rate_based": 0.0565,
+     "boot_low": 0.0454,
+     "boot_high": 0.0723,
+     "low": 0.039,
+     "high": 0.0829
+    },
+    "B without B13 (search blocked)": {
+     "spells": 30,
+     "faded": 25,
+     "steps_at_risk": 449.11,
+     "point": 0.0557,
+     "cp_low": 0.0363,
+     "cp_high": 0.0811,
+     "rate_based": 0.0541,
+     "boot_low": 0.0433,
+     "boot_high": 0.0702,
+     "low": 0.0363,
+     "high": 0.0811
+    },
+    "A with B (A core, strict)": {
+     "spells": 34,
+     "faded": 28,
+     "steps_at_risk": 487.66,
+     "point": 0.0574,
+     "cp_low": 0.0385,
+     "cp_high": 0.0819,
+     "rate_based": 0.0558,
+     "boot_low": 0.045,
+     "boot_high": 0.0713,
+     "low": 0.0385,
+     "high": 0.0819
+    }
+   }
+  },
+  "sensitivity_active_span": {
+   "note": "a faded spell ends at its last act, not after the window: how long official attention stays active. 'rate_based' (1 - exp(-faded/steps)) is the comparable per-step chance; 'point' can exceed 1",
+   "table": {
+    "6 months": {
+     "A core, strict": {
+      "spells": 2,
+      "faded": 1,
+      "steps_at_risk": 2.29,
+      "point": 0.4376,
+      "cp_low": 0.011,
+      "cp_high": 0.9698,
+      "rate_based": 0.3544,
+      "low": 0.011,
+      "high": 0.9698
+     },
+     "A core, loose": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 6.28,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.4445,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.4445
+     },
+     "A wide, strict": {
+      "spells": 4,
+      "faded": 3,
+      "steps_at_risk": 9.71,
+      "point": 0.309,
+      "cp_low": 0.0689,
+      "cp_high": 0.6658,
+      "rate_based": 0.2658,
+      "low": 0.0689,
+      "high": 0.6658
+     },
+     "A wide, loose": {
+      "spells": 3,
+      "faded": 2,
+      "steps_at_risk": 13.06,
+      "point": 0.1531,
+      "cp_low": 0.0191,
+      "cp_high": 0.4528,
+      "rate_based": 0.142,
+      "low": 0.0191,
+      "high": 0.4528
+     },
+     "B": {
+      "spells": 42,
+      "faded": 38,
+      "steps_at_risk": 329.63,
+      "point": 0.1153,
+      "cp_low": 0.0829,
+      "cp_high": 0.1548,
+      "rate_based": 0.1089,
+      "boot_low": 0.0641,
+      "boot_high": 0.2159,
+      "low": 0.0641,
+      "high": 0.2159
+     },
+     "B without B13 (search blocked)": {
+      "spells": 39,
+      "faded": 35,
+      "steps_at_risk": 316.11,
+      "point": 0.1107,
+      "cp_low": 0.0783,
+      "cp_high": 0.1506,
+      "rate_based": 0.1048,
+      "boot_low": 0.0595,
+      "boot_high": 0.2225,
+      "low": 0.0595,
+      "high": 0.2225
+     },
+     "A with B (A core, strict)": {
+      "spells": 44,
+      "faded": 39,
+      "steps_at_risk": 331.92,
+      "point": 0.1175,
+      "cp_low": 0.0849,
+      "cp_high": 0.1571,
+      "rate_based": 0.1109,
+      "boot_low": 0.066,
+      "boot_high": 0.2151,
+      "low": 0.066,
+      "high": 0.2151
+     }
+    },
+    "12 months": {
+     "A core, strict": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 6.06,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.456,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.456
+     },
+     "A core, loose": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 6.28,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.4445,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.4445
+     },
+     "A wide, strict": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 20.3,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.1661,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.1661
+     },
+     "A wide, loose": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 20.3,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.1661,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.1661
+     },
+     "B": {
+      "spells": 24,
+      "faded": 18,
+      "steps_at_risk": 414.07,
+      "point": 0.0435,
+      "cp_low": 0.026,
+      "cp_high": 0.0678,
+      "rate_based": 0.0425,
+      "boot_low": 0.0239,
+      "boot_high": 0.0783,
+      "low": 0.0239,
+      "high": 0.0783
+     },
+     "B without B13 (search blocked)": {
+      "spells": 22,
+      "faded": 16,
+      "steps_at_risk": 395.06,
+      "point": 0.0405,
+      "cp_low": 0.0233,
+      "cp_high": 0.0649,
+      "rate_based": 0.0397,
+      "boot_low": 0.0202,
+      "boot_high": 0.0771,
+      "low": 0.0202,
+      "high": 0.0771
+     },
+     "A with B (A core, strict)": {
+      "spells": 25,
+      "faded": 18,
+      "steps_at_risk": 420.13,
+      "point": 0.0428,
+      "cp_low": 0.0256,
+      "cp_high": 0.0669,
+      "rate_based": 0.0419,
+      "boot_low": 0.0228,
+      "boot_high": 0.0756,
+      "low": 0.0228,
+      "high": 0.0756
+     }
+    },
+    "18 months": {
+     "A core, strict": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 6.06,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.456,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.456
+     },
+     "A core, loose": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 6.28,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.4445,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.4445
+     },
+     "A wide, strict": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 20.3,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.1661,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.1661
+     },
+     "A wide, loose": {
+      "spells": 1,
+      "faded": 0,
+      "steps_at_risk": 20.3,
+      "point": 0.0,
+      "cp_low": 0.0,
+      "cp_high": 0.1661,
+      "rate_based": 0.0,
+      "low": 0.0,
+      "high": 0.1661
+     },
+     "B": {
+      "spells": 21,
+      "faded": 15,
+      "steps_at_risk": 435.75,
+      "point": 0.0344,
+      "cp_low": 0.0194,
+      "cp_high": 0.0561,
+      "rate_based": 0.0338,
+      "boot_low": 0.019,
+      "boot_high": 0.061,
+      "low": 0.019,
+      "high": 0.061
+     },
+     "B without B13 (search blocked)": {
+      "spells": 19,
+      "faded": 13,
+      "steps_at_risk": 416.74,
+      "point": 0.0312,
+      "cp_low": 0.0167,
+      "cp_high": 0.0528,
+      "rate_based": 0.0307,
+      "boot_low": 0.0159,
+      "boot_high": 0.058,
+      "low": 0.0159,
+      "high": 0.058
+     },
+     "A with B (A core, strict)": {
+      "spells": 22,
+      "faded": 15,
+      "steps_at_risk": 441.81,
+      "point": 0.034,
+      "cp_low": 0.0191,
+      "cp_high": 0.0554,
+      "rate_based": 0.0334,
+      "boot_low": 0.0184,
+      "boot_high": 0.0589,
+      "low": 0.0184,
+      "high": 0.0589
+     }
+    }
+   }
+  }
+ },
+ "onset": {
+  "definition": "onset events of core AI suspicion (an official act citing a real incident when suspicion is not already raised) from the start of wide agent deployment to 30 November 2026, per two-month step in which suspicion was not already raised; Clopper-Pearson 95%",
+  "start_of_wide_agent_deployment": {
+   "primary": "2025-01-23 (card A-01: the first agent product of a frontier AI company acting on outside websites)",
+   "later": "2025-07-17 (card A-02: agents opened to the main paid tiers)"
+  },
+  "by_window": {
+   "6 months": {
+    "strict": {
+     "primary": {
+      "onsets": 2,
+      "onset_dates": [
+       "2025-11-26",
+       "2026-08-04"
+      ],
+      "steps_not_raised": 5.82,
+      "point": 0.3439,
+      "low": 0.0448,
+      "high": 0.7907
+     },
+     "later": {
+      "onsets": 2,
+      "onset_dates": [
+       "2025-11-26",
+       "2026-08-04"
+      ],
+      "steps_not_raised": 2.94,
+      "point": 0.6802,
+      "low": 0.0966,
+      "high": 0.9935
+     }
+    },
+    "loose": {
+     "primary": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 4.83,
+      "point": 0.2071,
+      "low": 0.0052,
+      "high": 0.7306
+     },
+     "later": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 1.95,
+      "point": 0.5116,
+      "low": 0.0129,
+      "high": 0.9895
+     }
+    }
+   },
+   "12 months": {
+    "strict": {
+     "primary": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-26"
+      ],
+      "steps_not_raised": 5.04,
+      "point": 0.1983,
+      "low": 0.005,
+      "high": 0.7129
+     },
+     "later": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-26"
+      ],
+      "steps_not_raised": 2.17,
+      "point": 0.4612,
+      "low": 0.0116,
+      "high": 0.9778
+     }
+    },
+    "loose": {
+     "primary": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 4.83,
+      "point": 0.2071,
+      "low": 0.0052,
+      "high": 0.7306
+     },
+     "later": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 1.95,
+      "point": 0.5116,
+      "low": 0.0129,
+      "high": 0.9895
+     }
+    }
+   },
+   "18 months": {
+    "strict": {
+     "primary": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-26"
+      ],
+      "steps_not_raised": 5.04,
+      "point": 0.1983,
+      "low": 0.005,
+      "high": 0.7129
+     },
+     "later": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-26"
+      ],
+      "steps_not_raised": 2.17,
+      "point": 0.4612,
+      "low": 0.0116,
+      "high": 0.9778
+     }
+    },
+    "loose": {
+     "primary": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 4.83,
+      "point": 0.2071,
+      "low": 0.0052,
+      "high": 0.7306
+     },
+     "later": {
+      "onsets": 1,
+      "onset_dates": [
+       "2025-11-13"
+      ],
+      "steps_not_raised": 1.95,
+      "point": 0.5116,
+      "low": 0.0129,
+      "high": 0.9895
+     }
+    }
+   }
+  }
+ },
+ "implied": {
+  "status": "EXPLORATORY: given the model, its effort scores and the owner's priors. Not a finding of the model and not a forecast",
+  "what": "suspected_at_step_11: share of 10,000 paths from S0 with government suspicion moved from 'unknown' at step 11 (November 2026); the reading of November 2026 says 'suspected'. loss_of_control_by_2032_from_today: likelihood of the five endings in which people lose control by the end of 2032, from today's state. Factor 3, seed 20261130, both prior profiles",
+  "inputs": "fade from 'A with B (A core, strict)'; onset from body A core, strict reading, wide agent deployment from 23 January 2025; point, low and high of each",
+  "registered": {
+   "fade": 0.15,
+   "onset": 0.1,
+   "optimistic": {
+    "suspected_at_step_11": 0.1662,
+    "loss_of_control_by_2032_from_today": 0.1827
+   },
+   "pessimistic": {
+    "suspected_at_step_11": 0.1755,
+    "loss_of_control_by_2032_from_today": 0.2208
+   }
+  },
+  "by_window": {
+   "6 months": {
+    "fade": {
+     "low": 0.0551,
+     "point": 0.0868,
+     "high": 0.1306
+    },
+    "onset": {
+     "low": 0.0448,
+     "point": 0.3439,
+     "high": 0.7907
+    },
+    "grid": {
+     "fade low, onset low": {
+      "fade": 0.0551,
+      "onset": 0.0448,
+      "optimistic": {
+       "suspected_at_step_11": 0.1011,
+       "loss_of_control_by_2032_from_today": 0.1189
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.1163,
+       "loss_of_control_by_2032_from_today": 0.152
+      }
+     },
+     "fade low, onset point": {
+      "fade": 0.0551,
+      "onset": 0.3439,
+      "optimistic": {
+       "suspected_at_step_11": 0.438,
+       "loss_of_control_by_2032_from_today": 0.0896
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.45,
+       "loss_of_control_by_2032_from_today": 0.1245
+      }
+     },
+     "fade low, onset high": {
+      "fade": 0.0551,
+      "onset": 0.7907,
+      "optimistic": {
+       "suspected_at_step_11": 0.5609,
+       "loss_of_control_by_2032_from_today": 0.0772
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5759,
+       "loss_of_control_by_2032_from_today": 0.1081
+      }
+     },
+     "fade point, onset low": {
+      "fade": 0.0868,
+      "onset": 0.0448,
+      "optimistic": {
+       "suspected_at_step_11": 0.0967,
+       "loss_of_control_by_2032_from_today": 0.1495
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.1111,
+       "loss_of_control_by_2032_from_today": 0.1874
+      }
+     },
+     "fade point, onset point": {
+      "fade": 0.0868,
+      "onset": 0.3439,
+      "optimistic": {
+       "suspected_at_step_11": 0.4157,
+       "loss_of_control_by_2032_from_today": 0.1107
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.4288,
+       "loss_of_control_by_2032_from_today": 0.1449
+      }
+     },
+     "fade point, onset high": {
+      "fade": 0.0868,
+      "onset": 0.7907,
+      "optimistic": {
+       "suspected_at_step_11": 0.5373,
+       "loss_of_control_by_2032_from_today": 0.1033
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5518,
+       "loss_of_control_by_2032_from_today": 0.1279
+      }
+     },
+     "fade high, onset low": {
+      "fade": 0.1306,
+      "onset": 0.0448,
+      "optimistic": {
+       "suspected_at_step_11": 0.0911,
+       "loss_of_control_by_2032_from_today": 0.179
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.1011,
+       "loss_of_control_by_2032_from_today": 0.2224
+      }
+     },
+     "fade high, onset point": {
+      "fade": 0.1306,
+      "onset": 0.3439,
+      "optimistic": {
+       "suspected_at_step_11": 0.3902,
+       "loss_of_control_by_2032_from_today": 0.1391
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3982,
+       "loss_of_control_by_2032_from_today": 0.1785
+      }
+     },
+     "fade high, onset high": {
+      "fade": 0.1306,
+      "onset": 0.7907,
+      "optimistic": {
+       "suspected_at_step_11": 0.5081,
+       "loss_of_control_by_2032_from_today": 0.1221
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5235,
+       "loss_of_control_by_2032_from_today": 0.1478
+      }
+     }
+    },
+    "fade only (onset kept at 10%)": {
+     "fade": 0.0868,
+     "onset": 0.1,
+     "optimistic": {
+      "suspected_at_step_11": 0.1844,
+      "loss_of_control_by_2032_from_today": 0.1342
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.1923,
+      "loss_of_control_by_2032_from_today": 0.1791
+     }
+    },
+    "onset only (fade kept at 15%)": {
+     "fade": 0.15,
+     "onset": 0.3439,
+     "optimistic": {
+      "suspected_at_step_11": 0.3818,
+      "loss_of_control_by_2032_from_today": 0.1491
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.386,
+      "loss_of_control_by_2032_from_today": 0.1897
+     }
+    },
+    "range": {
+     "optimistic": {
+      "suspected_at_step_11": [
+       0.0911,
+       0.5609
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.0772,
+       0.179
+      ]
+     },
+     "pessimistic": {
+      "suspected_at_step_11": [
+       0.1011,
+       0.5759
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.1081,
+       0.2224
+      ]
+     }
+    }
+   },
+   "12 months": {
+    "fade": {
+     "low": 0.0201,
+     "point": 0.0341,
+     "high": 0.0533
+    },
+    "onset": {
+     "low": 0.005,
+     "point": 0.1983,
+     "high": 0.7129
+    },
+    "grid": {
+     "fade low, onset low": {
+      "fade": 0.0201,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0235,
+       "loss_of_control_by_2032_from_today": 0.0769
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.0384,
+       "loss_of_control_by_2032_from_today": 0.1015
+      }
+     },
+     "fade low, onset point": {
+      "fade": 0.0201,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.3348,
+       "loss_of_control_by_2032_from_today": 0.0646
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3416,
+       "loss_of_control_by_2032_from_today": 0.0882
+      }
+     },
+     "fade low, onset high": {
+      "fade": 0.0201,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5783,
+       "loss_of_control_by_2032_from_today": 0.0589
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5927,
+       "loss_of_control_by_2032_from_today": 0.0848
+      }
+     },
+     "fade point, onset low": {
+      "fade": 0.0341,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0232,
+       "loss_of_control_by_2032_from_today": 0.0977
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.0378,
+       "loss_of_control_by_2032_from_today": 0.1243
+      }
+     },
+     "fade point, onset point": {
+      "fade": 0.0341,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.3279,
+       "loss_of_control_by_2032_from_today": 0.0812
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3346,
+       "loss_of_control_by_2032_from_today": 0.1042
+      }
+     },
+     "fade point, onset high": {
+      "fade": 0.0341,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5659,
+       "loss_of_control_by_2032_from_today": 0.0662
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5822,
+       "loss_of_control_by_2032_from_today": 0.0929
+      }
+     },
+     "fade high, onset low": {
+      "fade": 0.0533,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0225,
+       "loss_of_control_by_2032_from_today": 0.1214
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.0367,
+       "loss_of_control_by_2032_from_today": 0.1511
+      }
+     },
+     "fade high, onset point": {
+      "fade": 0.0533,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.318,
+       "loss_of_control_by_2032_from_today": 0.098
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3246,
+       "loss_of_control_by_2032_from_today": 0.1292
+      }
+     },
+     "fade high, onset high": {
+      "fade": 0.0533,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5506,
+       "loss_of_control_by_2032_from_today": 0.0819
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.568,
+       "loss_of_control_by_2032_from_today": 0.1083
+      }
+     }
+    },
+    "fade only (onset kept at 10%)": {
+     "fade": 0.0341,
+     "onset": 0.1,
+     "optimistic": {
+      "suspected_at_step_11": 0.2,
+      "loss_of_control_by_2032_from_today": 0.0849
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.2105,
+      "loss_of_control_by_2032_from_today": 0.1106
+     }
+    },
+    "onset only (fade kept at 15%)": {
+     "fade": 0.15,
+     "onset": 0.1983,
+     "optimistic": {
+      "suspected_at_step_11": 0.2732,
+      "loss_of_control_by_2032_from_today": 0.1733
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.2763,
+      "loss_of_control_by_2032_from_today": 0.2121
+     }
+    },
+    "range": {
+     "optimistic": {
+      "suspected_at_step_11": [
+       0.0225,
+       0.5783
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.0589,
+       0.1214
+      ]
+     },
+     "pessimistic": {
+      "suspected_at_step_11": [
+       0.0367,
+       0.5927
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.0848,
+       0.1511
+      ]
+     }
+    }
+   },
+   "18 months": {
+    "fade": {
+     "low": 0.0146,
+     "point": 0.026,
+     "high": 0.0425
+    },
+    "onset": {
+     "low": 0.005,
+     "point": 0.1983,
+     "high": 0.7129
+    },
+    "grid": {
+     "fade low, onset low": {
+      "fade": 0.0146,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0237,
+       "loss_of_control_by_2032_from_today": 0.0655
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.0384,
+       "loss_of_control_by_2032_from_today": 0.09
+      }
+     },
+     "fade low, onset point": {
+      "fade": 0.0146,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.3383,
+       "loss_of_control_by_2032_from_today": 0.0632
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3453,
+       "loss_of_control_by_2032_from_today": 0.0834
+      }
+     },
+     "fade low, onset high": {
+      "fade": 0.0146,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5829,
+       "loss_of_control_by_2032_from_today": 0.0537
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5972,
+       "loss_of_control_by_2032_from_today": 0.0791
+      }
+     },
+     "fade point, onset low": {
+      "fade": 0.026,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0232,
+       "loss_of_control_by_2032_from_today": 0.0852
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.038,
+       "loss_of_control_by_2032_from_today": 0.1093
+      }
+     },
+     "fade point, onset point": {
+      "fade": 0.026,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.332,
+       "loss_of_control_by_2032_from_today": 0.0739
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3379,
+       "loss_of_control_by_2032_from_today": 0.0984
+      }
+     },
+     "fade point, onset high": {
+      "fade": 0.026,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5729,
+       "loss_of_control_by_2032_from_today": 0.0642
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5888,
+       "loss_of_control_by_2032_from_today": 0.0851
+      }
+     },
+     "fade high, onset low": {
+      "fade": 0.0425,
+      "onset": 0.005,
+      "optimistic": {
+       "suspected_at_step_11": 0.0229,
+       "loss_of_control_by_2032_from_today": 0.1038
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.0371,
+       "loss_of_control_by_2032_from_today": 0.1372
+      }
+     },
+     "fade high, onset point": {
+      "fade": 0.0425,
+      "onset": 0.1983,
+      "optimistic": {
+       "suspected_at_step_11": 0.3228,
+       "loss_of_control_by_2032_from_today": 0.0926
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.3299,
+       "loss_of_control_by_2032_from_today": 0.111
+      }
+     },
+     "fade high, onset high": {
+      "fade": 0.0425,
+      "onset": 0.7129,
+      "optimistic": {
+       "suspected_at_step_11": 0.5589,
+       "loss_of_control_by_2032_from_today": 0.0759
+      },
+      "pessimistic": {
+       "suspected_at_step_11": 0.5758,
+       "loss_of_control_by_2032_from_today": 0.098
+      }
+     }
+    },
+    "fade only (onset kept at 10%)": {
+     "fade": 0.026,
+     "onset": 0.1,
+     "optimistic": {
+      "suspected_at_step_11": 0.2027,
+      "loss_of_control_by_2032_from_today": 0.0789
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.2131,
+      "loss_of_control_by_2032_from_today": 0.0965
+     }
+    },
+    "onset only (fade kept at 15%)": {
+     "fade": 0.15,
+     "onset": 0.1983,
+     "optimistic": {
+      "suspected_at_step_11": 0.2732,
+      "loss_of_control_by_2032_from_today": 0.1733
+     },
+     "pessimistic": {
+      "suspected_at_step_11": 0.2763,
+      "loss_of_control_by_2032_from_today": 0.2121
+     }
+    },
+    "range": {
+     "optimistic": {
+      "suspected_at_step_11": [
+       0.0229,
+       0.5829
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.0537,
+       0.1038
+      ]
+     },
+     "pessimistic": {
+      "suspected_at_step_11": [
+       0.0371,
+       0.5972
+      ],
+      "loss_of_control_by_2032_from_today": [
+       0.0791,
+       0.1372
+      ]
+     }
+    }
+   }
+  }
+ },
+ "published_measurement": {
+  "what": "body C beside the fade estimates; no study found measures how long official suspicion lasts",
+  "items": [
+   {
+    "card": "C-02",
+    "measured": "average time a hashtag stays in Twitter's top 50 (public online attention)",
+    "figure": "17.5 hours (2013), 11.9 hours (2016)",
+    "per_step_fade": "about 1.0: if read as a half-life of 17.5 hours, the chance of fading within a two-month step is 1 - 0.5^(1461/17.5), indistinguishable from 1",
+    "value": 1.0
+   },
+   {
+    "card": "C-05",
+    "measured": "lag of congressional hearings behind media attention, 1996 to 2006",
+    "figure": "one to several months; a media storm lasts at least a week by definition",
+    "per_step_fade": "not convertible: a lag, not a duration"
+   },
+   {
+    "card": "C-01",
+    "measured": "US federal organizational change against public concern",
+    "figure": "no duration figure; government activity peaks with or just after public concern",
+    "per_step_fade": "not convertible"
+   },
+   {
+    "card": "C-04",
+    "measured": "firearm bills introduced in US states after a mass shooting, 1989 to 2014",
+    "figure": "15% more bills in the year after a mass shooting",
+    "per_step_fade": "not convertible: the response over one year, without its decay"
+   },
+   {
+    "card": "C-06",
+    "measured": "agenda change after disasters and industrial accidents (abstract only)",
+    "figure": "none in the abstract",
+    "per_step_fade": "not convertible"
+   },
+   {
+    "card": "C-03",
+    "measured": "news cycle of phrases (project page only)",
+    "figure": "none quoted",
+    "per_step_fade": "not convertible"
+   }
+  ],
+  "reading": "public and media attention decays in hours to weeks, far faster than any per-step chance estimated from official acts; the measurement literature found does not measure official attention's duration, so it cannot check the A and B estimates beyond showing that official attention outlasts public attention",
+  "for_comparison": {
+   "model's 15% a step as a half-life": "8.5 months",
+   "estimate as a half-life, 6/12/18-month windows": [
+    "15 months",
+    "40 months",
+    "53 months"
+   ]
+  }
+ },
+ "weights": {
+  "fade": {
+   "6 months": {
+    "share of steps at risk from AI episodes": 0.012,
+    "share of fades from AI episodes": 0.026
+   },
+   "12 months": {
+    "share of steps at risk from AI episodes": 0.011,
+    "share of fades from AI episodes": 0.0
+   },
+   "18 months": {
+    "share of steps at risk from AI episodes": 0.011,
+    "share of fades from AI episodes": 0.0
+   }
+  },
+  "sentence_fade": "The historical analogues carry about 99% of the steps at risk and all or nearly all of the fades; the AI episodes (about 6 steps, one fade under the 6-month window, none under the others) only show that AI suspicion has not yet faded since November 2025.",
+  "sentence_onset": "The onset rests entirely on the AI episodes (as the plan requires): one onset (two with the 6-month window) in about 5 to 6 steps; the analogues carry no weight in it."
+ },
+ "summary": {
+  "fade_per_step": {
+   "6 months": {
+    "point": 0.0868,
+    "low": 0.0551,
+    "high": 0.1306,
+    "faded": 39,
+    "steps_at_risk": 449.13
+   },
+   "12 months": {
+    "point": 0.0341,
+    "low": 0.0201,
+    "high": 0.0533,
+    "faded": 18,
+    "steps_at_risk": 528.05
+   },
+   "18 months": {
+    "point": 0.026,
+    "low": 0.0146,
+    "high": 0.0425,
+    "faded": 15,
+    "steps_at_risk": 576.83
+   }
+  },
+  "onset_per_step": {
+   "6 months": {
+    "point": 0.3439,
+    "low": 0.0448,
+    "high": 0.7907,
+    "onsets": 2,
+    "steps_not_raised": 5.82
+   },
+   "12 months": {
+    "point": 0.1983,
+    "low": 0.005,
+    "high": 0.7129,
+    "onsets": 1,
+    "steps_not_raised": 5.04
+   },
+   "18 months": {
+    "point": 0.1983,
+    "low": 0.005,
+    "high": 0.7129,
+    "onsets": 1,
+    "steps_not_raised": 5.04
+   }
+  },
+  "registered_in_model": {
+   "fade": 0.15,
+   "onset": 0.1
+  },
+  "can_the_evidence_support_it": {
+   "fade": "yes, with wide dependence on the quiet window and on how open investigations are coded",
+   "onset": "only weakly: one or two events; the range spans under 1% to over 70% per step"
+  }
+ }
+}

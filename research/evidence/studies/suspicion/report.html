@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Government Suspicion Study</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #fcfcfb; --card: #ffffff; --panel: #f3f2ec; --ink: #0b0b0b; --ink2: #52514e; --muted: #7a7972;
+    --line: #c3c2b7; --hair: #e1e0d9; --s0: #2a78d6; --s1: #eb6834; --s2: #1baf7a; --base: #8a897f;
+    --warn-bg: #fff4dd; --warn-line: #e0b54a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+      --line: #4a4a46; --hair: #383835; --s0: #3987e5; --s1: #d95926; --s2: #199e70; --base: #8f8e86;
+      --warn-bg: #3a3220; --warn-line: #8a6d22;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+    --line: #4a4a46; --hair: #383835; --s0: #3987e5; --s1: #d95926; --s2: #199e70; --base: #8f8e86;
+    --warn-bg: #3a3220; --warn-line: #8a6d22;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink);
+         font-family: "Noto Sans", "Liberation Sans", "DejaVu Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.5; }
+  main { max-width: 1160px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 40px 0 8px; }
+  h3 { font-size: 16px; margin: 18px 0 6px; }
+  p, li { max-width: 80ch; }
+  p { margin: 6px 0 10px; }
+  .lede { color: var(--ink2); font-size: 16px; }
+  .meta { color: var(--muted); font-size: 12.5px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .tag { font-size: 11px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+  .big { font-size: 28px; font-weight: 700; margin: 4px 0; }
+  .warn { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; font-size: 13.5px; width: 100%; }
+  th, td { text-align: left; padding: 6px 9px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .5px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.f { color: var(--ink); } td.o { color: var(--ink2); font-style: italic; }
+  tr.reg td { color: var(--ink2); }
+  .rng { color: var(--muted); font-size: 12px; }
+  figure { margin: 10px 0; }
+  figcaption { color: var(--ink2); font-size: 13px; max-width: 80ch; }
+  svg { width: 100%; height: auto; display: block; }
+  svg text { font-family: inherit; font-size: 12px; }
+  svg .ax { fill: var(--muted); }
+  svg .ink { fill: var(--ink); } svg .ink2 { fill: var(--ink2); }
+  svg .grid { stroke: var(--hair); stroke-width: 1; }
+  svg .axis { stroke: var(--line); stroke-width: 1; }
+  svg .model { fill: none; stroke: var(--base); stroke-width: 2; stroke-dasharray: 6 5; }
+  svg .km { fill: none; stroke-width: 2; stroke-linejoin: round; }
+  svg .km.s0, svg .cens.s0 { stroke: var(--s0); } svg .km.s1, svg .cens.s1 { stroke: var(--s1); } svg .km.s2, svg .cens.s2 { stroke: var(--s2); }
+  svg .cens { stroke-width: 2; }
+  svg .hit { fill: transparent; stroke: none; }
+  svg .hit:hover { stroke: var(--surface); stroke-width: 2; }
+  svg .hit.s0:hover { fill: var(--s0); } svg .hit.s1:hover { fill: var(--s1); } svg .hit.s2:hover { fill: var(--s2); }
+  svg .sw.s0 { fill: var(--s0); } svg .sw.s1 { fill: var(--s1); } svg .sw.s2 { fill: var(--s2); }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--ink2); margin: 6px 0; }
+  .legend i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+  details { margin: 8px 0; } summary { cursor: pointer; color: var(--ink2); }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+</style></head>
+<body><main>
+<div class="tag">wave_front · AGI model v0.8 · evidence study · 1 December 2026</div>
+<h1>How fast government suspicion fades, and how often it arises</h1>
+<p class="lede">The model's two judged numbers, re-estimated from 20 episodes: the chance per two-month step that government suspicion of AI systems fades back to "unknown" (now 15%), and the chance per step that an agent incident raises it (now 10%). Registered plan: <code>research/evidence/studies/suspicion/plan.md</code>.</p>
+
+<h2>1 · The answer</h2>
+<div class="grid2">
+ <div class="card"><div class="tag">Fade, per two-month step (model: 15%)</div>
+  <div class="big">3.4% <span class="rng">with a 12-month quiet window</span></div>
+  <p>Below 15% under all three quiet windows: 8.7%, 3.4% and 2.6% for 6, 12 and 18 months. Even the top of the shortest window's range (13.1%) is under 15%. Suspicion in past cases lasted years, not months.</p>
+ </div>
+ <div class="card"><div class="tag">Onset, per two-month step (model: 10%)</div>
+  <div class="big">20% <span class="rng">but from one or two events</span></div>
+  <p>One onset (November 2025) in about 5 steps of wide agent deployment without suspicion; two with a 6-month window. The range runs from under 1% to over 70%: the data cannot pin this number down, only say that 10% is not ruled out and that the point lies above it.</p>
+ </div>
+</div>
+
+<h3>Fade estimate by quiet window</h3>
+<div class="scroll"><table>
+<tr><th>Quiet window</th><th>A with B</th><th>Range (95%)</th><th>Fades / steps at risk</th><th>Analogues only</th><th>AI episodes only</th></tr>
+<tr><td>6 months</td><td class='num'><b>8.7%</b></td><td class='num'>5.5% to 13.1%</td><td class='num'>39 / 449</td><td class='num'>8.6%</td><td class='num'>1 / 5.3 → 18.9% (up to 69%)</td></tr><tr><td>12 months</td><td class='num'><b>3.4%</b></td><td class='num'>2.0% to 5.3%</td><td class='num'>18 / 528</td><td class='num'>3.5%</td><td class='num'>0 / 6.1 → 0.0% (up to 46%)</td></tr><tr><td>18 months</td><td class='num'><b>2.6%</b></td><td class='num'>1.5% to 4.2%</td><td class='num'>15 / 577</td><td class='num'>2.6%</td><td class='num'>0 / 6.1 → 0.0% (up to 46%)</td></tr></table></div>
+<p><b>Weight.</b> The historical analogues carry about 99% of the steps at risk in the pooled estimate; the AI episodes add one fade (6-month window) or none (12 and 18 months) in about 6 steps, so they mainly say that AI suspicion has not faded yet. A "fade" is the end of a quiet window with no official act on the concern; the time at risk includes the window, so a longer window gives a lower chance (the plan reports all three and does not pick one).</p>
+
+<h3>Onset estimate (core AI episodes, strict reading, from 23 January 2025)</h3>
+<div class="scroll"><table>
+<tr><th>Quiet window</th><th>Point</th><th>Range (95%)</th><th>Onsets / steps not raised</th><th>Loose reading</th><th>From July 2025</th></tr>
+<tr><td>6 months</td><td class='num'><b>34%</b></td><td class='num'>4.5% to 79%</td><td class='num'>2 / 5.8</td><td class='num'>21%</td><td class='num'>68%</td></tr><tr><td>12 months</td><td class='num'><b>20%</b></td><td class='num'>0.5% to 71%</td><td class='num'>1 / 5.0</td><td class='num'>21%</td><td class='num'>46%</td></tr><tr><td>18 months</td><td class='num'><b>20%</b></td><td class='num'>0.5% to 71%</td><td class='num'>1 / 5.0</td><td class='num'>21%</td><td class='num'>46%</td></tr></table></div>
+<p><b>Weight.</b> The onset rests on the AI episodes alone, as the plan requires: the analogues say nothing about how often AI incidents occur. Wide agent deployment is dated by the first agent product acting on outside websites (January 2025); dating it from July 2025 doubles the estimate.</p>
+
+<h3>What they imply for the replay and for today (exploratory)</h3>
+<div class="warn"><b>Exploratory, given the model, its effort scores and the owner's priors.</b> These are sampled likelihoods in the model, not findings of the model and not forecasts. 10,000 paths per figure, factor 3, both prior profiles; ranges are the lowest and highest over the nine combinations of low, point and high fade and onset.</div>
+<div class="scroll"><table>
+<tr><th rowspan="2">Inputs</th><th colspan="2">Optimistic profile</th><th colspan="2">Pessimistic profile</th></tr>
+<tr><th>Suspected at Nov 2026</th><th>Loss of control by 2032</th><th>Suspected at Nov 2026</th><th>Loss of control by 2032</th></tr>
+<tr class='reg'><td>v0.8 as registered (15% and 10%)</td><td class='num'>16.6%</td><td class='num'>18.3%</td><td class='num'>17.5%</td><td class='num'>22.1%</td></tr><tr><td>6-month window: fade 8.7%, onset 34%</td><td class='num'><b>41.6%</b><br><span class='rng'>9.1% to 56.1%</span></td><td class='num'><b>11.1%</b><br><span class='rng'>7.7% to 17.9%</span></td><td class='num'><b>42.9%</b><br><span class='rng'>10.1% to 57.6%</span></td><td class='num'><b>14.5%</b><br><span class='rng'>10.8% to 22.2%</span></td></tr><tr><td>12-month window: fade 3.4%, onset 20%</td><td class='num'><b>32.8%</b><br><span class='rng'>2.2% to 57.8%</span></td><td class='num'><b>8.1%</b><br><span class='rng'>5.9% to 12.1%</span></td><td class='num'><b>33.5%</b><br><span class='rng'>3.7% to 59.3%</span></td><td class='num'><b>10.4%</b><br><span class='rng'>8.5% to 15.1%</span></td></tr><tr><td>18-month window: fade 2.6%, onset 20%</td><td class='num'><b>33.2%</b><br><span class='rng'>2.3% to 58.3%</span></td><td class='num'><b>7.4%</b><br><span class='rng'>5.4% to 10.4%</span></td><td class='num'><b>33.8%</b><br><span class='rng'>3.7% to 59.7%</span></td><td class='num'><b>9.8%</b><br><span class='rng'>7.9% to 13.7%</span></td></tr></table></div>
+<p>"Suspected at Nov 2026" is the share of paths from January 2025 on which government suspicion is at "suspected" at step 11; the reading of November 2026 says "suspected" and the owner's threshold is 20%. "Loss of control by 2032" is the likelihood of the five endings in which people lose control, on paths sampled from today's state (suspicion "suspected").</p>
+<p><b>Which number drives which figure.</b> The replay share moves mainly with the onset: with only the fade replaced it is 18.4% to 21.3%, near the 20% threshold; with only the onset replaced it is 27.3% to 38.6%. The likelihood of losing control from today moves mainly with the fade, because today's state starts at "suspected": slower fading keeps governments' restraint cheaper for longer.</p>
+<details><summary>Each number's own effect on the replay share</summary>
+<div class="scroll"><table><tr><th>Window</th><th>Fade estimate, onset 10%: optimistic</th><th>pessimistic</th><th>Fade 15%, onset estimate: optimistic</th><th>pessimistic</th></tr><tr><td>6 months</td><td class='num'>18.4%</td><td class='num'>19.2%</td><td class='num'>38.2%</td><td class='num'>38.6%</td></tr><tr><td>12 months</td><td class='num'>20.0%</td><td class='num'>21.1%</td><td class='num'>27.3%</td><td class='num'>27.6%</td></tr><tr><td>18 months</td><td class='num'>20.3%</td><td class='num'>21.3%</td><td class='num'>27.3%</td><td class='num'>27.6%</td></tr></table></div></details>
+
+<h2>2 · The episodes</h2>
+<p>Each row's outcome is its first spell of suspicion under each quiet window; a revival is a later official act on the same concern after a fade. Analogues are followed for at most 96 months (the length of the model's study). A1 and A2 pool all official acts on AI systems acting without sanction, because the model's suspicion concerns AI systems in general; A1 and A2 are shown under the strict reading.</p>
+<div class="scroll"><table>
+<tr><th>Id</th><th>Domain</th><th>Episode</th><th>First official act</th><th>6-month window</th><th>12-month window</th><th>18-month window</th><th>Months observed</th><th>Cards</th></tr>
+<tr><td>A1</td><td>AI (core scope)</td><td>AI agents and AI-enabled intrusions on real systems, pooled as one concern</td><td class='num'>2025-11-26</td><td class='f'>faded after 7 mo; 1 revival</td><td class='o'>open at 12 mo</td><td class='o'>open at 12 mo</td><td class='num'>12</td><td class='num'>24</td></tr><tr><td>A2</td><td>AI (wide scope)</td><td>core, plus deployed AI output outside its operator&#x27;s sanction and misuse for unlawful content, pooled</td><td class='num'>2023-07-13</td><td class='f'>faded after 6 mo; 3 revivals</td><td class='o'>open at 41 mo</td><td class='o'>open at 41 mo</td><td class='num'>41</td><td class='num'>31</td></tr><tr><td>B01</td><td>aviation and vehicle software</td><td>Toyota unintended acceleration, US, 2009-2010</td><td class='num'>2009-09-03</td><td class='f'>faded after 23 mo; 3 revivals</td><td class='f'>faded after 29 mo; 1 revival</td><td class='f'>faded after 72 mo</td><td class='num'>96</td><td class='num'>10</td></tr><tr><td>B02</td><td>aviation and vehicle software</td><td>Volkswagen diesel defeat device, EPA notice of September 2015</td><td class='num'>2015-09-18</td><td class='f'>faded after 15 mo; 3 revivals</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='num'>96</td><td class='num'>16</td></tr><tr><td>B03</td><td>aviation and vehicle software</td><td>Uber self-driving test vehicle kills a pedestrian, Tempe, March 2018</td><td class='num'>2018-03-26</td><td class='f'>faded after 26 mo; 1 revival</td><td class='f'>faded after 76 mo</td><td class='f'>faded after 82 mo</td><td class='num'>96</td><td class='num'>5</td></tr><tr><td>B04</td><td>aviation and vehicle software</td><td>Boeing 737 MAX flight-control software (MCAS), October 2018 onward</td><td class='num'>2018-11-07</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='num'>96</td><td class='num'>12</td></tr><tr><td>B05</td><td>aviation and vehicle software</td><td>Tesla Autopilot crashes into stopped emergency vehicles, NHTSA investigation of August 2021</td><td class='num'>2021-08-13</td><td class='f'>faded after 61 mo</td><td class='o'>open at 64 mo</td><td class='o'>open at 64 mo</td><td class='num'>64</td><td class='num'>4</td></tr><tr><td>B06</td><td>financial automation</td><td>Flash Crash of 6 May 2010</td><td class='num'>2010-05-20</td><td class='f'>faded after 15 mo; 2 revivals</td><td class='f'>faded after 21 mo; 2 revivals</td><td class='f'>faded after 42 mo; 1 revival</td><td class='num'>96</td><td class='num'>7</td></tr><tr><td>B07</td><td>financial automation</td><td>Knight Capital trading-software malfunction, 1 August 2012</td><td class='num'>2012-08-03</td><td class='f'>faded after 8 mo; 3 revivals</td><td class='f'>faded after 26 mo; 1 revival</td><td class='f'>faded after 46 mo</td><td class='num'>96</td><td class='num'>5</td></tr><tr><td>B08</td><td>financial automation</td><td>US Treasury market flash rally, 15 October 2014</td><td class='num'>2014-11-04</td><td class='f'>faded after 14 mo; 1 revival</td><td class='f'>faded after 33 mo</td><td class='f'>faded after 39 mo</td><td class='num'>96</td><td class='num'>4</td></tr><tr><td>B09</td><td>data and platforms</td><td>iPhone location-history file, April 2011</td><td class='num'>2011-04-20</td><td class='f'>faded after 9 mo</td><td class='f'>faded after 15 mo</td><td class='f'>faded after 21 mo</td><td class='num'>96</td><td class='num'>3</td></tr><tr><td>B10</td><td>data and platforms</td><td>Facebook emotional-contagion experiment, June 2014</td><td class='num'>2014-07-02</td><td class='f'>faded after 6 mo</td><td class='f'>faded after 12 mo</td><td class='f'>faded after 18 mo</td><td class='num'>96</td><td class='num'>1</td></tr><tr><td>B11</td><td>data and platforms</td><td>Facebook and Cambridge Analytica, March 2018</td><td class='num'>2018-03-20</td><td class='f'>faded after 87 mo; 1 revival</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='num'>96</td><td class='num'>5</td></tr><tr><td>B12</td><td>biosecurity and dual-use research</td><td>recombinant DNA research, 1974 onward</td><td class='num'>1974-10-07</td><td class='f'>faded after 27 mo; 3 revivals</td><td class='f'>faded after 57 mo</td><td class='f'>faded after 63 mo</td><td class='num'>96</td><td class='num'>6</td></tr><tr><td>B13</td><td>biosecurity and dual-use research</td><td>H5N1 transmissibility studies, NSABB recommendation of December 2011 (incomplete: a search was refused)</td><td class='num'>2012-07-01</td><td class='f'>faded after 6 mo; 2 revivals</td><td class='f'>faded after 12 mo; 1 revival</td><td class='f'>faded after 18 mo; 1 revival</td><td class='num'>96</td><td class='num'>4</td></tr><tr><td>B14</td><td>biosecurity and dual-use research</td><td>genome-edited babies (He Jiankui), November 2018</td><td class='num'>2018-11-27</td><td class='f'>faded after 8 mo; 4 revivals</td><td class='f'>faded after 43 mo; 1 revival</td><td class='f'>faded after 49 mo; 1 revival</td><td class='num'>96</td><td class='num'>5</td></tr><tr><td>B15</td><td>industrial control and cyber</td><td>Morris worm, November 1988</td><td class='num'>1988-11-15</td><td class='f'>faded after 34 mo</td><td class='f'>faded after 40 mo</td><td class='f'>faded after 46 mo</td><td class='num'>96</td><td class='num'>3</td></tr><tr><td>B16</td><td>industrial control and cyber</td><td>Northeast blackout of 14 August 2003 (failed alarm software)</td><td class='num'>2003-08-15</td><td class='f'>faded after 44 mo; 1 revival</td><td class='f'>faded after 59 mo</td><td class='f'>faded after 65 mo</td><td class='num'>96</td><td class='num'>3</td></tr><tr><td>B17</td><td>nuclear</td><td>Slammer worm inside the Davis-Besse nuclear plant network, January 2003</td><td class='num'>2003-08-29</td><td class='f'>faded after 6 mo</td><td class='f'>faded after 12 mo</td><td class='f'>faded after 18 mo</td><td class='num'>96</td><td class='num'>2</td></tr><tr><td>B18</td><td>nuclear</td><td>Three Mile Island accident, 28 March 1979</td><td class='num'>1979-04-11</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='o'>open at 96 mo</td><td class='num'>96</td><td class='num'>3</td></tr></table></div>
+
+<h2>3 · Time to fade</h2>
+<div class="legend"><span><i style="background:var(--s0)"></i>6-month window</span><span><i style="background:var(--s1)"></i>12-month window</span><span><i style="background:var(--s2)"></i>18-month window</span><span><i style="background:var(--base)"></i>model now (15% a step), dashed</span></div>
+<figure>
+<svg viewBox="0 0 1010 380" role="img" aria-label="Share of the 18 historical analogues still under suspicion against months since the first official act, for three quiet windows, with the model's current fade rate for comparison">
+<line class='grid' x1='70' x2='860' y1='330.0' y2='330.0'/>
+<text class='ax' x='60' y='334.0' text-anchor='end'>0%</text>
+<line class='grid' x1='70' x2='860' y1='255.0' y2='255.0'/>
+<text class='ax' x='60' y='259.0' text-anchor='end'>25%</text>
+<line class='grid' x1='70' x2='860' y1='180.0' y2='180.0'/>
+<text class='ax' x='60' y='184.0' text-anchor='end'>50%</text>
+<line class='grid' x1='70' x2='860' y1='105.0' y2='105.0'/>
+<text class='ax' x='60' y='109.0' text-anchor='end'>75%</text>
+<line class='grid' x1='70' x2='860' y1='30.0' y2='30.0'/>
+<text class='ax' x='60' y='34.0' text-anchor='end'>100%</text>
+<text class='ax' x='70.0' y='350' text-anchor='middle'>0</text>
+<text class='ax' x='168.8' y='350' text-anchor='middle'>12</text>
+<text class='ax' x='267.5' y='350' text-anchor='middle'>24</text>
+<text class='ax' x='366.2' y='350' text-anchor='middle'>36</text>
+<text class='ax' x='465.0' y='350' text-anchor='middle'>48</text>
+<text class='ax' x='563.8' y='350' text-anchor='middle'>60</text>
+<text class='ax' x='662.5' y='350' text-anchor='middle'>72</text>
+<text class='ax' x='761.2' y='350' text-anchor='middle'>84</text>
+<text class='ax' x='860.0' y='350' text-anchor='middle'>96</text>
+<line class='axis' x1='70' x2='860' y1='330' y2='330'/>
+<text class='ax' x='465.0' y='372' text-anchor='middle'>months since the first official act</text>
+<polyline class='model' points='70.0,30.0 78.2,53.4 86.5,75.0 94.7,94.9 102.9,113.3 111.1,130.2 119.4,145.8 127.6,160.1 135.8,173.4 144.1,185.6 152.3,196.9 160.5,207.3 168.8,216.9 177.0,225.7 185.2,233.8 193.4,241.3 201.7,248.3 209.9,254.6 218.1,260.5 226.4,265.9 234.6,270.9 242.8,275.5 251.0,279.8 259.3,283.7 267.5,287.3 275.7,290.7 284.0,293.7 292.2,296.6 300.4,299.2 308.6,301.6 316.9,303.8 325.1,305.8 333.3,307.7 341.6,309.5 349.8,311.1 358.0,312.5 366.2,313.9 374.5,315.2 382.7,316.3 390.9,317.4 399.2,318.4 407.4,319.3 415.6,320.1 423.9,320.9 432.1,321.6 440.3,322.3 448.5,322.9 456.8,323.4 465.0,323.9 473.2,324.4 481.5,324.8 489.7,325.2 497.9,325.6 506.1,326.0 514.4,326.3 522.6,326.6 530.8,326.8 539.1,327.1 547.3,327.3 555.5,327.5 563.8,327.7 572.0,327.9 580.2,328.1 588.4,328.2 596.7,328.3 604.9,328.5 613.1,328.6 621.4,328.7 629.6,328.8 637.8,328.9 646.0,329.0 654.3,329.1 662.5,329.1 670.7,329.2 679.0,329.3 687.2,329.3 695.4,329.4 703.6,329.4 711.9,329.5 720.1,329.5 728.3,329.5 736.6,329.6 744.8,329.6 753.0,329.6 761.2,329.7 769.5,329.7 777.7,329.7 785.9,329.7 794.2,329.8 802.4,329.8 810.6,329.8 818.9,329.8 827.1,329.8 835.3,329.8 843.5,329.9 851.8,329.9 860.0,329.9'/>
+<text class='lab ink2' x='366.2' y='295.5'>model now: 15% a step (half gone in 8.5 months)</text>
+<path class='km s0' d='M70.0,30.0 H119.5 V46.7 H119.5 V63.3 H119.5 V80.0 H132.5 V96.7 H134.4 V113.3 H147.8 V130.0 H187.3 V146.7 H192.8 V163.3 H196.2 V180.0 H260.9 V196.7 H282.5 V213.3 H288.5 V230.0 H349.3 V246.7 H429.0 V263.3 H573.4 V280.0 H787.0 V296.7 H860.0'/>
+<circle class='hit s0' cx='119.5' cy='46.7' r='4'><title>6-month window: 94% still under suspicion at 6 months</title></circle><circle class='hit s0' cx='119.5' cy='63.3' r='4'><title>6-month window: 89% still under suspicion at 6 months</title></circle><circle class='hit s0' cx='119.5' cy='80.0' r='4'><title>6-month window: 83% still under suspicion at 6 months</title></circle><circle class='hit s0' cx='132.5' cy='96.7' r='4'><title>6-month window: 78% still under suspicion at 8 months</title></circle><circle class='hit s0' cx='134.4' cy='113.3' r='4'><title>6-month window: 72% still under suspicion at 8 months</title></circle><circle class='hit s0' cx='147.8' cy='130.0' r='4'><title>6-month window: 67% still under suspicion at 9 months</title></circle><circle class='hit s0' cx='187.3' cy='146.7' r='4'><title>6-month window: 61% still under suspicion at 14 months</title></circle><circle class='hit s0' cx='192.8' cy='163.3' r='4'><title>6-month window: 56% still under suspicion at 15 months</title></circle><circle class='hit s0' cx='196.2' cy='180.0' r='4'><title>6-month window: 50% still under suspicion at 15 months</title></circle><circle class='hit s0' cx='260.9' cy='196.7' r='4'><title>6-month window: 44% still under suspicion at 23 months</title></circle><circle class='hit s0' cx='282.5' cy='213.3' r='4'><title>6-month window: 39% still under suspicion at 26 months</title></circle><circle class='hit s0' cx='288.5' cy='230.0' r='4'><title>6-month window: 33% still under suspicion at 27 months</title></circle><circle class='hit s0' cx='349.3' cy='246.7' r='4'><title>6-month window: 28% still under suspicion at 34 months</title></circle><circle class='hit s0' cx='429.0' cy='263.3' r='4'><title>6-month window: 22% still under suspicion at 44 months</title></circle><circle class='hit s0' cx='573.4' cy='280.0' r='4'><title>6-month window: 17% still under suspicion at 61 months</title></circle><circle class='hit s0' cx='787.0' cy='296.7' r='4'><title>6-month window: 11% still under suspicion at 87 months</title></circle>
+<line class='cens s0' x1='860.0' x2='860.0' y1='290.7' y2='302.7'><title>B04: still open at 96 months (censored)</title></line>
+<line class='cens s0' x1='860.0' x2='860.0' y1='290.7' y2='302.7'><title>B18: still open at 96 months (censored)</title></line>
+<path class='km s1' d='M70.0,30.0 H168.7 V46.7 H168.7 V63.3 H168.7 V80.0 H197.1 V96.7 H242.0 V113.3 H287.3 V130.0 H310.0 V146.7 H340.9 V163.3 H398.5 V180.0 H427.7 V196.7 H537.2 V213.3 H556.3 V230.0 H695.9 V250.0 H860.0'/>
+<circle class='hit s1' cx='168.7' cy='46.7' r='4'><title>12-month window: 94% still under suspicion at 12 months</title></circle><circle class='hit s1' cx='168.7' cy='63.3' r='4'><title>12-month window: 89% still under suspicion at 12 months</title></circle><circle class='hit s1' cx='168.7' cy='80.0' r='4'><title>12-month window: 83% still under suspicion at 12 months</title></circle><circle class='hit s1' cx='197.1' cy='96.7' r='4'><title>12-month window: 78% still under suspicion at 15 months</title></circle><circle class='hit s1' cx='242.0' cy='113.3' r='4'><title>12-month window: 72% still under suspicion at 21 months</title></circle><circle class='hit s1' cx='287.3' cy='130.0' r='4'><title>12-month window: 67% still under suspicion at 26 months</title></circle><circle class='hit s1' cx='310.0' cy='146.7' r='4'><title>12-month window: 61% still under suspicion at 29 months</title></circle><circle class='hit s1' cx='340.9' cy='163.3' r='4'><title>12-month window: 56% still under suspicion at 33 months</title></circle><circle class='hit s1' cx='398.5' cy='180.0' r='4'><title>12-month window: 50% still under suspicion at 40 months</title></circle><circle class='hit s1' cx='427.7' cy='196.7' r='4'><title>12-month window: 44% still under suspicion at 43 months</title></circle><circle class='hit s1' cx='537.2' cy='213.3' r='4'><title>12-month window: 39% still under suspicion at 57 months</title></circle><circle class='hit s1' cx='556.3' cy='230.0' r='4'><title>12-month window: 33% still under suspicion at 59 months</title></circle><circle class='hit s1' cx='695.9' cy='250.0' r='4'><title>12-month window: 27% still under suspicion at 76 months</title></circle>
+<line class='cens s1' x1='593.1' x2='593.1' y1='224.0' y2='236.0'><title>B05: still open at 64 months (censored)</title></line>
+<line class='cens s1' x1='860.0' x2='860.0' y1='244.0' y2='256.0'><title>B02: still open at 96 months (censored)</title></line>
+<line class='cens s1' x1='860.0' x2='860.0' y1='244.0' y2='256.0'><title>B04: still open at 96 months (censored)</title></line>
+<line class='cens s1' x1='860.0' x2='860.0' y1='244.0' y2='256.0'><title>B18: still open at 96 months (censored)</title></line>
+<line class='cens s1' x1='860.0' x2='860.0' y1='244.0' y2='256.0'><title>B11: still open at 96 months (censored)</title></line>
+<path class='km s2' d='M70.0,30.0 H218.1 V46.7 H218.1 V63.3 H218.1 V80.0 H246.5 V96.7 H390.4 V113.3 H418.8 V130.0 H448.0 V146.7 H449.0 V163.3 H477.2 V180.0 H586.6 V196.7 H605.9 V215.7 H666.5 V234.8 H745.4 V253.8 H860.0'/>
+<circle class='hit s2' cx='218.1' cy='46.7' r='4'><title>18-month window: 94% still under suspicion at 18 months</title></circle><circle class='hit s2' cx='218.1' cy='63.3' r='4'><title>18-month window: 89% still under suspicion at 18 months</title></circle><circle class='hit s2' cx='218.1' cy='80.0' r='4'><title>18-month window: 83% still under suspicion at 18 months</title></circle><circle class='hit s2' cx='246.5' cy='96.7' r='4'><title>18-month window: 78% still under suspicion at 21 months</title></circle><circle class='hit s2' cx='390.4' cy='113.3' r='4'><title>18-month window: 72% still under suspicion at 39 months</title></circle><circle class='hit s2' cx='418.8' cy='130.0' r='4'><title>18-month window: 67% still under suspicion at 42 months</title></circle><circle class='hit s2' cx='448.0' cy='146.7' r='4'><title>18-month window: 61% still under suspicion at 46 months</title></circle><circle class='hit s2' cx='449.0' cy='163.3' r='4'><title>18-month window: 56% still under suspicion at 46 months</title></circle><circle class='hit s2' cx='477.2' cy='180.0' r='4'><title>18-month window: 50% still under suspicion at 49 months</title></circle><circle class='hit s2' cx='586.6' cy='196.7' r='4'><title>18-month window: 44% still under suspicion at 63 months</title></circle><circle class='hit s2' cx='605.9' cy='215.7' r='4'><title>18-month window: 38% still under suspicion at 65 months</title></circle><circle class='hit s2' cx='666.5' cy='234.8' r='4'><title>18-month window: 32% still under suspicion at 72 months</title></circle><circle class='hit s2' cx='745.4' cy='253.8' r='4'><title>18-month window: 25% still under suspicion at 82 months</title></circle>
+<line class='cens s2' x1='593.1' x2='593.1' y1='190.7' y2='202.7'><title>B05: still open at 64 months (censored)</title></line>
+<line class='cens s2' x1='860.0' x2='860.0' y1='247.8' y2='259.8'><title>B02: still open at 96 months (censored)</title></line>
+<line class='cens s2' x1='860.0' x2='860.0' y1='247.8' y2='259.8'><title>B04: still open at 96 months (censored)</title></line>
+<line class='cens s2' x1='860.0' x2='860.0' y1='247.8' y2='259.8'><title>B18: still open at 96 months (censored)</title></line>
+<line class='cens s2' x1='860.0' x2='860.0' y1='247.8' y2='259.8'><title>B11: still open at 96 months (censored)</title></line>
+<text class='lab ink' x='868' y='254.0'><tspan class='sw s1'>●</tspan> 12-month window</text>
+<text class='lab ink' x='868' y='270.0'><tspan class='sw s2'>●</tspan> 18-month window</text>
+<text class='lab ink' x='868' y='300.7'><tspan class='sw s0'>●</tspan> 6-month window</text>
+</svg>
+<figcaption>Share of the 18 historical analogues still under suspicion (first spell only, Kaplan-Meier), by months since the first official act. Ticks at 96 months and at 64 months mark episodes still open when observation ended. Half of the analogues had faded by 15, 40 and 49 months under the three windows; the model's 15% a step halves suspicion in 8.5 months.</figcaption>
+</figure>
+<details><summary>Chart values as a table</summary><div class="scroll"><table><tr><th>Window</th><th>Share still under suspicion after each fade</th><th>Median, months</th></tr><tr><td>6 months</td><td>6 mo: 94%, 6 mo: 89%, 6 mo: 83%, 8 mo: 78%, 8 mo: 72%, 9 mo: 67%, 14 mo: 61%, 15 mo: 56%, 15 mo: 50%, 23 mo: 44%, 26 mo: 39%, 27 mo: 33%, 34 mo: 28%, 44 mo: 22%, 61 mo: 17%, 87 mo: 11%</td><td class='num'>15</td></tr><tr><td>12 months</td><td>12 mo: 94%, 12 mo: 89%, 12 mo: 83%, 15 mo: 78%, 21 mo: 72%, 26 mo: 67%, 29 mo: 61%, 33 mo: 56%, 40 mo: 50%, 43 mo: 44%, 57 mo: 39%, 59 mo: 33%, 76 mo: 27%</td><td class='num'>40</td></tr><tr><td>18 months</td><td>18 mo: 94%, 18 mo: 89%, 18 mo: 83%, 21 mo: 78%, 39 mo: 72%, 42 mo: 67%, 46 mo: 61%, 46 mo: 56%, 49 mo: 50%, 63 mo: 44%, 65 mo: 38%, 72 mo: 32%, 82 mo: 25%</td><td class='num'>49</td></tr></table></div></details>
+
+<h2>4 · Limits</h2>
+<ul>
+<li><b>What made the news.</b> Episodes and official acts were found by searching; acts that drew little coverage are missed. Missing acts open false gaps, so the estimates lean toward fading, most with the 6-month window. Coding only acts dated by a card, with no credit for open investigations, raises the fade chance to 25.5%, 8.9% and 5.7%: above 15% for the 6-month window only.</li>
+<li><b>Do analogues transfer?</b> Each analogue is one incident with one company; government suspicion of AI concerns a whole class of systems with new incidents every few months. In the AI record suspicion has not faded under the 12- and 18-month windows since November 2025; under the wider scope (chatbot output, deepfake misuse) official acts have continued since July 2023. If AI suspicion behaves like a class concern, the analogues overstate fading.</li>
+<li><b>The window decides a factor of three.</b> 8.7% against 2.6%. The owner's own note says "4 quarters were meant", which is closest to the 12-month window.</li>
+<li><b>The model's fade is memoryless:</b> a new incident does not reset it, while in the record new acts do. The per-step chance is a constant-hazard summary, not a description of how attention ends.</li>
+<li><b>The onset rests on one or two events</b> and on the date chosen for wide agent deployment; it also counts only official acts that cite a real incident. A 6-month gap in strict official acts (December 2025 to August 2026) decides between one and two onsets.</li>
+<li><b>Published measurement (body C) gives no direct figure.</b> No study found measures how long official suspicion lasts. Public online attention to an item lasts hours (17.5 hours in 2013, 11.9 in 2016, for a hashtag in the top 50); Congress responds to media storms with a lag of one to several months; government organizational change peaks with or just after public concern; a mass shooting raises firearm bills by 15% in the following year. Official attention outlasts public attention by far, which agrees with the analogues.</li>
+<li><b>One analogue is incomplete.</b> A search on the H5N1 studies (B13) was refused by the search tool and was not retried; without B13 the estimates move by under half a point.</li>
+<li><b>Who collected.</b> The collector is an AI system made by one of the frontier AI companies under assessment; every card keeps its verbatim quote and source so that the coding can be checked.</li>
+</ul>
+
+<h2>5 · Departures and judgement calls</h2>
+<ul>
+<li>Rules the plan left open were written into <code>episodes.json</code> before any estimate was computed, some after the first searches: the fade date includes the window; analogues are capped at 96 months; revivals are new spells; open investigations and prosecutions count as continuing acts; acts that close a matter do not sustain it; the strict and loose readings; and a core and wide scope for AI episodes. Analogues are coded under the strict reading only.</li>
+<li>A second reader might code differently: pooling all AI acts as one concern (separate AI incidents would show quick fades); counting open proceedings as continuing; treating the UK AI Security Institute's test incident of August 2026 as a real-world incident; calling Tesla's self-driving probe, China's 2024 genome-editing rules and the SEC's 2014 rule the same concerns as their episodes; and dating events known only to the month or year (the 15th, 1 July).</li>
+<li>By query count the search leaned to persistence (59 queries for later acts, 12 for closings, 19 both); a search for later acts that found none is what establishes a fade.</li>
+</ul>
+<p class="meta">Files: query_log.json (90 queries, 34 pages not opened), cards.json (136 cards, each quote checked against the fetched text), episodes.json (selection, conventions, coded episodes), estimate.json (all figures), estimate.py and implied.py (the computations; the second subclasses v0.8's rule and edits no model file).</p>
+</main></body></html>

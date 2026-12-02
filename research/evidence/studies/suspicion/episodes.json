@@ -1,0 +1,2721 @@
+{
+ "study": "research/evidence/studies/suspicion/plan.md",
+ "selection": {
+  "written": "2026-12-01 18:30 PST, before any source of the study was collected or opened",
+  "rule": "historical analogues (body B) chosen before reading how each one ended; the collector knows the broad outcome of several from general knowledge, so the expected direction of each is stated here, before collection, to show the list is not chosen to come out one way. At least one fast-fade and one long-persistence candidate per domain where one could be named.",
+  "analogues": [
+   {
+    "id": "B01",
+    "domain": "aviation and vehicle software",
+    "episode": "Toyota unintended acceleration, US, 2009-2010",
+    "reason": "a mass-market vehicle's electronic throttle suspected of acting without the driver's command; congressional and agency acts are well recorded",
+    "expected": "persistence (several years)"
+   },
+   {
+    "id": "B02",
+    "domain": "aviation and vehicle software",
+    "episode": "Volkswagen diesel defeat device, EPA notice of September 2015",
+    "reason": "deployed software found to behave differently outside tests: the closest analogue to a system that acts outside sanction when unobserved",
+    "expected": "persistence (enforcement for years)"
+   },
+   {
+    "id": "B03",
+    "domain": "aviation and vehicle software",
+    "episode": "Uber self-driving test vehicle kills a pedestrian, Tempe, March 2018",
+    "reason": "an automated system on public roads acting outside what its operator intended; a single incident with a federal investigation",
+    "expected": "fade after the federal report"
+   },
+   {
+    "id": "B04",
+    "domain": "aviation and vehicle software",
+    "episode": "Boeing 737 MAX flight-control software (MCAS), October 2018 onward",
+    "reason": "automation acting against its operators on a deployed fleet; heavy official response",
+    "expected": "long persistence"
+   },
+   {
+    "id": "B05",
+    "domain": "aviation and vehicle software",
+    "episode": "Tesla Autopilot crashes into stopped emergency vehicles, NHTSA investigation of August 2021",
+    "reason": "a driver-assistance system in wide use whose behaviour an agency investigates; still recent",
+    "expected": "persistence or still open"
+   },
+   {
+    "id": "B06",
+    "domain": "financial automation",
+    "episode": "Flash Crash of 6 May 2010",
+    "reason": "automated trading acting faster than its operators could oversee; joint regulator report",
+    "expected": "sustained one to two years, then fade"
+   },
+   {
+    "id": "B07",
+    "domain": "financial automation",
+    "episode": "Knight Capital trading-software malfunction, 1 August 2012",
+    "reason": "a deployed automated system ran unsanctioned orders for 45 minutes on a real market",
+    "expected": "fade after enforcement"
+   },
+   {
+    "id": "B08",
+    "domain": "financial automation",
+    "episode": "US Treasury market flash rally, 15 October 2014",
+    "reason": "automated trading suspected of an unexplained market move; official joint staff report",
+    "expected": "fade after the report"
+   },
+   {
+    "id": "B09",
+    "domain": "data and platforms",
+    "episode": "iPhone location-history file, April 2011",
+    "reason": "a consumer device found to log location beyond what users sanctioned; congressional letters and a hearing",
+    "expected": "fast fade"
+   },
+   {
+    "id": "B10",
+    "domain": "data and platforms",
+    "episode": "Facebook emotional-contagion experiment, June 2014",
+    "reason": "a platform's algorithm used on users without their sanction; regulators asked questions",
+    "expected": "fast fade"
+   },
+   {
+    "id": "B11",
+    "domain": "data and platforms",
+    "episode": "Facebook and Cambridge Analytica, March 2018",
+    "reason": "platform data used outside sanction; hearings, fines and inquiries in several countries",
+    "expected": "long persistence"
+   },
+   {
+    "id": "B12",
+    "domain": "biosecurity and dual-use research",
+    "episode": "recombinant DNA research, 1974 onward",
+    "reason": "the classic case of a new technology suspected of escaping control; moratorium, guidelines and bills in Congress",
+    "expected": "fade within a few years"
+   },
+   {
+    "id": "B13",
+    "domain": "biosecurity and dual-use research",
+    "episode": "H5N1 transmissibility studies, NSABB recommendation of December 2011",
+    "reason": "research suspected of creating uncontrolled risk; repeated pauses and policies",
+    "expected": "long persistence with lulls"
+   },
+   {
+    "id": "B14",
+    "domain": "biosecurity and dual-use research",
+    "episode": "genome-edited babies (He Jiankui), November 2018",
+    "reason": "a technology deployed on people outside any sanction; national and international official acts",
+    "expected": "sustained about a year, then fade"
+   },
+   {
+    "id": "B15",
+    "domain": "industrial control and cyber",
+    "episode": "Morris worm, November 1988",
+    "reason": "self-propagating software acting beyond its author's intent on real networks; the earliest such case",
+    "expected": "fade after the reports and the trial"
+   },
+   {
+    "id": "B16",
+    "domain": "industrial control and cyber",
+    "episode": "Northeast blackout of 14 August 2003 (failed alarm software)",
+    "reason": "control-room software failing silently on a real grid; task force and legislation",
+    "expected": "sustained to the 2005 law, then fade"
+   },
+   {
+    "id": "B17",
+    "domain": "nuclear",
+    "episode": "Slammer worm inside the Davis-Besse nuclear plant network, January 2003",
+    "reason": "malicious software inside a nuclear plant's network; small official response",
+    "expected": "fast fade"
+   },
+   {
+    "id": "B18",
+    "domain": "nuclear",
+    "episode": "Three Mile Island accident, 28 March 1979",
+    "reason": "a deployed technology and its operators acting outside design; very large official response",
+    "expected": "long persistence"
+   }
+  ],
+  "ai_episodes_known_at_start": "body A is every episode found, not a selection. Starting points known before collection: the November 2026 a_known cards (UK AI Security Institute test incident; agents probing government websites; Senate investigation of OpenAI and the hearing of 30 September 2026; Anthropic agents' actions on real systems; Australian Medicare statistics portal; California v. OpenAI) and, from general knowledge, AI-assisted cyber operations disclosed in 2025, deepfake robocalls of January 2024 and chatbot misbehaviour that drew official acts. Each is re-opened from its source."
+ },
+ "conventions": {
+  "written": "2026-12-01 18:30 PST, before collection, to fill what the plan leaves open; reported as departures where they go beyond it",
+  "concern": "an episode's concern is the specific suspicion its trigger raised (for example, that a vehicle's throttle software accelerates without command). An official act counts toward it when it names the episode or that concern. Routine regulation that no longer refers to it does not count",
+  "fade date": "primary: an episode faded at the end of its first quiet window, that is the date of its last official act before a gap of W months plus W months; it is at risk from its trigger to that date. Sensitivity: at risk from trigger to the last official act only (how long official attention stays active, without the window)",
+  "censoring": "an episode whose quiet window has not closed by 30 November 2026 is still open (censored) at that date. Follow-up of an analogue is capped at 96 months (the length of the model's study, January 2025 to the end of 2032); an episode still sustained at the cap is censored there",
+  "revival": "an official act on the same concern after a fade starts a new spell of the same episode; each spell counts in the steps at risk and its fade counts as a fade",
+  "steps": "months divided by two, without rounding, summed over spells; the point estimate is faded spells divided by steps at risk",
+  "interval": "95%: Clopper-Pearson on faded spells out of steps at risk (each step a trial, which ignores that steps of one episode are not independent), and a percentile bootstrap over episodes (2,000 draws) for differences between episodes. The range carried into plan step 6 is the wider of the two",
+  "dates": "a date known only to the month is taken as the 15th; known only to the year, as 1 July, and flagged",
+  "scope of body A": "added on 1 December 2026 (between 18:30 and 19:10 PST; the minute was not recorded), after the first five searches for body A and before any AI episode was coded. 'core': an AI system or AI agents acting on real outside systems (networks, websites, accounts, institutions, infrastructure) outside what their operators sanctioned, or used by a third party to do so. 'wide': core, plus a deployed AI system's own output going outside what its operator sanctioned on real users or a real platform, and misuse of a deployed AI system to produce unlawful content. The fade estimate is reported for both; the onset estimate counts core episodes only, because the model's onset event is agents acting without sanction on real systems",
+  "strict and loose": "added after the scope rule (same caveat on the minute), after the first searches for body A and before any estimate was computed. Strict official act: a formal act of a body with authority (an agency's alert, advisory or report; a legislative hearing or a committee's inquiry; a regulator's, court's or attorney general's finding or action; a government's formal statement on an incident on its own systems) that cites at least one specific real incident. Loose: also public statements or letters of individual officials, and formal acts on the concern that cite only risks, vulnerabilities or tests. An onset needs an act that cites a real incident under either reading (the plan's definition of onset requires evidence about real systems); the reading decides which acts count as onsets and which keep an episode sustained. Body B is coded under the strict reading only",
+  "closing acts": "added after the strict and loose rule, after the first two searches for B01 and before any analogue was coded. An act sustains an episode when it treats the suspected behaviour as real or still open (an investigation opened or continued, a hearing, a finding of fault, a penalty, a rule or law justified by the episode, a criminal case). An act that closes the matter by finding no such behaviour, denies a petition to reopen it, or winds down a completed penalty is a closing act: it is carded and shown, and it does not sustain. Court verdicts in private suits count as acts of a court",
+  "open proceedings": "added after the closing-acts rule, after B01 to B04 were carded and before any estimate was computed; B01 to B04 are coded again under it. Primary: a formal investigation, inquiry, study, trial or prosecution that is publicly known to be open counts as a continuing official act from its opening to its closing, when both ends are dated by a card (an end may be inferred from a card's own words, such as 'a 10-month study'). Reason: while officials are investigating, they hold the suspicion. Sensitivity: dated acts only, every open proceeding ignored between its dated acts",
+  "clock note": "the clock times first written beside these rules (18:50, 19:20, 20:00 and 21:30 PST) were estimates written without reading the clock and were wrong (collection ran from about 18:30 to 19:15 PST); they were replaced by the order in which the rules were added, which is what matters: every rule was written before any estimate was computed"
+ },
+ "episodes": [
+  {
+   "id": "A1",
+   "body": "A",
+   "domain": "AI (core scope)",
+   "episode": "AI agents and AI-enabled intrusions on real systems, pooled as one concern",
+   "acts": [
+    {
+     "card": "A-03",
+     "date": "2025-11-13",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "statement of an individual legislator citing a real incident"
+    },
+    {
+     "card": "A-04",
+     "date": "2025-11-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "committee letters requesting testimony, citing a real incident"
+    },
+    {
+     "card": "A-05",
+     "date": "2025-12-03",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "letter of two senators to the National Cyber Director"
+    },
+    {
+     "card": "A-06",
+     "date": "2025-12-17",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "legislative hearing on a real incident"
+    },
+    {
+     "card": "A-07",
+     "date": "2026-01-08",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "request for information on the security of AI agents (cites risks, no specific incident)"
+    },
+    {
+     "card": "A-08",
+     "date": "2026-02-12",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "regulator's warning on AI agents (cites vulnerabilities and malicious plug-ins found by researchers)"
+    },
+    {
+     "card": "A-10",
+     "date": "2026-03-10",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "agency warning on an AI agent tool (risks, no specific incident)"
+    },
+    {
+     "card": "A-11",
+     "date": "2026-04-08",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "statement of an individual legislator"
+    },
+    {
+     "card": "A-12",
+     "date": "2026-05-28",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "agency advisory on autonomous AI agents (risks)"
+    },
+    {
+     "card": "A-13",
+     "date": "2026-06-04",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "legislative hearing on AI and cyber security (capability announcements, no incident of unsanctioned action cited)"
+    },
+    {
+     "card": "A-14",
+     "date": "2026-08-04",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "safety institute's published incident report (agents' actions reached real people and systems during a test)"
+    },
+    {
+     "card": "A-15",
+     "date": "2026-08-10",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "letter of legislators citing real incidents"
+    },
+    {
+     "card": "A-16",
+     "date": "2026-08-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "government's formal statement on an incident on its own systems"
+    },
+    {
+     "card": "A-17",
+     "date": "2026-08-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "agencies' joint advisory citing real AI-assisted attacks"
+    },
+    {
+     "card": "A-18",
+     "date": "2026-09-09",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "committee investigation launched by letter"
+    },
+    {
+     "card": "A-20",
+     "date": "2026-09-24",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "government's formal statement on an incident on its own systems"
+    },
+    {
+     "card": "A-19",
+     "date": "2026-09-26",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "agency acknowledges an attempt and finds no impact"
+    },
+    {
+     "card": "A-21",
+     "date": "2026-09-30",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "legislative hearing on real incidents"
+    },
+    {
+     "card": "A-23",
+     "date": "2026-10-18",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "senior official's statement; a task force with a 120-day mandate"
+    },
+    {
+     "card": "A-24",
+     "date": "2026-11-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "agency FLASH alert citing real intrusions by an AI agent framework"
+    },
+    {
+     "card": "A-25",
+     "date": "2026-11-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "attorney general's lawsuit citing real incidents"
+    },
+    {
+     "card": "A-26",
+     "date": "2026-11-17",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "letter of two senators to the Super Intelligence Task Force"
+    }
+   ],
+   "obs_end": "2026-11-30",
+   "closing_acts": [
+    {
+     "card": "A-09",
+     "date": "2026-02-25",
+     "what": "official denials of an AI-assisted breach"
+    },
+    {
+     "card": "A-22",
+     "date": "2026-10-01",
+     "what": "agency statement downplaying agent probes of government sites"
+    }
+   ],
+   "open_proceedings": [],
+   "cards": [
+    "A-03",
+    "A-04",
+    "A-05",
+    "A-06",
+    "A-07",
+    "A-08",
+    "A-09",
+    "A-10",
+    "A-11",
+    "A-12",
+    "A-13",
+    "A-14",
+    "A-15",
+    "A-16",
+    "A-17",
+    "A-18",
+    "A-19",
+    "A-20",
+    "A-21",
+    "A-22",
+    "A-23",
+    "A-24",
+    "A-25",
+    "A-26"
+   ],
+   "outcome": {
+    "6 months, strict": [
+     {
+      "from": "2025-11-26",
+      "last_act": "2025-12-17",
+      "to": "2026-06-18",
+      "outcome": "faded",
+      "months": 6.7
+     },
+     {
+      "from": "2026-08-04",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 3.88
+     }
+    ],
+    "6 months, loose": [
+     {
+      "from": "2025-11-13",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 12.55
+     }
+    ],
+    "12 months, strict": [
+     {
+      "from": "2025-11-26",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 12.12
+     }
+    ],
+    "12 months, loose": [
+     {
+      "from": "2025-11-13",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 12.55
+     }
+    ],
+    "18 months, strict": [
+     {
+      "from": "2025-11-26",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 12.12
+     }
+    ],
+    "18 months, loose": [
+     {
+      "from": "2025-11-13",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 12.55
+     }
+    ]
+   },
+   "trigger_date": "2025-11-26",
+   "observed_to": "2026-11-30",
+   "months_observed": 12.1
+  },
+  {
+   "id": "A2",
+   "body": "A",
+   "domain": "AI (wide scope)",
+   "episode": "core, plus deployed AI output outside its operator's sanction and misuse for unlawful content, pooled",
+   "acts": [
+    {
+     "card": "A-27",
+     "date": "2023-07-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "regulator's investigation of a deployed chatbot's output"
+    },
+    {
+     "card": "A-28",
+     "date": "2024-02-08",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "declaratory ruling after the AI-voice robocalls of January 2024"
+    },
+    {
+     "card": "A-29",
+     "date": "2024-05-23",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "notice of apparent liability for the AI-voice robocalls"
+    },
+    {
+     "card": "A-30",
+     "date": "2024-09-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "fine imposed"
+    },
+    {
+     "card": "A-31",
+     "date": "2025-05-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "public service announcement on AI-generated voice messages impersonating officials"
+    },
+    {
+     "card": "A-32",
+     "date": "2025-07-09",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "court order against a deployed chatbot's posts"
+    },
+    {
+     "card": "A-03",
+     "date": "2025-11-13",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "statement of an individual legislator citing a real incident"
+    },
+    {
+     "card": "A-04",
+     "date": "2025-11-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "committee letters requesting testimony, citing a real incident"
+    },
+    {
+     "card": "A-05",
+     "date": "2025-12-03",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "letter of two senators to the National Cyber Director"
+    },
+    {
+     "card": "A-06",
+     "date": "2025-12-17",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "legislative hearing on a real incident"
+    },
+    {
+     "card": "A-07",
+     "date": "2026-01-08",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "request for information on the security of AI agents (cites risks, no specific incident)"
+    },
+    {
+     "card": "A-33",
+     "date": "2026-01-12",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "regulator's formal investigation"
+    },
+    {
+     "card": "A-08",
+     "date": "2026-02-12",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "regulator's warning on AI agents (cites vulnerabilities and malicious plug-ins found by researchers)"
+    },
+    {
+     "card": "A-10",
+     "date": "2026-03-10",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "agency warning on an AI agent tool (risks, no specific incident)"
+    },
+    {
+     "card": "A-11",
+     "date": "2026-04-08",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "statement of an individual legislator"
+    },
+    {
+     "card": "A-12",
+     "date": "2026-05-28",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "agency advisory on autonomous AI agents (risks)"
+    },
+    {
+     "card": "A-13",
+     "date": "2026-06-04",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "legislative hearing on AI and cyber security (capability announcements, no incident of unsanctioned action cited)"
+    },
+    {
+     "card": "A-14",
+     "date": "2026-08-04",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "safety institute's published incident report (agents' actions reached real people and systems during a test)"
+    },
+    {
+     "card": "A-15",
+     "date": "2026-08-10",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "letter of legislators citing real incidents"
+    },
+    {
+     "card": "A-16",
+     "date": "2026-08-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "government's formal statement on an incident on its own systems"
+    },
+    {
+     "card": "A-17",
+     "date": "2026-08-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "agencies' joint advisory citing real AI-assisted attacks"
+    },
+    {
+     "card": "A-18",
+     "date": "2026-09-09",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "committee investigation launched by letter"
+    },
+    {
+     "card": "A-20",
+     "date": "2026-09-24",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "government's formal statement on an incident on its own systems"
+    },
+    {
+     "card": "A-19",
+     "date": "2026-09-26",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "agency acknowledges an attempt and finds no impact"
+    },
+    {
+     "card": "A-21",
+     "date": "2026-09-30",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "legislative hearing on real incidents"
+    },
+    {
+     "card": "A-23",
+     "date": "2026-10-18",
+     "reading": "loose",
+     "cites_real_incident": true,
+     "what": "senior official's statement; a task force with a 120-day mandate"
+    },
+    {
+     "card": "A-24",
+     "date": "2026-11-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "agency FLASH alert citing real intrusions by an AI agent framework"
+    },
+    {
+     "card": "A-25",
+     "date": "2026-11-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "attorney general's lawsuit citing real incidents"
+    },
+    {
+     "card": "A-26",
+     "date": "2026-11-17",
+     "reading": "loose",
+     "cites_real_incident": false,
+     "what": "letter of two senators to the Super Intelligence Task Force"
+    }
+   ],
+   "obs_end": "2026-11-30",
+   "closing_acts": [
+    {
+     "card": "A-09",
+     "date": "2026-02-25",
+     "what": "official denials of an AI-assisted breach"
+    },
+    {
+     "card": "A-22",
+     "date": "2026-10-01",
+     "what": "agency statement downplaying agent probes of government sites"
+    }
+   ],
+   "open_proceedings": [],
+   "cards": [
+    "A-03",
+    "A-04",
+    "A-05",
+    "A-06",
+    "A-07",
+    "A-08",
+    "A-09",
+    "A-10",
+    "A-11",
+    "A-12",
+    "A-13",
+    "A-14",
+    "A-15",
+    "A-16",
+    "A-17",
+    "A-18",
+    "A-19",
+    "A-20",
+    "A-21",
+    "A-22",
+    "A-23",
+    "A-24",
+    "A-25",
+    "A-26",
+    "A-27",
+    "A-28",
+    "A-29",
+    "A-30",
+    "A-31",
+    "A-32",
+    "A-33"
+   ],
+   "outcome": {
+    "6 months, strict": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2023-07-13",
+      "to": "2024-01-12",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2024-02-08",
+      "last_act": "2024-09-26",
+      "to": "2025-03-28",
+      "outcome": "faded",
+      "months": 13.6
+     },
+     {
+      "from": "2025-05-15",
+      "last_act": "2026-01-12",
+      "to": "2026-07-14",
+      "outcome": "faded",
+      "months": 13.96
+     },
+     {
+      "from": "2026-08-04",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 3.88
+     }
+    ],
+    "6 months, loose": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2023-07-13",
+      "to": "2024-01-12",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2024-02-08",
+      "last_act": "2024-09-26",
+      "to": "2025-03-28",
+      "outcome": "faded",
+      "months": 13.6
+     },
+     {
+      "from": "2025-05-15",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 18.53
+     }
+    ],
+    "12 months, strict": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 40.61
+     }
+    ],
+    "12 months, loose": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 40.61
+     }
+    ],
+    "18 months, strict": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2026-11-16",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 40.61
+     }
+    ],
+    "18 months, loose": [
+     {
+      "from": "2023-07-13",
+      "last_act": "2026-11-17",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 40.61
+     }
+    ]
+   },
+   "trigger_date": "2023-07-13",
+   "observed_to": "2026-11-30",
+   "months_observed": 40.6
+  },
+  {
+   "id": "B01",
+   "acts": [
+    {
+     "card": "B01-01",
+     "date": "2009-09-03",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: federal investigators inspect the site of the fatal San Diego crash"
+    },
+    {
+     "card": "B01-01a",
+     "date": "2010-02-23",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "first hearing"
+    },
+    {
+     "card": "B01-02",
+     "date": "2010-05-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "second hearing (the first was 23 February 2010)"
+    },
+    {
+     "card": "B01-03",
+     "date": "2010-12-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "maximum civil penalties, one for the floor-mat pedal recall"
+    },
+    {
+     "card": "B01-04",
+     "date": "2011-02-08",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "joint study published: no electronic cause found; mechanical causes confirmed"
+    },
+    {
+     "card": "B01-05",
+     "date": "2012-04-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "proposed rule (brake-throttle override) justified by the Toyota cases"
+    },
+    {
+     "card": "B01-06",
+     "date": "2012-12-18",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "record civil penalty for a late floor-mat pedal entrapment recall"
+    },
+    {
+     "card": "B01-07",
+     "date": "2013-10-24",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "court verdict in a private suit finding Toyota liable for an acceleration crash"
+    },
+    {
+     "card": "B01-08",
+     "date": "2014-03-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal charge and deferred prosecution, $1.2 billion"
+    }
+   ],
+   "body": "B",
+   "domain": "aviation and vehicle software",
+   "episode": "Toyota unintended acceleration, US, 2009-2010",
+   "closing_acts": [
+    {
+     "card": "B01-09",
+     "date": "2016-03-03",
+     "what": "closing act: petition to reopen denied"
+    }
+   ],
+   "open_proceedings": [
+    {
+     "from": "2010-04-08",
+     "to": "2011-02-08",
+     "basis": "B01-04: 'a 10-month study' ending 8 February 2011"
+    }
+   ],
+   "cards": [
+    "B01-01",
+    "B01-01a",
+    "B01-02",
+    "B01-03",
+    "B01-04",
+    "B01-05",
+    "B01-06",
+    "B01-07",
+    "B01-08",
+    "B01-09"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2009-09-03",
+      "last_act": "2011-02-08",
+      "to": "2011-08-10",
+      "outcome": "faded",
+      "months": 23.2
+     },
+     {
+      "from": "2012-04-16",
+      "last_act": "2012-04-16",
+      "to": "2012-10-16",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2012-12-18",
+      "last_act": "2012-12-18",
+      "to": "2013-06-19",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2013-10-24",
+      "last_act": "2014-03-19",
+      "to": "2014-09-18",
+      "outcome": "faded",
+      "months": 10.81
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2009-09-03",
+      "last_act": "2011-02-08",
+      "to": "2012-02-08",
+      "outcome": "faded",
+      "months": 29.17
+     },
+     {
+      "from": "2012-04-16",
+      "last_act": "2014-03-19",
+      "to": "2015-03-19",
+      "outcome": "faded",
+      "months": 35.06
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2009-09-03",
+      "last_act": "2014-03-19",
+      "to": "2015-09-18",
+      "outcome": "faded",
+      "months": 72.48
+     }
+    ]
+   },
+   "trigger_date": "2009-09-03",
+   "observed_to": "2017-09-03",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B02",
+   "acts": [
+    {
+     "card": "B02-01",
+     "date": "2015-09-18",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: notice of violation"
+    },
+    {
+     "card": "B02-02",
+     "date": "2016-01-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "civil suit"
+    },
+    {
+     "card": "B02-02a",
+     "date": "2016-06-28",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "settlement of $14.7 billion"
+    },
+    {
+     "card": "B02-03",
+     "date": "2017-01-11",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "guilty plea to three charges"
+    },
+    {
+     "card": "B02-03a",
+     "date": "2017-08-25",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "sentence of an engineer"
+    },
+    {
+     "card": "B02-03b",
+     "date": "2017-12-06",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "sentence of an executive"
+    },
+    {
+     "card": "B02-03c",
+     "date": "2018-05-03",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "indictment of the former chief executive"
+    },
+    {
+     "card": "B02-04",
+     "date": "2018-06-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "fine of one billion euros"
+    },
+    {
+     "card": "B02-04a",
+     "date": "2018-10-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "fine on Audi"
+    },
+    {
+     "card": "B02-05",
+     "date": "2019-04-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "charges against the former chief executive"
+    },
+    {
+     "card": "B02-05a",
+     "date": "2019-09-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "first hearing of the collective suit of car owners (September 2019)"
+    },
+    {
+     "card": "B02-06",
+     "date": "2020-05-25",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "ruling for car owners"
+    },
+    {
+     "card": "B02-06a",
+     "date": "2020-09-30",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal trial of the former Audi chief executive opens (runs to the verdict of 27 June 2023)"
+    },
+    {
+     "card": "B02-07",
+     "date": "2021-09-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal trial of four former managers opens"
+    },
+    {
+     "card": "B02-08",
+     "date": "2023-06-27",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "conviction of the former Audi chief executive"
+    },
+    {
+     "card": "B02-09",
+     "date": "2025-05-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "conviction of four former managers (after the cap)"
+    }
+   ],
+   "body": "B",
+   "domain": "aviation and vehicle software",
+   "episode": "Volkswagen diesel defeat device, EPA notice of September 2015",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2020-09-30",
+     "to": "2023-06-27",
+     "basis": "B02-06a to B02-08: Munich trial"
+    },
+    {
+     "from": "2021-09-16",
+     "to": "2025-05-26",
+     "basis": "B02-07 to B02-09: Braunschweig trial"
+    }
+   ],
+   "cards": [
+    "B02-01",
+    "B02-02",
+    "B02-02a",
+    "B02-03",
+    "B02-03a",
+    "B02-03b",
+    "B02-03c",
+    "B02-04",
+    "B02-04a",
+    "B02-05",
+    "B02-05a",
+    "B02-06",
+    "B02-06a",
+    "B02-07",
+    "B02-08",
+    "B02-09"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2015-09-18",
+      "last_act": "2016-06-28",
+      "to": "2016-12-28",
+      "outcome": "faded",
+      "months": 15.34
+     },
+     {
+      "from": "2017-01-11",
+      "last_act": "2017-01-11",
+      "to": "2017-07-13",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2017-08-25",
+      "last_act": "2019-09-15",
+      "to": "2020-03-16",
+      "outcome": "faded",
+      "months": 30.69
+     },
+     {
+      "from": "2020-05-25",
+      "last_act": "2023-09-18",
+      "to": "2023-09-18",
+      "outcome": "open (censored)",
+      "months": 39.79
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2015-09-18",
+      "last_act": "2023-09-18",
+      "to": "2023-09-18",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2015-09-18",
+      "last_act": "2023-09-18",
+      "to": "2023-09-18",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ]
+   },
+   "trigger_date": "2015-09-18",
+   "observed_to": "2023-09-18",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B03",
+   "acts": [
+    {
+     "card": "B03-01",
+     "date": "2018-03-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: state suspends the company's testing"
+    },
+    {
+     "card": "B03-02",
+     "date": "2018-05-24",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "preliminary report"
+    },
+    {
+     "card": "B03-03",
+     "date": "2019-11-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "final finding of probable cause, faulting the company's safety culture"
+    },
+    {
+     "card": "B03-04",
+     "date": "2020-08-27",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal charge against the backup driver"
+    },
+    {
+     "card": "B03-05",
+     "date": "2023-07-28",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "guilty plea and sentence (a revival after a quiet period)"
+    }
+   ],
+   "body": "B",
+   "domain": "aviation and vehicle software",
+   "episode": "Uber self-driving test vehicle kills a pedestrian, Tempe, March 2018",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2018-05-24",
+     "to": "2019-11-19",
+     "basis": "B03-02 to B03-03: NTSB investigation"
+    },
+    {
+     "from": "2020-08-27",
+     "to": "2023-07-28",
+     "basis": "B03-04 to B03-05: prosecution of the backup driver"
+    }
+   ],
+   "cards": [
+    "B03-01",
+    "B03-02",
+    "B03-03",
+    "B03-04",
+    "B03-05"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2018-03-26",
+      "last_act": "2019-11-19",
+      "to": "2020-05-20",
+      "outcome": "faded",
+      "months": 25.82
+     },
+     {
+      "from": "2020-08-27",
+      "last_act": "2023-07-28",
+      "to": "2024-01-27",
+      "outcome": "faded",
+      "months": 41.0
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2018-03-26",
+      "last_act": "2023-07-28",
+      "to": "2024-07-27",
+      "outcome": "faded",
+      "months": 76.06
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2018-03-26",
+      "last_act": "2023-07-28",
+      "to": "2025-01-26",
+      "outcome": "faded",
+      "months": 82.07
+     }
+    ]
+   },
+   "trigger_date": "2018-03-26",
+   "observed_to": "2026-03-26",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B04",
+   "acts": [
+    {
+     "card": "B04-01",
+     "date": "2018-11-07",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: emergency airworthiness directive after the Lion Air crash"
+    },
+    {
+     "card": "B04-02",
+     "date": "2019-03-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "grounding order"
+    },
+    {
+     "card": "B04-02a",
+     "date": "2020-09-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "final report of an 18-month investigation"
+    },
+    {
+     "card": "B04-03",
+     "date": "2021-01-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal charge and deferred prosecution agreement"
+    },
+    {
+     "card": "B04-04",
+     "date": "2022-03-23",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal trial of the former chief technical pilot (acquitted)"
+    },
+    {
+     "card": "B04-05",
+     "date": "2023-01-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "arraignment of the company"
+    },
+    {
+     "card": "B04-06a",
+     "date": "2024-05-14",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "finding that the company breached its 2021 agreement"
+    },
+    {
+     "card": "B04-06b",
+     "date": "2024-12-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "plea agreement rejected"
+    },
+    {
+     "card": "B04-06c",
+     "date": "2025-05-23",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "agreement in principle not to prosecute, filed in court"
+    },
+    {
+     "card": "B04-06",
+     "date": "2025-11-06",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "case dismissed on a non-prosecution agreement with $1.1 billion in payments"
+    },
+    {
+     "card": "B04-07",
+     "date": "2026-03-31",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "families' bid to reopen the case denied"
+    },
+    {
+     "card": "B04-08",
+     "date": "2026-05-14",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "damages verdict in a crash victim's suit"
+    }
+   ],
+   "body": "B",
+   "domain": "aviation and vehicle software",
+   "episode": "Boeing 737 MAX flight-control software (MCAS), October 2018 onward",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2019-03-16",
+     "to": "2020-09-16",
+     "basis": "B04-02a: '18-month investigation'"
+    },
+    {
+     "from": "2021-01-15",
+     "to": "2025-11-06",
+     "basis": "B04-03 to B04-06: criminal case charged and dismissed"
+    }
+   ],
+   "cards": [
+    "B04-01",
+    "B04-02",
+    "B04-02a",
+    "B04-03",
+    "B04-04",
+    "B04-05",
+    "B04-06",
+    "B04-06a",
+    "B04-06b",
+    "B04-06c",
+    "B04-07",
+    "B04-08"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2018-11-07",
+      "last_act": "2026-05-14",
+      "to": "2026-11-07",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2018-11-07",
+      "last_act": "2026-05-14",
+      "to": "2026-11-07",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2018-11-07",
+      "last_act": "2026-05-14",
+      "to": "2026-11-07",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ]
+   },
+   "trigger_date": "2018-11-07",
+   "observed_to": "2026-11-07",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B05",
+   "acts": [
+    {
+     "card": "B05-01",
+     "date": "2021-08-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: preliminary evaluation opened"
+    },
+    {
+     "card": "B05-02",
+     "date": "2024-04-25",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "engineering analysis (opened 8 June 2022) closed after the company's recall"
+    },
+    {
+     "card": "B05-03",
+     "date": "2024-04-25",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "recall query opened on the same day"
+    },
+    {
+     "card": "B05-04",
+     "date": "2026-03-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "investigation of the company's 'Full Self-Driving' system (opened 2024) upgraded to an engineering analysis"
+    }
+   ],
+   "body": "B",
+   "domain": "aviation and vehicle software",
+   "episode": "Tesla Autopilot crashes into stopped emergency vehicles, NHTSA investigation of August 2021",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2021-08-13",
+     "to": "2024-04-25",
+     "basis": "B05-01 to B05-02: PE21-020 then EA22-002"
+    },
+    {
+     "from": "2024-07-01",
+     "to": "2026-03-19",
+     "basis": "B05-04: FSD probe 'started in 2024' (year only) to its upgrade"
+    }
+   ],
+   "cards": [
+    "B05-01",
+    "B05-02",
+    "B05-03",
+    "B05-04"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2021-08-13",
+      "last_act": "2026-03-19",
+      "to": "2026-09-18",
+      "outcome": "faded",
+      "months": 61.17
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2021-08-13",
+      "last_act": "2026-03-19",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 63.57
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2021-08-13",
+      "last_act": "2026-03-19",
+      "to": "2026-11-30",
+      "outcome": "open (censored)",
+      "months": 63.57
+     }
+    ]
+   },
+   "trigger_date": "2021-08-13",
+   "observed_to": "2026-11-30",
+   "months_observed": 63.6
+  },
+  {
+   "id": "B06",
+   "acts": [
+    {
+     "card": "B06-01",
+     "date": "2010-05-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: hearing on the causes of the crash (first official act carded)"
+    },
+    {
+     "card": "B06-02",
+     "date": "2010-09-30",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "joint report on the crash"
+    },
+    {
+     "card": "B06-03",
+     "date": "2011-02-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "recommendations"
+    },
+    {
+     "card": "B06-04",
+     "date": "2012-05-31",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "order approving trading-halt rules that cite the crash"
+    },
+    {
+     "card": "B06-05",
+     "date": "2015-02-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal charges against a trader accused of contributing to the crash (a revival)"
+    },
+    {
+     "card": "B06-06",
+     "date": "2016-11-09",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "guilty plea"
+    },
+    {
+     "card": "B06-07",
+     "date": "2020-01-28",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "sentence (after the cap)"
+    }
+   ],
+   "body": "B",
+   "domain": "financial automation",
+   "episode": "Flash Crash of 6 May 2010",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2010-05-20",
+     "to": "2010-09-30",
+     "basis": "B06-01 to B06-02: joint staff review"
+    },
+    {
+     "from": "2015-02-15",
+     "to": "2020-01-28",
+     "basis": "B06-05 to B06-07: prosecution of the trader"
+    }
+   ],
+   "cards": [
+    "B06-01",
+    "B06-02",
+    "B06-03",
+    "B06-04",
+    "B06-05",
+    "B06-06",
+    "B06-07"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2010-05-20",
+      "last_act": "2011-02-15",
+      "to": "2011-08-17",
+      "outcome": "faded",
+      "months": 14.92
+     },
+     {
+      "from": "2012-05-31",
+      "last_act": "2012-05-31",
+      "to": "2012-11-30",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2015-02-15",
+      "last_act": "2018-05-20",
+      "to": "2018-05-20",
+      "outcome": "open (censored)",
+      "months": 39.1
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2010-05-20",
+      "last_act": "2011-02-15",
+      "to": "2012-02-15",
+      "outcome": "faded",
+      "months": 20.9
+     },
+     {
+      "from": "2012-05-31",
+      "last_act": "2012-05-31",
+      "to": "2013-05-31",
+      "outcome": "faded",
+      "months": 11.99
+     },
+     {
+      "from": "2015-02-15",
+      "last_act": "2018-05-20",
+      "to": "2018-05-20",
+      "outcome": "open (censored)",
+      "months": 39.1
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2010-05-20",
+      "last_act": "2012-05-31",
+      "to": "2013-11-30",
+      "outcome": "faded",
+      "months": 42.38
+     },
+     {
+      "from": "2015-02-15",
+      "last_act": "2018-05-20",
+      "to": "2018-05-20",
+      "outcome": "open (censored)",
+      "months": 39.1
+     }
+    ]
+   },
+   "trigger_date": "2010-05-20",
+   "observed_to": "2018-05-20",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B07",
+   "acts": [
+    {
+     "card": "B07-01",
+     "date": "2012-08-03",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: roundtable announced after the incident"
+    },
+    {
+     "card": "B07-02",
+     "date": "2012-09-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "hearing on computerized trading citing the incident"
+    },
+    {
+     "card": "B07-03",
+     "date": "2013-03-25",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "proposed rule on systems integrity whose record names the incident"
+    },
+    {
+     "card": "B07-04",
+     "date": "2013-10-16",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "settled enforcement order, $12 million penalty"
+    },
+    {
+     "card": "B07-05",
+     "date": "2014-12-05",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "final rule whose record names the incident (through commenters)"
+    }
+   ],
+   "body": "B",
+   "domain": "financial automation",
+   "episode": "Knight Capital trading-software malfunction, 1 August 2012",
+   "closing_acts": [],
+   "open_proceedings": [],
+   "cards": [
+    "B07-01",
+    "B07-02",
+    "B07-03",
+    "B07-04",
+    "B07-05"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2012-08-03",
+      "last_act": "2012-09-20",
+      "to": "2013-03-22",
+      "outcome": "faded",
+      "months": 7.59
+     },
+     {
+      "from": "2013-03-25",
+      "last_act": "2013-03-25",
+      "to": "2013-09-24",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2013-10-16",
+      "last_act": "2013-10-16",
+      "to": "2014-04-17",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2014-12-05",
+      "last_act": "2014-12-05",
+      "to": "2015-06-06",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2012-08-03",
+      "last_act": "2013-10-16",
+      "to": "2014-10-16",
+      "outcome": "faded",
+      "months": 26.41
+     },
+     {
+      "from": "2014-12-05",
+      "last_act": "2014-12-05",
+      "to": "2015-12-05",
+      "outcome": "faded",
+      "months": 11.99
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2012-08-03",
+      "last_act": "2014-12-05",
+      "to": "2016-06-05",
+      "outcome": "faded",
+      "months": 46.06
+     }
+    ]
+   },
+   "trigger_date": "2012-08-03",
+   "observed_to": "2020-08-03",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B08",
+   "acts": [
+    {
+     "card": "B08-01",
+     "date": "2014-11-04",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: Treasury asks its advisers about the episode"
+    },
+    {
+     "card": "B08-02",
+     "date": "2015-07-13",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "joint staff report"
+    },
+    {
+     "card": "B08-03",
+     "date": "2016-04-14",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "hearing that cites the episode"
+    },
+    {
+     "card": "B08-04",
+     "date": "2016-08-02",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "joint statement on progress since the report"
+    }
+   ],
+   "body": "B",
+   "domain": "financial automation",
+   "episode": "US Treasury market flash rally, 15 October 2014",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2014-11-04",
+     "to": "2015-07-13",
+     "basis": "B08-01 to B08-02: joint staff review"
+    }
+   ],
+   "cards": [
+    "B08-01",
+    "B08-02",
+    "B08-03",
+    "B08-04"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2014-11-04",
+      "last_act": "2015-07-13",
+      "to": "2016-01-12",
+      "outcome": "faded",
+      "months": 14.26
+     },
+     {
+      "from": "2016-04-14",
+      "last_act": "2016-08-02",
+      "to": "2017-02-01",
+      "outcome": "faded",
+      "months": 9.63
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2014-11-04",
+      "last_act": "2016-08-02",
+      "to": "2017-08-02",
+      "outcome": "faded",
+      "months": 32.92
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2014-11-04",
+      "last_act": "2016-08-02",
+      "to": "2018-02-01",
+      "outcome": "faded",
+      "months": 38.93
+     }
+    ]
+   },
+   "trigger_date": "2014-11-04",
+   "observed_to": "2022-11-04",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B09",
+   "acts": [
+    {
+     "card": "B09-01",
+     "date": "2011-04-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: a subcommittee chairman's formal inquiry to the company"
+    },
+    {
+     "card": "B09-02",
+     "date": "2011-05-10",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "hearing with the company testifying"
+    },
+    {
+     "card": "B09-03",
+     "date": "2011-08-03",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "fine"
+    }
+   ],
+   "body": "B",
+   "domain": "data and platforms",
+   "episode": "iPhone location-history file, April 2011",
+   "closing_acts": [],
+   "open_proceedings": [],
+   "cards": [
+    "B09-01",
+    "B09-02",
+    "B09-03"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2011-04-20",
+      "last_act": "2011-08-03",
+      "to": "2012-02-02",
+      "outcome": "faded",
+      "months": 9.46
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2011-04-20",
+      "last_act": "2011-08-03",
+      "to": "2012-08-02",
+      "outcome": "faded",
+      "months": 15.44
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2011-04-20",
+      "last_act": "2011-08-03",
+      "to": "2013-02-01",
+      "outcome": "faded",
+      "months": 21.45
+     }
+    ]
+   },
+   "trigger_date": "2011-04-20",
+   "observed_to": "2019-04-20",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B10",
+   "acts": [
+    {
+     "card": "B10-01",
+     "date": "2014-07-02",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: regulator asks the company to explain (the UK ICO announced its own inquiry the same week)"
+    }
+   ],
+   "body": "B",
+   "domain": "data and platforms",
+   "episode": "Facebook emotional-contagion experiment, June 2014",
+   "closing_acts": [],
+   "open_proceedings": [],
+   "cards": [
+    "B10-01"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2014-07-02",
+      "last_act": "2014-07-02",
+      "to": "2015-01-01",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2014-07-02",
+      "last_act": "2014-07-02",
+      "to": "2015-07-02",
+      "outcome": "faded",
+      "months": 11.99
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2014-07-02",
+      "last_act": "2014-07-02",
+      "to": "2016-01-01",
+      "outcome": "faded",
+      "months": 18.0
+     }
+    ]
+   },
+   "trigger_date": "2014-07-02",
+   "observed_to": "2022-07-02",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B11",
+   "acts": [
+    {
+     "card": "B11-01",
+     "date": "2018-03-20",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: application for a search warrant"
+    },
+    {
+     "card": "B11-02",
+     "date": "2019-07-24",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "record $5 billion penalty, closing an investigation opened in March 2018"
+    },
+    {
+     "card": "B11-04",
+     "date": "2024-12-17",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "civil penalty proceedings (filed March 2020) ended by a $50 million undertaking"
+    },
+    {
+     "card": "B11-05",
+     "date": "2025-07-17",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trial of directors over the scandal, settled on its second day"
+    }
+   ],
+   "body": "B",
+   "domain": "data and platforms",
+   "episode": "Facebook and Cambridge Analytica, March 2018",
+   "closing_acts": [
+    {
+     "card": "B11-03",
+     "date": "2020-10-02",
+     "what": "closing act: investigation concluded with little new found"
+    }
+   ],
+   "open_proceedings": [
+    {
+     "from": "2018-03-20",
+     "to": "2020-10-02",
+     "basis": "B11-01 to B11-03: ICO investigation"
+    },
+    {
+     "from": "2018-03-15",
+     "to": "2019-07-24",
+     "basis": "B11-02: FTC investigation from March 2018"
+    },
+    {
+     "from": "2020-03-15",
+     "to": "2024-12-17",
+     "basis": "B11-04: OAIC proceedings from March 2020"
+    }
+   ],
+   "cards": [
+    "B11-01",
+    "B11-02",
+    "B11-03",
+    "B11-04",
+    "B11-05"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2018-03-15",
+      "last_act": "2024-12-17",
+      "to": "2025-06-18",
+      "outcome": "faded",
+      "months": 87.13
+     },
+     {
+      "from": "2025-07-17",
+      "last_act": "2025-07-17",
+      "to": "2026-01-16",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2018-03-15",
+      "last_act": "2025-07-17",
+      "to": "2026-03-20",
+      "outcome": "open (censored)",
+      "months": 96.16
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2018-03-15",
+      "last_act": "2025-07-17",
+      "to": "2026-03-20",
+      "outcome": "open (censored)",
+      "months": 96.16
+     }
+    ]
+   },
+   "trigger_date": "2018-03-20",
+   "observed_to": "2026-03-20",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B12",
+   "acts": [
+    {
+     "card": "B12-01",
+     "date": "1974-10-07",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: advisory committee established to evaluate hazards"
+    },
+    {
+     "card": "B12-02",
+     "date": "1976-06-23",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "guidelines released"
+    },
+    {
+     "card": "B12-03",
+     "date": "1977-03-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "hearings on a bill to regulate the research"
+    },
+    {
+     "card": "B12-02",
+     "date": "1977-10-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "B12-02: final environmental impact statement, October 1977"
+    },
+    {
+     "card": "B12-04",
+     "date": "1977-11-02",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "hearings on regulating the research"
+    },
+    {
+     "card": "B12-05",
+     "date": "1978-07-01",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "oversight committee expanded to include lay members (year only)"
+    }
+   ],
+   "body": "B",
+   "domain": "biosecurity and dual-use research",
+   "episode": "recombinant DNA research, 1974 onward",
+   "closing_acts": [
+    {
+     "card": "B12-06",
+     "date": "1979-01-15",
+     "what": "closing act: revised guidelines ease containment after no harm was seen"
+    }
+   ],
+   "open_proceedings": [
+    {
+     "from": "1974-10-07",
+     "to": "1976-06-23",
+     "basis": "B12-01 to B12-02: committee drafts the guidelines"
+    }
+   ],
+   "cards": [
+    "B12-01",
+    "B12-02",
+    "B12-03",
+    "B12-04",
+    "B12-05",
+    "B12-06"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "1974-10-07",
+      "last_act": "1976-06-23",
+      "to": "1976-12-23",
+      "outcome": "faded",
+      "months": 26.55
+     },
+     {
+      "from": "1977-03-15",
+      "last_act": "1977-03-15",
+      "to": "1977-09-14",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "1977-10-15",
+      "last_act": "1977-11-02",
+      "to": "1978-05-04",
+      "outcome": "faded",
+      "months": 6.6
+     },
+     {
+      "from": "1978-07-01",
+      "last_act": "1978-07-01",
+      "to": "1978-12-31",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "1974-10-07",
+      "last_act": "1978-07-01",
+      "to": "1979-07-01",
+      "outcome": "faded",
+      "months": 56.77
+     }
+    ],
+    "18 months": [
+     {
+      "from": "1974-10-07",
+      "last_act": "1978-07-01",
+      "to": "1979-12-31",
+      "outcome": "faded",
+      "months": 62.78
+     }
+    ]
+   },
+   "trigger_date": "1974-10-07",
+   "observed_to": "1982-10-07",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B13",
+   "acts": [
+    {
+     "card": "B13-01",
+     "date": "2012-07-01",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: federal oversight policy for dual-use research of concern (year only)"
+    },
+    {
+     "card": "B13-02",
+     "date": "2014-10-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "funding pause and deliberative process"
+    },
+    {
+     "card": "B13-03 page",
+     "date": "2017-01-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "B13-03 page: OSTP policy guidance, January 2017"
+    },
+    {
+     "card": "B13-03",
+     "date": "2017-12-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "review framework released (the pause is lifted)"
+    }
+   ],
+   "body": "B",
+   "domain": "biosecurity and dual-use research",
+   "episode": "H5N1 transmissibility studies, NSABB recommendation of December 2011",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2014-10-15",
+     "to": "2017-01-15",
+     "basis": "B13-02 to OSTP guidance: deliberative process"
+    }
+   ],
+   "cards": [
+    "B13-01",
+    "B13-02",
+    "B13-03",
+    "B13-03 page"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2012-07-01",
+      "last_act": "2012-07-01",
+      "to": "2012-12-31",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2014-10-15",
+      "last_act": "2017-01-15",
+      "to": "2017-07-17",
+      "outcome": "faded",
+      "months": 33.05
+     },
+     {
+      "from": "2017-12-15",
+      "last_act": "2017-12-15",
+      "to": "2018-06-16",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2012-07-01",
+      "last_act": "2012-07-01",
+      "to": "2013-07-01",
+      "outcome": "faded",
+      "months": 11.99
+     },
+     {
+      "from": "2014-10-15",
+      "last_act": "2017-12-15",
+      "to": "2018-12-15",
+      "outcome": "faded",
+      "months": 50.0
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2012-07-01",
+      "last_act": "2012-07-01",
+      "to": "2013-12-31",
+      "outcome": "faded",
+      "months": 18.0
+     },
+     {
+      "from": "2014-10-15",
+      "last_act": "2017-12-15",
+      "to": "2019-06-16",
+      "outcome": "faded",
+      "months": 56.02
+     }
+    ]
+   },
+   "trigger_date": "2012-07-01",
+   "observed_to": "2020-07-01",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B14",
+   "acts": [
+    {
+     "card": "B14-01",
+     "date": "2018-11-27",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: official investigation, opened when the births were announced and reported on 21 January 2019"
+    },
+    {
+     "card": "B14-01",
+     "date": "2019-01-21",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "B14-01: investigation findings of 21 January 2019"
+    },
+    {
+     "card": "B14-02",
+     "date": "2019-12-30",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal conviction and three-year sentence"
+    },
+    {
+     "card": "B14-03",
+     "date": "2020-12-26",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "criminal law amended to punish implanting gene-edited embryos"
+    },
+    {
+     "card": "B14-04",
+     "date": "2021-07-12",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "global governance framework and recommendations"
+    },
+    {
+     "card": "B14-05",
+     "date": "2024-07-08",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "ethical guidelines that forbid clinical germline editing (a revival)"
+    }
+   ],
+   "body": "B",
+   "domain": "biosecurity and dual-use research",
+   "episode": "genome-edited babies (He Jiankui), November 2018",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2018-11-27",
+     "to": "2019-01-21",
+     "basis": "B14-01: provincial investigation"
+    }
+   ],
+   "cards": [
+    "B14-01",
+    "B14-02",
+    "B14-03",
+    "B14-04",
+    "B14-05"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2018-11-27",
+      "last_act": "2019-01-21",
+      "to": "2019-07-23",
+      "outcome": "faded",
+      "months": 7.82
+     },
+     {
+      "from": "2019-12-30",
+      "last_act": "2019-12-30",
+      "to": "2020-06-30",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2020-12-26",
+      "last_act": "2020-12-26",
+      "to": "2021-06-27",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2021-07-12",
+      "last_act": "2021-07-12",
+      "to": "2022-01-11",
+      "outcome": "faded",
+      "months": 6.01
+     },
+     {
+      "from": "2024-07-08",
+      "last_act": "2024-07-08",
+      "to": "2025-01-07",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2018-11-27",
+      "last_act": "2021-07-12",
+      "to": "2022-07-12",
+      "outcome": "faded",
+      "months": 43.47
+     },
+     {
+      "from": "2024-07-08",
+      "last_act": "2024-07-08",
+      "to": "2025-07-08",
+      "outcome": "faded",
+      "months": 11.99
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2018-11-27",
+      "last_act": "2021-07-12",
+      "to": "2023-01-11",
+      "outcome": "faded",
+      "months": 49.48
+     },
+     {
+      "from": "2024-07-08",
+      "last_act": "2024-07-08",
+      "to": "2026-01-07",
+      "outcome": "faded",
+      "months": 18.0
+     }
+    ]
+   },
+   "trigger_date": "2018-11-27",
+   "observed_to": "2026-11-27",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B15",
+   "acts": [
+    {
+     "card": "B15-01",
+     "date": "1988-11-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: FBI investigation opened; a computer emergency response team created at the Defense Department's direction 'just days after'"
+    },
+    {
+     "card": "B15-02",
+     "date": "1990-07-01",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "indictment (1989) and conviction (1990), years only"
+    },
+    {
+     "card": "B15-03",
+     "date": "1991-03-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "appeal rejected (the last act found)"
+    }
+   ],
+   "body": "B",
+   "domain": "industrial control and cyber",
+   "episode": "Morris worm, November 1988",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "1988-11-15",
+     "to": "1991-03-15",
+     "basis": "B15-01 to B15-03: investigation and prosecution"
+    }
+   ],
+   "cards": [
+    "B15-01",
+    "B15-02",
+    "B15-03"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "1988-11-15",
+      "last_act": "1991-03-15",
+      "to": "1991-09-14",
+      "outcome": "faded",
+      "months": 33.94
+     }
+    ],
+    "12 months": [
+     {
+      "from": "1988-11-15",
+      "last_act": "1991-03-15",
+      "to": "1992-03-14",
+      "outcome": "faded",
+      "months": 39.92
+     }
+    ],
+    "18 months": [
+     {
+      "from": "1988-11-15",
+      "last_act": "1991-03-15",
+      "to": "1992-09-13",
+      "outcome": "faded",
+      "months": 45.93
+     }
+    ]
+   },
+   "trigger_date": "1988-11-15",
+   "observed_to": "1996-11-15",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B16",
+   "acts": [
+    {
+     "card": "B16-01",
+     "date": "2003-08-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: joint task force directed to investigate"
+    },
+    {
+     "card": "B16-02",
+     "date": "2006-10-03",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "final report on implementation; the Task Force is dissolved"
+    },
+    {
+     "card": "B16-03",
+     "date": "2007-07-19",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "order on rehearing of the first mandatory reliability standards (Order No. 693 of 16 March 2007), addressing a Blackout Report recommendation"
+    }
+   ],
+   "body": "B",
+   "domain": "industrial control and cyber",
+   "episode": "Northeast blackout of 14 August 2003 (failed alarm software)",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "2003-08-15",
+     "to": "2006-10-03",
+     "basis": "B16-01 to B16-02: joint task force"
+    }
+   ],
+   "cards": [
+    "B16-01",
+    "B16-02",
+    "B16-03"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2003-08-15",
+      "last_act": "2006-10-03",
+      "to": "2007-04-04",
+      "outcome": "faded",
+      "months": 43.63
+     },
+     {
+      "from": "2007-07-19",
+      "last_act": "2007-07-19",
+      "to": "2008-01-18",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2003-08-15",
+      "last_act": "2007-07-19",
+      "to": "2008-07-18",
+      "outcome": "faded",
+      "months": 59.1
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2003-08-15",
+      "last_act": "2007-07-19",
+      "to": "2009-01-17",
+      "outcome": "faded",
+      "months": 65.12
+     }
+    ]
+   },
+   "trigger_date": "2003-08-15",
+   "observed_to": "2011-08-15",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B17",
+   "acts": [
+    {
+     "card": "B17-01",
+     "date": "2003-08-29",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: information notice to all reactor licensees"
+    }
+   ],
+   "body": "B",
+   "domain": "nuclear",
+   "episode": "Slammer worm inside the Davis-Besse nuclear plant network, January 2003",
+   "closing_acts": [
+    {
+     "card": "B17-02",
+     "date": "2003-10-20",
+     "what": "a legislator's follow-up letter, quoting the NRC's earlier reply"
+    }
+   ],
+   "open_proceedings": [],
+   "cards": [
+    "B17-01",
+    "B17-02"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "2003-08-29",
+      "last_act": "2003-08-29",
+      "to": "2004-02-28",
+      "outcome": "faded",
+      "months": 6.01
+     }
+    ],
+    "12 months": [
+     {
+      "from": "2003-08-29",
+      "last_act": "2003-08-29",
+      "to": "2004-08-28",
+      "outcome": "faded",
+      "months": 11.99
+     }
+    ],
+    "18 months": [
+     {
+      "from": "2003-08-29",
+      "last_act": "2003-08-29",
+      "to": "2005-02-27",
+      "outcome": "faded",
+      "months": 18.0
+     }
+    ]
+   },
+   "trigger_date": "2003-08-29",
+   "observed_to": "2011-08-29",
+   "months_observed": 96.0
+  },
+  {
+   "id": "B18",
+   "acts": [
+    {
+     "card": "B18-01",
+     "date": "1979-04-11",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "trigger: presidential commission appointed"
+    },
+    {
+     "card": "B18-01",
+     "date": "1979-10-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "B18-01: commission report, October 1979"
+    },
+    {
+     "card": "B18-02",
+     "date": "1980-02-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "program office for the damaged unit established (open to February 1988)"
+    },
+    {
+     "card": "B18-03",
+     "date": "1986-04-15",
+     "reading": "strict",
+     "cites_real_incident": true,
+     "what": "certificates for shipping the damaged core"
+    }
+   ],
+   "body": "B",
+   "domain": "nuclear",
+   "episode": "Three Mile Island accident, 28 March 1979",
+   "closing_acts": [],
+   "open_proceedings": [
+    {
+     "from": "1979-04-11",
+     "to": "1979-10-15",
+     "basis": "B18-01: presidential commission"
+    },
+    {
+     "from": "1980-02-15",
+     "to": "1988-02-15",
+     "basis": "B18-02: NRC program office for the damaged unit"
+    }
+   ],
+   "cards": [
+    "B18-01",
+    "B18-02",
+    "B18-03"
+   ],
+   "outcome": {
+    "6 months": [
+     {
+      "from": "1979-04-11",
+      "last_act": "1987-04-11",
+      "to": "1987-04-11",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ],
+    "12 months": [
+     {
+      "from": "1979-04-11",
+      "last_act": "1987-04-11",
+      "to": "1987-04-11",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ],
+    "18 months": [
+     {
+      "from": "1979-04-11",
+      "last_act": "1987-04-11",
+      "to": "1987-04-11",
+      "outcome": "open (censored)",
+      "months": 96.0
+     }
+    ]
+   },
+   "trigger_date": "1979-04-11",
+   "observed_to": "1987-04-11",
+   "months_observed": 96.0
+  }
+ ]
+}
