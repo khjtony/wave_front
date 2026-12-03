@@ -37,8 +37,11 @@ class NoRetraining(Rule):
 
 
 @lru_cache(maxsize=None)
-def _compiled(objective: str, open_system: bool, hold: tuple = ()) -> CompiledModel:
-    model = v0_8.build(start={"a_objective": objective}, open_system=open_system, hold=dict(hold))
+def _compiled(
+    objective: str, open_system: bool, hold: tuple = (), knobs: tuple = ()
+) -> CompiledModel:
+    options = {"open_system": open_system, **dict(knobs)}
+    model = v0_8.build(start={"a_objective": objective}, hold=dict(hold), **options)
     return model.compile(profile=v0_8.OBJECTIVE_PROFILES)
 
 
@@ -74,7 +77,16 @@ def _parts(cm: CompiledModel, open_system: bool) -> dict:
 
 
 def coexistence(
-    profile, samples, seed, factor, at, open_system: bool, start=None, hold=(), open_goal=None
+    profile,
+    samples,
+    seed,
+    factor,
+    at,
+    open_system: bool,
+    start=None,
+    hold=(),
+    open_goal=None,
+    knobs=(),
 ) -> dict:
     """On ``samples`` paths from ``start``, by each step of ``at``: the share on which AGI
     has arrived (``agi``); on which peaceful coexistence has been broken (``broken``: from the
@@ -83,10 +95,11 @@ def coexistence(
     the coexistence without breaking it); and on which people have lost control (``loss``).
     ``first`` is what failed at the break, as shares of all paths by the last step of ``at``
     (several can fail in one step). ``hold``: (variable, level) pairs the model holds fixed.
-    ``open_goal``: the open system's goal, set in the start state and never retrained."""
+    ``open_goal``: the open system's goal, set in the start state and never retrained.
+    ``knobs``: (option, value) pairs of the model's build."""
 
     def build(objective: str) -> CompiledModel:
-        return _compiled(objective, open_system, tuple(hold))
+        return _compiled(objective, open_system, tuple(hold), tuple(knobs))
 
     begin, rule_class = start, Rule
     if open_goal is not None:
