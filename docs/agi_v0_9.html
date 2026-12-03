@@ -134,8 +134,22 @@
   </tbody></table></div>
   <p>These are likelihoods given the model, the effort scores and the owner's priors, with public opinion uncalibrated in the replay. They are not findings until the conventions carry an entry for a likelihood as a deliverable.</p>
 
+  <h2>3a · Seven conditions (registered 3 December 2026, before it was run)</h2>
+  <p>The owner asked for the likelihood of breaking peaceful coexistence under each of seven conditions, one at a time, from today's state. <b>V4</b> reads out for each the likelihood of the break by the end of 2028, 2030 and 2032, what broke it first, how often the AGI was shut down first, and the likelihood of losing control, beside today without a condition (V3).</p>
+  <div class="scroll"><table><thead><tr><th>Condition</th><th>How it is applied</th><th>Predicted, the break by 2032</th></tr></thead><tbody>
+  <tr><td>AI autonomy never above supervised</td><td>held at supervised: no action can raise it</td><td>lower</td></tr>
+  <tr><td>Oversight never below strong</td><td>set to strong today (it is weak in Srt) and held there</td><td>lower</td></tr>
+  <tr><td>Open system's goal locked to safeguarded</td><td>the public never retrains it</td><td>lower</td></tr>
+  <tr><td>Open system's goal locked to aligned</td><td>set today; never retrained</td><td>lower</td></tr>
+  <tr><td>Open system's goal locked to self-preserving</td><td>set today; never retrained</td><td>higher</td></tr>
+  <tr><td>Open system's goal locked to truth-seeking</td><td>set today; never retrained</td><td>higher</td></tr>
+  <tr><td>Open system's goal locked to indifferent</td><td>set today; never retrained</td><td>higher</td></tr>
+  </tbody></table></div>
+  <p>The two held levels use the model's own hold (the rules that would change the level have no effect). The goal locks are applied in the sampler: the goal is set in today's state and the retraining chance events are given no likelihood. Under a goal lock the open-weight prior plays no part.</p>
+
   <h2>4 · Changelog</h2>
   <ul class="plain">
+    <li>3 December 2026: V4 registered with its test body, before it was run.</li>
     <li>3 December 2026, first run at <code>bfd0801</code> (once). <b>V1 held as predicted:</b> suspicion is at "suspected" in November 2026 on 20.0% and 21.1% of paths (optimistic, pessimistic), at the owner's threshold; the relation 20.9% and 22.4%; public opinion still fails (81%); the other levels hold.
       <b>V2 held:</b> losing control by the end of 2032 from today has a likelihood of 8.5% and 11.1%; contained 68.7% and 68.6%.
       <b>V3 held, both directions under both profiles.</b> By the end of 2032 peaceful coexistence is broken on 25.7% of paths with the open-weight AI system and 16.6% without it (optimistic), 33.4% and 22.2% (pessimistic). Losing control: 8.6% with and 1.3% without (optimistic), 11.1% and 1.7% (pessimistic). The AGI is shut down before any break on 58% and 54% of paths with the open system, 63% and 59% without. What breaks it first, with the open system (optimistic, pessimistic): the relation turning hostile 10.5% and 17.3%, society coming to live on AI 9.4% and 9.1%, the open system taking more than partial control 6.0% and 7.2%. Without it: hostile 10.4% and 16.2%, living on AI 6.1% and 5.9%. Nothing is tuned.</li>
