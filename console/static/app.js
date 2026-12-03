@@ -72,7 +72,7 @@ async function overview() {
   show(
     h("h1", null, "Overview"),
     h("p", { class: "lede" }, "Staged models of governments, frontier AI companies and AI systems. Click a model to inspect it."),
-    h("div", { class: "stages" }, h("div", { class: "col" }, card(st["v0"])), h("div", { class: "col" }, card(st["v0.1"])), h("div", { class: "col" }, card(st["v0.2"]), card(st["v0.3"])), h("div", { class: "col" }, card(st["v0.4"]), card(st["v0.5"])), h("div", { class: "col" }, card(st["v0.6"]), card(st["v0.7"]), card(st["v0.8"]))),
+    h("div", { class: "stages" }, h("div", { class: "col" }, card(st["v0"])), h("div", { class: "col" }, card(st["v0.1"])), h("div", { class: "col" }, card(st["v0.2"]), card(st["v0.3"])), h("div", { class: "col" }, card(st["v0.4"]), card(st["v0.5"])), h("div", { class: "col" }, card(st["v0.6"]), card(st["v0.7"]), card(st["v0.8"]), card(st["v0.9"]))),
     h("div", { class: "legend gap" }, [["b-held", "prediction held"], ["b-bad", "did not hold"], ["b-warn", "incomplete"], ["b-idle", "not run"]].map(([c, t]) => h("span", null, h("i", { class: c }), t))),
     h("div", { class: "grid g3 gap" },
       h("div", { class: "panel" }, h("h2", null, "Running now"),

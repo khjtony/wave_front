@@ -236,7 +236,7 @@ def test_the_runs_page_lists_every_version_after_v0_4_with_its_claims():
     assert list(got) == [
         v["id"] for v in reversed(catalog.VERSIONS) if v["id"] not in catalog.OWN_RUNS
     ]
-    assert {"v0.5", "v0.6", "v0.7", "v0.8"} <= set(got)
+    assert {"v0.5", "v0.6", "v0.7", "v0.8", "v0.9"} <= set(got)
     v07 = {c["id"]: c for c in got["v0.7"]["claims"]}
     assert v07["R3"]["status"] in ("did not hold", "running") and v07["T5"]["parts"]
     assert sum(got["v0.6"]["counts"].values()) == len(got["v0.6"]["claims"]) == 4

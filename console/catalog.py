@@ -207,6 +207,27 @@ VERSIONS: list[dict] = [
         "start": [2025, 0],
         "today_step": 11,
     },
+    {
+        "id": "v0.9",
+        "title": "AGI v0.9",
+        # the rules are v0.8's; v0.9 changes one number of the effort rule
+        "module": "models.agi_v0_8.v0_8",
+        "date": "2026-12-03",
+        "family": "V",
+        "summary": "v0.8's rules with the fade of government suspicion from evidence (3.4% a"
+        " two-month step), and today compared with and without the open-weight AI system.",
+        "scenarios": "tests/agi_v0_9/scenarios",
+        "parts": ["reports/agi_v0_9_parts.jsonl"],
+        "doc": "docs/agi_v0_9.html",
+        "reports": ["research/evidence/studies/suspicion/report.html"],
+        "knobs": ["open_system", "pressure", "hosting", "open_adoption", "treaty_delay"]
+        + ["expansion", "reclaim", "ceiling", "counter"],
+        "goals": [*GOALS, "expansionist"],
+        "step_months": 2,
+        "search_length": 48,
+        "start": [2025, 0],
+        "today_step": 11,
+    },
 ]
 BY_ID = {v["id"]: v for v in VERSIONS}
 
@@ -411,7 +432,7 @@ def stages() -> list[dict]:
     seen: dict[str, tuple[set, set]] = {}
     # v0.2 and v0.3 both start from v0.1; v0.4 starts from v0.3.
     parents = {"v0": None, "v0.1": "v0", "v0.2": "v0.1", "v0.3": "v0.1", "v0.4": "v0.3"}
-    parents |= {"v0.5": "v0.4", "v0.6": "v0.5", "v0.7": "v0.6", "v0.8": "v0.7"}
+    parents |= {"v0.5": "v0.4", "v0.6": "v0.5", "v0.7": "v0.6", "v0.8": "v0.7", "v0.9": "v0.8"}
     for v in VERSIONS:
         d = describe(v["id"])
         acts = {f"{a['name']}.{x['name']}" for a in d["actors"] for x in a["actions"]}
