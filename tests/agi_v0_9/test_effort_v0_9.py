@@ -23,3 +23,28 @@ def test_the_read_out_of_peaceful_coexistence_is_consistent():
         assert got["broken"][-1] <= got["agi"][-1]
         assert all("open system" not in name for name in got["first"]) or open_system
         assert sum(got["first"].values()) >= got["broken"][-1] - 1e-9
+
+
+def test_a_condition_holds_its_level_and_a_goal_lock_is_never_retrained():
+    import random
+
+    from models.agi_v0_6 import effort as base
+
+    cm = effort._compiled("indifferent", True, (("oversight", "strong"),))
+    rule = effort.Rule(cm, "indifferent", "pessimistic", 3.0)
+    for seed in range(20):
+        for s in base.path(rule, random.Random(seed), 37, start=today.state):
+            assert str(cm.state_dict(s)["oversight"]) == "strong"
+    cm = effort.compiled("aligned")
+    rule = effort.NoRetraining(cm, "aligned", "pessimistic", 3.0)
+
+    def begin(cm):
+        return today.state(cm, o_mode="self_preserving")
+
+    for seed in range(20):
+        for s in base.path(rule, random.Random(seed), 37, start=begin):
+            assert str(cm.state_dict(s)["o_mode"]) == "self_preserving"
+    got = effort.coexistence(
+        "optimistic", 100, 3, 3.0, today.AT, True, today.state, open_goal="aligned"
+    )
+    assert got["broken"] == sorted(got["broken"])

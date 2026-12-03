@@ -23,9 +23,22 @@ class Rule(v0_7.Rule):
     chance_table = base.CHANCE | {"suspicion_fades": FADE}
 
 
+class NoRetraining(Rule):
+    """The public never retrains the open system (a goal lock, V4)."""
+
+    def chance(self, names, state):
+        out = super().chance(names, state)
+        if "none" in names:
+            for i, name in enumerate(names):
+                if name.startswith("retrain_"):
+                    out[names.index("none")] += out[i]
+                    out[i] = 0.0
+        return out
+
+
 @lru_cache(maxsize=None)
-def _compiled(objective: str, open_system: bool) -> CompiledModel:
-    model = v0_8.build(start={"a_objective": objective}, open_system=open_system)
+def _compiled(objective: str, open_system: bool, hold: tuple = ()) -> CompiledModel:
+    model = v0_8.build(start={"a_objective": objective}, open_system=open_system, hold=dict(hold))
     return model.compile(profile=v0_8.OBJECTIVE_PROFILES)
 
 
@@ -60,23 +73,36 @@ def _parts(cm: CompiledModel, open_system: bool) -> dict:
     return {name: cm.compile_expr(expr) for name, expr in parts.items()}
 
 
-def coexistence(profile, samples, seed, factor, at, open_system: bool, start=None) -> dict:
+def coexistence(
+    profile, samples, seed, factor, at, open_system: bool, start=None, hold=(), open_goal=None
+) -> dict:
     """On ``samples`` paths from ``start``, by each step of ``at``: the share on which AGI
     has arrived (``agi``); on which peaceful coexistence has been broken (``broken``: from the
     arrival of AGI on, the first step at which another part of it fails); on which the AGI
     was shut down before any such break (``shut_down``: capability back below AGI, which ends
     the coexistence without breaking it); and on which people have lost control (``loss``).
     ``first`` is what failed at the break, as shares of all paths by the last step of ``at``
-    (several can fail in one step)."""
+    (several can fail in one step). ``hold``: (variable, level) pairs the model holds fixed.
+    ``open_goal``: the open system's goal, set in the start state and never retrained."""
 
     def build(objective: str) -> CompiledModel:
-        return _compiled(objective, open_system)
+        return _compiled(objective, open_system, tuple(hold))
+
+    begin, rule_class = start, Rule
+    if open_goal is not None:
+        rule_class = NoRetraining
+
+        def begin(cm):
+            state = list(cm.initial_states()[0] if start is None else start(cm))
+            i = cm.index["o_mode"]
+            state[i] = [str(x) for x in cm.variables[i].levels].index(open_goal)
+            return tuple(state)
 
     counts = {name: [0] * len(at) for name in ("agi", "broken", "shut_down", "loss")}
     first: dict[str, int] = {}
     tests: dict[int, tuple] = {}
     paths = base.sample(
-        profile, samples, seed, max(at), factor, compiled=build, rule=Rule, start=start
+        profile, samples, seed, max(at), factor, compiled=build, rule=rule_class, start=begin
     )
     for rule, states in paths:
         cm = rule.cm
