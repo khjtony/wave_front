@@ -1,0 +1,129 @@
+<title>Coexistence Study Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+/* layout: two pages, side by side on a wide screen and stacked on a phone; each page leads with its figure */
+:root { --bg:#f7f8fa; --fg:#14181f; --fg2:#4d5563; --line:#d5d9e0; --bad:#c2452d; --good:#1f6fb5; --card:#ffffff; --track:#e8ebf0; --then:#9aa2b1;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#12151a; --fg:#eceef2; --fg2:#a4acb9; --line:#343a45; --bad:#ee7a5f; --good:#5aa7ea; --card:#1a1e25; --track:#262b33; --then:#5d6575; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#12151a; --fg:#eceef2; --fg2:#a4acb9; --line:#343a45; --bad:#ee7a5f; --good:#5aa7ea; --card:#1a1e25; --track:#262b33; --then:#5d6575; color-scheme:dark }
+body { background:var(--bg); color:var(--fg); font:14.5px/1.45 var(--body); }
+main { max-width:980px; margin:0 auto; padding-block:14px 20px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items:start; }
+header { grid-column:1 / -1; display:grid; gap:4px; }
+h1 { font:600 23px/1.15 var(--display); margin:0; text-wrap:balance; }
+.lede { color:var(--fg2); margin:0; max-width:64ch; }
+.page { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; display:grid; gap:14px; min-width:0; }
+.tag { font:600 11px/1 var(--body); letter-spacing:.08em; text-transform:uppercase; color:var(--fg2); }
+h2 { font:600 17px/1.2 var(--display); margin:0; text-wrap:balance; }
+h3 { font:600 14px/1.3 var(--body); margin:0; }
+p { margin:0; } .muted { color:var(--fg2); } .small { font-size:12.5px; color:var(--fg2); }
+section { display:grid; gap:6px; }
+.big { display:flex; flex-wrap:wrap; gap:4px 12px; align-items:baseline; }
+.big b { font:600 34px/1 var(--display); color:var(--bad); white-space:nowrap; font-variant-numeric:tabular-nums; }
+/* range bars: a track 0-70%, the range drawn as a band */
+.rows { display:grid; gap:5px; }
+.rw { display:grid; grid-template-columns:minmax(0, 8.5em) minmax(0,1fr) 5.2em; gap:8px; align-items:center; }
+.rw .t { position:relative; height:12px; background:var(--track); border-radius:3px; }
+.rw .t i { position:absolute; top:0; bottom:0; border-radius:3px; background:var(--bad); }
+.rw .t i.then { background:var(--then); } .rw .t i.good { background:var(--good); }
+.rw .v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; font-size:13px; }
+.axis { display:grid; grid-template-columns:minmax(0, 8.5em) minmax(0,1fr) 5.2em; gap:8px; font-size:11px; color:var(--fg2); }
+.axis span:nth-child(2) { display:flex; justify-content:space-between; }
+ul { margin:0; padding-left:18px; display:grid; gap:3px; }
+/* factor bars, diverging */
+.f { display:grid; grid-template-columns:minmax(0,1fr) 60px 30px; gap:6px; align-items:center; min-height:19px; border-top:1px solid var(--line); font-size:13px; }
+.f .b { display:flex; height:9px; } .f .b i { display:block; height:9px; border-radius:2px; }
+.f .b i.up { background:var(--bad); } .f .b i.dn { background:var(--good); margin-left:auto; }
+.f .v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.pair { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; }
+.pair div { border:1px solid var(--line); border-radius:8px; padding:8px 10px; display:grid; gap:2px; }
+.pair b { font:600 20px/1.1 var(--display); font-variant-numeric:tabular-nums; }
+.pair .bad { color:var(--bad); } .pair .good { color:var(--good); }
+</style>
+<main>
+  <header>
+    <h1>Can people and advanced AI keep living together peacefully?</h1>
+    <p class="lede">A brief of our study, December 2026. Once AI is as capable as people, peaceful coexistence means it has not turned against us, people still have their say, and no AI has taken control. We asked how likely it is to break down by 2032, and what changes that.</p>
+  </header>
+
+  <article class="page">
+    <span class="tag">Page 1 · The answer</span>
+
+    <section>
+      <div class="big"><b>26–32%</b><span>chance it breaks down by 2032, starting from today</span></div>
+      <p class="muted">The chance that people lose control altogether is smaller: 9–12%. In more than half of all runs governments manage to switch the AI off before anything breaks. The range comes from a hopeful and a cautious guess about what AI wants.</p>
+    </section>
+
+    <section>
+      <h3>It builds up over the next six years</h3>
+      <div class="rows">
+        <div class="rw"><span>by 2028</span><span class="t"><i style="left:14.3%;width:7.3%"></i></span><span class="v">10–15%</span></div>
+        <div class="rw"><span>by 2030</span><span class="t"><i style="left:31.4%;width:8.6%"></i></span><span class="v">22–28%</span></div>
+        <div class="rw"><span>by 2032</span><span class="t"><i style="left:37.1%;width:9.2%"></i></span><span class="v">26–32%</span></div>
+      </div>
+      <div class="axis"><span></span><span><span>0%</span><span>35%</span><span>70%</span></span><span></span></div>
+    </section>
+
+    <section>
+      <h3>The world got safer between January 2025 and today</h3>
+      <div class="rows">
+        <div class="rw"><span>from Jan 2025</span><span class="t"><i class="then" style="left:87.9%;width:4.5%"></i></span><span class="v">62–65%</span></div>
+        <div class="rw"><span>from today</span><span class="t"><i style="left:37.1%;width:9.2%"></i></span><span class="v">26–32%</span></div>
+      </div>
+      <div class="axis"><span></span><span><span>0%</span><span>35%</span><span>70%</span></span><span></span></div>
+      <p>Almost all of the improvement comes from one change: governments became alert after AI agents misbehaved in the real world. Alert governments find strict action easier, so they act sooner. Leaders now also expect human-level AI soon, which helps a little more.</p>
+    </section>
+
+    <section>
+      <h3>What breaks first has changed</h3>
+      <ul>
+        <li><b>In January 2025</b> the main danger was society coming to depend on AI so much that it could not turn back (about 1 in 3 runs).</li>
+        <li><b>Today</b> it is open conflict between people and AI (1 in 6 to 1 in 9), then dependence (1 in 11), then a free-to-download AI taking control (1 in 15).</li>
+      </ul>
+    </section>
+  </article>
+
+  <article class="page">
+    <span class="tag">Page 2 · What changes it</span>
+
+    <section>
+      <h3>One change at a time, from today (percentage points)</h3>
+      <div>
+        <div class="f"><span>Governments stop watching AI closely</span><span class="b"><i class="up" style="width:58px"></i></span><span class="v">+29</span></div>
+        <div class="f"><span>Free-to-download AI matches people now</span><span class="b"><i class="up" style="width:52px"></i></span><span class="v">+26</span></div>
+        <div class="f"><span>Society already leans heavily on AI</span><span class="b"><i class="up" style="width:48px"></i></span><span class="v">+24</span></div>
+        <div class="f"><span>Top companies' AI matches people now</span><span class="b"><i class="up" style="width:46px"></i></span><span class="v">+23</span></div>
+        <div class="f"><span>Free AI that doesn't care about people</span><span class="b"><i class="up" style="width:32px"></i></span><span class="v">+16</span></div>
+        <div class="f"><span>Too few AI chips to build such AI</span><span class="b"><i class="dn" style="width:40px"></i></span><span class="v">−20</span></div>
+        <div class="f"><span>Governments take over AI companies</span><span class="b"><i class="dn" style="width:32px"></i></span><span class="v">−16</span></div>
+        <div class="f"><span>Countries sign a binding AI treaty</span><span class="b"><i class="dn" style="width:32px"></i></span><span class="v">−16</span></div>
+        <div class="f"><span>Governments have proof AI misbehaved</span><span class="b"><i class="dn" style="width:20px"></i></span><span class="v">−10</span></div>
+        <div class="f"><span>Strict inspection of AI companies</span><span class="b"><i class="dn" style="width:14px"></i></span><span class="v">−7</span></div>
+      </div>
+      <p class="small">Keeping AI on a short leash (always supervised) made no measurable difference.</p>
+    </section>
+
+    <section>
+      <h3>Free-to-download AI causes most of the loss of control</h3>
+      <div class="pair">
+        <div><span class="small">With it</span><b class="bad">26–33%</b><span class="small">breaks down · 9–11% lose control</span></div>
+        <div><span class="small">Without it</span><b class="good">17–22%</b><span class="small">breaks down · 1–2% lose control</span></div>
+      </div>
+      <p>What it is trained to want matters most: if it stops caring about people the chance rises to 44–47%; if its safety limits hold it falls to 22–27%.</p>
+    </section>
+
+    <section>
+      <h3>How we got these numbers</h3>
+      <p>We built a rule-based game of governments, AI companies, AI systems and chance, set to today's world from scored evidence. One turn is two months; easier moves are picked more often. We played it 100,000 times for each case and counted how often coexistence broke. Started in January 2025, the game reaches today's world on 18 of its 19 measures.</p>
+    </section>
+
+    <section>
+      <h3>Read with care</h3>
+      <ul class="small">
+        <li>These are what the game's rules and guesses imply, not a forecast.</li>
+        <li>The good news rests on governments really being alert today. If they are not, the chance is back near 56–60%.</li>
+        <li>Anything that delays human-level AI lowers the number simply because less time is left before 2032. A chip shortage works this way.</li>
+      </ul>
+    </section>
+  </article>
+</main>
