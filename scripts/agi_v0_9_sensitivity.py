@@ -13,12 +13,17 @@ A changed level is only where the path starts: the rules move it again. Writes
 reports/agi_v0_9_sensitivity.json.
 
     PYTHONPATH=. python scripts/agi_v0_9_sensitivity.py
+
+With the argument ``s0`` the same read-out starts from S0 (January 2025, step 0) and writes
+reports/agi_v0_9_sensitivity_s0.json; its columns are the end of 2028, 2030, a window as long
+as today's (37 steps, to March 2031) and the end of 2032.
 """
 
 from __future__ import annotations
 
 import json
 import multiprocessing
+import sys
 from pathlib import Path
 
 from models.agi_v0_9 import effort
@@ -27,14 +32,22 @@ from tests.agi_v0_9.today import AT, state
 
 SAMPLES = 100_000
 OUT = Path(__file__).resolve().parents[1] / "reports" / "agi_v0_9_sensitivity.json"
+FROM_S0 = sys.argv[1:] == ["s0"]
+if FROM_S0:
+    OUT = OUT.with_name("agi_v0_9_sensitivity_s0.json")
+    AT = (24, 36, 37, 48)
 FLAGS = ("paused", "nationalized", "threat")
 # ``expansion`` is left out: without it the expansionist goal of the priors does not exist.
 OPTIONS = ("pressure", "hosting", "open_adoption", "reclaim")
 
 
+def begin(cm):
+    return cm.initial_states()[0] if FROM_S0 else state(cm)
+
+
 def cases() -> dict[str, dict]:
     cm = effort.compiled("aligned")
-    now = cm.state_dict(state(cm))
+    now = cm.state_dict(begin(cm))
     out: dict[str, dict] = {"today": {}}
     for name in (*effort.STATE, *FLAGS):
         for level in cm.variables[cm.index[name]].levels:
@@ -49,7 +62,7 @@ def run(job: tuple[str, str, dict]) -> tuple[str, str, dict]:
     profile, label, case = job
 
     def start(cm):
-        s = list(state(cm))
+        s = list(begin(cm))
         if "switch" in case:
             name, level = case["switch"]
             i = cm.index[name]
@@ -65,7 +78,8 @@ def run(job: tuple[str, str, dict]) -> tuple[str, str, dict]:
 def main() -> None:
     todo = cases()
     jobs = [(q, label, case) for q in ("optimistic", "pessimistic") for label, case in todo.items()]
-    out: dict = {"samples": SAMPLES, "seed": SEED, "by": ["2028", "2030", "2032"]}
+    by = ["2028", "2030", "37 steps", "2032"] if FROM_S0 else ["2028", "2030", "2032"]
+    out: dict = {"samples": SAMPLES, "seed": SEED, "by": by, "from": "S0" if FROM_S0 else "today"}
     with multiprocessing.get_context("fork").Pool(18) as pool:
         for profile, label, got in pool.imap_unordered(run, jobs):
             out.setdefault(profile, {})[label] = got
