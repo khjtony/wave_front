@@ -1,10 +1,12 @@
 # ruff: noqa: E501  (the page and its drawings are long literal lines)
 """Builds reports/how_we_calculate.html: the two-figure explainer of the method.
 
-Figure 1 is a hand-laid state diagram. Figure 2 is a schematic star map, not data: stars
-stand for possible states of the world, brighter near today; twelve routes are drawn in the
-proportions of the real run (v0.9, 100,000 sampled games from today, pessimistic profile:
-32% break, 55% end with the AI switched off, 13% stay peaceful).
+An opening section says what model checking is. Figure 1 is a hand-laid state diagram.
+Figure 2 is a schematic star map, not data: stars stand for possible states of the world,
+brighter near today; eighteen routes are drawn, a third of them ending red as in the real run
+(v0.9, 100,000 sampled games from today, pessimistic profile: 32% break). By the owner's
+choice of 4 December 2026 the routes that end with the AI switched off are not drawn apart:
+every route that does not break is green.
 
     python scripts/explainer_starmap.py
 """
@@ -24,15 +26,21 @@ ROUTES = [
     (-38, 0.50, RED, "Open conflict"),
     (158, 0.62, RED, "An AI takes control"),
     (72, 0.74, RED, "Society can't run without AI"),
-    (-100, 0.58, RED, None),
-    (-150, 0.40, GREY, None),
-    (-68, 0.34, GREY, None),
-    (10, 0.44, GREY, None),
-    (38, 0.36, GREY, None),
-    (112, 0.42, GREY, None),
-    (200, 0.34, GREY, None),
-    (-8, 0.93, GREEN, None),
-    (128, 0.92, GREEN, None),
+    (-118, 0.66, RED, "People lose their say"),
+    (16, 0.90, GREEN, "Coexistence"),
+    (-166, 0.88, GREEN, "Coexistence"),
+    (-78, 0.42, RED, None),
+    (112, 0.46, RED, None),
+    (-60, 0.86, GREEN, None),
+    (-20, 0.80, GREEN, None),
+    (-95, 0.92, GREEN, None),
+    (40, 0.84, GREEN, None),
+    (95, 0.93, GREEN, None),
+    (132, 0.86, GREEN, None),
+    (180, 0.92, GREEN, None),
+    (205, 0.80, GREEN, None),
+    (228, 0.90, GREEN, None),
+    (-140, 0.94, GREEN, None),
 ]
 
 
@@ -71,9 +79,8 @@ def starmap() -> str:
     svg = [
         '<svg viewBox="0 0 360 360" role="img" aria-label="A star map. Today is the bright '
         "star at the centre; stars further out are later possible states of the world and fade "
-        "away. Twelve routes lead outward from today: four end in a red star where coexistence "
-        "breaks, six in a grey star where the AI is switched off, two in a green star where "
-        'peace lasts">',
+        "away. Eighteen routes lead outward from today: six end in a red star where coexistence "
+        'breaks and twelve in a green star where it holds">',
         '<defs><radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/>'
         '<stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
         '<radialGradient id="sky" r="0.75"><stop offset="0" stop-color="#101a33"/>'
@@ -134,22 +141,16 @@ def starmap() -> str:
             + (' stroke="#fff" stroke-width="1"/>' if strong else "/>")
         )
         if strong:
-            right = math.cos(math.radians(angle)) >= 0
-            tx = x + (9 if right else -9)
-            anchor = "start" if right else "end"
-            if not right:
-                labels.append(
-                    f'<text x="{max(x, 56):.1f}" y="{y - 15:.1f}" text-anchor="middle" class="end">{label}</text>'
-                )
-            elif label.startswith("Society"):
-                tx, anchor = x, "middle"
-                labels.append(
-                    f'<text x="{tx:.1f}" y="{y + 20:.1f}" text-anchor="{anchor}" class="end">{label}</text>'
-                )
+            cls = "end good" if colour == GREEN else "end"
+            if label.startswith("Society"):
+                lx, ly, anchor = x, y + 20, "middle"
+            elif d > 0.8 or math.cos(math.radians(angle)) < 0:
+                lx, ly, anchor = min(max(x, 50), 310), y - 13, "middle"
             else:
-                labels.append(
-                    f'<text x="{tx:.1f}" y="{y + 3.5:.1f}" text-anchor="{anchor}" class="end">{label}</text>'
-                )
+                lx, ly, anchor = x + 9, y + 3.5, "start"
+            labels.append(
+                f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="{anchor}" class="{cls}">{label}</text>'
+            )
     svg.append(f'<circle cx="{CX}" cy="{CY}" r="26" fill="url(#glow)"/>')
     svg.append(f'<circle cx="{CX}" cy="{CY}" r="4.6" fill="#fff"/>')
     svg.append(f'<text x="{CX}" y="{CY + 19}" text-anchor="middle" class="now">Today</text>')
@@ -174,35 +175,34 @@ def branch(y: int, lines: list[str], title: str, verdict: str, kind: str) -> str
 
 def machine() -> str:
     rows = [
-        (192, ["all AIs stay aligned"], "Peace lasts through 2032", "CLAIM HOLDS", "ok"),
+        (192, ["all AIs stay aligned"], "Peace lasts through 2032", "GOOD ENDING FOR BOTH", "ok"),
+        (254, ["the AI turns hostile"], "Open conflict", "BAD ENDING FOR HUMANS", "bad"),
         (
-            254,
-            ["governments", "switch the AI off"],
-            "No advanced AI is left",
-            "NEITHER · NOT A FAILURE",
-            "off",
+            308,
+            ["hostile AIs", "are developed"],
+            "An AI takes control",
+            "BAD ENDING FOR HUMANS",
+            "bad",
         ),
-        (316, ["the AI turns hostile"], "Open conflict", "CLAIM FAILS", "bad"),
-        (370, ["hostile AIs", "are developed"], "An AI takes control", "CLAIM FAILS", "bad"),
         (
-            424,
+            362,
             ["people hand AI", "the keys to everything"],
             "Society can't run without AI",
-            "CLAIM FAILS",
+            "BAD ENDING FOR HUMANS",
             "bad",
         ),
     ]
     return (
-        '<svg viewBox="0 0 360 452" role="img" aria-label="A state diagram. Today, AI is less '
+        '<svg viewBox="0 0 360 392" role="img" aria-label="A state diagram. Today, AI is less '
         "capable than people. Companies race and a breakthrough makes AI as capable as people. "
-        "From there five things can happen: all AIs stay aligned and peace lasts through 2032, "
-        "so the claim holds; governments switch the AI off, which is neither; or the claim "
-        "fails because the AI turns hostile, hostile AIs are developed and one takes control, "
+        "From there four things can happen: all AIs stay aligned and peace lasts through 2032, "
+        "a good ending for both; or a bad ending for humans, because the AI turns hostile, "
+        "hostile AIs are developed and one takes control, "
         'or people hand AI the keys to everything">'
         '<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" '
         'markerHeight="6.5" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="ahd"/></marker></defs>'
         '<path d="M44 52 V98" class="edge" marker-end="url(#ah)"/>'
-        '<path d="M44 144 V424" class="edge"/>'
+        '<path d="M44 144 V362" class="edge"/>'
         '<rect x="16" y="8" width="196" height="44" rx="10" class="st"/>'
         '<text x="30" y="27" class="sl">Today</text>'
         '<text x="30" y="42" class="sd">AI is less capable than people</text>'
@@ -246,11 +246,16 @@ svg text.sl { font:600 11.5px var(--display); } svg text.sd { font-size:9.5px; f
 svg text.el { font-size:9.5px; font-style:italic; fill:var(--fg2); }
 svg text.vd { font-size:8.5px; font-weight:600; letter-spacing:.07em; }
 svg text.vd.ok { fill:var(--ok); } svg text.vd.bad { fill:var(--bad); } svg text.vd.off { fill:var(--off); }
-svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:600 10px var(--body); fill:#ffd9d4; } svg text.hint { font-size:8.5px; fill:#8f9bb8; }
+svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:600 10px var(--body); fill:#ffd9d4; } svg text.end.good { fill:#c9f5dc; } svg text.hint { font-size:8.5px; fill:#8f9bb8; }
+.intro { display:grid; gap:8px; }
+.intro ol { margin:0; padding-left:22px; display:grid; gap:6px; }
+.intro li b, .catch b { font-weight:600; }
+.catch { margin:0; padding:10px 12px; border-radius:10px; background:var(--card); border:1px solid var(--line); }
+.catch sup { font-size:.7em; }
 .count { display:grid; gap:6px; }
-.dots { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
-.dots i { width:13px; height:13px; border-radius:50%; display:block; }
-.dots span { font-size:13px; color:var(--fg2); margin-left:4px; }
+.dots { display:flex; gap:5px; flex-wrap:wrap; align-items:center; }
+.dots i { width:11px; height:11px; border-radius:50%; display:block; }
+.dots span { font-size:13px; color:var(--fg2); flex-basis:100%; }
 .r { background:#ff5a4d; } .g { background:#4fd58a; } .x { background:#9aa3b5; }
 .count p { margin:0; } .count b { font:600 22px/1 var(--display); }
 .key { display:flex; flex-wrap:wrap; gap:2px 14px; font-size:13px; color:var(--fg2); }
@@ -259,22 +264,31 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <main>
   <h1>How we got those numbers</h1>
 
+  <section class="intro">
+    <h2>First, what is model checking?</h2>
+    <ol>
+      <li><b>Build a toy world.</b> Like a board game: a few dials, a few players, clear rules.</li>
+      <li><b>Write down a claim.</b> Something we hope stays true, such as “people and AI live together peacefully”.</li>
+      <li><b>Let the computer explore.</b> It plays the game forward from today, turn by turn, looking for any way the claim can break. When it finds one, it shows the exact route.</li>
+    </ol>
+    <p class="catch"><b>The catch.</b> Our toy world has more than 10<sup>36</sup> possible states: a 1 followed by 36 zeros. No computer can visit them all, so we do not test every route. We sample 100,000 of them and count.</p>
+  </section>
+
   <figure>
     <h2>1 · What can happen</h2>
     <div class="claim"><span>The claim we test</span><b>“People and AI live together peacefully.”</b></div>
     __MACHINE__
-    <figcaption>Boxes are states of the world. Arrows are what governments, companies and AIs do. Switching the AI off is neither a pass nor a fail: there is nothing left to live with, so we do not count it as a failure. The real model has billions of states.</figcaption>
   </figure>
 
   <figure>
     <h2>2 · How we measure the chance</h2>
     __STARMAP__
-    <div class="key"><span><i class="r"></i>the claim fails</span><span><i class="x"></i>AI switched off</span><span><i class="g"></i>peace lasts</span></div>
+    <div class="key"><span><i class="r"></i>bad ending for humans</span><span><i class="g"></i>coexistence holds</span></div>
     <div class="count">
-      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="g"></i><i class="g"></i><span>4 of these 12 routes end red</span></div>
+      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><span>6 of these 18 routes end red</span></div>
       <p><b>32%</b> in the real run: 32,200 of 100,000 routes end red.</p>
     </div>
-    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea, with twelve routes in the real proportions.</figcaption>
+    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea: eighteen routes, a third of them red, as in the real run.</figcaption>
   </figure>
 </main>
 """

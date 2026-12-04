@@ -28,11 +28,16 @@ svg text.sl { font:600 11.5px var(--display); } svg text.sd { font-size:9.5px; f
 svg text.el { font-size:9.5px; font-style:italic; fill:var(--fg2); }
 svg text.vd { font-size:8.5px; font-weight:600; letter-spacing:.07em; }
 svg text.vd.ok { fill:var(--ok); } svg text.vd.bad { fill:var(--bad); } svg text.vd.off { fill:var(--off); }
-svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:600 10px var(--body); fill:#ffd9d4; } svg text.hint { font-size:8.5px; fill:#8f9bb8; }
+svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:600 10px var(--body); fill:#ffd9d4; } svg text.end.good { fill:#c9f5dc; } svg text.hint { font-size:8.5px; fill:#8f9bb8; }
+.intro { display:grid; gap:8px; }
+.intro ol { margin:0; padding-left:22px; display:grid; gap:6px; }
+.intro li b, .catch b { font-weight:600; }
+.catch { margin:0; padding:10px 12px; border-radius:10px; background:var(--card); border:1px solid var(--line); }
+.catch sup { font-size:.7em; }
 .count { display:grid; gap:6px; }
-.dots { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
-.dots i { width:13px; height:13px; border-radius:50%; display:block; }
-.dots span { font-size:13px; color:var(--fg2); margin-left:4px; }
+.dots { display:flex; gap:5px; flex-wrap:wrap; align-items:center; }
+.dots i { width:11px; height:11px; border-radius:50%; display:block; }
+.dots span { font-size:13px; color:var(--fg2); flex-basis:100%; }
 .r { background:#ff5a4d; } .g { background:#4fd58a; } .x { background:#9aa3b5; }
 .count p { margin:0; } .count b { font:600 22px/1 var(--display); }
 .key { display:flex; flex-wrap:wrap; gap:2px 14px; font-size:13px; color:var(--fg2); }
@@ -41,16 +46,25 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <main>
   <h1>How we got those numbers</h1>
 
+  <section class="intro">
+    <h2>First, what is model checking?</h2>
+    <ol>
+      <li><b>Build a toy world.</b> Like a board game: a few dials, a few players, clear rules.</li>
+      <li><b>Write down a claim.</b> Something we hope stays true, such as “people and AI live together peacefully”.</li>
+      <li><b>Let the computer explore.</b> It plays the game forward from today, turn by turn, looking for any way the claim can break. When it finds one, it shows the exact route.</li>
+    </ol>
+    <p class="catch"><b>The catch.</b> Our toy world has more than 10<sup>36</sup> possible states: a 1 followed by 36 zeros. No computer can visit them all, so we do not test every route. We sample 100,000 of them and count.</p>
+  </section>
+
   <figure>
     <h2>1 · What can happen</h2>
     <div class="claim"><span>The claim we test</span><b>“People and AI live together peacefully.”</b></div>
-    <svg viewBox="0 0 360 452" role="img" aria-label="A state diagram. Today, AI is less capable than people. Companies race and a breakthrough makes AI as capable as people. From there five things can happen: all AIs stay aligned and peace lasts through 2032, so the claim holds; governments switch the AI off, which is neither; or the claim fails because the AI turns hostile, hostile AIs are developed and one takes control, or people hand AI the keys to everything"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="ahd"/></marker></defs><path d="M44 52 V98" class="edge" marker-end="url(#ah)"/><path d="M44 144 V424" class="edge"/><rect x="16" y="8" width="196" height="44" rx="10" class="st"/><text x="30" y="27" class="sl">Today</text><text x="30" y="42" class="sd">AI is less capable than people</text><text x="54" y="72" class="el">AI companies race ahead,</text><text x="54" y="85" class="el">then a breakthrough</text><rect x="16" y="100" width="236" height="44" rx="10" class="st hub"/><text x="30" y="119" class="sl">AI becomes as capable as people</text><text x="30" y="134" class="sd">from here the claim is checked every turn</text><path d="M44 192 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="186" class="el">all AIs stay aligned</text><rect x="168" y="170" width="184" height="44" rx="10" class="st ok"/><text x="180" y="189" class="sl">Peace lasts through 2032</text><text x="180" y="204" class="vd ok">CLAIM HOLDS</text><path d="M44 254 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="248" class="el">governments</text><text x="52" y="265" class="el">switch the AI off</text><rect x="168" y="232" width="184" height="44" rx="10" class="st off"/><text x="180" y="251" class="sl">No advanced AI is left</text><text x="180" y="266" class="vd off">NEITHER · NOT A FAILURE</text><path d="M44 316 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="310" class="el">the AI turns hostile</text><rect x="168" y="294" width="184" height="44" rx="10" class="st bad"/><text x="180" y="313" class="sl">Open conflict</text><text x="180" y="328" class="vd bad">CLAIM FAILS</text><path d="M44 370 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="364" class="el">hostile AIs</text><text x="52" y="381" class="el">are developed</text><rect x="168" y="348" width="184" height="44" rx="10" class="st bad"/><text x="180" y="367" class="sl">An AI takes control</text><text x="180" y="382" class="vd bad">CLAIM FAILS</text><path d="M44 424 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="418" class="el">people hand AI</text><text x="52" y="435" class="el">the keys to everything</text><rect x="168" y="402" width="184" height="44" rx="10" class="st bad"/><text x="180" y="421" class="sl">Society can't run without AI</text><text x="180" y="436" class="vd bad">CLAIM FAILS</text></svg>
-    <figcaption>Boxes are states of the world. Arrows are what governments, companies and AIs do. Switching the AI off is neither a pass nor a fail: there is nothing left to live with, so we do not count it as a failure. The real model has billions of states.</figcaption>
+    <svg viewBox="0 0 360 392" role="img" aria-label="A state diagram. Today, AI is less capable than people. Companies race and a breakthrough makes AI as capable as people. From there four things can happen: all AIs stay aligned and peace lasts through 2032, a good ending for both; or a bad ending for humans, because the AI turns hostile, hostile AIs are developed and one takes control, or people hand AI the keys to everything"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="ahd"/></marker></defs><path d="M44 52 V98" class="edge" marker-end="url(#ah)"/><path d="M44 144 V362" class="edge"/><rect x="16" y="8" width="196" height="44" rx="10" class="st"/><text x="30" y="27" class="sl">Today</text><text x="30" y="42" class="sd">AI is less capable than people</text><text x="54" y="72" class="el">AI companies race ahead,</text><text x="54" y="85" class="el">then a breakthrough</text><rect x="16" y="100" width="236" height="44" rx="10" class="st hub"/><text x="30" y="119" class="sl">AI becomes as capable as people</text><text x="30" y="134" class="sd">from here the claim is checked every turn</text><path d="M44 192 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="186" class="el">all AIs stay aligned</text><rect x="168" y="170" width="184" height="44" rx="10" class="st ok"/><text x="180" y="189" class="sl">Peace lasts through 2032</text><text x="180" y="204" class="vd ok">GOOD ENDING FOR BOTH</text><path d="M44 254 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="248" class="el">the AI turns hostile</text><rect x="168" y="232" width="184" height="44" rx="10" class="st bad"/><text x="180" y="251" class="sl">Open conflict</text><text x="180" y="266" class="vd bad">BAD ENDING FOR HUMANS</text><path d="M44 308 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="302" class="el">hostile AIs</text><text x="52" y="319" class="el">are developed</text><rect x="168" y="286" width="184" height="44" rx="10" class="st bad"/><text x="180" y="305" class="sl">An AI takes control</text><text x="180" y="320" class="vd bad">BAD ENDING FOR HUMANS</text><path d="M44 362 H162" class="edge" marker-end="url(#ah)"/><text x="52" y="356" class="el">people hand AI</text><text x="52" y="373" class="el">the keys to everything</text><rect x="168" y="340" width="184" height="44" rx="10" class="st bad"/><text x="180" y="359" class="sl">Society can't run without AI</text><text x="180" y="374" class="vd bad">BAD ENDING FOR HUMANS</text></svg>
   </figure>
 
   <figure>
     <h2>2 · How we measure the chance</h2>
-    <svg viewBox="0 0 360 360" role="img" aria-label="A star map. Today is the bright star at the centre; stars further out are later possible states of the world and fade away. Twelve routes lead outward from today: four end in a red star where coexistence breaks, six in a grey star where the AI is switched off, two in a green star where peace lasts">
+    <svg viewBox="0 0 360 360" role="img" aria-label="A star map. Today is the bright star at the centre; stars further out are later possible states of the world and fade away. Eighteen routes lead outward from today: six end in a red star where coexistence breaks and twelve in a green star where it holds">
 <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="sky" r="0.75"><stop offset="0" stop-color="#101a33"/><stop offset="1" stop-color="#05070d"/></radialGradient></defs>
 <rect width="360" height="360" rx="10" fill="url(#sky)"/>
 <circle cx="180.0" cy="180.0" r="43" fill="none" stroke="#8fa3d6" stroke-opacity="0.136" stroke-width="0.6"/>
@@ -86,7 +100,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="184.5" y1="79.9" x2="188.4" y2="89.1" stroke="#aebde6" stroke-opacity="0.084" stroke-width="0.5"/>
 <line x1="126.6" y1="183.7" x2="136.6" y2="182.6" stroke="#aebde6" stroke-opacity="0.146" stroke-width="0.5"/>
 <line x1="168.7" y1="159.9" x2="172.6" y2="169.8" stroke="#aebde6" stroke-opacity="0.188" stroke-width="0.5"/>
-<line x1="49.4" y1="115.5" x2="66.1" y2="103.3" stroke="#aebde6" stroke-opacity="0.028" stroke-width="0.5"/>
+<line x1="49.4" y1="115.5" x2="55.3" y2="121.8" stroke="#aebde6" stroke-opacity="0.028" stroke-width="0.5"/>
 <line x1="118.2" y1="325.9" x2="132.0" y2="314.8" stroke="#aebde6" stroke-opacity="0.014" stroke-width="0.5"/>
 <line x1="66.1" y1="103.3" x2="80.0" y2="122.6" stroke="#aebde6" stroke-opacity="0.038" stroke-width="0.5"/>
 <line x1="61.9" y1="213.3" x2="68.6" y2="205.1" stroke="#aebde6" stroke-opacity="0.056" stroke-width="0.5"/>
@@ -151,7 +165,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="153.7" y1="110.3" x2="153.8" y2="120.1" stroke="#aebde6" stroke-opacity="0.118" stroke-width="0.5"/>
 <line x1="21.8" y1="234.5" x2="30.6" y2="229.5" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
 <line x1="344.7" y1="167.6" x2="335.2" y2="173.3" stroke="#aebde6" stroke-opacity="0.006" stroke-width="0.5"/>
-<line x1="69.7" y1="305.6" x2="82.6" y2="304.7" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
+<line x1="69.7" y1="305.6" x2="86.0" y2="301.6" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
 <line x1="189.8" y1="246.6" x2="186.6" y2="238.2" stroke="#aebde6" stroke-opacity="0.127" stroke-width="0.5"/>
 <line x1="197.7" y1="240.2" x2="194.6" y2="229.0" stroke="#aebde6" stroke-opacity="0.134" stroke-width="0.5"/>
 <line x1="284.0" y1="104.7" x2="270.1" y2="110.6" stroke="#aebde6" stroke-opacity="0.049" stroke-width="0.5"/>
@@ -241,10 +255,10 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="188.4" y1="295.3" x2="193.5" y2="279.7" stroke="#aebde6" stroke-opacity="0.065" stroke-width="0.5"/>
 <line x1="203.0" y1="217.1" x2="197.6" y2="202.7" stroke="#aebde6" stroke-opacity="0.159" stroke-width="0.5"/>
 <line x1="188.0" y1="205.7" x2="179.3" y2="195.6" stroke="#aebde6" stroke-opacity="0.182" stroke-width="0.5"/>
-<line x1="151.7" y1="258.6" x2="152.9" y2="247.0" stroke="#aebde6" stroke-opacity="0.106" stroke-width="0.5"/>
+<line x1="151.7" y1="258.6" x2="160.5" y2="250.5" stroke="#aebde6" stroke-opacity="0.106" stroke-width="0.5"/>
 <line x1="144.0" y1="320.5" x2="145.8" y2="310.5" stroke="#aebde6" stroke-opacity="0.029" stroke-width="0.5"/>
 <line x1="229.0" y1="280.6" x2="226.1" y2="272.9" stroke="#aebde6" stroke-opacity="0.069" stroke-width="0.5"/>
-<line x1="268.7" y1="190.2" x2="254.5" y2="193.1" stroke="#aebde6" stroke-opacity="0.098" stroke-width="0.5"/>
+<line x1="268.7" y1="190.2" x2="252.6" y2="187.0" stroke="#aebde6" stroke-opacity="0.098" stroke-width="0.5"/>
 <line x1="252.6" y1="187.0" x2="238.1" y2="193.7" stroke="#aebde6" stroke-opacity="0.120" stroke-width="0.5"/>
 <line x1="45.4" y1="135.3" x2="60.9" y2="141.3" stroke="#aebde6" stroke-opacity="0.032" stroke-width="0.5"/>
 <line x1="119.5" y1="189.7" x2="126.6" y2="183.7" stroke="#aebde6" stroke-opacity="0.135" stroke-width="0.5"/>
@@ -332,7 +346,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="151.6" y1="222.4" x2="153.3" y2="213.5" stroke="#aebde6" stroke-opacity="0.149" stroke-width="0.5"/>
 <line x1="225.2" y1="109.0" x2="201.3" y2="116.4" stroke="#aebde6" stroke-opacity="0.105" stroke-width="0.5"/>
 <line x1="180.0" y1="176.7" x2="180.0" y2="180.0" stroke="#aebde6" stroke-opacity="0.215" stroke-width="0.5"/>
-<line x1="292.4" y1="285.6" x2="296.9" y2="266.5" stroke="#aebde6" stroke-opacity="0.018" stroke-width="0.5"/>
+<line x1="292.4" y1="285.6" x2="290.7" y2="272.9" stroke="#aebde6" stroke-opacity="0.018" stroke-width="0.5"/>
 <line x1="142.2" y1="20.4" x2="142.8" y2="36.6" stroke="#aebde6" stroke-opacity="0.007" stroke-width="0.5"/>
 <line x1="140.1" y1="336.3" x2="139.3" y2="327.3" stroke="#aebde6" stroke-opacity="0.010" stroke-width="0.5"/>
 <line x1="107.1" y1="238.1" x2="117.7" y2="225.5" stroke="#aebde6" stroke-opacity="0.093" stroke-width="0.5"/>
@@ -354,7 +368,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="294.3" y1="297.7" x2="292.4" y2="285.6" stroke="#aebde6" stroke-opacity="0.007" stroke-width="0.5"/>
 <line x1="120.0" y1="269.8" x2="123.5" y2="260.3" stroke="#aebde6" stroke-opacity="0.074" stroke-width="0.5"/>
 <line x1="174.4" y1="99.0" x2="176.4" y2="112.0" stroke="#aebde6" stroke-opacity="0.109" stroke-width="0.5"/>
-<line x1="169.2" y1="349.1" x2="163.0" y2="334.7" stroke="#aebde6" stroke-opacity="0.002" stroke-width="0.5"/>
+<line x1="169.2" y1="349.1" x2="166.1" y2="339.4" stroke="#aebde6" stroke-opacity="0.002" stroke-width="0.5"/>
 <line x1="138.4" y1="305.7" x2="136.9" y2="293.5" stroke="#aebde6" stroke-opacity="0.044" stroke-width="0.5"/>
 <line x1="85.7" y1="253.7" x2="97.8" y2="254.7" stroke="#aebde6" stroke-opacity="0.059" stroke-width="0.5"/>
 <line x1="209.9" y1="228.2" x2="207.9" y2="218.9" stroke="#aebde6" stroke-opacity="0.142" stroke-width="0.5"/>
@@ -398,7 +412,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="195.8" y1="274.3" x2="194.6" y2="265.2" stroke="#aebde6" stroke-opacity="0.090" stroke-width="0.5"/>
 <line x1="305.2" y1="188.2" x2="294.4" y2="193.5" stroke="#aebde6" stroke-opacity="0.052" stroke-width="0.5"/>
 <line x1="100.7" y1="200.0" x2="112.3" y2="197.0" stroke="#aebde6" stroke-opacity="0.108" stroke-width="0.5"/>
-<line x1="76.9" y1="47.9" x2="94.0" y2="56.2" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
+<line x1="76.9" y1="47.9" x2="76.4" y2="65.0" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
 <line x1="22.6" y1="204.6" x2="37.5" y2="199.8" stroke="#aebde6" stroke-opacity="0.013" stroke-width="0.5"/>
 <line x1="181.3" y1="250.0" x2="186.6" y2="238.2" stroke="#aebde6" stroke-opacity="0.124" stroke-width="0.5"/>
 <line x1="132.8" y1="19.0" x2="133.9" y2="27.2" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
@@ -449,7 +463,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="164.4" y1="106.6" x2="157.9" y2="121.1" stroke="#aebde6" stroke-opacity="0.117" stroke-width="0.5"/>
 <line x1="166.5" y1="263.2" x2="167.8" y2="251.5" stroke="#aebde6" stroke-opacity="0.105" stroke-width="0.5"/>
 <line x1="180.2" y1="174.6" x2="180.0" y2="180.0" stroke="#aebde6" stroke-opacity="0.212" stroke-width="0.5"/>
-<line x1="71.5" y1="58.5" x2="73.0" y2="68.4" stroke="#aebde6" stroke-opacity="0.009" stroke-width="0.5"/>
+<line x1="71.5" y1="58.5" x2="76.4" y2="65.0" stroke="#aebde6" stroke-opacity="0.009" stroke-width="0.5"/>
 <line x1="344.0" y1="205.2" x2="336.6" y2="201.6" stroke="#aebde6" stroke-opacity="0.006" stroke-width="0.5"/>
 <line x1="111.0" y1="190.8" x2="119.5" y2="189.7" stroke="#aebde6" stroke-opacity="0.124" stroke-width="0.5"/>
 <line x1="340.4" y1="132.2" x2="325.1" y2="127.4" stroke="#aebde6" stroke-opacity="0.004" stroke-width="0.5"/>
@@ -488,7 +502,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="173.6" y1="202.6" x2="179.3" y2="195.6" stroke="#aebde6" stroke-opacity="0.187" stroke-width="0.5"/>
 <line x1="197.1" y1="222.7" x2="188.2" y2="208.8" stroke="#aebde6" stroke-opacity="0.156" stroke-width="0.5"/>
 <line x1="33.5" y1="95.6" x2="48.9" y2="104.8" stroke="#aebde6" stroke-opacity="0.002" stroke-width="0.5"/>
-<line x1="65.8" y1="298.3" x2="86.0" y2="301.6" stroke="#aebde6" stroke-opacity="0.007" stroke-width="0.5"/>
+<line x1="65.8" y1="298.3" x2="81.0" y2="289.9" stroke="#aebde6" stroke-opacity="0.007" stroke-width="0.5"/>
 <line x1="30.6" y1="229.5" x2="35.9" y2="217.3" stroke="#aebde6" stroke-opacity="0.015" stroke-width="0.5"/>
 <line x1="193.0" y1="106.5" x2="187.6" y2="121.1" stroke="#aebde6" stroke-opacity="0.118" stroke-width="0.5"/>
 <line x1="310.8" y1="282.5" x2="293.9" y2="283.9" stroke="#aebde6" stroke-opacity="0.005" stroke-width="0.5"/>
@@ -539,7 +553,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="292.6" y1="95.3" x2="284.0" y2="104.7" stroke="#aebde6" stroke-opacity="0.034" stroke-width="0.5"/>
 <line x1="158.0" y1="170.9" x2="168.0" y2="176.0" stroke="#aebde6" stroke-opacity="0.187" stroke-width="0.5"/>
 <line x1="320.7" y1="214.4" x2="307.3" y2="224.9" stroke="#aebde6" stroke-opacity="0.029" stroke-width="0.5"/>
-<line x1="293.9" y1="283.9" x2="296.9" y2="266.5" stroke="#aebde6" stroke-opacity="0.018" stroke-width="0.5"/>
+<line x1="293.9" y1="283.9" x2="290.7" y2="272.9" stroke="#aebde6" stroke-opacity="0.018" stroke-width="0.5"/>
 <line x1="60.9" y1="141.3" x2="70.4" y2="155.4" stroke="#aebde6" stroke-opacity="0.052" stroke-width="0.5"/>
 <line x1="135.5" y1="300.8" x2="148.2" y2="296.7" stroke="#aebde6" stroke-opacity="0.048" stroke-width="0.5"/>
 <line x1="92.8" y1="130.2" x2="97.6" y2="138.0" stroke="#aebde6" stroke-opacity="0.084" stroke-width="0.5"/>
@@ -588,7 +602,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="316.6" y1="222.8" x2="307.3" y2="224.9" stroke="#aebde6" stroke-opacity="0.031" stroke-width="0.5"/>
 <line x1="176.5" y1="332.0" x2="178.0" y2="322.3" stroke="#aebde6" stroke-opacity="0.021" stroke-width="0.5"/>
 <line x1="309.7" y1="167.0" x2="294.7" y2="164.4" stroke="#aebde6" stroke-opacity="0.046" stroke-width="0.5"/>
-<line x1="116.3" y1="74.2" x2="129.0" y2="80.7" stroke="#aebde6" stroke-opacity="0.055" stroke-width="0.5"/>
+<line x1="116.3" y1="74.2" x2="126.7" y2="79.8" stroke="#aebde6" stroke-opacity="0.055" stroke-width="0.5"/>
 <line x1="263.6" y1="180.9" x2="252.6" y2="187.0" stroke="#aebde6" stroke-opacity="0.106" stroke-width="0.5"/>
 <line x1="192.4" y1="197.0" x2="182.7" y2="186.8" stroke="#aebde6" stroke-opacity="0.191" stroke-width="0.5"/>
 <line x1="64.0" y1="232.6" x2="70.3" y2="226.6" stroke="#aebde6" stroke-opacity="0.050" stroke-width="0.5"/>
@@ -669,7 +683,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="179.3" y1="195.6" x2="179.4" y2="186.4" stroke="#aebde6" stroke-opacity="0.198" stroke-width="0.5"/>
 <line x1="163.2" y1="103.2" x2="176.4" y2="112.0" stroke="#aebde6" stroke-opacity="0.112" stroke-width="0.5"/>
 <line x1="140.2" y1="263.5" x2="151.7" y2="258.6" stroke="#aebde6" stroke-opacity="0.094" stroke-width="0.5"/>
-<line x1="11.9" y1="176.1" x2="28.1" y2="171.6" stroke="#aebde6" stroke-opacity="0.003" stroke-width="0.5"/>
+<line x1="11.9" y1="176.1" x2="21.8" y2="180.0" stroke="#aebde6" stroke-opacity="0.003" stroke-width="0.5"/>
 <line x1="65.4" y1="74.7" x2="71.8" y2="82.2" stroke="#aebde6" stroke-opacity="0.017" stroke-width="0.5"/>
 <line x1="163.0" y1="190.4" x2="169.7" y2="185.8" stroke="#aebde6" stroke-opacity="0.192" stroke-width="0.5"/>
 <line x1="194.8" y1="78.2" x2="188.4" y2="89.1" stroke="#aebde6" stroke-opacity="0.081" stroke-width="0.5"/>
@@ -699,11 +713,11 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="112.3" y1="197.0" x2="119.5" y2="189.7" stroke="#aebde6" stroke-opacity="0.124" stroke-width="0.5"/>
 <line x1="183.3" y1="63.8" x2="184.5" y2="79.9" stroke="#aebde6" stroke-opacity="0.064" stroke-width="0.5"/>
 <line x1="92.5" y1="65.3" x2="94.7" y2="81.8" stroke="#aebde6" stroke-opacity="0.030" stroke-width="0.5"/>
-<line x1="138.6" y1="259.3" x2="146.5" y2="244.2" stroke="#aebde6" stroke-opacity="0.098" stroke-width="0.5"/>
+<line x1="138.6" y1="259.3" x2="150.4" y2="253.4" stroke="#aebde6" stroke-opacity="0.098" stroke-width="0.5"/>
 <line x1="209.9" y1="134.8" x2="201.8" y2="143.5" stroke="#aebde6" stroke-opacity="0.145" stroke-width="0.5"/>
 <line x1="173.3" y1="47.0" x2="179.3" y2="58.1" stroke="#aebde6" stroke-opacity="0.043" stroke-width="0.5"/>
 <line x1="126.9" y1="201.5" x2="136.3" y2="200.4" stroke="#aebde6" stroke-opacity="0.141" stroke-width="0.5"/>
-<line x1="51.1" y1="110.0" x2="66.1" y2="103.3" stroke="#aebde6" stroke-opacity="0.027" stroke-width="0.5"/>
+<line x1="51.1" y1="110.0" x2="55.3" y2="121.8" stroke="#aebde6" stroke-opacity="0.027" stroke-width="0.5"/>
 <line x1="133.7" y1="191.3" x2="143.5" y2="193.9" stroke="#aebde6" stroke-opacity="0.154" stroke-width="0.5"/>
 <line x1="192.1" y1="339.0" x2="195.7" y2="325.7" stroke="#aebde6" stroke-opacity="0.012" stroke-width="0.5"/>
 <line x1="160.4" y1="238.5" x2="169.2" y2="231.0" stroke="#aebde6" stroke-opacity="0.135" stroke-width="0.5"/>
@@ -712,7 +726,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="146.5" y1="244.2" x2="153.9" y2="236.9" stroke="#aebde6" stroke-opacity="0.121" stroke-width="0.5"/>
 <line x1="241.0" y1="277.4" x2="235.6" y2="270.7" stroke="#aebde6" stroke-opacity="0.065" stroke-width="0.5"/>
 <line x1="212.1" y1="260.0" x2="201.0" y2="254.1" stroke="#aebde6" stroke-opacity="0.102" stroke-width="0.5"/>
-<line x1="157.4" y1="12.2" x2="170.3" y2="28.4" stroke="#aebde6" stroke-opacity="0.002" stroke-width="0.5"/>
+<line x1="157.4" y1="12.2" x2="166.2" y2="22.4" stroke="#aebde6" stroke-opacity="0.002" stroke-width="0.5"/>
 <line x1="220.6" y1="170.2" x2="211.3" y2="167.2" stroke="#aebde6" stroke-opacity="0.162" stroke-width="0.5"/>
 <line x1="148.9" y1="207.7" x2="156.4" y2="198.7" stroke="#aebde6" stroke-opacity="0.162" stroke-width="0.5"/>
 <line x1="227.4" y1="16.5" x2="221.8" y2="23.9" stroke="#aebde6" stroke-opacity="0.001" stroke-width="0.5"/>
@@ -825,11 +839,11 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="164.7" y1="291.4" x2="175.4" y2="280.3" stroke="#aebde6" stroke-opacity="0.069" stroke-width="0.5"/>
 <line x1="291.4" y1="162.4" x2="276.8" y2="175.4" stroke="#aebde6" stroke-opacity="0.068" stroke-width="0.5"/>
 <line x1="214.5" y1="52.3" x2="215.0" y2="66.0" stroke="#aebde6" stroke-opacity="0.044" stroke-width="0.5"/>
-<line x1="144.5" y1="259.1" x2="152.9" y2="247.0" stroke="#aebde6" stroke-opacity="0.102" stroke-width="0.5"/>
+<line x1="144.5" y1="259.1" x2="146.5" y2="244.2" stroke="#aebde6" stroke-opacity="0.102" stroke-width="0.5"/>
 <line x1="110.3" y1="137.9" x2="119.1" y2="143.3" stroke="#aebde6" stroke-opacity="0.109" stroke-width="0.5"/>
 <line x1="207.7" y1="53.2" x2="205.5" y2="63.3" stroke="#aebde6" stroke-opacity="0.047" stroke-width="0.5"/>
 <line x1="176.0" y1="156.9" x2="172.6" y2="169.8" stroke="#aebde6" stroke-opacity="0.187" stroke-width="0.5"/>
-<line x1="26.9" y1="135.1" x2="37.5" y2="135.6" stroke="#aebde6" stroke-opacity="0.012" stroke-width="0.5"/>
+<line x1="26.9" y1="135.1" x2="33.1" y2="143.4" stroke="#aebde6" stroke-opacity="0.012" stroke-width="0.5"/>
 <line x1="171.7" y1="205.4" x2="176.6" y2="198.4" stroke="#aebde6" stroke-opacity="0.183" stroke-width="0.5"/>
 <line x1="182.7" y1="186.8" x2="180.0" y2="180.0" stroke="#aebde6" stroke-opacity="0.210" stroke-width="0.5"/>
 <line x1="53.2" y1="76.8" x2="65.4" y2="74.7" stroke="#aebde6" stroke-opacity="0.008" stroke-width="0.5"/>
@@ -850,7 +864,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="299.5" y1="127.3" x2="286.7" y2="127.0" stroke="#aebde6" stroke-opacity="0.046" stroke-width="0.5"/>
 <line x1="154.2" y1="168.3" x2="165.4" y2="167.9" stroke="#aebde6" stroke-opacity="0.180" stroke-width="0.5"/>
 <line x1="197.0" y1="195.7" x2="182.7" y2="186.8" stroke="#aebde6" stroke-opacity="0.188" stroke-width="0.5"/>
-<line x1="45.6" y1="111.2" x2="47.8" y2="131.0" stroke="#aebde6" stroke-opacity="0.022" stroke-width="0.5"/>
+<line x1="45.6" y1="111.2" x2="55.3" y2="121.8" stroke="#aebde6" stroke-opacity="0.022" stroke-width="0.5"/>
 <line x1="26.0" y1="233.9" x2="41.2" y2="242.7" stroke="#aebde6" stroke-opacity="0.008" stroke-width="0.5"/>
 <line x1="170.7" y1="188.0" x2="177.4" y2="183.4" stroke="#aebde6" stroke-opacity="0.203" stroke-width="0.5"/>
 <line x1="294.9" y1="132.6" x2="285.7" y2="133.2" stroke="#aebde6" stroke-opacity="0.054" stroke-width="0.5"/>
@@ -919,7 +933,7 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="95.7" y1="143.9" x2="103.6" y2="146.1" stroke="#aebde6" stroke-opacity="0.095" stroke-width="0.5"/>
 <line x1="82.7" y1="169.4" x2="94.7" y2="170.1" stroke="#aebde6" stroke-opacity="0.087" stroke-width="0.5"/>
 <line x1="230.8" y1="194.6" x2="223.2" y2="189.5" stroke="#aebde6" stroke-opacity="0.147" stroke-width="0.5"/>
-<line x1="59.3" y1="302.1" x2="82.6" y2="304.7" stroke="#aebde6" stroke-opacity="0.000" stroke-width="0.5"/>
+<line x1="59.3" y1="302.1" x2="81.0" y2="289.9" stroke="#aebde6" stroke-opacity="0.000" stroke-width="0.5"/>
 <line x1="151.2" y1="148.3" x2="163.5" y2="150.3" stroke="#aebde6" stroke-opacity="0.161" stroke-width="0.5"/>
 <line x1="262.5" y1="303.3" x2="262.8" y2="284.0" stroke="#aebde6" stroke-opacity="0.025" stroke-width="0.5"/>
 <line x1="109.8" y1="283.4" x2="119.4" y2="276.6" stroke="#aebde6" stroke-opacity="0.053" stroke-width="0.5"/>
@@ -1010,15 +1024,21 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <line x1="247.8" y1="127.1" x2="239.6" y2="138.7" stroke="#aebde6" stroke-opacity="0.103" stroke-width="0.5"/>
 <line x1="81.1" y1="219.9" x2="88.2" y2="212.5" stroke="#aebde6" stroke-opacity="0.076" stroke-width="0.5"/>
 <line x1="219.3" y1="301.1" x2="211.3" y2="288.2" stroke="#aebde6" stroke-opacity="0.050" stroke-width="0.5"/>
-<line x1="162.7" y1="81.8" x2="154.9" y2="94.4" stroke="#aebde6" stroke-opacity="0.085" stroke-width="0.5"/>
-<line x1="120.4" y1="145.6" x2="128.1" y2="150.8" stroke="#aebde6" stroke-opacity="0.125" stroke-width="0.5"/>
-<line x1="201.9" y1="125.8" x2="188.1" y2="132.3" stroke="#aebde6" stroke-opacity="0.139" stroke-width="0.5"/>
-<line x1="254.5" y1="193.1" x2="245.6" y2="196.2" stroke="#aebde6" stroke-opacity="0.116" stroke-width="0.5"/>
-<line x1="228.8" y1="218.1" x2="218.2" y2="214.9" stroke="#aebde6" stroke-opacity="0.135" stroke-width="0.5"/>
-<line x1="152.9" y1="247.0" x2="153.9" y2="236.9" stroke="#aebde6" stroke-opacity="0.121" stroke-width="0.5"/>
-<line x1="125.0" y1="160.0" x2="129.9" y2="172.5" stroke="#aebde6" stroke-opacity="0.139" stroke-width="0.5"/>
-<line x1="338.4" y1="157.7" x2="330.4" y2="165.7" stroke="#aebde6" stroke-opacity="0.012" stroke-width="0.5"/>
-<line x1="82.6" y1="304.7" x2="93.8" y2="281.1" stroke="#aebde6" stroke-opacity="0.014" stroke-width="0.5"/>
+<line x1="126.7" y1="79.8" x2="134.2" y2="87.5" stroke="#aebde6" stroke-opacity="0.067" stroke-width="0.5"/>
+<line x1="328.8" y1="222.7" x2="321.1" y2="216.9" stroke="#aebde6" stroke-opacity="0.017" stroke-width="0.5"/>
+<line x1="33.1" y1="143.4" x2="45.4" y2="135.3" stroke="#aebde6" stroke-opacity="0.021" stroke-width="0.5"/>
+<line x1="195.0" y1="109.3" x2="194.4" y2="122.7" stroke="#aebde6" stroke-opacity="0.121" stroke-width="0.5"/>
+<line x1="150.4" y1="253.4" x2="153.9" y2="236.9" stroke="#aebde6" stroke-opacity="0.112" stroke-width="0.5"/>
+<line x1="254.0" y1="51.9" x2="244.6" y2="57.8" stroke="#aebde6" stroke-opacity="0.025" stroke-width="0.5"/>
+<line x1="309.3" y1="132.9" x2="301.9" y2="138.4" stroke="#aebde6" stroke-opacity="0.037" stroke-width="0.5"/>
+<line x1="166.2" y1="22.4" x2="169.2" y2="30.3" stroke="#aebde6" stroke-opacity="0.014" stroke-width="0.5"/>
+<line x1="290.7" y1="272.9" x2="276.6" y2="272.1" stroke="#aebde6" stroke-opacity="0.029" stroke-width="0.5"/>
+<line x1="166.1" y1="339.4" x2="171.8" y2="331.7" stroke="#aebde6" stroke-opacity="0.012" stroke-width="0.5"/>
+<line x1="81.0" y1="289.9" x2="93.8" y2="281.1" stroke="#aebde6" stroke-opacity="0.025" stroke-width="0.5"/>
+<line x1="21.8" y1="180.0" x2="33.6" y2="172.9" stroke="#aebde6" stroke-opacity="0.014" stroke-width="0.5"/>
+<line x1="55.3" y1="121.8" x2="60.9" y2="141.3" stroke="#aebde6" stroke-opacity="0.037" stroke-width="0.5"/>
+<line x1="76.4" y1="65.0" x2="91.2" y2="66.3" stroke="#aebde6" stroke-opacity="0.017" stroke-width="0.5"/>
+<line x1="56.1" y1="76.1" x2="71.8" y2="82.2" stroke="#aebde6" stroke-opacity="0.010" stroke-width="0.5"/>
 <circle cx="229.9" cy="249.4" r="1.11" fill="#fff" fill-opacity="0.56"/>
 <circle cx="298.4" cy="237.9" r="0.84" fill="#fff" fill-opacity="0.32"/>
 <circle cx="102.4" cy="267.3" r="0.93" fill="#fff" fill-opacity="0.40"/>
@@ -1972,15 +1992,21 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <circle cx="247.8" cy="127.1" r="1.10" fill="#fff" fill-opacity="0.56"/>
 <circle cx="81.1" cy="219.9" r="0.99" fill="#fff" fill-opacity="0.46"/>
 <circle cx="219.3" cy="301.1" r="0.87" fill="#fff" fill-opacity="0.35"/>
-<circle cx="162.7" cy="81.8" r="1.03" fill="#fff" fill-opacity="0.49"/>
-<circle cx="120.4" cy="145.6" r="1.20" fill="#fff" fill-opacity="0.64"/>
-<circle cx="201.9" cy="125.8" r="1.25" fill="#fff" fill-opacity="0.69"/>
-<circle cx="254.5" cy="193.1" r="1.16" fill="#fff" fill-opacity="0.61"/>
-<circle cx="228.8" cy="218.1" r="1.23" fill="#fff" fill-opacity="0.68"/>
-<circle cx="152.9" cy="247.0" r="1.18" fill="#fff" fill-opacity="0.63"/>
-<circle cx="125.0" cy="160.0" r="1.25" fill="#fff" fill-opacity="0.69"/>
-<circle cx="338.4" cy="157.7" r="0.65" fill="#fff" fill-opacity="0.15"/>
-<circle cx="82.6" cy="304.7" r="0.67" fill="#fff" fill-opacity="0.17"/>
+<circle cx="126.7" cy="79.8" r="0.95" fill="#fff" fill-opacity="0.42"/>
+<circle cx="328.8" cy="222.7" r="0.69" fill="#fff" fill-opacity="0.19"/>
+<circle cx="33.1" cy="143.4" r="0.71" fill="#fff" fill-opacity="0.21"/>
+<circle cx="195.0" cy="109.3" r="1.18" fill="#fff" fill-opacity="0.63"/>
+<circle cx="150.4" cy="253.4" r="1.14" fill="#fff" fill-opacity="0.59"/>
+<circle cx="254.0" cy="51.9" r="0.74" fill="#fff" fill-opacity="0.23"/>
+<circle cx="309.3" cy="132.9" r="0.80" fill="#fff" fill-opacity="0.29"/>
+<circle cx="166.2" cy="22.4" r="0.67" fill="#fff" fill-opacity="0.17"/>
+<circle cx="290.7" cy="272.9" r="0.76" fill="#fff" fill-opacity="0.25"/>
+<circle cx="166.1" cy="339.4" r="0.65" fill="#fff" fill-opacity="0.15"/>
+<circle cx="81.0" cy="289.9" r="0.74" fill="#fff" fill-opacity="0.23"/>
+<circle cx="21.8" cy="180.0" r="0.67" fill="#fff" fill-opacity="0.17"/>
+<circle cx="55.3" cy="121.8" r="0.80" fill="#fff" fill-opacity="0.29"/>
+<circle cx="76.4" cy="65.0" r="0.69" fill="#fff" fill-opacity="0.19"/>
+<circle cx="56.1" cy="76.1" r="0.64" fill="#fff" fill-opacity="0.14"/>
 <polyline points="247.8,127.1 239.6,138.7 224.1,144.0 221.2,153.9 216.5,162.5 203.0,162.2 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.95" stroke-linejoin="round"/>
 <circle cx="239.6" cy="138.7" r="1.9" fill="#fff"/>
 <circle cx="224.1" cy="144.0" r="1.9" fill="#fff"/>
@@ -2019,37 +2045,92 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 <circle cx="179.4" cy="186.4" r="1.9" fill="#fff"/>
 <circle cx="219.3" cy="301.1" r="9" fill="#ff5a4d" fill-opacity=".25"/>
 <circle cx="219.3" cy="301.1" r="4.2" fill="#ff5a4d" stroke="#fff" stroke-width="1"/>
-<polyline points="162.7,81.8 154.9,94.4 163.2,103.2 176.4,112.0 187.6,121.1 188.1,132.3 188.5,144.8 184.0,153.4 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#ff5a4d" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="162.7" cy="81.8" r="2.8" fill="#ff5a4d"/>
-<polyline points="120.4,145.6 128.1,150.8 139.3,148.9 151.2,148.3 163.5,150.3 168.7,159.9 172.6,169.8 179.2,175.7 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="120.4" cy="145.6" r="2.8" fill="#9aa3b5"/>
-<polyline points="201.9,125.8 188.1,132.3 188.5,144.8 184.0,153.4 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="201.9" cy="125.8" r="2.8" fill="#9aa3b5"/>
-<polyline points="254.5,193.1 245.6,196.2 238.1,193.7 231.1,188.7 222.4,178.1 211.2,177.1 200.9,178.7 190.3,176.8 180.6,180.8 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="254.5" cy="193.1" r="2.8" fill="#9aa3b5"/>
-<polyline points="228.8,218.1 218.2,214.9 213.7,203.8 207.8,197.8 197.0,195.7 182.7,186.8 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="228.8" cy="218.1" r="2.8" fill="#9aa3b5"/>
-<polyline points="152.9,247.0 153.9,236.9 151.6,222.4 153.3,213.5 161.2,205.6 173.6,202.6 179.3,195.6 179.4,186.4 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="152.9" cy="247.0" r="2.8" fill="#9aa3b5"/>
-<polyline points="125.0,160.0 129.9,172.5 139.7,180.4 150.6,178.6 160.1,173.2 168.0,176.0 179.2,175.7 180.0,180.0" fill="none" stroke="#9aa3b5" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="125.0" cy="160.0" r="2.8" fill="#9aa3b5"/>
-<polyline points="338.4,157.7 330.4,165.7 321.0,158.3 312.4,162.4 294.7,164.4 276.8,175.4 266.0,170.1 253.0,162.1 244.2,160.2 231.1,158.4 224.7,168.3 211.3,167.2 199.7,170.4 190.3,176.8 180.6,180.8 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="338.4" cy="157.7" r="2.8" fill="#4fd58a"/>
-<polyline points="82.6,304.7 93.8,281.1 95.6,266.6 99.1,258.1 103.0,240.0 102.9,222.0 112.9,219.5 119.4,214.9 124.4,204.0 132.0,196.5 143.5,193.9 156.4,198.7 163.0,190.4 169.7,185.8 178.2,181.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
-<circle cx="82.6" cy="304.7" r="2.8" fill="#4fd58a"/>
+<polyline points="126.7,79.8 134.2,87.5 133.4,96.9 132.6,121.2 139.4,132.2 139.3,148.9 151.2,148.3 163.5,150.3 168.7,159.9 172.6,169.8 179.2,175.7 180.0,180.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.95" stroke-linejoin="round"/>
+<circle cx="134.2" cy="87.5" r="1.9" fill="#fff"/>
+<circle cx="133.4" cy="96.9" r="1.9" fill="#fff"/>
+<circle cx="132.6" cy="121.2" r="1.9" fill="#fff"/>
+<circle cx="139.4" cy="132.2" r="1.9" fill="#fff"/>
+<circle cx="139.3" cy="148.9" r="1.9" fill="#fff"/>
+<circle cx="151.2" cy="148.3" r="1.9" fill="#fff"/>
+<circle cx="163.5" cy="150.3" r="1.9" fill="#fff"/>
+<circle cx="168.7" cy="159.9" r="1.9" fill="#fff"/>
+<circle cx="172.6" cy="169.8" r="1.9" fill="#fff"/>
+<circle cx="179.2" cy="175.7" r="1.9" fill="#fff"/>
+<circle cx="126.7" cy="79.8" r="9" fill="#ff5a4d" fill-opacity=".25"/>
+<circle cx="126.7" cy="79.8" r="4.2" fill="#ff5a4d" stroke="#fff" stroke-width="1"/>
+<polyline points="328.8,222.7 321.1,216.9 307.3,224.9 289.3,225.5 282.3,220.4 264.9,211.5 255.5,204.0 247.5,196.8 238.1,193.7 231.1,188.7 222.4,178.1 211.2,177.1 200.9,178.7 190.3,176.8 180.6,180.8 180.0,180.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.95" stroke-linejoin="round"/>
+<circle cx="321.1" cy="216.9" r="1.9" fill="#fff"/>
+<circle cx="307.3" cy="224.9" r="1.9" fill="#fff"/>
+<circle cx="289.3" cy="225.5" r="1.9" fill="#fff"/>
+<circle cx="282.3" cy="220.4" r="1.9" fill="#fff"/>
+<circle cx="264.9" cy="211.5" r="1.9" fill="#fff"/>
+<circle cx="255.5" cy="204.0" r="1.9" fill="#fff"/>
+<circle cx="247.5" cy="196.8" r="1.9" fill="#fff"/>
+<circle cx="238.1" cy="193.7" r="1.9" fill="#fff"/>
+<circle cx="231.1" cy="188.7" r="1.9" fill="#fff"/>
+<circle cx="222.4" cy="178.1" r="1.9" fill="#fff"/>
+<circle cx="211.2" cy="177.1" r="1.9" fill="#fff"/>
+<circle cx="200.9" cy="178.7" r="1.9" fill="#fff"/>
+<circle cx="190.3" cy="176.8" r="1.9" fill="#fff"/>
+<circle cx="180.6" cy="180.8" r="1.9" fill="#fff"/>
+<circle cx="328.8" cy="222.7" r="9" fill="#4fd58a" fill-opacity=".25"/>
+<circle cx="328.8" cy="222.7" r="4.2" fill="#4fd58a" stroke="#fff" stroke-width="1"/>
+<polyline points="33.1,143.4 45.4,135.3 60.9,141.3 70.4,155.4 81.6,164.9 94.7,170.1 111.9,172.4 119.7,182.1 129.4,172.3 136.6,182.6 150.6,178.6 160.1,173.2 168.0,176.0 179.2,175.7 180.0,180.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.95" stroke-linejoin="round"/>
+<circle cx="45.4" cy="135.3" r="1.9" fill="#fff"/>
+<circle cx="60.9" cy="141.3" r="1.9" fill="#fff"/>
+<circle cx="70.4" cy="155.4" r="1.9" fill="#fff"/>
+<circle cx="81.6" cy="164.9" r="1.9" fill="#fff"/>
+<circle cx="94.7" cy="170.1" r="1.9" fill="#fff"/>
+<circle cx="111.9" cy="172.4" r="1.9" fill="#fff"/>
+<circle cx="119.7" cy="182.1" r="1.9" fill="#fff"/>
+<circle cx="129.4" cy="172.3" r="1.9" fill="#fff"/>
+<circle cx="136.6" cy="182.6" r="1.9" fill="#fff"/>
+<circle cx="150.6" cy="178.6" r="1.9" fill="#fff"/>
+<circle cx="160.1" cy="173.2" r="1.9" fill="#fff"/>
+<circle cx="168.0" cy="176.0" r="1.9" fill="#fff"/>
+<circle cx="179.2" cy="175.7" r="1.9" fill="#fff"/>
+<circle cx="33.1" cy="143.4" r="9" fill="#4fd58a" fill-opacity=".25"/>
+<circle cx="33.1" cy="143.4" r="4.2" fill="#4fd58a" stroke="#fff" stroke-width="1"/>
+<polyline points="195.0,109.3 194.4,122.7 188.1,132.3 188.5,144.8 184.0,153.4 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#ff5a4d" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="195.0" cy="109.3" r="2.8" fill="#ff5a4d"/>
+<polyline points="150.4,253.4 153.9,236.9 151.6,222.4 153.3,213.5 161.2,205.6 173.6,202.6 179.3,195.6 179.4,186.4 180.0,180.0" fill="none" stroke="#ff5a4d" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="150.4" cy="253.4" r="2.8" fill="#ff5a4d"/>
+<polyline points="254.0,51.9 244.6,57.8 238.9,64.5 237.2,83.1 227.0,90.4 219.5,98.3 213.5,104.1 201.3,116.4 194.4,122.7 188.1,132.3 188.5,144.8 184.0,153.4 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="254.0" cy="51.9" r="2.8" fill="#4fd58a"/>
+<polyline points="309.3,132.9 301.9,138.4 292.5,138.1 281.6,140.9 273.8,148.2 259.3,156.0 250.1,154.2 241.5,158.1 231.1,158.4 224.7,168.3 211.3,167.2 199.7,170.4 190.3,176.8 180.6,180.8 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="309.3" cy="132.9" r="2.8" fill="#4fd58a"/>
+<polyline points="166.2,22.4 169.2,30.3 168.6,43.0 179.3,58.1 184.5,79.9 188.4,89.1 174.4,99.0 176.4,112.0 187.6,121.1 188.1,132.3 188.5,144.8 184.0,153.4 192.5,167.4 184.1,173.6 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="166.2" cy="22.4" r="2.8" fill="#4fd58a"/>
+<polyline points="290.7,272.9 276.6,272.1 263.7,263.9 258.8,252.6 259.6,239.4 254.3,227.9 245.2,218.0 232.1,213.4 218.2,214.9 213.7,203.8 207.8,197.8 197.0,195.7 182.7,186.8 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="290.7" cy="272.9" r="2.8" fill="#4fd58a"/>
+<polyline points="166.1,339.4 171.8,331.7 178.0,322.3 180.0,312.4 170.1,303.5 164.7,291.4 175.4,280.3 171.4,269.6 182.5,258.3 181.3,250.0 186.6,238.2 187.0,228.5 182.0,213.8 173.6,202.6 179.3,195.6 179.4,186.4 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="166.1" cy="339.4" r="2.8" fill="#4fd58a"/>
+<polyline points="81.0,289.9 93.8,281.1 95.6,266.6 99.1,258.1 103.0,240.0 102.9,222.0 112.9,219.5 119.4,214.9 124.4,204.0 132.0,196.5 143.5,193.9 156.4,198.7 163.0,190.4 169.7,185.8 178.2,181.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="81.0" cy="289.9" r="2.8" fill="#4fd58a"/>
+<polyline points="21.8,180.0 33.6,172.9 42.9,179.6 53.2,175.6 69.3,181.3 78.2,184.2 87.0,177.4 98.8,190.5 111.0,190.8 119.5,189.7 126.6,183.7 136.6,182.6 150.6,178.6 160.1,173.2 168.0,176.0 179.2,175.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="21.8" cy="180.0" r="2.8" fill="#4fd58a"/>
+<polyline points="55.3,121.8 60.9,141.3 70.4,155.4 81.6,164.9 94.7,170.1 111.9,172.4 119.7,182.1 129.4,172.3 136.6,182.6 150.6,178.6 160.1,173.2 168.0,176.0 179.2,175.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="55.3" cy="121.8" r="2.8" fill="#4fd58a"/>
+<polyline points="76.4,65.0 91.2,66.3 94.7,81.8 96.7,93.8 113.9,102.7 123.7,107.5 122.0,119.6 132.6,121.2 139.4,132.2 139.3,148.9 151.2,148.3 163.5,150.3 168.7,159.9 172.6,169.8 179.2,175.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="76.4" cy="65.0" r="2.8" fill="#4fd58a"/>
+<polyline points="56.1,76.1 71.8,82.2 88.7,77.9 90.9,88.9 95.7,103.2 113.9,102.7 123.7,107.5 122.0,119.6 132.6,121.2 139.4,132.2 139.3,148.9 151.2,148.3 163.5,150.3 168.7,159.9 172.6,169.8 179.2,175.7 180.0,180.0" fill="none" stroke="#4fd58a" stroke-width="0.9" stroke-opacity="0.5" stroke-linejoin="round"/>
+<circle cx="56.1" cy="76.1" r="2.8" fill="#4fd58a"/>
 <circle cx="180.0" cy="180.0" r="26" fill="url(#glow)"/>
 <circle cx="180.0" cy="180.0" r="4.6" fill="#fff"/>
 <text x="180.0" y="199.0" text-anchor="middle" class="now">Today</text>
 <text x="348" y="350" text-anchor="end" class="hint">further out = later</text>
 <text x="256.8" y="130.6" text-anchor="start" class="end">Open conflict</text>
-<text x="81.1" y="204.9" text-anchor="middle" class="end">An AI takes control</text>
+<text x="81.1" y="206.9" text-anchor="middle" class="end">An AI takes control</text>
 <text x="219.3" y="321.1" text-anchor="middle" class="end">Society can't run without AI</text>
+<text x="126.7" y="66.8" text-anchor="middle" class="end">People lose their say</text>
+<text x="310.0" y="209.7" text-anchor="middle" class="end good">Coexistence</text>
+<text x="50.0" y="130.4" text-anchor="middle" class="end good">Coexistence</text>
 </svg>
-    <div class="key"><span><i class="r"></i>the claim fails</span><span><i class="x"></i>AI switched off</span><span><i class="g"></i>peace lasts</span></div>
+    <div class="key"><span><i class="r"></i>bad ending for humans</span><span><i class="g"></i>coexistence holds</span></div>
     <div class="count">
-      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="g"></i><i class="g"></i><span>4 of these 12 routes end red</span></div>
+      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><span>6 of these 18 routes end red</span></div>
       <p><b>32%</b> in the real run: 32,200 of 100,000 routes end red.</p>
     </div>
-    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea, with twelve routes in the real proportions.</figcaption>
+    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea: eighteen routes, a third of them red, as in the real run.</figcaption>
   </figure>
 </main>
