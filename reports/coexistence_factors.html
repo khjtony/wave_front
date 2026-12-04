@@ -1,0 +1,65 @@
+<title>Coexistence Risk Factors</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+/* layout: one narrow column, a single diverging bar list around a shared zero line */
+:root { --bg:#f7f8fa; --fg:#14181f; --fg2:#4d5563; --line:#d5d9e0; --up:#c2452d; --down:#1f6fb5; --card:#ffffff;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#12151a; --fg:#eceef2; --fg2:#a4acb9; --line:#343a45; --up:#ee7a5f; --down:#5aa7ea; --card:#1a1e25; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#12151a; --fg:#eceef2; --fg2:#a4acb9; --line:#343a45; --up:#ee7a5f; --down:#5aa7ea; --card:#1a1e25; color-scheme:dark }
+body { background:var(--bg); color:var(--fg); font:13px/1.35 var(--body); }
+main { max-width:430px; margin:0 auto; padding-block:10px 14px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); display:grid; gap:8px; }
+h1 { font:600 19px/1.15 var(--display); margin:0; text-wrap:balance; }
+p { margin:0; } .sub { color:var(--fg2); }
+.base { display:flex; gap:10px; align-items:baseline; }
+.base b { font:600 26px/1 var(--display); font-variant-numeric:tabular-nums; white-space:nowrap; }
+.base span { color:var(--fg2); }
+h2 { font:600 11px/1 var(--body); letter-spacing:.07em; text-transform:uppercase; color:var(--fg2); margin:4px 0 0; display:flex; justify-content:space-between; }
+.list { display:grid; gap:0; }
+.r { display:grid; grid-template-columns:minmax(0,1fr) 62px 30px; gap:6px; align-items:center; min-height:19px; border-top:1px solid var(--line); }
+.n { min-width:0; } .t { display:flex; height:10px; }
+.t i { display:block; height:10px; border-radius:2px; }
+.up { background:var(--up); } .down { background:var(--down); margin-left:auto; }
+.v { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.note { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px 10px; display:grid; gap:4px; }
+.note b { font-weight:600; }
+.foot { color:var(--fg2); font-size:11.5px; }
+</style>
+<main>
+  <h1>What changes the chance that peaceful coexistence breaks</h1>
+  <div class="base"><b>26–32%</b><span>chance it breaks by 2032, from today</span></div>
+  <p class="sub">Each bar is one change from today, in percentage points. Peaceful coexistence: an AGI exists, relations are not hostile, people keep their power, no AI holds control.</p>
+
+  <h2><span>Raises the chance</span><span>points</span></h2>
+  <div class="list">
+<div class="r"><span class="n">Government suspicion fades to unknown</span><span class="t"><i class="up" style="width:58px"></i></span><span class="v">+29</span></div>
+<div class="r"><span class="n">Open-weight AI already an AGI</span><span class="t"><i class="up" style="width:52px"></i></span><span class="v">+26</span></div>
+<div class="r"><span class="n">Society already relies heavily on AI</span><span class="t"><i class="up" style="width:48px"></i></span><span class="v">+24</span></div>
+<div class="r"><span class="n">Frontier AI already an AGI</span><span class="t"><i class="up" style="width:46px"></i></span><span class="v">+23</span></div>
+<div class="r"><span class="n">Open-weight AI's goal: indifferent</span><span class="t"><i class="up" style="width:32px"></i></span><span class="v">+16</span></div>
+<div class="r"><span class="n">Governments think AGI is distant</span><span class="t"><i class="up" style="width:12px"></i></span><span class="v">+6</span></div>
+<div class="r"><span class="n">No oversight</span><span class="t"><i class="up" style="width:10px"></i></span><span class="v">+5</span></div>
+<div class="r"><span class="n">Open-weight AI's goal: self-preserving</span><span class="t"><i class="up" style="width:4px"></i></span><span class="v">+2</span></div>
+  </div>
+
+  <h2><span>Lowers the chance</span><span>points</span></h2>
+  <div class="list">
+<div class="r"><span class="n">Computing power scarce (c1)</span><span class="t"><i class="down" style="width:40px"></i></span><span class="v">−20</span></div>
+<div class="r"><span class="n">Companies nationalised</span><span class="t"><i class="down" style="width:32px"></i></span><span class="v">−16</span></div>
+<div class="r"><span class="n">AI treaty in force</span><span class="t"><i class="down" style="width:32px"></i></span><span class="v">−16</span></div>
+<div class="r"><span class="n">No open-weight AI at all</span><span class="t"><i class="down" style="width:20px"></i></span><span class="v">−10</span></div>
+<div class="r"><span class="n">Governments know, not just suspect</span><span class="t"><i class="down" style="width:20px"></i></span><span class="v">−10</span></div>
+<div class="r"><span class="n">Oversight kept strong</span><span class="t"><i class="down" style="width:14px"></i></span><span class="v">−7</span></div>
+<div class="r"><span class="n">Mandatory regulation</span><span class="t"><i class="down" style="width:12px"></i></span><span class="v">−6</span></div>
+<div class="r"><span class="n">Open-weight AI stays safeguarded</span><span class="t"><i class="down" style="width:10px"></i></span><span class="v">−5</span></div>
+<div class="r"><span class="n">Service restricted</span><span class="t"><i class="down" style="width:6px"></i></span><span class="v">−3</span></div>
+<div class="r"><span class="n">Pause in force</span><span class="t"><i class="down" style="width:6px"></i></span><span class="v">−3</span></div>
+  </div>
+
+  <div class="note">
+    <p><b>Almost no effect (under 2 points):</b> capping AI autonomy at supervised, public opinion, a warmer human-AI relation, stronger human power, AI rights.</p>
+    <p><b>Biggest lever on people's side:</b> whether governments stay alert. Losing suspicion adds 29 points; firm knowledge removes 10.</p>
+    <p><b>Read with care:</b> anything that delays AGI lowers the figure simply because less time is left before 2032. Scarce computing power works this way.</p>
+  </div>
+  <p class="foot">Model v0.9, 100,000 sampled paths per change, average of both prior profiles. A likelihood given the model and its assumptions, not a forecast.</p>
+</main>
