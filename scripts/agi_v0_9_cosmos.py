@@ -1,7 +1,8 @@
 """The data of the explainer's cosmos view (reports/how_we_calculate.html): 240 paths sampled
 from today's state on v0.9, as a tree. Each node is ``[parent, step, status]``; a path stops
 where peaceful coexistence breaks (``broken``) or the AGI is shut down (``shut``), or runs to
-the end of 2032. Also the moves of every path that breaks, for choosing one to tell.
+the end of 2032. Also ``games``, each path as ``[how it ended, steps]``, and the moves of
+every path that breaks, for choosing one to tell.
 
     PYTHONPATH=. python scripts/agi_v0_9_cosmos.py > /tmp/cosmos.json
 """
@@ -28,6 +29,7 @@ def main() -> None:
     nodes: list[list] = [[-1, 0, "start"]]
     index: dict[tuple, int] = {}
     stories = []
+    games = []
     for n in range(PATHS):
         goal = rng.choices(goals, weights)[0]
         rule = rules[goal]
@@ -49,13 +51,14 @@ def main() -> None:
             if status != "ok":
                 end = status
                 break
+        games.append([end, len(trail) - 1])
         if end == "broken":
             levels = [
                 {k: str(v) for k, v in cm.state_dict(s).items()} for s in states[: len(trail)]
             ]
             stories.append({"path": n, "goal": goal, "nodes": trail, "why": failed})
             stories[-1] |= {"moves": moves[: len(trail) - 1], "levels": levels}
-    json.dump({"nodes": nodes, "stories": stories}, sys.stdout)
+    json.dump({"nodes": nodes, "stories": stories, "games": games}, sys.stdout)
 
 
 if __name__ == "__main__":
