@@ -3,7 +3,7 @@
 
 An opening section says what model checking is. Figure 1 is a hand-laid state diagram.
 Figure 2 is a schematic star map, not data: stars stand for possible states of the world,
-brighter near today; eighteen routes are drawn in the proportions of the real run (v0.9,
+brighter near today; thirty-one routes are drawn in the proportions of the real run (v0.9,
 100,000 sampled games from today, pessimistic profile: 32% break, 55% end with the AI switched
 off, 13% stay in coexistence).
 
@@ -30,16 +30,29 @@ ROUTES = [
     (-166, 0.52, GREY, "AI switched off"),
     (-78, 0.42, RED, None),
     (112, 0.46, RED, None),
-    (-60, 0.50, GREY, None),
-    (-15, 0.42, GREY, None),
-    (-95, 0.60, GREY, None),
-    (40, 0.48, GREY, None),
-    (95, 0.62, GREY, None),
-    (132, 0.40, GREY, None),
-    (180, 0.36, GREY, None),
-    (205, 0.56, GREY, None),
-    (228, 0.44, GREY, None),
+    (-8, 0.62, RED, None),
+    (48, 0.56, RED, None),
+    (196, 0.70, RED, None),
+    (-100, 0.80, RED, None),
     (-140, 0.92, GREEN, None),
+    (-62, 0.93, GREEN, None),
+    (126, 0.90, GREEN, None),
+    (-60, 0.50, GREY, None),
+    (-15, 0.40, GREY, None),
+    (-95, 0.56, GREY, None),
+    (36, 0.42, GREY, None),
+    (95, 0.60, GREY, None),
+    (132, 0.38, GREY, None),
+    (180, 0.36, GREY, None),
+    (212, 0.52, GREY, None),
+    (232, 0.40, GREY, None),
+    (-128, 0.40, GREY, None),
+    (-48, 0.34, GREY, None),
+    (20, 0.54, GREY, None),
+    (60, 0.36, GREY, None),
+    (84, 0.44, GREY, None),
+    (146, 0.50, GREY, None),
+    (-150, 0.34, GREY, None),
 ]
 
 
@@ -78,9 +91,9 @@ def starmap() -> str:
     svg = [
         '<svg viewBox="0 0 360 360" role="img" aria-label="A star map. Today is the bright '
         "star at the centre; stars further out are later possible states of the world and fade "
-        "away. Eighteen routes lead outward from today: six end in a red star where coexistence "
-        "breaks, ten in a grey star where the AI is switched off, and two in a green star where "
-        'coexistence lasts">',
+        "away. Thirty-one routes lead outward from today: ten end in a red star where coexistence "
+        "breaks, four in a green star where coexistence lasts, and seventeen in a grey star "
+        'where the AI is switched off. The highlighted routes take the colour of their ending">',
         '<defs><radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/>'
         '<stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
         '<radialGradient id="sky" r="0.75"><stop offset="0" stop-color="#101a33"/>'
@@ -121,7 +134,7 @@ def starmap() -> str:
         line = " ".join(f"{pts[i][0]:.1f},{pts[i][1]:.1f}" for i in chain)
         strong = label is not None
         width, alpha = (1.5, 0.95) if strong else (0.9, 0.5)
-        stroke = "#ffffff" if strong else colour
+        stroke = colour
         svg.append(
             f'<polyline points="{line}" fill="none" stroke="{stroke}" stroke-width="{width}" '
             f'stroke-opacity="{alpha}" stroke-linejoin="round"/>'
@@ -261,8 +274,8 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
 .catch { margin:0; padding:10px 12px; border-radius:10px; background:var(--card); border:1px solid var(--line); }
 .catch sup { font-size:.7em; }
 .count { display:grid; gap:6px; }
-.dots { display:flex; gap:5px; flex-wrap:wrap; align-items:center; }
-.dots i { width:11px; height:11px; border-radius:50%; display:block; }
+.dots { display:flex; gap:4px; flex-wrap:wrap; align-items:center; }
+.dots i { width:9px; height:9px; border-radius:50%; display:block; }
 .dots span { font-size:13px; color:var(--fg2); flex-basis:100%; }
 .r { background:#ff5a4d; } .g { background:#4fd58a; } .x { background:#9aa3b5; }
 .count p { margin:0; } .count b { font:600 22px/1 var(--display); }
@@ -285,12 +298,12 @@ svg text.now { font:600 11px var(--display); fill:#fff; } svg text.end { font:60
   <figure>
     <h2>2 · How we measure the chance</h2>
     __STARMAP__
-    <div class="key"><span><i class="r"></i>bad ending for humans</span><span><i class="x"></i>AI switched off</span><span><i class="g"></i>coexistence lasts</span></div>
+    <div class="key"><span><i class="r"></i>bad ending for humans</span><span><i class="g"></i>coexistence lasts</span><span><i class="x"></i>AI switched off</span></div>
     <div class="count">
-      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="g"></i><i class="g"></i><span>6 of these 18 routes end red</span></div>
-      <p><b>32%</b> in the real run: 32,200 of 100,000 routes end red. About 55% end with the AI switched off and 13% in lasting coexistence.</p>
+      <div class="dots"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><span>10 of these 31 routes end red</span></div>
+      <p><b>32%</b> in the real run: 32,200 of 100,000 routes end red. About 13% end in lasting coexistence and 55% with the AI switched off.</p>
     </div>
-    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea: eighteen routes in the proportions of the real run.</figcaption>
+    <figcaption>Every star is a possible state of the world, and today is the bright one in the middle. The computer plays the game forward from today again and again, each time taking a different route through the stars. We count how many routes end at a red star. This picture is a sketch of the idea: thirty-one routes in the proportions of the real run.</figcaption>
   </figure>
 </main>
 """
