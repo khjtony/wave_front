@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 0 Audit</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #fcfcfb; --card: #ffffff; --panel: #f3f2ec; --ink: #0b0b0b; --ink2: #52514e; --muted: #7a7972;
+    --line: #c3c2b7; --hair: #e1e0d9; --series: #2a78d6; --base: #a9a79c;
+    --good: #0ca30c; --good-ink: #006300; --crit: #d03b3b; --crit-ink: #a32222;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+      --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+      --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #1a1a19; --card: #232321; --panel: #2c2c2a; --ink: #f0efec; --ink2: #c3c2b7; --muted: #9b9a92;
+    --line: #4a4a46; --hair: #383835; --series: #3987e5; --base: #6f6e68;
+    --good: #0ca30c; --good-ink: #5fd35f; --crit: #d03b3b; --crit-ink: #f08a8a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--ink);
+         font-family: "Noto Sans", "Liberation Sans", "DejaVu Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.5; }
+  main { max-width: 1160px; margin: 0 auto; padding: 36px 16px 48px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.2px; }
+  h2 { font-size: 21px; margin: 44px 0 6px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 6px 0 10px; max-width: 78ch; }
+  .lede { color: var(--ink2); font-size: 16px; }
+  .meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  code { font-family: "DejaVu Sans Mono", ui-monospace, monospace; font-size: 0.88em; background: var(--panel); padding: 1px 4px; border-radius: 3px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); }
+  .scroll { overflow-x: auto; }
+
+  /* verdict tiles */
+  .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 22px; }
+  .verdict { display: flex; gap: 12px; align-items: flex-start; border-width: 1.5px; }
+  .dot { flex: 0 0 28px; height: 28px; border-radius: 50%; color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .bad .dot { background: var(--crit); } .ok .dot { background: var(--good); }
+  .verdict.bad { border-color: var(--crit); background: color-mix(in srgb, var(--crit) 7%, var(--card)); }
+  .verdict.ok { border-color: var(--good); background: color-mix(in srgb, var(--good) 8%, var(--card)); }
+  .verdict .q { font-weight: 700; font-size: 16px; }
+  .verdict .a { margin-top: 2px; }
+  .verdict .a b.bad { color: var(--crit-ink); } .verdict .a b.ok { color: var(--good-ink); }
+  .verdict .s { color: var(--ink2); font-size: 13.5px; margin-top: 4px; }
+
+  /* concept figure */
+  figure { margin: 14px 0; }
+  figcaption { color: var(--ink2); font-size: 13px; margin-top: 6px; max-width: 78ch; }
+  svg text { font-family: inherit; fill: var(--ink); }
+  svg .t2 { fill: var(--ink2); }
+
+  /* D5 grid */
+  table { border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  th { font-size: 11.5px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+  .pill i { width: 18px; height: 18px; border-radius: 50%; color: #fff; font-style: normal; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; }
+  .pill.out i { background: var(--crit); } .pill.out { color: var(--crit-ink); }
+  .pill.in i { background: var(--good); } .pill.in { color: var(--good-ink); }
+
+  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 10px; }
+  .checks { list-style: none; margin: 8px 0 0; padding: 0; }
+  .checks li { display: grid; grid-template-columns: 1fr 74px 74px; gap: 6px; padding: 6px 0; border-bottom: 1px solid var(--hair); align-items: center; }
+  .checks li.head { font-size: 11px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .checks li.broken { background: color-mix(in srgb, var(--crit) 8%, transparent); margin: 0 -8px; padding: 6px 8px; border-radius: 4px; }
+  .opts { margin: 8px 0 0; padding: 0; list-style: none; }
+  .opts li { padding: 7px 0; border-bottom: 1px solid var(--hair); }
+  .opts b { display: block; }
+  .opts span { color: var(--ink2); font-size: 13.5px; }
+
+  /* timelines */
+  .tl { display: grid; gap: 3px; min-width: 980px; margin-top: 8px; font-size: 12px; }
+  .tl .rowlab { font-weight: 700; font-size: 12.5px; display: flex; align-items: center; padding-right: 8px; }
+  .tl .rowlab.sub { font-weight: 400; color: var(--ink2); }
+  .tl .q { text-align: center; font-weight: 700; padding: 3px 0; font-variant-numeric: tabular-nums; }
+  .tl .q small { display: block; font-weight: 400; color: var(--muted); }
+  .tl .zone { border-radius: 4px; padding: 3px 8px; font-weight: 700; font-size: 12px; color: #fff; }
+  .tl .zone.in { background: var(--good); } .tl .zone.lost { background: var(--crit); }
+  .tl .mv { background: var(--panel); border-radius: 4px; padding: 5px 6px; min-height: 40px; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.25; }
+  .tl .mv.quiet { color: var(--muted); background: transparent; border: 1px dashed var(--hair); }
+  .tl .mv.exit { outline: 2px solid var(--crit); outline-offset: -1px; background: color-mix(in srgb, var(--crit) 12%, var(--card)); font-weight: 700; }
+  .tl .mv.hostile { background: color-mix(in srgb, var(--crit) 14%, var(--card)); }
+  .tl .lv { border-radius: 4px; padding: 4px 4px; text-align: center; min-height: 26px; display: flex; align-items: center; justify-content: center; }
+  .tl .gap { height: 8px; }
+  .tl .end { background: var(--crit); color: #fff; font-weight: 700; border-radius: 4px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; }
+  .tl .colmark { border-left: 2px dashed var(--crit); }
+  .exitnote { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+  .exitnote .card { padding: 10px 14px; }
+
+  /* bars */
+  .bars { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 8px 12px; align-items: center; margin-top: 8px; max-width: 900px; }
+  .bars .lab { font-size: 13.5px; }
+  .bars .track { position: relative; height: 22px; }
+  .bars .bar { height: 14px; margin-top: 4px; border-radius: 0 4px 4px 0; background: var(--series); min-width: 2px; }
+  .bars .bar.base { background: var(--base); }
+  .bars .val { position: absolute; top: 1px; font-size: 13px; font-variant-numeric: tabular-nums; padding-left: 6px; }
+  .legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--ink2); margin-top: 6px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .twocol { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 22px; }
+  .onepage { background: #fcfcfb; border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+  .onepage img { width: 100%; display: block; border-radius: 4px; }
+  ul.plain { padding-left: 20px; max-width: 78ch; } ul.plain li { margin: 5px 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">wave_front · audit · 16 December 2026</div>
+  <h1>Audit of the phase 0 work</h1>
+  <p class="lede">Phase 0 (theory and framework core, gate passed 11 October 2026) holds up where it matters: no wrong answer was found in the compiler, the engine, the analysis layer or the bounded checker. One stated lemma is false since a later change, two functions mishandle undecided or ill-formed cases, and parts of the written record are stale or cannot be reproduced. Nothing was changed by this audit.</p>
+
+  <h2>1 · What was done</h2>
+  <ul class="plain">
+    <li>All nine phase 0 test suites were run at <code>59ec12e</code>: 871 passed, 9 skipped (model 121, engine 43, bounded checker 110, analysis 47, report 6, command line 20, toy 47, evidence 410 with 4 skipped, visualizer 67 with 5 skipped).</li>
+    <li>Every deliverable of PLAN steps 0.1 to 0.14 was checked for existence, and the gate record against the repository.</li>
+    <li>Three independent reviewers audited the code against <code>docs/framework_spec.md</code> and <code>docs/theory.md</code>, each writing its own checks and planting bugs to see whether the tests notice. They worked read-only.</li>
+  </ul>
+
+  <h2>2 · Findings, most important first</h2>
+  <div class="scroll"><table><thead><tr><th>#</th><th>Where</th><th>Finding</th><th>Detail</th></tr></thead><tbody><tr><td class="num">1</td><td><b>Compiler, engine, analysis, bounded checker</b></td><td>No wrong answer found</td><td>Three independent reviewers wrote their own brute-force checks: 4,000 coalition cases on 1,000 random models (1.68 million strategies enumerated) for the fixpoints; 9,082 reach queries on 2,021 models and 2,683 relaxation targets on 598 models for the bounded checker; 55 planted compiler bugs and 16 planted encoder bugs. Zero mismatches.</td></tr><tr><td class="num">2</td><td><b>Lemma 6, "relaxation is loosening only"</b></td><td>False since cadence was added</td><td>Relaxing a fairness constraint on an actor that also has a cadence removes the fairness override of the cadence, so a target reachable under a set of relaxations can be unreachable under a larger set. Reproduced on a four-line model. docs/theory.md lines 235 and 239, docs/validity.md lines 39 and 200 and PLAN step 0.6 still state the lemma. Every engine agrees on every subset; the claim is wrong, not the code.</td></tr><tr><td class="num">3</td><td><b>informativeness()</b></td><td>Counts an undecided search as a pass</td><td>When the relaxation search runs over its state budget, or a relaxed model is ill-formed, a "needs at least n relaxations" control is scored as met. Reproduced: 0.0 with the default budget, 1.0 with max_states=1. Nothing outside the tests calls it today.</td></tr><tr><td class="num">4</td><td><b>Bounded relax against explicit relax</b></td><td>Disagree on ill-formed models</td><td>The bounded checker excludes transitions that raise and still counts the relaxation set; the explicit path rejects the set as ill-formed. "wf mine --bmc" answers on a model every other subcommand refuses. The cross-check tests skip exactly these models.</td></tr><tr><td class="num">5</td><td><b>Toy model, "concession removes conflict only under limited aims"</b></td><td>True by construction</td><td>The SETTLED ending names limited aims in its own definition and nothing writes aims. Without that conjunct it is reachable from both starts. The second demonstration (belief flip, then a forced response within the fairness bound) is genuine.</td></tr><tr><td class="num">6</td><td><b>Validity row A4, shortest witnesses</b></td><td>Evidence is weak</td><td>Replacing the breadth-first queue with a stack still passes every witness test, though it returns a longer trace in 133 of 8,994 cases. The witness code itself is correct.</td></tr><tr><td class="num">7</td><td><b>Latch of a hidden variable</b></td><td>Visible to the actor it is hidden from</td><td>hidden_from removes only the declared variable. An actor can read a hidden variable through a latch, and the uniformity check then calls the strategy uniform. The spec does not say which is intended.</td></tr><tr><td class="num">8</td><td><b>Effect composition near a bound</b></td><td>Two spec ambiguities</td><td>Immediate and delayed effects are clamped separately, and "strict" applies per variable, not per Bump. Both reproduced; the bounded and symbolic encoders describe the same order.</td></tr><tr><td class="num">9</td><td><b>Five compiler behaviours</b></td><td>Correct but untested</td><td>A latch never changing after it is set; two delayed Sets conflicting; delayed effects reading the firing pre-state; latch conditions reading the post-tick state; two fairness constraints or two profiles on one actor. Breaking each passes both suites.</td></tr><tr><td class="num">10</td><td><b>docs/theory.md</b></td><td>Behind the spec and code</td><td>It says every model is timed and acyclic (untimed models are supported and tested), that the observation check covers guards only (it covers triggers and profile conditions too), gives a different variable order, and defines margin differently from the spec.</td></tr><tr><td class="num">11</td><td><b>docs/validity.md evidence table</b></td><td>Several numbers cannot be reproduced</td><td>"Five planted solver bugs" (A2) and "9 planted encoder bugs" (A5) have no committed test. A6's "120-seed sweep" compares 64 models and never a minimum above 2. A7's "53 tests" is not the analysis suite's count. A9's solver timings are measured by no test. A2's 246 models and 67,125 strategies, and A9's 110,670 states, reproduce exactly.</td></tr><tr><td class="num">12</td><td><b>Gate record</b></td><td>Tag and one file missing</td><td>The gate cites a local tag phase0; no tag exists here or on GitHub (commit 5128836 does). docs/spec_deviations.md, which step 0.12 says was resolved, was never committed.</td></tr><tr><td class="num">13</td><td><b>Smaller items</b></td><td>Verified</td><td>Ite with a bare flag as condition raises a spurious compile error. A latched variable with a level named "unset" gets two such levels. Two usage errors of "wf mine --bmc" exit 1 where the spec says 2. The report adds a "Strategy uniformity" section the spec's order does not list. The five rendered-page visualizer tests skip here, so that acceptance item is unchecked.</td></tr></tbody></table></div>
+
+  <h2>3 · Found sound</h2>
+  <ul class="plain">
+    <li><b>Fixpoints.</b> Attractor and safety kernel match exhaustive enumeration of memoryless strategies on every case that could be enumerated, including untimed cyclic models, the empty coalition and all actors.</li>
+    <li><b>Analysis.</b> Distances, margin, pivotal alliances, explicit relaxation and the sensitivity table match independent recomputation.</li>
+    <li><b>Bounded checker.</b> Every returned trace replays on the compiled model and is shortest; minimal relaxation sets match brute force.</li>
+    <li><b>Loader.</b> Sixty malformed snapshots were all refused with the variable named.</li>
+    <li><b>Protocol.</b> All 26 registered historical test files were committed on 11 October, before <code>models/ww2</code> (12 October) and <code>models/cw</code> (17 October); the 14 later amendments each have a dated changelog entry citing the owner.</li>
+    <li><b>Reports.</b> The caveat comes first and every witness carries "by itself it is not a finding".</li>
+  </ul>
+
+  <h2>4 · Not covered</h2>
+  <ul class="plain">
+    <li>Whether any registered claim is affected by findings 2 or 4. The AGI models give governments a cadence and a fairness constraint, but the cadence defaults to 1, where finding 2 cannot arise; the July 1914 model and the claims that set a longer cadence were not checked.</li>
+    <li>The multi-resolution engine, the symbolic engine and the evidence code added after phase 0.</li>
+    <li>A rendered check of the visualizer page, and the full repository test suite.</li>
+  </ul>
+</main>
+</body></html>
