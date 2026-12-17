@@ -208,3 +208,18 @@ def test_cluster_signature_with_parted_guards():
 def test_fingerprint_sees_part_names():
     assert fingerprint(three_locks()) == fingerprint(three_locks())
     assert fingerprint(three_locks()) != fingerprint(three_locks(names=("x1", "x2", "x3")))
+
+
+def test_an_undecided_search_is_not_counted_as_a_satisfied_control():
+    """Audit of 16 December 2026: with the search over its state budget, "needs at least 3"
+    was scored as met although the minimum is 2."""
+    from wavefront.engine import BudgetExceeded
+
+    m = locks()
+    assert informativeness(m, [("DONE", ">=", 3)]) == 0.0
+    with pytest.raises(BudgetExceeded, match="undecided"):
+        informativeness(m, [("DONE", ">=", 3)], max_states=1)
+    with pytest.raises(BudgetExceeded, match="undecided"):
+        minimal_relaxation_size(m, "DONE", 2, max_states=1)
+    # an ill-formed relaxation is reported and does not stop the answer
+    assert minimal_relaxation_size(locks(with_clash=True), "DONE", 2) == 2

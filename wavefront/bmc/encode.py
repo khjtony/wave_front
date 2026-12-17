@@ -48,7 +48,11 @@ Transitions (non-terminal ``t``, in the order of ``_successor``)
 Transitions the explicit engine rejects with :class:`~wavefront.model.ModelError`
 (two different ``Set`` values on one variable in one phase, a strict ``Bump`` taking a
 variable out of range, a monotone variable decreasing) are excluded by constraints. A
-state with no available action for some actor simply has no successor.
+state with no available action for some actor simply has no successor. The encoding keeps
+the two conditions per tick as ``Encoding.raises`` (a legal joint move whose transition the
+explicit engine would reject) and ``Encoding.stuck`` (some actor has no available action),
+so that a query can ask whether a model is ill-formed within the bound
+(:func:`wavefront.bmc.queries.ill_formed`).
 
 Terminal states (an ending holds, or ``tick == horizon`` in a timed model) are frozen:
 ``terminal(t) -> state(t + 1) == state(t)``, with every ``chosen`` fixed to 0 so that
@@ -295,6 +299,10 @@ class Encoding:
     active: list[z3.BoolRef]
     terminal: list[z3.BoolRef] = field(default_factory=list)
     constraints: list[z3.BoolRef] = field(default_factory=list)
+    # per tick t < k, over state(t) and chosen(t): the chosen joint move is legal and its
+    # transition is one the explicit engine raises on; some actor has no available action
+    raises: list[z3.BoolRef] = field(default_factory=list)
+    stuck: list[z3.BoolRef] = field(default_factory=list)
 
     @property
     def names(self) -> list[str]:
@@ -463,8 +471,9 @@ class _Builder:
         enc = self.enc
         s, n, ch = enc.state[t], enc.state[t + 1], enc.chosen[t]
         env: list[Any] = list(s)
+        legal: list[z3.BoolRef] = []  # the chosen actions are available
         side: list[z3.BoolRef] = []  # conditions the explicit engine would raise on
-        self._availability(s, ch, side)
+        enc.stuck.append(self._availability(s, ch, legal))
         self._immediate_effects(env, s, ch, side)
         self._tick_increment(env, s)
         self._delays(env, s, ch, side)
@@ -473,15 +482,20 @@ class _Builder:
         self._latches(env)
         self._fairness(env, s, ch)
         self._monotone_check(env, s, side)
-        step = z3.And(*side, *(x == e for x, e in zip(n, env, strict=True)))
+        enc.raises.append(z3.And(*legal, z3.Not(z3.And(*side))))
+        step = z3.And(*legal, *side, *(x == e for x, e in zip(n, env, strict=True)))
         frozen = z3.And(*(x == y for x, y in zip(n, s, strict=True)), *(c == 0 for c in ch))
         return z3.If(enc.terminal[t], frozen, step)
 
     # -- availability --------------------------------------------------------------------
-    def _availability(self, s: Env, ch: Sequence[Any], side: list[z3.BoolRef]) -> None:
+    def _availability(self, s: Env, ch: Sequence[Any], side: list[z3.BoolRef]) -> z3.BoolRef:
+        """Adds to ``side`` that every chosen action is available; returns the condition
+        that some actor has no available action in ``s``."""
         cm = self.cm
         enc = self.enc
+        stuck: list[z3.BoolRef] = []
         for actor in cm.actors:
+            unavailable: list[z3.BoolRef] = []
             forbids: dict[int, list[z3.BoolRef]] = {}
             for p in cm.model.profiles:
                 if p.name in cm.profiles and p.actor == actor.name:
@@ -515,6 +529,9 @@ class _Builder:
                         conds.append(z3.Not(z3.And(enc.assume[f.name], s[idx] >= f.within)))
                 if conds:
                     side.append(z3.Implies(ch[actor.index] == action.index, z3.And(*conds)))
+                unavailable.append(z3.Not(z3.And(*conds)) if conds else z3.BoolVal(False))
+            stuck.append(z3.And(*unavailable))
+        return z3.Or(*stuck)
 
     # -- effects -------------------------------------------------------------------------
     def _compose(

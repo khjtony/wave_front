@@ -197,7 +197,7 @@ A `validated:cw` tag names an episode that exercised the form. It does not name 
 - the depth `k`: a longer horizon can only lower `r`;
 - the granularity: one guard counts as one assumption, however much it tests;
 - the evidence: the useful question is whether current evidence supports the listed assumptions failing;
-- the type of question: sets for reachability are well-defined by monotonicity; sets for forcing are not (theory.md §5.1).
+- the type of question: sets for reachability are found exactly, each candidate tested as itself; monotonicity in relaxations holds only under the restriction of Lemma 6 (no relaxed fairness constraint on an actor with a cadence), and sets for forcing are not monotone at all (theory.md §5.1).
 
 **Kernel membership and distance.** "s is in C's kernel for φ" means `C` has a strategy keeping `φ` until a terminal state, whatever the others do. Read it with:
 - the coalition: unilateral and joint kernels answer different questions, and a balance in the joint kernel only is kept only if all its members choose to keep it;

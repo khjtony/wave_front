@@ -10,12 +10,13 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 
 import z3
 
 from ..model.compile import CompiledModel, expand_relax
+from ..model.model import ModelError
 from .encode import Encoding, Target, encode
 
 __all__ = ["BmcTrace", "RelaxResult", "reach", "relax"]
@@ -73,6 +74,9 @@ class RelaxResult:
     - ``minimal_sets``: every relaxation set of minimum size, up to ``max_sets`` of them,
       each in :meth:`CompiledModel.assumptions` order.
     - ``trace``: a shortest trace under the first set (or with nothing relaxed).
+    - ``ill_formed``: relaxation sets that reach the target but whose relaxed model is
+      ill-formed within ``k`` (:func:`ill_formed`); they are reported, not counted, as in
+      :func:`wavefront.analysis.relax_explicit`.
     """
 
     reachable_as_is: bool
@@ -80,6 +84,7 @@ class RelaxResult:
     minimum_size: int | None
     minimal_sets: list[list[str]]
     trace: BmcTrace | None
+    ill_formed: list[list[str]] = field(default_factory=list)
 
 
 class _Query:
@@ -159,6 +164,37 @@ def reach(
     return q.shortest(q.solver(), q.literals(relaxed), order)
 
 
+def _ill_formed_at(enc: Encoding, lits: Sequence[z3.BoolRef]) -> str | None:
+    """Why the model under ``lits`` is ill-formed within ``enc.k`` transitions, or ``None``."""
+    if not enc.k:
+        return None
+    solver = enc.solver()
+    live = [z3.And(enc.active[t], z3.Not(enc.terminal[t])) for t in range(enc.k)]
+    stuck = [z3.And(here, s) for here, s in zip(live, enc.stuck, strict=True)]
+    raises = [z3.And(here, r) for here, r in zip(live, enc.raises, strict=True)]
+    if _check(solver, *lits, z3.Or(*stuck, *raises)) != z3.sat:
+        return None
+    model = solver.model()
+    for t in range(enc.k):
+        if z3.is_true(model.eval(stuck[t], model_completion=True)):
+            return f"an actor has no available action at step {t}"
+        if z3.is_true(model.eval(raises[t], model_completion=True)):
+            return f"a transition at step {t} is one the explicit engine rejects"
+    raise AssertionError("the solver's model shows no ill-formed step")
+
+
+def ill_formed(cm: CompiledModel, k: int, relax: Iterable[str] = frozenset()) -> str | None:
+    """Whether the model, with the assumptions in ``relax`` dropped, is ill-formed within
+    ``k`` transitions: some state reachable in fewer than ``k`` well-formed transitions is
+    not terminal and either leaves an actor with no available action or has a legal joint
+    move whose transition raises :class:`~wavefront.model.ModelError` in the explicit
+    engine (conflicting ``Set`` values, a strict ``Bump`` out of range, a monotone
+    variable decreasing). Returns a one-line reason, or ``None`` when well-formed."""
+    relaxed = _relax_names(cm, relax)
+    enc = encode(cm, k)
+    return _ill_formed_at(enc, [z3.Not(b) if n in relaxed else b for n, b in enc.assume.items()])
+
+
 def relax(
     cm: CompiledModel,
     k: int,
@@ -167,12 +203,18 @@ def relax(
     max_sets: int = 20,
 ) -> RelaxResult:
     """Minimum-cardinality relaxations of the named assumptions that make ``target``
-    reachable within ``k`` transitions (see :class:`RelaxResult`)."""
+    reachable within ``k`` transitions (see :class:`RelaxResult`). A model that is
+    ill-formed within ``k`` with nothing relaxed raises :class:`ModelError`, as the explicit
+    engine does; a relaxation set whose model is ill-formed within ``k`` is listed in
+    ``ill_formed`` and does not count (spec sections 6 and 7)."""
     q = _Query(cm, k, target)
     enc = q.enc
     bools = enc.assume
     names_of = {b.get_id(): n for n, b in bools.items()}
     goal = q.by[k]
+    why = _ill_formed_at(enc, list(bools.values()))
+    if why is not None:
+        raise ModelError(f"the model is ill-formed within {k} transitions: {why}")
 
     solver = q.solver()
     solver.set("core.minimize", True)
@@ -183,27 +225,32 @@ def relax(
     core = [n for n, b in bools.items() if b.get_id() in core_ids]
 
     relaxed_count = [z3.Not(b) for b in bools.values()]
-    opt = z3.Optimize()
-    # Turning 0-1 integers into Booleans costs more than it saves on these encodings
-    # (about 3.5x slower on the 17-variable, k = 30 performance model).
-    opt.set("elim_01", False)
-    opt.add(*enc.constraints, *q.goal, goal)
-    if relaxed_count:
-        opt.add(z3.AtMost(*relaxed_count, max_relax))
-    for b in bools.values():
-        opt.add_soft(b, 1)
-    if not bools or _check(opt) == z3.unsat:
-        return RelaxResult(False, core, None, [], None)
-    model = opt.model()
-    size = sum(1 for b in bools.values() if z3.is_false(model.eval(b, model_completion=True)))
-
+    # Sets are enumerated by increasing size; one whose relaxed model is ill-formed within
+    # k is set aside, so the minimum is the smallest size with a well-formed set.
     enum = q.solver()
-    enum.add(goal, z3.AtMost(*relaxed_count, size))
-    found: list[list[str]] = []
-    while len(found) < max_sets and _check(enum) == z3.sat:
-        model = enum.model()
-        chosen = [b for b in bools.values() if z3.is_false(model.eval(b, model_completion=True))]
-        found.append([names_of[b.get_id()] for b in chosen])
-        enum.add(z3.Or(*chosen))
-    trace = reach(cm, k, target, relax=found[0])
-    return RelaxResult(False, core, size, found, trace)
+    enum.add(goal)
+    bad: list[list[str]] = []
+    for size in range(1, min(max_relax, len(bools)) + 1):
+        found: list[list[str]] = []
+        while len(found) < max_sets:
+            if _check(enum, z3.AtMost(*relaxed_count, size)) != z3.sat:
+                break
+            model = enum.model()
+            chosen = [
+                b for b in bools.values() if z3.is_false(model.eval(b, model_completion=True))
+            ]
+            names = [names_of[b.get_id()] for b in chosen]
+            picked = frozenset(names)
+            if _ill_formed_at(enc, [z3.Not(b) if n in picked else b for n, b in bools.items()]):
+                bad.append(names)
+                # this exact set is out; a superset may still be well-formed
+                ids = {b.get_id() for b in chosen}
+                rest = [z3.Not(b) for b in bools.values() if b.get_id() not in ids]
+                enum.add(z3.Or(*chosen, *rest))
+                continue
+            found.append(names)
+            enum.add(z3.Or(*chosen))
+        if found:
+            trace = reach(cm, k, target, relax=found[0])
+            return RelaxResult(False, core, size, found, trace, bad)
+    return RelaxResult(False, core, None, [], None, bad)

@@ -135,6 +135,15 @@
     <li><b>Reports.</b> The caveat comes first and every witness carries "by itself it is not a finding".</li>
   </ul>
 
+  <h2>3a · Follow-up, 16 December 2026 (the owner's go-ahead)</h2>
+  <ul class="plain">
+    <li><b>Finding 3 fixed.</b> <code>minimal_relaxation_size</code> and <code>informativeness</code> raise when an undecided relaxation could change the answer.</li>
+    <li><b>Finding 4 fixed.</b> The bounded <code>relax</code> sets aside a relaxation whose model is ill-formed within the bound and lists it, and refuses a model that is ill-formed as declared; the new <code>ill_formed</code> query agrees with the explicit engine on 300 random models. <code>reach</code> is unchanged.</li>
+    <li><b>Finding 2 corrected in the text.</b> Lemma 6 is restated with its restriction, and the stale statements of finding 10 in <code>docs/theory.md</code> and of the spec are corrected.</li>
+    <li><b>July 1914 checked.</b> Its fairness constraints sit on Germany (cadence 1) and on chance; the two governments with a longer cadence (Austria-Hungary 3, France 2) have none, so finding 2 cannot arise there. No AGI claim sets a government cadence above 1. J6, which uses the bounded <code>relax</code>, was run again and fails exactly as recorded on 15 October (one relaxation suffices).</li>
+    <li>Two usage errors of <code>wf mine --bmc</code> now exit 2. Findings 5 to 9, 11 and 12 are open.</li>
+  </ul>
+
   <h2>4 · Not covered</h2>
   <ul class="plain">
     <li>Whether any registered claim is affected by findings 2 or 4. The AGI models give governments a cadence and a fairness constraint, but the cadence defaults to 1, where finding 2 cannot arise; the July 1914 model and the claims that set a longer cadence were not checked.</li>

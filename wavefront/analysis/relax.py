@@ -148,10 +148,23 @@ def minimal_relaxation_size(
     max_states: int = DEFAULT_MAX_STATES,
 ) -> int | None:
     """``rho(E)``: the size of a minimum relaxation set for reaching ``ending_name``, or
-    ``None`` if there is none of size at most ``max_size``."""
-    return relax_explicit(
+    ``None`` if there is none of size at most ``max_size``. Raises
+    :class:`~wavefront.engine.BudgetExceeded` when a relaxation that could change the
+    answer was not decided within ``max_states``: an undecided set smaller than the minimum
+    found, or any undecided set when none was found. An ill-formed relaxation is not a
+    relaxation set (spec section 7) and does not stop the answer."""
+    sets = relax_explicit(
         model, ending_name, max_size=max_size, profile=profile, max_states=max_states
-    ).minimum_size
+    )
+    size = sets.minimum_size
+    open_sets = [s for s, _ in sets.undecided if size is None or len(s) < size]
+    if open_sets:
+        shown = "{" + ", ".join(open_sets[0]) + "}"
+        raise BudgetExceeded(
+            f"the minimum relaxation size for {ending_name!r} is undecided: {len(open_sets)} "
+            f"relaxation(s) such as {shown} passed max_states = {max_states}"
+        )
+    return size
 
 
 OPS = (">=", "==", "<=")
@@ -166,7 +179,10 @@ def informativeness(
     """``Inf(G, N)`` of theory.md section 5.4: the fraction of negative controls
     ``(ending, op, n)`` satisfied, where ``op`` in ``>=``, ``==``, ``<=`` compares the
     minimum relaxation size ``rho(ending)`` with ``n``. ``>=`` searches up to size
-    ``n - 1`` (none found means at least ``n``); ``==`` and ``<=`` search up to ``n``."""
+    ``n - 1`` (none found means at least ``n``); ``==`` and ``<=`` search up to ``n``.
+    Raises :class:`~wavefront.engine.BudgetExceeded` when a search it rests on was not
+    decided within ``max_states`` (see :func:`minimal_relaxation_size`): an undecided
+    control is neither satisfied nor failed."""
     if not negative_controls:
         raise ValueError("informativeness needs at least one negative control")
     bound: dict[str, int] = {}

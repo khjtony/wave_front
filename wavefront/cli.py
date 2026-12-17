@@ -344,7 +344,7 @@ def cmd_mine(args: argparse.Namespace) -> int:
     if args.bmc:
         if coalition is not None:
             print("error: --bmc answers reachability only; drop --coalition", file=sys.stderr)
-            return 1
+            return 2
         try:
             from . import bmc
         except ImportError as exc:
@@ -354,7 +354,7 @@ def cmd_mine(args: argparse.Namespace) -> int:
         k = args.k if args.k is not None else model.horizon
         if k is None:
             print("error: an untimed model needs --k with --bmc", file=sys.stderr)
-            return 1
+            return 2
         res = bmc.relax(cm, k, args.ending, max_relax=args.max_relax)
         print(f"Minimal relaxation sets for {args.ending} (bounded, k = {k}):")
         sets = getattr(res, "minimal_sets", [])
@@ -362,6 +362,8 @@ def cmd_mine(args: argparse.Namespace) -> int:
             print("  {" + ", ".join(s) + "}")
         if not sets:
             print(f"  none of size at most {args.max_relax}")
+        for s in getattr(res, "ill_formed", []):
+            print("  not counted, the relaxed model is ill-formed: {" + ", ".join(s) + "}")
         core = getattr(res, "core", [])
         if core:
             print("Blocking set (unsat core, not necessarily minimal): " + ", ".join(core))
