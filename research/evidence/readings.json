@@ -3,7 +3,8 @@
  "what": "a reading round reads every state variable of the model at one date, by the evidence method of rubric.json",
  "rounds": {
   "2025-01": "the world at the end of January 2025. Only sources published on or before 31 January 2025 are carded; later knowledge is not used, by the collector or the scorers. It is the basis of a new start state",
-  "2026-11": "the world at the review date, 29 November 2026; sources of 2026, the most recent first. It is the basis of the re-read Srt"
+  "2026-11": "the world at the review date, 29 November 2026; sources of 2026, the most recent first. It is the basis of the re-read Srt",
+  "2026-12": "an update round at 16 December 2026, asked for by the owner. Only sources dated 30 November to 16 December 2026 are carded (the 2026-11 round covers the year before). All nineteen state variables and self_improvement are searched; a variable gets cards only where the window holds new evidence. A variable's reading of this round is computed from its new cards together with the agreed cards of the 2026-11 round (their scores are kept, not rescored); a variable with no new card keeps its 2026-11 reading. The owner named one source to include: the Rhode Island Attorney General's press release on a bipartisan coalition suing AI companies. Srt changes only by the owner's ruling on the result"
  },
  "level_reading": "a card supports one level of its variable, by the level rules below (the rules of the snapshot of record); the scorers choose the level, or 'none'. A level's total is the sum of its events; the reading is the level with the highest total; it is marked uncertain, with the runner-up beside it, when the top level holds under 60% of the top two levels' totals",
  "collection": "per variable: the same level-neutral queries for all levels, and one targeted query per candidate level, on news and primary pages, Hacker News and industry actions (and X for the 2026-11 round, which reaches back seven days only); at most four cards per level; a primary page is opened where one exists and the card says whether its quote is verbatim",
@@ -419,6 +420,11 @@
    "by": "the owner's rulings",
    "wordings": "c1 accepted as worded. Cooperative: human beings and the AGI are working together to make benefits to human beings and AGIs in ethical ways. Before an AGI exists it is read of the frontier AI systems of the day, so that the level has a meaning at January 2025 (this reading is ours, for the owner to correct). The trust cards are not scored again: the owner set S0's level by reference on 2026-11-29",
    "self-improvement delay at c3": "3 quarters, as at c2; 2 quarters at c4 and above"
+  },
+  {
+   "date": "2026-12-16",
+   "by": "the owner's request for a new reading, registered before any card of it was collected",
+   "update round": "round 2026-12 (see rounds). One batch, 'batch1', for all variables. Collection as before: level-neutral queries and one targeted query per candidate level, on news and primary pages, Hacker News, industry actions and X (which reaches back seven days), at most four cards per level, primary pages opened and quotes verbatim. Two blind scorers; scripts/evidence_reading.py combines the new cards with the 2026-11 cards of the same variable"
   }
  ]
 }
